@@ -180,7 +180,7 @@ Os motoristas deverão ser cadastrados e aprovados um a um, por se tratar de um 
 
 *Abaixo, segue uma imagem de exemplo do email que o sistema envia para o cliente que foi importado.*
 
-![image.png](/.attachments/image-053c40bc-8ba7-4710-ae87-e95eff6e0747.png)
+![image.png](https://user-images.githubusercontent.com/73498763/97230160-37a65100-17b8-11eb-9ce6-9c4cd237b26b.png)
 
 # **Quantos motoristas, clientes e corridas o sistema suporta?**
 R: O sistema fica hospedado na nuvem da Microsoft, o Microsft Azure Clouds (este servidor está entre as duas melhores do planeta). Sendo assim é possível escalar o servidor de banco de dados e servidor de aplicação quase que ilimitadamente. Esse escalonamento é feito pelo equipe de suporte e desenvolvimento da DevBase, que diariamente verifica a utilização dos recursos, e quando está perto de atingir o limite, os recursos são escalados, aumentando capacidade de armazenamento, processamento e memória, se necessário.
