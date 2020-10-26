@@ -1,7 +1,8 @@
-# **<center>Perguntas Frequentes</center>**
+# Perguntas Frequentes
+- [Perguntas Frequentes](#Perguntas-frequentes)
 
-[[_TOC_]]
-**Como posso adquirir o Dev Mobility e o Dev Entregas?**
+
+# **Como posso adquirir o Dev Mobility e o Dev Entregas?**
 R: 
 
 ## **Dev Mobility "Pago pelo uso"**
