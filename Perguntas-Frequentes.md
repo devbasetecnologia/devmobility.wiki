@@ -261,7 +261,7 @@ O aplicativo do cliente precisa de uma conexão de internet para poder realizar 
 Mais informações sobre os requisitos para a execução do aplicativo do prestador (e outras orientações úteis)  [aqui](/Perguntas-Frequentes-%2D-Prestadores).
 
 # **Posso remover o nome da DevBase do painel web e aplicativos?**
-R: Por padrão o nome da DevBase como empresa desenvolvedora aparece em todas as páginas do painel web, como na imagem abaixo:
+R: Por padrão o nome da DevBase como empresa desenvolvedora aparece em todas as páginas do painel web, como na imagem abaixo:  
 ![image.png](https://user-images.githubusercontent.com/73498763/97230707-2dd11d80-17b9-11eb-8a8f-69db2ad9d05a.png)  
 E também é exibido nos aplicativos em **Menu > Configurações > Sobre**, como na imagem abaixo (área marcada em vermelho):
 
