@@ -1,7 +1,6 @@
 # **<center>Perguntas Frequentes</center>**
 
 [[_TOC_]]
-
 **Como posso adquirir o Dev Mobility e o Dev Entregas?**
 R: 
 
@@ -276,7 +275,3 @@ Obs: À vista no boleto e sem opção de parcelamento.
 **NÃO tente sugerir uma associação ou relação com outra entidade quando não houver uma.**
 
 - Divulgar o aplicativo somente quando esse estiver efetivamente publicado nas lojas. É importante ressaltar que os prazos de lançamento do aplicativo também dependem de atividades de responsabilidade do contratante, como o envio da logo e criação da conta Apple, quando necessária.
-
-
-
-Copyright © 2019 DevBase Tecnologia. Todos os direitos reservados.
