@@ -2,10 +2,10 @@
 
 [[_TOC_]]
 
-#**Como posso adquirir o Dev Mobility e o Dev Entregas?**
+**Como posso adquirir o Dev Mobility e o Dev Entregas?**
 R: 
 
-##**Dev Mobility "Pago pelo uso"**
+## **Dev Mobility "Pago pelo uso"**
 |<center> **Modalidade Mensalidade por Motoristas**</center>     | |
 |-----------|:-----------|
 | <font color="#25396C">**Taxa de geração do App***</font>                                                          | **R$ 2.499,00**                               |
@@ -35,7 +35,7 @@ OU
 | **Obs 2: Com essa modalidade a quantidade de motoristas é ilimitada.**
 
 
-##**Dev Entregas "Pago pelo uso"**
+## **Dev Entregas "Pago pelo uso"**
 
 |<center> **Modalidade Mensalidade por Entregadores**</center>     | |
 |-----------|:-----------|
@@ -49,12 +49,12 @@ OU
 | **Obs: linhas marcadas com asterisco (*) são obrigatórias, as demais são opcionais** 
 
 
-#**Posso fazer um teste no sistema para verificar se atende as minhas necessidades?**
+# **Posso fazer um teste no sistema para verificar se atende as minhas necessidades?**
 R: Claro!
 Caso tenha interesse em fazer um teste, sem compromisso, temos uma versão de demonstração para você instalar e testar.
 Abaixo os links para instalação dos aplicativos da PlayStore:
 
-##Ambiente de demonstração do Dev Mobility
+## Ambiente de demonstração do Dev Mobility
 
 Passageiro: (Android)
 https://play.google.com/store/apps/details?id=br.com.devbase.cluber
@@ -74,7 +74,7 @@ https://adm-devmobility.azurewebsites.net/
 usuário: adm@devbase.com
 senha: 123
 
-##Ambiente de demonstração do Dev Entregas
+## Ambiente de demonstração do Dev Entregas
 
 Cliente: (Android)
 https://play.google.com/store/apps/details?id=br.com.devbase.deventregas
@@ -91,7 +91,7 @@ https://adm-deventregas.azurewebsites.net/
 usuário: adm@devbase.com
 senha: 123
 
-#**O que preciso para receber uma proposta/contrato para a contratação do sistema?**
+# **O que preciso para receber uma proposta/contrato para a contratação do sistema?**
 R: Para confecção do contrato, é necessário enviar os dados abaixo para o e-mail contato@devbase.com.br ou pelo Whatsapp (11)9 3399-0344:
 
 EMPRESA
@@ -122,18 +122,18 @@ CEP:
 
 Um email para enviar o contrato e nos informar o nome do aplicativo.
 
-#**Posso utilizar o sistema em várias cidades? Isso tem um custo adicional?**
+# **Posso utilizar o sistema em várias cidades? Isso tem um custo adicional?**
 R: Sim, o sistema trabalha com a configuração de Filiais e regiões, assim é possível configurar preços e condições diferentes para cada cidade, além de criar usuários administradores separados para cada Filial. Essa funcionalidade **NÃO** tem custo adicional, cobramos somente pelos motoristas aprovados, independente de quantas cidades você trabalhar.
 
-#**O aplicativo iOS (para iPhone) é publicado com a minha marca? Tem custo adicional?**
+# **O aplicativo iOS (para iPhone) é publicado com a minha marca? Tem custo adicional?**
 R: O app é publicado na appstore com sua identidade visual e nome e não tem custo adicional.
 Obs: versão iOS somente para passageiros.
 
-#**O que quer dizer publicidade integrada (plataforma de anúncios)?**
+# **O que quer dizer publicidade integrada (plataforma de anúncios)?**
 R: O sistema possui uma plataforma de anúncios integrada. é possível pelo painel admin cadastrar anunciantes e anúncios. Isso permite ao administrador comercializar esses anúncios nas cidades em que trabalhar.
 Você fica responsável por isso, então pode incluir e excluir quantos anúncios quiser.
 
-#**Quais são as principais funcionalidades do Sistema?**
+# **Quais são as principais funcionalidades do Sistema?**
 R: 
 - Navegação via Google Maps, MapBox e/ou Here
 - Botão de pânico (com central de emergências)
@@ -156,22 +156,22 @@ R:
 - Validação de telefone via SMS (parceiro Marktel)
 - Validação de CPF na Receita (parceiro CPF.CNPJ)
 
-#**O que é preciso para a customização?**
+# **O que é preciso para a customização?**
 R: Precisamos de várias informações e materiais para a customização. Verifique a lista de [Entregáveis para customização](/Entregáveis-Para-Customização)
 
 
-#**O que posso alterar/customizar no meu aplicativo?**
+# **O que posso alterar/customizar no meu aplicativo?**
 R: As cores de fundo de tela, imagens, ícones, cores de botões e etc. Enfim, quase tudo relacionado a identidade visual do aplicativo.
 
-#**O que NÃO posso alterar/customizar no meu aplicativo?**
+# **O que NÃO posso alterar/customizar no meu aplicativo?**
 R: O sistema conta com várias configurações que podem alterar o comportamento dos aplicativos, como algumas informações são exibidas, os serviços/categorias são configuráveis entre outras coisas. No entanto, o fluxo de telas do aplicativo e algumas regras de funcionamento não podem ser alteradas.
 
 
-#**Como funciona o Suporte da DevBase para este sistema?**
+# **Como funciona o Suporte da DevBase para este sistema?**
 R: O suporte é prestado das 09:00 as 18:00 de segunda a sexta-feira (exceto Feriados).
 Utilizamos um aplicativo próprio para suporte, que é como o Whatsapp, com chat, que permite fazer as solicitações e esclarecer dúvidas;
 
-#**Já possuo um aplicativo, mas gostaria de mudar para o Dev Mobility. É possível migrar os meus passageiros e motoristas?**
+# **Já possuo um aplicativo, mas gostaria de mudar para o Dev Mobility. É possível migrar os meus passageiros e motoristas?**
 R: O sistema conta com uma funcionalidade para importar passageiros através de uma planilha Excel. O sistema faz a importação, cria uma senha nova para cada cliente e envia um email com informações sobre a alteração de aplicativo e instruções sobre download dos novos aplicativos Android e iOS. 
 Os motoristas deverão ser cadastrados e aprovados um a um, por se tratar de um cadastro mais complicado e com várias configurações mais complexas.
 
@@ -179,15 +179,15 @@ Os motoristas deverão ser cadastrados e aprovados um a um, por se tratar de um 
 
 ![image.png](/.attachments/image-053c40bc-8ba7-4710-ae87-e95eff6e0747.png)
 
-#**Quantos motoristas, clientes e corridas o sistema suporta?**
+# **Quantos motoristas, clientes e corridas o sistema suporta?**
 R: O sistema fica hospedado na nuvem da Microsoft, o Microsft Azure Clouds (este servidor está entre as duas melhores do planeta). Sendo assim é possível escalar o servidor de banco de dados e servidor de aplicação quase que ilimitadamente. Esse escalonamento é feito pelo equipe de suporte e desenvolvimento da DevBase, que diariamente verifica a utilização dos recursos, e quando está perto de atingir o limite, os recursos são escalados, aumentando capacidade de armazenamento, processamento e memória, se necessário.
 No modelo de locação (pago-pelo-uso), o custo de servidores fica sob responsabilidade da DevBase.
 
-#**Fechamos o contrato. Quanto tempo leva para me entregarem os Apps?**
+# **Fechamos o contrato. Quanto tempo leva para me entregarem os Apps?**
 R: Depois do contrato assinado, taxa de geração paga e todos os materiais enviados (ver [lista de entregáveis](/Entregáveis-Para-Customização)), em até 3 dias úteis entregamos a plataforma pré-configurada com os apps pra teste. 
 Após isso, aguardamos o seu "OK" para publicar nas lojas. A liberação das lojas não está sob nosso controle. Na Playstore (Android) geralmente os apps são liberados no mesmo dia (Google informa que pode levar até 7 dias). Na appstore (iOS/iPhone) geralmente o app leva uns 4 dias para ser liberado (Apple informa que pode levar até 15 dias). Infelizmente as lojas não garantem prazo, isso é apenas uma estimativa.
 
-#**Recebi os links dos aplicativos para avaliação. Como baixar/instalar?**
+# **Recebi os links dos aplicativos para avaliação. Como baixar/instalar?**
 R: Após feita a customização, enviaremos links para baixar os aplicativos para teste (DEV) para você avaliar e aprovar antes de serem enviados para as lojas do Google e Apple. Como neste momento os aplicativos ainda não estão na loja, virão em links do Google Drive, e para instalar no seu celular, devem ser seguidas as seguintes orientações:
 
 Se, ao clicar no link, você for redirecionado para uma tela semelhante à demonstrada abaixo:
@@ -206,11 +206,11 @@ Na tela de configuração, será apresentada uma lista semelhante a demostrada n
 
 Agora basta clicar novamente no link de download do app, e fazer a instalação normalmente.
 
-#**A primeira mensalidade vence quando?**
+# **A primeira mensalidade vence quando?**
 R: 30 dias depois da liberação vence a primeira mensalidade, mas nossas datas de recebimento são dia 10, 15 e 20 de cada mês.
 Supomos que a gente feche e o app seja entregue no dia 01/10, sua primeira parcela poderá ser paga no dia 10/11, 15/11 ou 20/11, conforme sua escolha. No caso do dia 20, você teria até 50 dias para pagar a primeira mensalidade.
 
-#**Os custos com as API's de mapas são meus?**
+# **Os custos com as API's de mapas são meus?**
 R: **Sim**, o cliente é responsável pelos eventuais custos com API's de mapas.
 
 O sistema está integrado com 3 API's de mapas: Google Maps, Here e Mapbox.
@@ -223,7 +223,7 @@ O Google Maps oferece um crédito de U$ 300,00 no momento da criação da conta 
 
 Além dessas configurações separadas para utilizar o melhor de cada Mapa, o sistema também conta com uma tabela de gravação de endereços utilizados. Depois de um endereço utilizado (no campo de informar destinos), ele fica gravado no banco de dados do sistema, e na próxima consulta (autocompletar de endereços) por este endereço, o sistema irá consultar desta tabela e não da API configurada, para reduzir o número de consultas e desta forma, também o custo com mapas. Além disso, alguns pontos não cruciais do sistema utilizam cálculos de tempo e distância matematicamente, que também trazem economia no consumo de API's;
 
-#**Como excluir os prestadores criados para teste do sistema?**
+# **Como excluir os prestadores criados para teste do sistema?**
 
 O procedimento a ser feito difere para prestadores que já possuem solicitações, e os que não possuem.
 
@@ -240,12 +240,12 @@ Será exibida uma tela que lista os prestadores cadastrados no sistema. Para exc
 - **Atenção: temos um motorista para testes cadastrado com o e-mail prestador@devbase.com.br. Este motorista é utilizado pela DevBase para fazer testes no sistema, e não é contabilizado na cobrança, portanto pedimos que não seja feita exclusão ou suspensão desse cadastro.**
 
 
-#**Por que a busca pelo nome não encontra o meu aplicativo na loja?**
+# **Por que a busca pelo nome não encontra o meu aplicativo na loja?**
 
 Essa busca quem controla é a própria Play Store ou Apple Store, ela exibe de acordo com a quantidade de downloads e as condições buscadas.
 Com o tempo vai melhorando, conforme a popularidade do aplicativo vai aumentando. Agora no início recomendamos enviar o link direto pras pessoas fazerem download.
 
-#**Quais os requisitos mínimos para execução dos aplicativos?**
+# **Quais os requisitos mínimos para execução dos aplicativos?**
 R- As versões mínimas do sistema são:
 
 - Android 4.4
@@ -255,7 +255,7 @@ O aplicativo do cliente precisa de uma conexão de internet para poder realizar 
 
 Mais informações sobre os requisitos para a execução do aplicativo do prestador (e outras orientações úteis)  [aqui](/Perguntas-Frequentes-%2D-Prestadores).
 
-#**Posso remover o nome da DevBase do painel web e aplicativos?**
+# **Posso remover o nome da DevBase do painel web e aplicativos?**
 R: Por padrão o nome da DevBase como empresa desenvolvedora aparece em todas as páginas do painel web, como na imagem abaixo:
 ![image.png](/.attachments/image-e2eb9d2d-404f-4aa9-997d-537a24507a4b.png)
 E também é exibido nos aplicativos em **Menu > Configurações > Sobre**, como na imagem abaixo (área marcada em vermelho):
@@ -279,6 +279,4 @@ Obs: À vista no boleto e sem opção de parcelamento.
 
 
 
-.
 Copyright © 2019 DevBase Tecnologia. Todos os direitos reservados.
-
