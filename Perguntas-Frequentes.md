@@ -1,4 +1,7 @@
-# Perguntas Frequentes
+# Table of Contents
+
+- [Table of Contents](#Table-of-contents)
+
 - [Perguntas Frequentes](#Perguntas-frequentes)
 
 
