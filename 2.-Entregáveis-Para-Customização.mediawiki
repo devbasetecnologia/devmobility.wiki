@@ -161,6 +161,7 @@ Portanto, os passos são:
 
 1. Criar a conta em https://developers.facebook.com/  (caso ainda não possua).
 1. Criar o aplicativo dentro da conta do Facebook Developers<br/>
+
 ![image.png](/.attachments/image-56b3ffd7-4f6a-49fe-bfcf-605b598dfcb4.png)
 ![image.png](/.attachments/image-aa010f36-bb33-423c-bd83-eef73eb94fe4.png)
 
