@@ -1,4 +1,4 @@
-- [**Alteração de Senhas de Acesso**](#altera--o-de-senhas-de-acesso)
+- [**Alteração de Senhas de Acesso**](#alteração-de-senhas-de-acesso)
   * [**Cliente**](#cliente)
   * [**Prestador**](#prestador)
 
