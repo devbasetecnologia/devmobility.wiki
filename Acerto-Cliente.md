@@ -13,4 +13,5 @@ Antes de realizar o acerto, é importante escolher o **tipo** de pagamento que �
 
 No vídeo abaixo, encontra-se um exemplo da utilização desta tela:
 ![pEfHjNu7VB.gif](/.attachments/pEfHjNu7VB-6950bd38-308b-49bd-a8cf-1a0f152952df.gif)
+![pEfHjNu7VB.gif](/.attachments/pEfHjNu7VB-6950bd38-308b-49bd-a8cf-1a0f152952df.gif)
 
