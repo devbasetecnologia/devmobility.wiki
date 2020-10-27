@@ -2,9 +2,9 @@
 
 Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/VWprsUD_X3o)
 
-::: video
+
 <iframe width="560" height="315" src="https://www.youtube.com/embed/VWprsUD_X3o" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-:::
+
 - **Atenção: Menu - "Empresas > Vincular Clientes/Empresas"**
 
 # **Vincular Clientes / Empresa**
