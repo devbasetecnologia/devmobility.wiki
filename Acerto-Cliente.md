@@ -12,6 +12,7 @@ Antes de realizar o acerto, é importante escolher o **tipo** de pagamento que �
 <img src="./.attachments/image-31a8c8ce-2ed2-4aab-916d-d08cc34cfaee.png">
 
 No vídeo abaixo, encontra-se um exemplo da utilização desta tela:
-![pEfHjNu7VB.gif](/.attachments/pEfHjNu7VB-6950bd38-308b-49bd-a8cf-1a0f152952df.gif)
+  
+
 ![pEfHjNu7VB.gif](/.attachments/pEfHjNu7VB-6950bd38-308b-49bd-a8cf-1a0f152952df.gif)
 
