@@ -1,4 +1,4 @@
-[[_TOC_]]
+[[TOC]]
 
 Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/VWprsUD_X3o)
 
