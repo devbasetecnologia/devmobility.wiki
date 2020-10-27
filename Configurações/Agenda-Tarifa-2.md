@@ -1,6 +1,6 @@
-[[_TOC_]]
+- [**Introdução**](#introdução)
 
-## **<center>Introdução</center>**
+## **Introdução**
 
 Nesta tela é possível configurar o horário de início e fim da tarifa dois para os dias da semana. ESTA FUNCIONALIDADE NÃO PREVÊ FERIADOS.
 
