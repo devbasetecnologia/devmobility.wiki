@@ -302,5 +302,3 @@ Vincular conta de faturamento
  
 A partir dessa parte, basta seguir as orientações da tela para realizar o vínculo da conta de faturamento com cartão de crédito internacional.
 
-.
-Copyright © 2019 DevBase Tecnologia. Todos os direitos reservados.
