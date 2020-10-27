@@ -14,22 +14,22 @@ Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/LF
 O sistema Dev Mobility conta com a funcionalidade de configuração de precificação dinâmica, que permite que os preços sejam alterados de acordo com uma certa quantidade de solicitações em um raio (distância em KM) de verificação definido OU por **demanda** versus **oferta**. 
 - **Atenção:** Para ativar a "Tarifa Dinâmica" na sua plataforma, primeiramente acesse o menu "Configurações > Sistema" e marque a opção "Utiliza Tarifa Dinâmica". Após marcar, clique em "Gravar" mais abaixo.
 
-![image.png](/.attachments/image-f4fd14fa-f667-45cb-8ea4-cd0377c32b24.png)
+<img src="./.attachments/image-f4fd14fa-f667-45cb-8ea4-cd0377c32b24.png">
 
 # **2. Configuração**
 
 
 A configuração da **Dinâmica** é feita através da tela: **Configurações > Tabela Dinâmica > Cadastrar**
 
-![image.png](/.attachments/image-2c85c74c-5ebc-4927-831e-74440e187b74.png =200x)
+<img src="./.attachments/image-2c85c74c-5ebc-4927-831e-74440e187b74.png" width="200">
 
 Nesta tela deverão ser definidas as regras e fatores de multiplicação que serão aplicadas nas localizações onde a precificação deverá ser alterada dinamicamente:
 
-![image.png](/.attachments/image-1412304c-e94b-4edb-9594-88d6ce25634c.png)
+<img src="./.attachments/image-1412304c-e94b-4edb-9594-88d6ce25634c.png">
 
 ## 1 - Região para qual a tabela dinâmica valerá:
 Uma tabela dinâmica pertencerá a uma região inteira, que pode conter uma ou mais cidades. Ex: Central São Paulo, Central Jundiaí. Em outras palavras, esta mesma configuração valerá para todos os serviços dentro desta região, como **X**, **Select**, **Black** e etc... E para que as regras de precificação desta tabela sejam aplicadas aos [Serviços por Região](/SERVIÇOS/Serviços-Por-Região), uma configuração dentro do serviço por região deverá ser marcada, como na imagem abaixo:
-![image.png](/.attachments/image-39ade80b-458d-4e85-8a4b-0aa5ecb8d71e.png)
+<img src="./.attachments/image-39ade80b-458d-4e85-8a4b-0aa5ecb8d71e.png">
 
 Dúvidas:
 **Posso configurar uma tabela dinâmica para o Serviço por região **X** e outra para o **Select** dentro da mesma região?**
@@ -53,14 +53,14 @@ Percentual = ((**{Quantidade de Solicitações}** * 100) / **{Quantidade de soli
 EX:  ((**15** * 100) / **3**) - 100 **=** 400
 (no exemplo a quantidade de solicitações está 400% maior que a definida (nos últimos minutos (passo 3), dentro do raio de verificação (passo 2), houveram 15 solicitações e a quantidade base definida era 3, logo o fator aplicado será 1,40 (passo 7), considerando a tabela de configuração de fatores abaixo:
 
-![image.png](/.attachments/image-61c208dd-06a4-44a2-8788-26169e7935af.png)
+<img src="./.attachments/image-61c208dd-06a4-44a2-8788-26169e7935af.png">
 
 **Caso NÃO preenchido**, o cálculo será feito de acordo com o quantidade configurada na tabela de configuração de fatores (passo 7).
 
 Em caso de quantidade, nenhum cálculo é efetuado, o sistema apenas busca o primeiro registro de quantidade da tabela de configuração de fatores menor ou igual a quantidade de solicitações.
 
 Exemplo de tabela por quantidade:
-![image.png](/.attachments/image-d10f3275-0194-4ac9-a308-0015018a8d32.png)
+<img src="./.attachments/image-d10f3275-0194-4ac9-a308-0015018a8d32.png">
   
 Utilizando a mesma quantidade do exemplo anterior, de 15 solicitações, e com a tabela de configuração de fatores da imagem acima, o fator aplicado seria 1,70.
 
@@ -79,7 +79,7 @@ Ex:
 Nesse cenário, com o campo **Quantidade de Solicitações Base** preenchido com 3, o cálculo seria o seguinte:
 ((**5** * 100) / **3**) - 100 **=** 66.666...
 
-![image.png](/.attachments/image-f14aca0e-514c-4d8d-bb90-b0ce9b6ebcaa.png)
+<img src="./.attachments/image-f14aca0e-514c-4d8d-bb90-b0ce9b6ebcaa.png">
 
 **Considerando a tabela de configuração de fatores (passo 7) acima, o fator aplicado seria 1.65;**
 
@@ -91,7 +91,7 @@ Tabela utilizada no cálculo para definição de qual fator deverá ser aplicado
 # 3. Ativar Tabela Dinâmica no Sistema
 Para ativar ou desativar a funcionalidade de tabela dinâmica no sistema de forma geral, existe um parâmetro na tela Menu > Configurações > Sistema:
 
-![image.png](/.attachments/image-de23b275-dcda-4340-ae83-b066f2a563d9.png)
+<img src="./.attachments/image-de23b275-dcda-4340-ae83-b066f2a563d9.png">
 
 
 # 4. Tabela Dinâmica no aplicativo do cliente/passageiro
@@ -100,16 +100,16 @@ Quando um cliente (passageiro) solicitar uma corrida, e ele estiver no raio de v
 Se houver um fator em vigor o aplicativo do passageiro apresentará as seguintes informações:
 - 1- Ao selecionar o tipo de serviço, será apresentado um simbolo (uma pequena chama), ao lado desse serviço, representando que a tarifa dinâmica está aplicada naquele momento. (veja imagem abaixo)
 
-![image.png](/.attachments/image-0be4fdf7-6dc7-431b-828b-070f6160a7ea.png =350x)
+<img src="./.attachments/image-0be4fdf7-6dc7-431b-828b-070f6160a7ea.png" width="350">
 
 - 2- Ao clicar em "Confirmar" para fazer a solicitação, o aplicativo apresentará uma mensagem na tela (veja imagem abaixo), informando sobre o preço dinâmico que será aplicado com uma explicação. O cliente terá a opção de "Cancelar" ou "Aceitar" (clicando em "Ok, Continuar"). 
 Atenção: essa opção pode ser ligada ou desligada pelo administrador da plataforma, na tela de "Configurações > Sistema", opção "Janela Tarifa Dinâmica".
 
-![image.png](/.attachments/image-bc1dec27-e0b5-4310-a458-352be090bf0d.png =500x)
+<img src="./.attachments/image-bc1dec27-e0b5-4310-a458-352be090bf0d.png" width="500">
 
 Com a opção marcada, a tela será apresentada para o cliente conforme abaixo:
 
-![image.png](/.attachments/image-3ed532d9-be09-4344-a5cc-5feef5a2173e.png =350x)
+<img src="./.attachments/image-3ed532d9-be09-4344-a5cc-5feef5a2173e.png" width="350">
 
 # 5. Tabela Dinâmica no aplicativo do prestador/motorista
 
@@ -118,27 +118,27 @@ Quando um prestador (motorista) receber uma solicitação, de uma área em que a
 - É apresentado o simbolo de uma pequena chama (representando a tarifa Dinâmica), com o valor aplicado por essa tarifa ao lado.
 Atenção: essa opção pode ser ligada ou desligada pelo administrador da plataforma, na tela de "Configurações > Sistema", opção "Tarifa Dinâmica na tela de Aceitar".
 
-![image.png](/.attachments/image-a2fc3c9b-844a-44ef-ad87-92886250eb8b.png =500x)
+<img src="./.attachments/image-a2fc3c9b-844a-44ef-ad87-92886250eb8b.png" width="500">
 
 Com a opção marcada, a tela será exibida conforme a imagem abaixo:
 
-![image.png](/.attachments/image-acaea655-ac14-4e5a-b3b5-6892b628edd4.png =350x)
+<img src="./.attachments/image-acaea655-ac14-4e5a-b3b5-6892b628edd4.png" width="350">
 
 - Caso o prestador queira saber se alguma região está com a Tarifa Dinâmica aplicada naquele momento, ele pode clicar no botão que aparece na tela do mapa (parte inferior, botão redondo com uma pequena chama).
 
-![image.png](/.attachments/image-d760a5bb-99d3-4def-8b12-75e34c8ceaff.png =350x)
+<img src="./.attachments/image-d760a5bb-99d3-4def-8b12-75e34c8ceaff.png" width="350">
 
 - Após clicar no botão, o aplicativo dele apresentará uma marcação vermelha com um valor dentro (o circulo vermelho representa a área afetada pela tarifa), mostrando que naquela região a Tarifa Dinamica está aplicada naquele momento. Caso não haja regiões disponíveis naquele momento (com a tarifa aplicada) o sistema não apresentará.
 
 - Se por acaso houver mais de uma região com a Tarifa Dinâmica aplicada, será possivel verificar através do mapa. É possível "arrastar" e "diminuir" o mapa para auxiliar na visualização.
 
-![image.png](/.attachments/image-3a99bea4-28df-4ef7-a47c-f2590e45743f.png =350x)
+<img src="./.attachments/image-3a99bea4-28df-4ef7-a47c-f2590e45743f.png" width="350">
 
 - As Tarifas podem ser diferentes nas regiões, conforme foi configurado na plataforma. O Aplicativo mostra essa informação dentro do circulo vermelho (trata-se da taxa adicional aplicada naquela região).
 
-![image.png](/.attachments/image-b410a4ad-f457-48f6-8544-c1a239f5819c.png =350x)
+<img src="./.attachments/image-b410a4ad-f457-48f6-8544-c1a239f5819c.png" width="350">
 
-![image.png](/.attachments/image-e5f97c41-cf14-4793-96f5-754b4bfd767a.png =350x)
+<img src="./.attachments/image-e5f97c41-cf14-4793-96f5-754b4bfd767a.png" width="350">
 
 # 6. Exemplo de uma configuração inicial na Tabela Dinâmica
 
@@ -150,9 +150,9 @@ A quantidade de Solicitações Base está definida como "zero", pois assim o sis
 
 A partir de 7 solicitações, o fator será "1,30". E assim por diante conforme informado na tabela.
 
-![image.png](/.attachments/image-fc43e492-102b-4df7-9be8-ffc9ff26f31a.png)
+<img src="./.attachments/image-fc43e492-102b-4df7-9be8-ffc9ff26f31a.png">
 
-![image.png](/.attachments/image-79f8e06a-75f1-471c-ad82-67b732ac5aa6.png =550x)
+<img src="./.attachments/image-79f8e06a-75f1-471c-ad82-67b732ac5aa6.png" width="550">
 
 .
 

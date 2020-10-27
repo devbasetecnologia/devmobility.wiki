@@ -13,11 +13,11 @@ Abaixo segue um resumo do que cada função faz, e para que serve.
 
 Para acessar a tela de configuração dos mapas da sua plataforma, utilize o menu "Configurações > APIs/Integrações > Configurações Maps".
 
-![image.png](/.attachments/image-f408244d-bbcb-4622-956d-22ab8547bc53.png =200x)
+<img src="./.attachments/image-f408244d-bbcb-4622-956d-22ab8547bc53.png" width="200">
 
 Após acessar esse menu, será apresentada a tela de "Configuração do Sistema dos Mapas", conforme abaixo:
 
-![image.png](/.attachments/image-0874ee19-655d-4869-a543-0f71180b4c55.png)
+<img src="./.attachments/image-0874ee19-655d-4869-a543-0f71180b4c55.png">
 
 1- **Directions**: Função responsável por fornecer as rotas. É o serviço que calcula o tempo, a distância e as direções entre as localizações.
 

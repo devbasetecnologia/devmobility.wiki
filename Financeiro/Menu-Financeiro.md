@@ -3,7 +3,7 @@
 # Introdução
 ---
 O sistema permite uma série de configurações dentro da área financeira, é possível configurar os dias para a realização do acerto, tipos de pagamentos aceitos para o acerto, os valores da recarga, etc. Leia esta documentação para mais detalhes sobre as configurações possíveis. Todas essas funcionalidades podem ser acessadas através da área **Financeiro** no menu.
-![image.png](/.attachments/image-08bbf701-1f60-485b-9aae-8fce339a85d9.png)
+<img src="./.attachments/image-08bbf701-1f60-485b-9aae-8fce339a85d9.png">
 
 # Bancos
 Através do menu **Financeiro > Bancos** é possível cadastrar os bancos que podem ser utilizados para o cadastro de conta bancária do prestador.
@@ -13,7 +13,7 @@ Através do menu **Financeiro > Bancos** é possível cadastrar os bancos que po
 Através do menu **Financeiro > Tipo de Pagamento**, é possível configurar quais são os tipos de pagamento aceitos pelo sistema para a realização de solicitações.
 Ao acessar a função, será apresentada uma tela em modo de inclusão de novo registro, com todos os campos em branco:
 
-![image.png](/.attachments/image-3c422be8-7742-42a5-b190-4a39e5861e2e.png)
+<img src="./.attachments/image-3c422be8-7742-42a5-b190-4a39e5861e2e.png">
 
 1- **Descrição:** A Descrição aparecerá no aplicativo indicando qual é a forma de pagamento.
 
@@ -23,7 +23,7 @@ Ao acessar a função, será apresentada uma tela em modo de inclusão de novo r
 - O valor definido aqui é somado ao repasse que é feito para a plataforma. Caso queira que esse valor não seja repassado para a plataforma, e ao invés disso, seja "somado" ao valor do prestador, é necessário definir o valor como "negativo" (ex.: "-3,00"). 
 Dessa forma a plataforma "deixará" de receber esse valor (no caso receberá "a menos"), e com isso o valor ficará para o prestador (no caso ele receberá esse valor "a mais" já que não foi para a plataforma). Veja exemplo abaixo:
 
-![image.png](/.attachments/image-003a9015-0469-4747-a5e8-9a6f815867d1.png)
+<img src="./.attachments/image-003a9015-0469-4747-a5e8-9a6f815867d1.png">
 
 3- **Taxa Percentual**: funciona da mesma forma que a **Taxa Fixa**, porém o valor não será fixo e sim um valor percentual da corrida. Pode ser utilizado em tipos de solicitações de "Entrega".
 
@@ -48,7 +48,7 @@ Dessa forma a plataforma "deixará" de receber esse valor (no caso receberá "a 
 No final da tela, existe uma Grid que lista os Serviços por Região já cadastrados. 
 - **Atenção:** Os registros que não tem o ícone de excluir, são obrigatórios no sistema, eles não devem ser editados, apenas inativados caso o administrador do sistema não queira utilizar esse tipo de pagamento.
 
-![image.png](/.attachments/image-89fa6060-9be8-485a-bcf4-dee5131644e3.png)
+<img src="./.attachments/image-89fa6060-9be8-485a-bcf4-dee5131644e3.png">
 
 1- **Editar:** Clique nesse ícone, para editar um tipo de pagamento.
 
@@ -59,7 +59,7 @@ No final da tela, existe uma Grid que lista os Serviços por Região já cadastr
 ---
 Através do menu **Financeiro > Configurar Acertos**, é possível acessar a tela que configura em quais dias o acerto pós pago será cobrado, e qual o limite negativo para o acerto pré pago.
 
-![image.png](/.attachments/image-531cf98e-c4d6-4c18-9ed5-d885520d22a0.png)
+<img src="./.attachments/image-531cf98e-c4d6-4c18-9ed5-d885520d22a0.png">
 
 1- **Dia Acerto Semanal:** Dia da semana em que os prestadores **pós pagos** que tiverem com opção **Semanal** configurada na **Periodicidade** devem ser cobrados. O dia da semana deverá ser informado. Ex: 1 Domingo, 2 Segunda, 3 Terça, 4 Quarta, 5 Quinta, 6 Sexta e 7 Sábado.
 
@@ -89,12 +89,12 @@ Através do menu **Financeiro > Configurar Acertos**, é possível acessar a tel
 ---
 Através do menu **Financeiro > Tipo de Pagamento Acerto** é possível ver as formas de pagamento disponíveis para realizar o acerto. Estas formas de pagamento não devem ser alteradas (apenas ativas ou inativas). O forma de pagamento **1 - Cartão de Crédito** é para uso exclusivo do aplicativo, as outras disponíveis são para a utilização do administrador do sistema.
 
-![image.png](/.attachments/image-811ffe37-2815-40ee-9155-87c0d6565f9f.png)
+<img src="./.attachments/image-811ffe37-2815-40ee-9155-87c0d6565f9f.png">
 
 Ao editar um "tipo de pagamento acerto", é possível definir se esse tipo será permitido através da recarga no app do Cliente e/ou do Prestador. Basta marcar as opções desejadas conforme imagem acima.
 Após marcar a opção do prestador, o botão "Adicionar créditos" ficará disponível para prestadores com plano Pré-Pago (imagem abaixo), desde que os "Valores de Recarga" estejam disponiveis (verificar no menu: Financeiro > Valores recarga).
 
-![image.png](/.attachments/image-c83ef2d0-6eca-4c6d-a0ed-d5cb5a2886e0.png =250x)
+<img src="./.attachments/image-c83ef2d0-6eca-4c6d-a0ed-d5cb5a2886e0.png" width="250">
 
 # Periodicidade de Acerto
 ---

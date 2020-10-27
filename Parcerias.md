@@ -11,7 +11,7 @@ A função será desenvolvida também no iOS, porém, sem previsão no momento.
 ###**Tipo de Parceiros**
 Para criar um tipo de parceiro, basta acessar o menu "Parcerias > Tipo de Parceiros". Após isso, verificar se esse tipo já está disponivel, e caso não esteja, você pode criar um novo.
 
-![image.png](/.attachments/image-7f772428-9707-4212-8462-333281d6c00b.png)
+<img src="./.attachments/image-7f772428-9707-4212-8462-333281d6c00b.png">
 
 Alguns tipos de parceiros por exemplo são:
 - Postos de Gasolina
@@ -22,7 +22,7 @@ Alguns tipos de parceiros por exemplo são:
 
 Caso queira criar um novo, apenas escreva a descrição dele (no campo "Descrição") e clique no botão "Gravar".
 
-![image.png](/.attachments/image-8f46b33f-ddc0-4c6d-8717-90c31c1db88e.png)
+<img src="./.attachments/image-8f46b33f-ddc0-4c6d-8717-90c31c1db88e.png">
 
 Após isso acesse a opção "Listar Parceiros".
 
@@ -31,11 +31,11 @@ Após isso acesse a opção "Listar Parceiros".
 Acesse a opção "Listar Parceiro".
 Além dessa tela listar os parceiros cadastrados, você pode criar um novo parceiro, para isso apenas clique no botão "Cadastrar Novo Parceiro".
 
-![image.png](/.attachments/image-f1f233d0-8fc2-4ccc-9544-3ebf72287622.png)
+<img src="./.attachments/image-f1f233d0-8fc2-4ccc-9544-3ebf72287622.png">
 
 A seguir, basta preencher as informações constantes na tela e escolher as imagens de perfil (imagem pequena) e a Foto Capa (imagem maior, representa o Banner) nos locais solicitados.
 
-![image.png](/.attachments/image-c2027090-af0e-4d2a-b231-e7ff29b9283c.png)
+<img src="./.attachments/image-c2027090-af0e-4d2a-b231-e7ff29b9283c.png">
 
 ###**Tipos de imagens**
 
@@ -44,26 +44,26 @@ Esse imagem (logo), trata-se da bolinha do meio da tela. É importante que seja 
 Ex: 600px por 600px
 
 
-![image.png](/.attachments/image-1e8c45f7-f42f-4c63-b19a-165ce8af91ab.png =350x)
+<img src="./.attachments/image-1e8c45f7-f42f-4c63-b19a-165ce8af91ab.png" width="350">
 
 - **Essa é a Foto Capa (imagem maior, ou Banner)**
 Essa imagem da capa, precisa ser retangular, do tipo paisagem.
 Ex.: 750px de largura por 250px de altura. Ou na proporção 3 por 1.
 
-![image.png](/.attachments/image-c18b4f73-a0db-49aa-b35e-e66dfdd0a74c.png =350x)
+<img src="./.attachments/image-c18b4f73-a0db-49aa-b35e-e66dfdd0a74c.png" width="350">
 
 
 
 **Exemplo de como é apresentado no app do passageiro.**
 
-![image.png](/.attachments/image-967f8213-a9a6-4c4b-8e7d-5bc03e86ccef.png =350x)
+<img src="./.attachments/image-967f8213-a9a6-4c4b-8e7d-5bc03e86ccef.png" width="350">
 
 
 ###**Configuração Parcerias**
 
 Na tela "Configuração Parcerias, você pode definir as regras das parcerias. Veja um exemplo abaixo para a parceria com o bar "João Gol".
 
-![image.png](/.attachments/image-bbb6ff01-a641-4be0-8028-531425137f0a.png)
+<img src="./.attachments/image-bbb6ff01-a641-4be0-8028-531425137f0a.png">
 
 
 Copyright © 2019 DevBase Tecnologia. Todos os direitos reservados.

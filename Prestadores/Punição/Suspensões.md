@@ -12,11 +12,11 @@ Através da tela "Suspensões", é possivel consultar os prestadores que estão 
 
 Para consultar ou suspender um prestador, acesse o menu "Prestadores > Punição > Suspensões".
 
-![image.png](/.attachments/image-72499d37-15a2-46e2-8a98-de4380b39735.png =200x)
+<img src="./.attachments/image-72499d37-15a2-46e2-8a98-de4380b39735.png" width="200">
 
 Após acessar esse menu, será apresentada a tela "Gravar Suspensão", conforme imagem abaixo. Aqui é possível suspender um prestador manualmente.
 
-![image.png](/.attachments/image-796408fa-4741-43e5-ac0d-0be388bdac8d.png)
+<img src="./.attachments/image-796408fa-4741-43e5-ac0d-0be388bdac8d.png">
 
 
 1- **ID:** Número identificador, gerado automaticamente pelo sistema.
@@ -54,7 +54,7 @@ Mais abaixo, na mesma tela de "Suspensões", ficam registradas as suspensões re
 
 Trata-se dos prestadores que estão suspensos no momento. Essas suspensões podem ser "editadas", "excluídas", ou simplesmente verificar seus detalhes. Veja imagem abaixo:
 
-![image.png](/.attachments/image-20832357-8af1-41d1-9ff2-5d1c9b62e1b8.png)
+<img src="./.attachments/image-20832357-8af1-41d1-9ff2-5d1c9b62e1b8.png">
 
 1- **Editar**: Caso queira alterar as informações de uma Suspensão ativa, ou apenas consultar todos os detalhes dela, clique nesse ícone que representa uma "pequena caneta", na linha da Suspensão desejada.
 
@@ -66,7 +66,7 @@ Trata-se dos prestadores que estão suspensos no momento. Essas suspensões pode
 
 Após marcar a opção "Exibe Histórico", esse relatório apresentará também o histórico de suspensões, além dos prestadores que estão suspensos no momento. Esse histórico permite apenas ser consultado os prestadores que já foram suspensos, assim como ver os detalhes de cada suspensão. Veja imagem abaixo:
 
-![image.png](/.attachments/image-6e9495eb-3d58-4eba-8f9b-68f266e292fa.png)
+<img src="./.attachments/image-6e9495eb-3d58-4eba-8f9b-68f266e292fa.png">
 
 **Apenas para consulta**. Por ser tratar de uma suspensão histórica, o sistema não apresentará as opção de "Editar" e "Excluir" nesses casos. Apenas será possível verificar os detalhes da suspensão, e o histórico de cada prestador, caso ele tenha um histórico de suspensões.
 
@@ -76,15 +76,15 @@ Após marcar a opção "Exibe Histórico", esse relatório apresentará também 
 
 Quando um prestador for suspenso, ele receberá uma mensagem na tela, informando a suspensão e o período se tiver. Também receberá um alerta no "sininho" com o aviso. Veja exemplo abaixo:
 
-![image.png](/.attachments/image-f0094660-ac30-4cc2-ba16-6c20562e8d41.png =300x)
+<img src="./.attachments/image-f0094660-ac30-4cc2-ba16-6c20562e8d41.png" width="300">
 
 Além do aviso de suspensão, quando a suspensão for encerrada e ele for novamente aprovado, o prestador receberá um alerta avisando que já pode atender novamente as solicitações, conforme exemplo abaixo:
 
-![image.png](/.attachments/image-1d312de5-babc-451a-b4b7-6324c5fca7ca.png =300x)
+<img src="./.attachments/image-1d312de5-babc-451a-b4b7-6324c5fca7ca.png" width="300">
 
 - Caso um prestador, tente ficar **"on-line"** durante um período de suspensão, ele receberá um aviso na tela, conforme imagem abaixo, dizendo que "Não é possível ficar online durante o período da suspensão".
 
-![image.png](/.attachments/image-7963b03f-f80e-4ae1-bdbe-ed0d88b32a55.png =400x)
+<img src="./.attachments/image-7963b03f-f80e-4ae1-bdbe-ed0d88b32a55.png" width="400">
 
 .
 .

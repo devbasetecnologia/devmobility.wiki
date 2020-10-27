@@ -13,16 +13,16 @@ O sistema possui uma tela para configurar inúmeras funcionalidades e parâmetro
 ##**Conta de E-mail SMTP:**
 O sistema envia alguns e-mails automaticamente, como recibo, e-mail de redefinição de senha e etc.
 A conta utilizada para este envio deve ser configurada nos campos abaixo:
-![image.png](/.attachments/image-3859c9d2-4186-4f2e-b11f-a690165a00aa.png)
+<img src="./.attachments/image-3859c9d2-4186-4f2e-b11f-a690165a00aa.png">
 
 Na parte inferior da tela é possível efetuar um teste se as informações informadas acima estão corretas e o e-mail está funcionando no sistema:
-![image.png](/.attachments/image-04924158-5740-4501-b689-5fbfe85423bd.png)
+<img src="./.attachments/image-04924158-5740-4501-b689-5fbfe85423bd.png">
 
 
 Obs: Para um envio de e-mails massivo indicamos a contratação da plataforma transacional de envio de E-mail SMTP da [SendinBlue](https://pt.sendinblue.com/). O envio de e-mail massivo feito diretamente por um servidor comum de e-mails pode causar bloqueio do e-mail e até mesmo do domínio, por isso a indicação do SendinBlue pode ser em alguns casos a única maneira de evitar tal transtorno.
 
 ##**Campos diversos**
-![image.png](/.attachments/image-70bdf223-1846-4466-9e32-5b8df09b9713.png)
+<img src="./.attachments/image-70bdf223-1846-4466-9e32-5b8df09b9713.png">
 
 1- **Contato:** Email para contato com a plataforma, exibido em templates de e-mail;
 
@@ -67,12 +67,12 @@ Obs: Para um envio de e-mails massivo indicamos a contratação da plataforma tr
 - O ideal é que as **dimensões tenha aproximadamente 300x300 ou 400x400** (se for imagem quadrada). Se for uma imagem retangular, tente **evitar que ela passe essas dimensões** na altura, ou na largura.
 - **Além das dimensões, é muito importante evitar usar imagens "pesadas"**, ou seja, com muitos KB (KBytes) ou MB (MegaBytes), pois isso também pode causar demora ao carregar para o cliente. **Utilize imagens com poucos "KBs"** (KBytes). Veja imagens de exemplo abaixo: *(quadrada e retangular)*
 
-![image.png](/.attachments/image-61223a88-8bfe-4679-949f-3d946dd43e9e.png =250x)  ...  ![image.png](/.attachments/image-7bdae762-8bb4-49a1-8cea-0a72ffb851a8.png =270x)
+<img src="./.attachments/image-61223a88-8bfe-4679-949f-3d946dd43e9e.png" width="250">  ...  <img src="./.attachments/image-7bdae762-8bb4-49a1-8cea-0a72ffb851a8.png" width="270">
 
 
 ##**Configurações Agendamento**
 
-![image.png](/.attachments/image-1b4735dd-c181-4cfb-9104-9ef371352841.png)
+<img src="./.attachments/image-1b4735dd-c181-4cfb-9104-9ef371352841.png">
 
 Configuração Assumir Agendamento:
  - **1** - Não Permite o Prestador assumir um agendamento: neste caso o agendamento é feito pelo painel admin, que pode ou não escolher um prestador responsável para atender a solicitação em questão. Caso o responsável por criar o pedido não escolha um prestador responsável, o sistema escolherá automaticamente o prestador apto para atender a solicitação e o enviará a solicitação como uma corrida normal;
@@ -87,14 +87,14 @@ Tempo (em minutos) após o horário agendado, que o prestador poderá iniciar a 
 
 É possivel definir a quantidade de carros que será apresentado no mapa do cliente, quando ele for realizar uma solicitação.
 
-![image.png](/.attachments/image-7fc4627e-1c43-46fd-a65e-2e77c08afe1a.png)
+<img src="./.attachments/image-7fc4627e-1c43-46fd-a65e-2e77c08afe1a.png">
 
 - Quantidade de prestadores próximos: O número informado nesse campo, representa a quantidade máxima de imagens de veículos que aparecerão próximos da origem da solicitação, caso haja essa quantidade de prestadores online. 
 Se o número de prestadores online nessa região e raio informado for menor do que o valor que consta nesse campo, o sistema mostrará o valor real de motoristas online.
 (Recomendamos não definir um valor muito alto nesse campo, para não gerar lentidão nos aparelhos dos passageiros ao consultar. Lembre-se, quanto mais informações geradas na tela do celular, maior o consumo de memória).
 **Sugerimos utilizar até 20 prestadores nesse campo.**
 
-![image.png](/.attachments/image-caa378f6-a53c-4415-992a-576bc051f1f1.png)
+<img src="./.attachments/image-caa378f6-a53c-4415-992a-576bc051f1f1.png">
 
 - Raio de prestadores Próximos: O número informado nesse campo, representa o raio de distancia em KMs, baseado na origem da solicitação, que as imagens dos veículos serão apresentados no mapa do aplicativo do passageiro.
 (Novamente recomendamos não definir um valor muito alto nesse campo, para não gerar lentidão nos aparelhos dos passageiros ao consultar).
@@ -102,17 +102,17 @@ Se o número de prestadores online nessa região e raio informado for menor do q
 
 **Exemplo de como é apresentado no app do passageiro.**
 
-![image.png](/.attachments/image-1bb8b54f-78b5-4b8e-9302-87b427faabb2.png =350x)
+<img src="./.attachments/image-1bb8b54f-78b5-4b8e-9302-87b427faabb2.png" width="350">
 
 
 ##**Checks diversos**
 
-![image.png](/.attachments/image-a95973f6-7379-4e41-8bbd-c2cf4ccf1a97.png)
+<img src="./.attachments/image-a95973f6-7379-4e41-8bbd-c2cf4ccf1a97.png">
 
 1- **Serviço Feminino:** Informa que o sistema possui serviço feminino para o aplicativo do prestador com gênero feminino ter a opção de atender somente serviços femininos ou não (ver documentação mais detalhada em [Serviço Feminino](/SERVIÇOS/Serviço-Feminino));
 - **Atenção:** Deixar essa opção **desmarcada**, NÃO afeta os serviços femininos (Ex.: Pink, Mulheres, etc). Somente não será apresentado na tela das prestadoras, a opção de atender "Apenas mulheres", conforme imagem abaixo.
 
-![image.png](/.attachments/image-2ebf8207-7e39-4f61-a7f5-2c52c132702e.png =250x)
+<img src="./.attachments/image-2ebf8207-7e39-4f61-a7f5-2c52c132702e.png" width="250">
 
 2- **Tela Encontrar passageiro:** No app do motorista, isso decide se mostra os botões "Encontrar o passageiro" e "Cheguei no local de origem" antes do botão "Iniciar viagem";
 
@@ -128,7 +128,7 @@ Se o passageiro marcar "Informar destino depois", não haverá destino informado
 
 - A opção **"Valor pré calculado"** fica em "Configurações > Serviços > Serviços por Região", dentro de cada serviço. Veja o tópico [Serviços por Região](/SERVIÇOS/Serviços-Por-Região).
 
-![image.png](/.attachments/image-76565ecf-f959-49a3-a360-fdb56271a578.png =250x)
+<img src="./.attachments/image-76565ecf-f959-49a3-a360-fdb56271a578.png" width="250">
 
 5- **Valida CPF na Receita:** Valida o CPF do cliente e do prestador na receita federal.
 
@@ -136,7 +136,7 @@ Se o passageiro marcar "Informar destino depois", não haverá destino informado
 
 6- **Valor Prestador Visível:** Exibe o valor que o prestador terá direito ou irá ganhar na solicitação na tela de chamada (veja abaixo);
 
-![image.png](/.attachments/image-289b6366-9062-45d9-96a1-5cdb6d1a2016.png =250x)
+<img src="./.attachments/image-289b6366-9062-45d9-96a1-5cdb6d1a2016.png" width="250">
 
 7- **Abrir rota automático:** Quando aperta no botão "Iniciar corrida" ou de chegou ao destino de parada, abre o app de mapa direto ou janela para escolher entre eles (de acordo com config do aparelho). Se não tiver marcado, não faz nada;
 
@@ -147,11 +147,11 @@ Se o passageiro marcar "Informar destino depois", não haverá destino informado
 
 - **Exibir Tipo Serviço Horizontal: Marcado**
 
-![Exibir Tipo Serviço Horizontal Marcado](/.attachments/image-6bd49ce5-3ce0-472a-8acc-0a11109c85de.png =250x) 
+![Exibir Tipo Serviço Horizontal Marcado](/.attachments/image-6bd49ce5-3ce0-472a-8acc-0a11109c85de.png" width="250"> 
 
 - **Exibir Tipo Serviço Horizontal: Desmarcado**
 
-![Exibir Tipo Serviço Horizontal Desmarcado](/.attachments/image-e674a0dc-1449-40ae-bec4-47a7da2b54ce.png =250x)
+![Exibir Tipo Serviço Horizontal Desmarcado](/.attachments/image-e674a0dc-1449-40ae-bec4-47a7da2b54ce.png" width="250">
 
 
 10- **Utiliza Validação por SMS:** Validação de número de celular através do envio de um código de validação por SMS.
@@ -159,7 +159,7 @@ Obs: Antes de ativar essa validação, verifique se o cadastro no serviço Markt
 
 11- **Valor Visível:** Valor total da solicitação visível para o prestador na tela de chamada (veja abaixo);
 
-![image.png](/.attachments/image-f69fe379-79f0-4972-9eff-5d8050faaeae.png =250x)
+<img src="./.attachments/image-f69fe379-79f0-4972-9eff-5d8050faaeae.png" width="250">
  
 12- **Exibe botão rota:** Exibe o botão redondo para abrir app de mapa ou janela para escolher entre eles (de acordo com config do aparelho);
 
@@ -173,13 +173,13 @@ Obs: Antes de ativar essa validação, verifique se o cadastro no serviço Markt
 
 - Tela com as opções de login Facebook e Google:
 
-![image.png](/.attachments/image-0c7bc219-a57a-4413-b8d0-00be7f55b677.png =250x)
+<img src="./.attachments/image-0c7bc219-a57a-4413-b8d0-00be7f55b677.png" width="250">
  
 16- **Avaliação Obrigatória:** Exige avaliação obrigatória após o término de uma solicitação. Esta opção está interligada e também utiliza a configuração "13" (***Qtde dias avaliação obrigatória***) dos [campos diversos](https://dev.azure.com/devbasetecnologia/cluber/_wiki/wikis/cluber.wiki/54/Configura%C3%A7%C3%B5es-Sistema?anchor=**campos-diversos**), veja mais acima;
 
 17- **Exibe celular do cliente:** Durante uma chamada, através do detalhe da solicitação em andamento, permite ao motorista ter acesso ao número de telefone do passageiro (veja abaixo);
 
-![image.png](/.attachments/image-d57f62a3-a56a-49b1-a214-691b666ffe9c.png =250x).... ![image.png](/.attachments/image-52bd4141-a373-4c29-bba6-183609be3dc8.png =250x)
+<img src="./.attachments/image-d57f62a3-a56a-49b1-a214-691b666ffe9c.png" width="250">.... <img src="./.attachments/image-52bd4141-a373-4c29-bba6-183609be3dc8.png" width="250">
 
 18- **Documento prestador obrigatório:** Exige o envio dos documentos do prestador durante o cadastro pelo aplicativo;
 

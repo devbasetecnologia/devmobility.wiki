@@ -155,34 +155,34 @@ Portanto, os passos são:
 
 1. Criar a conta em https://developers.facebook.com/  (caso ainda não possua).
 1. Criar o aplicativo dentro da conta do Facebook Developers<br/>
-![image.png](/.attachments/image-56b3ffd7-4f6a-49fe-bfcf-605b598dfcb4.png)
-![image.png](/.attachments/image-aa010f36-bb33-423c-bd83-eef73eb94fe4.png)
+<img src="./.attachments/image-56b3ffd7-4f6a-49fe-bfcf-605b598dfcb4.png">
+<img src="./.attachments/image-aa010f36-bb33-423c-bd83-eef73eb94fe4.png">
 
 1. Entrar no projeto,
 1. Adicionar um produto "Login do Facebook" (clicar no botão Configurar).<br/>
-![image.png](/.attachments/image-19c92f4f-f2f9-4c0a-8579-ccf27665273f.png)
+<img src="./.attachments/image-19c92f4f-f2f9-4c0a-8579-ccf27665273f.png">
 
 1. Ir em Menu lateral - > Configurações - > Básico,
-![image.png](/.attachments/image-42e97316-9ea2-480f-b129-411ee62810e5.png)
+<img src="./.attachments/image-42e97316-9ea2-480f-b129-411ee62810e5.png">
    - Adicionar URL da Política de Privacidade, e clicar em salvar.
 Obs: a URL da política de privacidade do seu projeto encontra-se disponível no seguinte formato:
 **https://adm-{MeuAPP}.azurewebsites.net/politicadeprivacidadecliente.aspx**
 (atenção nesse link: onde está escrito "{MeuAPP}", deverá ser substituído pelo nome que foi definido para o seu aplicativo)
 
 
-![image.png](/.attachments/image-87c7f343-deaa-4b7d-b13b-dd856e0920a6.png)<br/>
+<img src="./.attachments/image-87c7f343-deaa-4b7d-b13b-dd856e0920a6.png"><br/>
 -No região superior da tela, clicar no botão "Desativado" para ativar o projeto, e na janela de confirmação, escolher uma categoria e clicar em "Alternar modo"<br/>
-![image.png](/.attachments/image-9cfdc1c2-0c55-4648-ac1e-e22e73d521c1.png)
-![image.png](/.attachments/image-161533ac-9bd9-4e59-b13d-a7a99a6b3891.png)
+<img src="./.attachments/image-9cfdc1c2-0c55-4648-ac1e-e22e73d521c1.png">
+<img src="./.attachments/image-161533ac-9bd9-4e59-b13d-a7a99a6b3891.png">
 <br>
 1. Se todos os passos tiverem sido seguidos corretamente, o projeto deve estará constando como "Ativado", e "Status: ao vivo", e estará pronto para ser adicionado ao projeto<br/>
- ![image.png](/.attachments/image-94122345-f87b-4751-9297-3ac4fcd35a5a.png)
+ <img src="./.attachments/image-94122345-f87b-4751-9297-3ac4fcd35a5a.png">
 
 1. Por fim, precisaremos que nos adicionem ao projeto como "Administrador", para que possamos fazer a configuração do login nos aplicativos.
 Isso é feito no menu lateral, em Funções > Funções:<br/>
-![image.png](/.attachments/image-aacbc78e-2ffe-4503-ae00-8d4359048ed7.png)<br/>
+<img src="./.attachments/image-aacbc78e-2ffe-4503-ae00-8d4359048ed7.png"><br/>
 Em seguida, deve ser acionado o botão "Adicionar Administradores":<br/>
-![image.png](/.attachments/image-5ffe3ba9-ad5a-46bf-93b7-b65158561f83.png)<br/>
+<img src="./.attachments/image-5ffe3ba9-ad5a-46bf-93b7-b65158561f83.png"><br/>
 Na caixa de diálogo apresentada , adicione nosso usuário, **devbaseaplicativos**<br/>
 <IMG  src="https://i.imgur.com/5nj34xz.gif" style="width: 463px;height: 211px"/><br/>
 Pronto! Agora teremos acesso para concluir a configuração do login via facebook.
@@ -197,25 +197,25 @@ Pronto! Agora teremos acesso para concluir a configuração do login via faceboo
 URL: https://account.mapbox.com/auth/signup/
 
 Preencha os campos com os seus dados: (Obs: lembre se de armazenar os dados de username, e-mail e password utilizados para a criação da conta)
-![image.png](/.attachments/image-29513db9-b78d-44b3-9390-a0a153b4a5f7.png)
+<img src="./.attachments/image-29513db9-b78d-44b3-9390-a0a153b4a5f7.png">
  
 
 Após a criação da Conta você receberá um e-mail para validação da sua conta onde deverá clicar onde indica a seta:
  
-![image.png](/.attachments/image-f981b7c6-6408-46a3-a215-b903e9e2bf80.png)
+<img src="./.attachments/image-f981b7c6-6408-46a3-a215-b903e9e2bf80.png">
  
 Você será redirecionado para o painel principal, onde será possível ver dados da sua conta, dados da utilização e opção para incluir seu cartão:
-![image.png](/.attachments/image-9351f37b-1f3b-4821-9989-944a3bf3c789.png)
+<img src="./.attachments/image-9351f37b-1f3b-4821-9989-944a3bf3c789.png">
  
 Precisamos que nos envie a “Default Public Token” (copie e cole (onde está setinha de baixo) em um e-mail para suporte@devbase.com.br) juntamente com seu UserName, E-mail e Password.
 E também será necessário cadastrar um cartão de crédito para cobrança, caso sua utilização ultrapasse o limite gratuito (clique onde está a senha de cima) em View Billing.
  
 Você será redirecionado para esta tela:
-![image.png](/.attachments/image-f2b863a4-648b-4801-8438-bf7962c156b0.png)
+<img src="./.attachments/image-f2b863a4-648b-4801-8438-bf7962c156b0.png">
  
 
 Clique em “+ Add payment method” e insira os dados do seu cartão na tela abaixo:
-![image.png](/.attachments/image-837bbce9-55a6-4812-ba57-d1c5d6564cf7.png)
+<img src="./.attachments/image-837bbce9-55a6-4812-ba57-d1c5d6564cf7.png">
 
 
 ## **CRIAR CONTA HERE**
@@ -224,50 +224,50 @@ URL: https://developer.here.com/?create=Freemium-Basic&keepState=true&step=accou
 Preencha os campos com os seus dados: 
 (Obs: lembre se de armazenar os dados de e-mail e password utilizados para a criação da conta)
 
-![image.png](/.attachments/image-eca83d42-b1b3-43e9-bdda-5210b992c71c.png =400x)
+<img src="./.attachments/image-eca83d42-b1b3-43e9-bdda-5210b992c71c.png" width="400">
 
 Após preencher com: Nome, Sobrenome, Email, Senha, Região, e digitar o código de segurança (conforme apresentado no quadro), Clique em "Register for a HERE account" (Registrar a conta HERE).
 
-![image.png](/.attachments/image-be5ccebf-dd3e-4ccc-b660-de4bdbba32f4.png)
+<img src="./.attachments/image-be5ccebf-dd3e-4ccc-b660-de4bdbba32f4.png">
 
 Informe um telefone, e marque a caixa "I agree to the Terms ...". Depois clique em "Continue".
  
 Após a criação da Conta você receberá um e-mail para validação da sua conta onde deverá confirmar seu email:
 
-![image.png](/.attachments/image-a8086bae-9c27-435f-a44e-24a21da92688.png) 
+<img src="./.attachments/image-a8086bae-9c27-435f-a44e-24a21da92688.png"> 
 
 Após acessar novamente.
 
-![image.png](/.attachments/image-7c2e450e-1596-49df-9b63-95aaea8100a0.png)
+<img src="./.attachments/image-7c2e450e-1596-49df-9b63-95aaea8100a0.png">
 
 
 No painel do HERE Será necessário gerar as chaves para utilização no projeto.
 Clique no botão “Generate App" do bloco **REST**.
-![image.png](/.attachments/image-178ec3ab-aa0a-42a9-a40d-9eb6af2649e8.png)
+<img src="./.attachments/image-178ec3ab-aa0a-42a9-a40d-9eb6af2649e8.png">
 
 Aguarde um instante até a chave ser gerada. Caso a chave abaixo não apareça sozinha, pressione F5 para atualizar a tela.
 Após isso clique no botão "Create API key" de **API Keys** para gerar a chave necessária.
-![image.png](/.attachments/image-20febede-83f1-4870-bd96-00546b872391.png)
+<img src="./.attachments/image-20febede-83f1-4870-bd96-00546b872391.png">
 
 Copie a chave **API KEY** gerada (como no exemplo abaixo) e nos envie para o email suporte@devbase.com.br, juntamente com seu E-mail e Password.
-![image.png](/.attachments/image-3f9a21c7-6544-44f8-ad62-48916d708fce.png)
+<img src="./.attachments/image-3f9a21c7-6544-44f8-ad62-48916d708fce.png">
 
 
 
 - Após a geração das chaves será necessário **configurar seu cartão de crédito** para cobrança caso venha a ultrapassar o limite de utilização: (clique no "Círculo" com as iniciais do seu nome, como mostra a imagem abaixo), depois clique em **“Billing management”**.
  
-![image.png](/.attachments/image-df85b764-e4e3-40a3-b574-4dd9d22b92b9.png)
+<img src="./.attachments/image-df85b764-e4e3-40a3-b574-4dd9d22b92b9.png">
 
 - A tela abaixo irá aparecer, clique em **Edit**:
 
-![image.png](/.attachments/image-cb29f21d-9405-4746-956b-95313a7e3471.png)
-![image.png](/.attachments/image-07161567-8d48-4adc-8d7c-e08bd838ac0f.png) 
+<img src="./.attachments/image-cb29f21d-9405-4746-956b-95313a7e3471.png">
+<img src="./.attachments/image-07161567-8d48-4adc-8d7c-e08bd838ac0f.png"> 
  
 - Preencha os campos com os seus dados pessoais, nome de empresa, endereço e etc (**Atenção: todos os campos devem ser preenchidos**), depois pressione **“SAVE”** (como mostrado abaixo): 
-![image.png](/.attachments/image-fa0567cb-cb2a-4ed8-8088-4bac7223c2eb.png)
+<img src="./.attachments/image-fa0567cb-cb2a-4ed8-8088-4bac7223c2eb.png">
 
 - Após **"salvar"**, a tela para informar o cartão será exibida. Primeiro clique para escolher a bandeira do seu cartão (como a primeira seta), preencha os dados do cartão e pressione **“SAVE”**
-![image.png](/.attachments/image-79702536-3e7d-4675-90fc-61863b730126.png) 
+<img src="./.attachments/image-79702536-3e7d-4675-90fc-61863b730126.png"> 
 
 Pronto, sua conta HERE já pode ser utilizada no sistema.
 .
@@ -293,11 +293,11 @@ Após aceitar o acesso através do e-mail que receber, siga o passo a passo para
 Acessar o link (caso tenha saído da página): https://console.developers.google.com/
 Escolher o seu projeto (menu acima)
 Menu Faturamento (menu lateral esquerdo)
-![image.png](/.attachments/image-6021d861-69e5-4252-8449-1b152075194c.png)
+<img src="./.attachments/image-6021d861-69e5-4252-8449-1b152075194c.png">
  
 Vincular conta de faturamento
 
-![image.png](/.attachments/image-633aaf69-5ae2-4ba0-81f3-91160bc92838.png)
+<img src="./.attachments/image-633aaf69-5ae2-4ba0-81f3-91160bc92838.png">
  
 A partir dessa parte, basta seguir as orientações da tela para realizar o vínculo da conta de faturamento com cartão de crédito internacional.
 

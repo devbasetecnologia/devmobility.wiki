@@ -4,11 +4,11 @@
 
 Após logar no sistema, o cliente pode solicitar uma nova entrega, clicando no menu lateral "+Nova Entrega". Por padrão, o sistema já apresenta essa tela após logar na plataforma.
 
-![image.png](/.attachments/image-74493db1-cbe6-4777-87fa-0cc18b711aa1.png =200x)
+<img src="./.attachments/image-74493db1-cbe6-4777-87fa-0cc18b711aa1.png" width="200">
 
 Essa tela contém as duas opções de entregas para serem solicitadas:
 
-![image.png](/.attachments/image-99ab2dd8-aa3d-451c-9f4f-6ce692f74fd5.png)
+<img src="./.attachments/image-99ab2dd8-aa3d-451c-9f4f-6ce692f74fd5.png">
 
 1- **Expresso**: Trata-se da entrega expressa, para ser entregue no mesmo dia (dependendo do horário em que foi realizada). Serviço normalmente realizado por moto, por isso necessário ser utilizado por volumes menores (de até 40 x 30 x 30 cms e máximo de 20 kgs).
 
@@ -21,7 +21,7 @@ Após clicar na opção "Entregas em até 24hrs, será apresentado a tela confor
 
 ###**Coleta**
 
-![image.png](/.attachments/image-18666a38-589b-4d16-abb3-31aa055440f3.png)
+<img src="./.attachments/image-18666a38-589b-4d16-abb3-31aa055440f3.png">
 
 1- **Linha dos passos da simulação**: Apenas para informar em qual passo você está na simulação. Nesse caso acima estamos no primeiro passo "Coleta".
 
@@ -33,13 +33,13 @@ Após clicar na opção "Entregas em até 24hrs, será apresentado a tela confor
 
 5- **Informar dados do contato**: Caso queira informar os dados do contato do item que será coletado, basta marcar essa opção. Esse campo também é opcional. Ao marcá-lo, será apresentada a tela abaixo, com apenas três itens a serem informados: Nome do contato, Email e Telefone.
 
-![image.png](/.attachments/image-9226c64f-8a7a-4842-af35-f3fab09faa03.png)
+<img src="./.attachments/image-9226c64f-8a7a-4842-af35-f3fab09faa03.png">
 
 6- **Próximo**: Clique aqui para seguir para o próximo passo.
 
 ###**Entrega**
 
-![image.png](/.attachments/image-1f597bfa-5c50-49c7-b9a2-9d6788811826.png)
+<img src="./.attachments/image-1f597bfa-5c50-49c7-b9a2-9d6788811826.png">
 
 1- **Icone para voltar**: Clique nessa "seta" caso queira alterar as informações anteriores.
 
@@ -53,7 +53,7 @@ Após clicar na opção "Entregas em até 24hrs, será apresentado a tela confor
 
 ###**Mercadorias**
 
-![image.png](/.attachments/image-6934c4a3-80e9-49ad-a2fd-156cc58ea59c.png)
+<img src="./.attachments/image-6934c4a3-80e9-49ad-a2fd-156cc58ea59c.png">
 
 1- **Descrição do Produto**: Campo para digitar a descrição do produto que será coletado e entregue.
 
@@ -69,7 +69,7 @@ Após clicar na opção "Entregas em até 24hrs, será apresentado a tela confor
 
 ###**Serviços Disponíveis**
 
-![image.png](/.attachments/image-12069d48-aafa-4639-9a25-21d3e5693bd7.png)
+<img src="./.attachments/image-12069d48-aafa-4639-9a25-21d3e5693bd7.png">
 
 Neste exemplo, temos dois tipos de Serviços Disponíveis. 
 (É possível incluir novos serviços futuramente)
@@ -82,7 +82,7 @@ Aqui já é possível consultar também o valor que ficará a entrega para cada 
 
 ###**Forma de Pagamento** 
 
-![image.png](/.attachments/image-a75d0f1a-471b-4fd4-a460-ab1a64672a87.png)
+<img src="./.attachments/image-a75d0f1a-471b-4fd4-a460-ab1a64672a87.png">
 
 1- **Cartão de Crédito**: Clique em "Novo Cartão" para fazer o cadastro de seu cartão de crédito e realizar o pagamento com esse tipo.
 
@@ -94,7 +94,7 @@ Após selecionar a forma de pagamento, clique em "Avançar" no rodapé da págin
 
 Nessa tela, é possível visualizar e alterar caso necessário, todos os itens do pedido.
 
-![image.png](/.attachments/image-0b29deaa-1869-4326-8ca0-ea8404b9ef51.png)
+<img src="./.attachments/image-0b29deaa-1869-4326-8ca0-ea8404b9ef51.png">
 
 1- **Icone de Editar**: Todos os campos que contém esse ícone (Canetinha), permite realizar a alteração desse item, basta clicar nele e será redirecionado para a tela de alteração do item em específico.
 
@@ -108,7 +108,7 @@ Nessa tela, é possível visualizar e alterar caso necessário, todos os itens d
 
 O sistema apresentará a tela do "Pedido Finalizado", onde é possível ver o "Número do pedido", os pedidos em andamento, os status deles, e também a opção de criar um "Novo Pedido".
 
-![image.png](/.attachments/image-510b2177-d748-4d13-99ee-de0a0357a8f4.png)
+<img src="./.attachments/image-510b2177-d748-4d13-99ee-de0a0357a8f4.png">
 
 .
 Copyright © 2019 DevBase Tecnologia. Todos os direitos reservados.

@@ -17,11 +17,11 @@ O sistema permite que seja cadastrado uma campanha para premiação de prestador
 
 Para cadastrar uma campanha de premiação acesse o Menu "Prestadores > Premiação".
 
-![image.png](/.attachments/image-f84e4fc0-bf31-4cb7-ac8d-5b72b8251530.png =200x)
+<img src="./.attachments/image-f84e4fc0-bf31-4cb7-ac8d-5b72b8251530.png" width="200">
 
 Após acessar esse menu, o sistema apresentará a tela de "Gravar Campanha de Premiação", e mais abaixo a lista de campanhas que já estejam cadastradas. Conforme imagens abaixo:
 
-![image.png](/.attachments/image-cc2a567f-8d24-4a99-8581-56a45b06ed94.png)
+<img src="./.attachments/image-cc2a567f-8d24-4a99-8581-56a45b06ed94.png">
 
 1- **ID**: Número identificador, gerado automaticamente pelo sistema.
 
@@ -65,7 +65,7 @@ Após acessar esse menu, o sistema apresentará a tela de "Gravar Campanha de Pr
 
 Mais abaixo, na mesma tela de "Premiação", ficam registradas as campanhas cadastradas que estão "Vigentes".
 
-![image.png](/.attachments/image-e47b6122-f7f3-4d79-b297-385343577e71.png)
+<img src="./.attachments/image-e47b6122-f7f3-4d79-b297-385343577e71.png">
 
 Além de consultá-las e verificar se estão "ativas", é possivel também editá-las ou exclui-las.
 
@@ -80,7 +80,7 @@ Caso queira consultar também as campanhas que foram cadastradas e não estão m
 O sistema apresentará, além da campanha vigente, também as campanhas não vigentes, porém apenas para efeito de consulta, pois elas não poderão ser editadas e nem "reativadas". Note na imagem de exemplo abaixo, que elas ficam com um status definido como "Hist" (Histórico), e as datas de fim delas são inferiores à data atual.
 
 
-![image.png](/.attachments/image-5123ac3a-bb40-46d9-ba0d-5cae376bda82.png)
+<img src="./.attachments/image-5123ac3a-bb40-46d9-ba0d-5cae376bda82.png">
 
 
 
@@ -88,28 +88,28 @@ O sistema apresentará, além da campanha vigente, também as campanhas não vig
 
 Quando há uma campanha cadastrada e vigente, um ícone (troféu) é exibido no aplicativo do motorista, onde ele poderá clicar e consultar as regras da campanha cadastrada e vigente. (Veja imagem abaixo)
 
-![image.png](/.attachments/image-30fd79ab-947d-4e60-b543-6bd2309b5238.png =250x)
+<img src="./.attachments/image-30fd79ab-947d-4e60-b543-6bd2309b5238.png" width="250">
 
 Após clicar no ícone do "troféu", será apresentado uma tela com as regras, conforme print abaixo de exemplo.
 
-![image.png](/.attachments/image-4c19927d-59dc-4fe6-b3ee-4945460a1da8.png =300x)
+<img src="./.attachments/image-4c19927d-59dc-4fe6-b3ee-4945460a1da8.png" width="300">
 
 O prestador poderá sempre consultar esse icone (enquanto a campanha estiver ativa e vigente) para saber se está próximo de atingir a meta.
 
-![image.png](/.attachments/image-a19de456-87fb-4a62-b908-f4898bb63d3c.png =300x)
+<img src="./.attachments/image-a19de456-87fb-4a62-b908-f4898bb63d3c.png" width="300">
 
 Assim que o prestador atinge a meta da campanha ele é premiado. Ele receberá o prêmio em forma de saldo em seu cadastro.
 
-![image.png](/.attachments/image-b2f6280d-fa42-410b-a46e-e4d8732bd162.png =300x)
+<img src="./.attachments/image-b2f6280d-fa42-410b-a46e-e4d8732bd162.png" width="300">
 
 O app do prestador recebe um alerta na sua central de alertas, pelo "sininho" na tela do app. 
 Veja abaixo um exemplo de alerta.
 
-![image.png](/.attachments/image-80ab2c09-b0a1-4500-8938-225ad1d7cd14.png =300x)
+<img src="./.attachments/image-80ab2c09-b0a1-4500-8938-225ad1d7cd14.png" width="300">
 
 Após o prestador ter atingido a meta da campanha e recebido o alerta, ele pode acessar o menu "financeiro" em seu app, e clicar sobre o "Saldo", para verificar o extrato e detalhes do saldo. Lá constará a "gratificação" que ele recebeu, conforme imagem abaixo:
 
-![image.png](/.attachments/image-d11ac033-a318-4d3d-ab77-f43797082d50.png =350x)
+<img src="./.attachments/image-d11ac033-a318-4d3d-ab77-f43797082d50.png" width="350">
 
 **Atenção** Informações importantes:
 - A **premiação de cada campanha** é feita apenas **UMA vez por prestador**. Caso ele seja premiado, ele não participará mais dessa campanha.**
@@ -120,7 +120,7 @@ Após o prestador ter atingido a meta da campanha e recebido o alerta, ele pode 
 Para o administrador da plataforma, verificar quais prestadores foram premiados, ele deve acessar o menu "Financeiro > Hist.Saldo Motorista".
 Trata-se da tela "Movimentações Financeiras - Motorista". Basta selecionar o período desejado (período da campanha) e filtrar pelo motivo "Gratificação Campanha de Premiação". Veja imagem abaixo:
 
-![image.png](/.attachments/image-98a60cbe-c808-41c7-a193-f790f240fb1f.png)
+<img src="./.attachments/image-98a60cbe-c808-41c7-a193-f790f240fb1f.png">
 
 
 ##**Exemplo de Campanha de Premiação**
@@ -130,7 +130,7 @@ Durante esse período, o prestador que conseguir finalizar 20 corridas (veja cam
 Atenção: o prestador no exemplo abaixo, deve pertencer a Filial e Região que foram definidas nessa campanha.
 Lembrando novamente, que Solicitações realizada com a função "Corrida Prestador" (maçaneta), NÃO são contabilizadas nas campanhas de premiação.
 
-![image.png](/.attachments/image-0c9a5153-eb37-482d-8397-5027632b8c0e.png)
+<img src="./.attachments/image-0c9a5153-eb37-482d-8397-5027632b8c0e.png">
 
 .
 .

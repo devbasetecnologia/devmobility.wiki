@@ -13,11 +13,11 @@ O sistema permite Vincular um Cliente a uma Empresa. Para realizar o Vínculo, c
 
 - Atenção: para fazer esse procedimento, primeiramente é necessário ter a empresa cadastrada (veja tópico [Cadastrar Empresa](/Empresas/Cadastrar-Empresa)), e também um cliente.
 
-![image.png](/.attachments/image-07209531-7e9b-445f-b310-7437eec6a568.png)
+<img src="./.attachments/image-07209531-7e9b-445f-b310-7437eec6a568.png">
 
 Após acessar esse menu, o sistema apresentará a tela de Vincular Clientes a Empresa, bem como a lista de vínculos que já estejam cadastrados. Conforme imagem abaixo:
 
-![image.png](/.attachments/image-aa6ca4eb-c098-476b-8451-77823d7803ab.png)
+<img src="./.attachments/image-aa6ca4eb-c098-476b-8451-77823d7803ab.png">
 
 
 1- **Filial**: Selecione a Filial que deseja criar o vínculo.

@@ -8,9 +8,9 @@ Nesta tela é possivel além de cadastrar novos tipos de serviços, também alte
 
 O caminho para acessar essa tela é: **Configurações > Serviços > Serviços**
 
-![image.png](/.attachments/image-ec0a2dfd-a5a2-4c79-a51f-4ed104687a7a.png =200x)
+<img src="./.attachments/image-ec0a2dfd-a5a2-4c79-a51f-4ed104687a7a.png" width="200">
 
-![image.png](/.attachments/image-f0f8dc99-e1e6-4265-9800-c2af17b1189b.png)
+<img src="./.attachments/image-f0f8dc99-e1e6-4265-9800-c2af17b1189b.png">
 
 1- **ID**: Número identificador, gerado automaticamente pelo sistema.
 
@@ -28,13 +28,13 @@ O caminho para acessar essa tela é: **Configurações > Serviços > Serviços**
 
 8- **Mensagem**: Informe a mensagem referente ao serviço que deseja cadastrar. Pode ser uma explicação sobre o tipo de serviço (exemplo: "Carros completos" ou "Carros Básicos" ou "Serviço com menor custo", etc... ). Veja também "mensagem pop up" mais abaixo.
 
-![image.png](/.attachments/image-2aabadf4-16e8-48a0-86c7-e727b38aa443.png =200x)
+<img src="./.attachments/image-2aabadf4-16e8-48a0-86c7-e727b38aa443.png" width="200">
 ...
 
 ##**Opçôes dos tipos de serviços**
 
 
-![image.png](/.attachments/image-75d609de-c714-44c9-a9ff-8c7a3329d6a0.png)
+<img src="./.attachments/image-75d609de-c714-44c9-a9ff-8c7a3329d6a0.png">
 
 9- **Viagem**: Marque essa opção se esse serviço será do tipo "Viagem". Trata-se do tipo tradicional, em que o cliente solicita uma corrida, de um ponto a outro, sendo possível fazer paradas adicionais caso necessário.
 
@@ -59,7 +59,7 @@ O sistema permite configurar serviços (categorias) específicos para guincho. C
 Irá aparecer uma mensagem em cima dos ícones dos serviços disponíveis. 
 Quando o usuário clicar em cima do nome do serviço (X, nesse exemplo), será aberta uma janela PopUp com a mensagem que tiver cadastrada no parâmetro Mensagem.
 
-![image.png](/.attachments/image-84a89d1d-c993-472a-9d08-66fb8033b1bd.png =250x)
+<img src="./.attachments/image-84a89d1d-c993-472a-9d08-66fb8033b1bd.png" width="250">
 
 18- **Mesmo Prestador**: Marque essa opção, para que nesse tipo de serviço, o sistema defina que a entrega, seja realizada pelo mesmo prestador que fez a coleta do item.
 - Atenção: essa opção é utilizada apenas para o serviço de entrega. O serviço de viagem não utiliza essa opção.
@@ -68,7 +68,7 @@ Quando o usuário clicar em cima do nome do serviço (X, nesse exemplo), será a
 
 ##**Serviços Cadastrados**
 
-![image.png](/.attachments/image-5b484e92-c106-4826-91d3-2c38054371cc.png)
+<img src="./.attachments/image-5b484e92-c106-4826-91d3-2c38054371cc.png">
 
 20- **Serviços**: Esse campo mostra todos os **Serviços** já cadastrados na plataforma. Trata-se de uma lista para consulta, onde mostra todos os campos de cada Serviço cadastrado, de forma rápida, bem como seu status atual (Coluna "Status").
 

@@ -14,7 +14,7 @@ Para facilitar a utilização, o CHAT do DevBaseDesk foi desenvolvido praticamen
 O link para acessar o DevBaseDesk é o: https://devbasedesk.azurewebsites.net/
 Ele pode ser acessado tanto pelo celular, como também por qualquer navegador web (ex. chrome, firefox, edge).
 
-![image.png](/.attachments/image-c5ac0d2f-e61f-4bb0-b52d-ff4f884c32be.png =350x)
+<img src="./.attachments/image-c5ac0d2f-e61f-4bb0-b52d-ff4f884c32be.png" width="350">
 
 ## **<center>Wiki</center>**
 
@@ -33,57 +33,57 @@ Na Área de Suporte é possivel apresentar um caso para nossa equipe de suporte.
 ## **Exemplo**
 Abaixo é possível visualizar um exemplo de como abrir um caso no suporte:
 
-![image.png](/.attachments/image-1cb2c11e-3862-498d-8cb2-b8d48d12504e.png =350x)
+<img src="./.attachments/image-1cb2c11e-3862-498d-8cb2-b8d48d12504e.png" width="350">
 
 - Clique em "Adicionar o App DevBaseDesk à tela inicial"
 
-![image.png](/.attachments/image-0aac935d-3e43-4aec-9742-f049511478ec.png =350x)
+<img src="./.attachments/image-0aac935d-3e43-4aec-9742-f049511478ec.png" width="350">
 
 - Se aparecer a opção para Adicionar à tela principal, você pode clicar em "Adicionar". Dessa forma será inserido um ícone de atalho para facilitar o acesso ao suporte nas próximas vezes que for utilizar.
 
 
-![image.png](/.attachments/image-e8761c83-f3d8-468e-b098-044afa82547d.png =350x)
+<img src="./.attachments/image-e8761c83-f3d8-468e-b098-044afa82547d.png" width="350">
 
 - Nessa próxima tela, você pode clicar em "Adicionar Automaticamente".
 
-![image.png](/.attachments/image-b2fb4790-28b8-4f8f-9f76-aba22fccbd7d.png =350x)
+<img src="./.attachments/image-b2fb4790-28b8-4f8f-9f76-aba22fccbd7d.png" width="350">
 
 - O Ícone ficará como está apresentado na foto acima.
 
-![image.png](/.attachments/image-cd5c9462-be19-40f8-b524-424f15b7e96f.png =350x)
+<img src="./.attachments/image-cd5c9462-be19-40f8-b524-424f15b7e96f.png" width="350">
 
 - Coloque seu email e senha, depois clique em "Log in".
 
-![image.png](/.attachments/image-5d722770-1fb1-4300-a991-a5bb5b0475a3.png =350x)
+<img src="./.attachments/image-5d722770-1fb1-4300-a991-a5bb5b0475a3.png" width="350">
 
 - Quando o sistema fizer a pergunta acima (devbasedesk ... quer enviar notificações a você), clique em "Permitir". Isso permite que você receba as notificações assim que a sua solicitação for respondida. 
 
-![image.png](/.attachments/image-8d6e3fef-7ba9-43ae-b3f3-4741be1cca6b.png =350x)
+<img src="./.attachments/image-8d6e3fef-7ba9-43ae-b3f3-4741be1cca6b.png" width="350">
 
 - Após logar, clique em "Suporte via Chat".
 
-![image.png](/.attachments/image-d83f4de5-acc1-49ca-92f9-21dbf8fd01ed.png =350x)
+<img src="./.attachments/image-d83f4de5-acc1-49ca-92f9-21dbf8fd01ed.png" width="350">
 
 - Na próxima tela, basta você digitar sua mensagem onde está informando, assim como já é feito nos outros aplicativos de mensagens instantâneas.
 
-![image.png](/.attachments/image-20507535-044f-4f84-9b4a-e5ddfd114e02.png =350x)
+<img src="./.attachments/image-20507535-044f-4f84-9b4a-e5ddfd114e02.png" width="350">
 
 - É possível enviar imagens ou arquivos também, basta clicar no icone com o sinal "+" (veja imagem acima, onde está escrito "Enviar um arquivo"). E quando o aplicativo perguntar "Permite que o app tire fotos e grave videos", clique em "Permitir".
 
-![image.png](/.attachments/image-2ca427de-405f-44ba-8b7b-398400910d5f.png =350x)
+<img src="./.attachments/image-2ca427de-405f-44ba-8b7b-398400910d5f.png" width="350">
 
 - Na próxima tela, escolha uma das opções, por exemplo "Arquivos" para mandar alguma imagem ou documento.
 
-![image.png](/.attachments/image-c9b3b935-51bf-4076-b4b9-e6d9cb1ffd63.png =350x)
+<img src="./.attachments/image-c9b3b935-51bf-4076-b4b9-e6d9cb1ffd63.png" width="350">
 
 - Após enviar, o aplicativo apresetará o arquivo aproximadamente igual a imagem acima.
 
 - Também é possível enviar imagens ou arquivos pela opção de compartilhamento do Android, basta clicar no arquivo, escolher a opção compartilhar e escolher o DevBaseDesk, como na imagem abaixo:
 
-![image.png](/.attachments/image-215ed0ef-e966-43d9-9a4a-851e315dc019.png =350x)
+<img src="./.attachments/image-215ed0ef-e966-43d9-9a4a-851e315dc019.png" width="350">
 
 - Após enviar, o aplicativo apresetará o arquivo aproximadamente igual a imagem abaixo:
-![image.png](/.attachments/image-c9b3b935-51bf-4076-b4b9-e6d9cb1ffd63.png =350x)
+<img src="./.attachments/image-c9b3b935-51bf-4076-b4b9-e6d9cb1ffd63.png" width="350">
 
 
 ## <center>**Dúvidas**</center>

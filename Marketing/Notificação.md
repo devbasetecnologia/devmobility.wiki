@@ -14,15 +14,15 @@ Tela destinada a envio de notificação por e-mail, SMS e push (mensagens clicá
 
 Acesse essa tela através do Menu "Marketing > Notificação"
 
-![image.png](/.attachments/image-016e2ff6-60b1-4e58-bb34-5935b5bf5c85.png =200x)
+<img src="./.attachments/image-016e2ff6-60b1-4e58-bb34-5935b5bf5c85.png" width="200">
 
 Após acessar o menu, será apresentada uma tela conforme a imagem abaixo:
 
-![image.png](/.attachments/image-03f362b1-1cee-485f-80f4-fe7230cc5456.png)
+<img src="./.attachments/image-03f362b1-1cee-485f-80f4-fe7230cc5456.png">
 
 ### **Filtros**
 
-![image.png](/.attachments/image-3f5316b0-5d43-4c72-b5d4-4c8c9ee38210.png)
+<img src="./.attachments/image-3f5316b0-5d43-4c72-b5d4-4c8c9ee38210.png">
 
 Os campos de filtro acima são utilizados para especificar o envio da notificação e os mesmos possuem uma sequencia para uso e seus preenchimentos não são obrigatórios. Caso queira filtrar somente filial não necessita selecionar demais filtros porém para que seja selecionado uma região necessário o preenchimento da filial e para selecionar cidade necessário preenchimentos dos filtros de filial e região.
 
@@ -35,7 +35,7 @@ Caso não marque essas opções, o envio abrangerá todos os clientes/prestadore
 
 ## **Utilização**
 
-![image.png](/.attachments/image-880d40e2-f609-478b-86a4-303330e4f9b5.png)
+<img src="./.attachments/image-880d40e2-f609-478b-86a4-303330e4f9b5.png">
 
 Após preenchimento do filtro, deverá ser selecionado o tipo de notificação que se quer enviar (poderá selecionar mais de um tipo de notificação), devera digitar uma descrição e o titulo da notificação, após selecionar o tipo de notificação o sistema libera o campo de texto para digitação da notificação.
 Ao enviar o sistema ira gravar esta notificação e o mesmo aparecerá no Grid no final da tela e lá mostrará o alcance da notificação, ou seja, para quantos clientes/prestadores foi enviado essa notificação com base nos filtros.
@@ -63,20 +63,20 @@ A Notificação Push é um tipo de mensagem enviada para aplicativos de celular 
 
 Exemplo de uma notificação Push para enviar a todos os Clientes.
 
-![image.png](/.attachments/image-1482cd31-8539-4918-8201-ba9b321ab4c5.png)
+<img src="./.attachments/image-1482cd31-8539-4918-8201-ba9b321ab4c5.png">
 
 Exemplo de recebimento da notificação Push no celular.
 Obs.: a aparência pode variar para cada tipo/modelo e configurações de cada celular.
 
-![image.png](/.attachments/image-dcda02ca-ad2f-4860-b2c5-c137eca241d4.png =350x)
+<img src="./.attachments/image-dcda02ca-ad2f-4860-b2c5-c137eca241d4.png" width="350">
 
 Ao tocar na notificação, o app será aberto automaticamente, e a notificação push sairá da área de mensagens do celular. (como qualquer outra notificação push)
 
 **Atenção:** Caso você utilize a opção "Envia Push e Grava Alerta" (conforme explicado mais acima), além na notificação Push, o sistema enviará a mesma mensagem através de um alerta, e com isso, o usuário (prestador ou cliente) conseguirá visualizar a mensagem dentro do app, no ícone de "Alerta" (o simbolo do "sininho" no app).
 
-![image.png](/.attachments/image-110df3c0-3bbc-49c5-b9af-ff37abd3b5b0.png =300x)
+<img src="./.attachments/image-110df3c0-3bbc-49c5-b9af-ff37abd3b5b0.png" width="300">
 
-![image.png](/.attachments/image-3b972a42-9eab-42e5-8d2b-83854ad6a986.png =300x)
+<img src="./.attachments/image-3b972a42-9eab-42e5-8d2b-83854ad6a986.png" width="300">
 
 .
 Copyright © 2019 DevBase Tecnologia. Todos os direitos reservados.

@@ -30,11 +30,11 @@ Para clarificar quais ações e quais status podem ser assumidos pelo sistema em
      (Ocorre caso o cliente cancele a solicitação depois de um prestador tê-la aceitado);
 
    - **Excedeu Tentativas**
-![image.png](/.attachments/image-548dbad6-4c11-44e6-b2b6-9fe6d6f67fe8.png)
+<img src="./.attachments/image-548dbad6-4c11-44e6-b2b6-9fe6d6f67fe8.png">
      (Na tela Menu > Configuração > Sistema >  existe um parâmetro para configurar quantos motoristas o sistema deve chamar até atingir este Status. Caso o sistema execute todas as tentativas e nenhum motorista aceite a solicitação, este será o status que o sistema dará para a solicitação);
 
    - **Excedeu Raio de atendimento**
-![image.png](/.attachments/image-6431e0bd-6a56-4542-bdeb-b90bcb0b3656.png)
+<img src="./.attachments/image-6431e0bd-6a56-4542-bdeb-b90bcb0b3656.png">
 (Na tela Menu > Configuração > [Serviço Por região](/SERVIÇOS/Serviços-Por-Região) existe um parâmetro para configurar o raio de distância em KM que o sistema deverá procurar prestadores para atender a solicitação. Caso o sistema não encontre nenhum motorista no raio configurado, ou encontre algum que não aceita a solicitação e o próximo esteja fora do Raio, este será o status que o sistema dará para a solicitação);
 
    - **Cancelado pelo Administrador**
@@ -81,7 +81,7 @@ Isso faz com que a contagem de aceite ainda conste no app, mas no sistema essa c
 Essa situação é mais comum quando o motorista demora muito para aceitar a solicitação, por exemplo, tenta aceitar nos ultimos segundos)
 
 
-![image.png](/.attachments/image-5be04500-e56d-4157-a17e-5c6190ce64c6.png =250x)
+<img src="./.attachments/image-5be04500-e56d-4157-a17e-5c6190ce64c6.png" width="250">
 
 .
 Copyright © 2019 DevBase Tecnologia. Todos os direitos reservados.

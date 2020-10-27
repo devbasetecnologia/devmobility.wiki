@@ -2,14 +2,14 @@ O sistema permite que o administrador faça o acerto de um saldo do prestador at
 Esta tela pode ser acessada das seguintes formas:
 
 Pelo Menu **Prestador> Financeiro Prestadores** clicando no botão **Ações** no prestador que se deseja realizar o acerto e então em **Realizar Acerto**. Veja o exemplo na imagem a baixo
-![image.png](/.attachments/image-3b400e6e-2ef1-41c5-b5e1-cce9f1c6697f.png)
+<img src="./.attachments/image-3b400e6e-2ef1-41c5-b5e1-cce9f1c6697f.png">
 Na tela de Acerto é possível tanto **Creditar** valor ao prestador escolhendo a operação **Adicionar ao Saldo** OU **Debitar** saldo do prestador escolhendo a operação **Retirar do Saldo**
-![image.png](/.attachments/image-0aee9739-59e8-4982-8cf9-eaa73b9461fd.png)
+<img src="./.attachments/image-0aee9739-59e8-4982-8cf9-eaa73b9461fd.png">
 
 Caso o saldo do prestador seja **negativo**, a operação já vira selecionada com a opção **Adicionar ao Saldo**, se o saldo for **positivo**, a opção selecionada será **Retirar do Saldo**. O valor carregado automaticamente será o valor suficiente para **zerar** o saldo referente ao período selecionado do prestador. Estas opções poderão ser alteradas conforme o desejo do administrador.
 
 Antes de realizar o acerto, é importante escolher o **tipo** de pagamento que é será usado para realizar este pagamento.
-![image.png](/.attachments/image-31a8c8ce-2ed2-4aab-916d-d08cc34cfaee.png)
+<img src="./.attachments/image-31a8c8ce-2ed2-4aab-916d-d08cc34cfaee.png">
 
 No vídeo abaixo, encontra-se um exemplo da utilização desta tela:
 ![Vcy7q9V6FX.gif](/.attachments/Vcy7q9V6FX-89c6dbf7-e25e-4da1-b19d-a071e0e079f5.gif)

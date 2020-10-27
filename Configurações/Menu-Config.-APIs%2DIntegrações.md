@@ -7,7 +7,7 @@ Normalmente, essas configurações são realizadas pela equipe DevBase, e após 
 
 Menu: "Configurações > Apis/Integrações"
 
-![image.png](/.attachments/image-5fac3920-9449-4144-9d2b-9763c9e82d4a.png =200x)
+<img src="./.attachments/image-5fac3920-9449-4144-9d2b-9763c9e82d4a.png" width="200">
 
 Dentro desse menu, contém os seguintes items para configuração.
 

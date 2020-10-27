@@ -4,7 +4,7 @@
 
 Menu destinado às funcionalidades e opções referente a Entregas.
 
-![image.png](/.attachments/image-957bd588-b509-4b02-9a97-a820317482ca.png =200x)
+<img src="./.attachments/image-957bd588-b509-4b02-9a97-a820317482ca.png" width="200">
 
 Acesse o menu: "Cadastros > Entregas", e escolha o submenu desejado.
 Verifique os tópicos referente a esse menu, no indice ao lado (esquerdo), conforme assunto desejado

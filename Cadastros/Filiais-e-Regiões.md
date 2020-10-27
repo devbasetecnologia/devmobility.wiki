@@ -18,17 +18,17 @@ O sistema permite a configuração de uma ou várias filiais e regiões, possibi
 
 Acesse o menu: "Cadastros > Filiais".
 
-![image.png](/.attachments/image-d240c558-0de8-46c6-ae80-4c46f7442545.png =200x)
+<img src="./.attachments/image-d240c558-0de8-46c6-ae80-4c46f7442545.png" width="200">
 
 Para criar uma filial basta informar um nome ou descrição para a filial que deseja criar:
-![image.png](/.attachments/image-86bf80e1-ad3a-4390-8a2e-c50eecd1ae10.png)
+<img src="./.attachments/image-86bf80e1-ad3a-4390-8a2e-c50eecd1ae10.png">
 
 
 ##**Região**
 
 Acesse o menu: "Cadastros > Regiões".
 
-![image.png](/.attachments/image-bc431a31-49cb-4aaa-8e7e-fbfc515bcaf4.png =200x)
+<img src="./.attachments/image-bc431a31-49cb-4aaa-8e7e-fbfc515bcaf4.png" width="200">
 
 Para criar uma região é necessário seguir os seguintes passos:
  - 1 - Informar um nome ou descrição para a região que deseja criar;
@@ -39,7 +39,7 @@ Para criar uma região é necessário seguir os seguintes passos:
 **Atenção: uma cidade não pode estar cadastradas em duas regiões.**
  Caso tente incluir uma cidade que já foi cadastrada em uma outra Região, por segurança, o sistema não apresentará essa cidade.
 
-![image.png](/.attachments/image-44a4089d-b63d-44a3-96b1-3f8cd8a484ba.png)
+<img src="./.attachments/image-44a4089d-b63d-44a3-96b1-3f8cd8a484ba.png">
 
 - **Região atendida exclusivamente por prestadores locais**:
 
@@ -58,14 +58,14 @@ A partir dai, basta apenas configurar os serviços por região, conforme explica
 
 Após a configuração dos [Serviços por Região](/SERVIÇOS/Serviços-Por-Região) seus valores e condições, é necessário aprovar os prestadores para atuarem nesta nova filial/região, através da tela **Menu > Prestadores > Listar > Aprovar >**, seguindo a ordem numérica conforme imagem abaixo ou seguindo a documentação específica de [Cadastro e Aprovação de Prestadores](/Cadastro-e-Aprovação-de-Prestadores):
 
-![image.png](/.attachments/image-fe976a11-0ae3-4e06-9816-6e3f3435eccf.png)
+<img src="./.attachments/image-fe976a11-0ae3-4e06-9816-6e3f3435eccf.png">
 
 ##**Administradores da Filial / Região**
 
 Após filial e região criadas, se necessário, é possivel criar o(s) usuário(s) administrador(es) que será(ão) responsável(is) por esta filial;
 É possível criar o(s) administrador(es) através do menu **Cadastros > Administradores**, preenchendo os campos como na imagem abaixo:
 
-![image.png](/.attachments/image-e7c2bce2-2f0e-41bc-9f94-8f15c4f2d60a.png)
+<img src="./.attachments/image-e7c2bce2-2f0e-41bc-9f94-8f15c4f2d60a.png">
 
 Assim que o administrador for criado, receberá um e-mail para cadastrar uma senha e assim também poder acessar o painel web.
 

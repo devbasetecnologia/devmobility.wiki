@@ -12,11 +12,11 @@ O sistema permite que sejam cadastrados e configurados os agrupamentos de veícu
 
 Para acessar essa tela, vá em "Cadastros > Veículos > Agrupamento".
 
-![image.png](/.attachments/image-72681d3b-05bd-45c5-9b92-53ae1ade5fce.png =200x)
+<img src="./.attachments/image-72681d3b-05bd-45c5-9b92-53ae1ade5fce.png" width="200">
 
 Após acessar esse menu, será apresentada uma tela conforme imagem abaixo, com as opções de gravar novos agrupamentos, ou editar os existentes.
 
-![image.png](/.attachments/image-cbcee4ea-5c20-41b8-96e1-f4e96500ed7d.png)
+<img src="./.attachments/image-cbcee4ea-5c20-41b8-96e1-f4e96500ed7d.png">
 
 **As informações cadastradas nessa tela, são exatamente os tipos de Pedidos de entrega que são apresentados na primeira tela ao solicita um novo pedido.**
 
@@ -65,7 +65,7 @@ Após acessar esse menu, será apresentada uma tela conforme imagem abaixo, com 
 
 ***Veja abaixo um exemplo da primeira tela apresentada ao solicitar um novo pedido de entrega, utilizando os dois agrupamentos cadastrados na imagem acima.***
 
-![image.png](/.attachments/image-0d8639c2-3ecd-4c14-9604-70c6233a88ee.png)
+<img src="./.attachments/image-0d8639c2-3ecd-4c14-9604-70c6233a88ee.png">
 
 .
 Copyright © 2019 DevBase Tecnologia. Todos os direitos reservados.

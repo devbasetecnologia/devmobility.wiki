@@ -28,20 +28,20 @@ Uma opção para conseguir a Latitude e longitude, é pesquisar através do Goog
 
 Basta clicar com o botão direito do mouse sobre o lugar deseja no mapa do google, e selecionar a opção "O que há aqui?". Feito isso, abrirá uma "caixa" mais abaixo com as informações. (veja o print abaixo de exemplo)
 
-![image.png](/.attachments/image-c94b5fab-f57b-4ca3-82b7-cf734f333134.png =400x)
+<img src="./.attachments/image-c94b5fab-f57b-4ca3-82b7-cf734f333134.png" width="400">
 
 Com essas informações, acesse o menu "Cadastros > Places".
 
-![image.png](/.attachments/image-7fa41194-6d59-49eb-9573-37f25f5fd091.png =250x)
+<img src="./.attachments/image-7fa41194-6d59-49eb-9573-37f25f5fd091.png" width="250">
 
 Após acessar essa tela, pesquise/procure o endereço desejado, e clique no ícone para "Editar" o registro (endereço) em questão, conforme exemplo abaixo.
 
-![image.png](/.attachments/image-eae98e08-fd60-456a-88da-2692248d8969.png)
+<img src="./.attachments/image-eae98e08-fd60-456a-88da-2692248d8969.png">
 
 Substituir a Latitude e Longitude "errada" pela informação "correta" (conforme pesquisado breveamente), e apagar as informações do campo "PlacesID" (deixar esse campo "em branco/vazio").
 Somente após isso clicar em "Gravar". Veja imagem exemplo abaixo.
 
-![image.png](/.attachments/image-5e387ff8-07df-4661-a090-606da6ca599a.png)
+<img src="./.attachments/image-5e387ff8-07df-4661-a090-606da6ca599a.png">
 
 - **Importante:** SEMPRE que alterar uma "latitude e longitude" de um endereço, é necessário **"apagar" as informações do campo "Places ID" antes de clicar em "Gravar"**, caso contrário a informação não será alterada.
 
@@ -51,7 +51,7 @@ Se quiser apenas alterar o texto de um "endereço", por exemplo, apenas corrigir
 Basta alterar a informação do campo "Endereço" e clicar em "Gravar". 
 Nesse caso, **NÃO se deve apagar as informações do campo "PlacesID"**.
 
-![image.png](/.attachments/image-2a077dc1-3f53-4093-8be5-a62146ac3843.png)
+<img src="./.attachments/image-2a077dc1-3f53-4093-8be5-a62146ac3843.png">
 
 
 

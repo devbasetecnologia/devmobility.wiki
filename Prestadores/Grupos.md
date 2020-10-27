@@ -13,16 +13,16 @@ Na tela de grupos poderão ser criados/excluídos/alterados “Grupos” de pres
 ##**Tela para criar os Grupos** 
 Acesse o Menu "Prestadores > Grupos", para criar os grupos específicos.
 
-![image.png](/.attachments/image-49a0ab83-343e-4c57-a886-de19d3f7afe5.png =200x)
+<img src="./.attachments/image-49a0ab83-343e-4c57-a886-de19d3f7afe5.png" width="200">
 
 **Gravar Grupo**
 
 Para gravar/criar um Grupo, basta preencher os campos "Descrição, Taxa fixa ou Taxa percentual, e marcar o campo "Ativo" (veja imagem abaixo). 
 
 
-![image.png](/.attachments/image-2d7fe6ca-cd13-4d7c-b060-73912dae94d7.png)
+<img src="./.attachments/image-2d7fe6ca-cd13-4d7c-b060-73912dae94d7.png">
 
-É possível editar um grupo já criado, clicando no icone ![image.png](/.attachments/image-722b6c13-e72b-4fd6-99f7-b76f28cb97be.png =25x), na linha correspondente do grupo a ser alterado.
+É possível editar um grupo já criado, clicando no icone <img src="./.attachments/image-722b6c13-e72b-4fd6-99f7-b76f28cb97be.png" width="25">, na linha correspondente do grupo a ser alterado.
 
 **Os campos de “Taxa Fixa” e “Taxa Percentual“ não alteram o valor da corrida**, mas aumentam ou diminuem o percentual do repasse entre prestador e plataforma. 
 
@@ -36,7 +36,7 @@ Ou seja, o valor positivo retira do prestador e passa para a plataforma (soma ao
 
 Para incluir um prestador no grupo, acesse o "Detalhe do Prestador" desejado (Prestadores > Listar > Detalhe/Aprovar), e selecione o grupo escolhido no campo correspondente dentro dos detalhes desse prestador (campo "Grupo", veja imagem abaixo).
 
-![image.png](/.attachments/image-5637f1db-b0fc-403e-91ea-e8c3801751e8.png)
+<img src="./.attachments/image-5637f1db-b0fc-403e-91ea-e8c3801751e8.png">
 
 - Lembrando que esse **campo não é obrigatório**.
 

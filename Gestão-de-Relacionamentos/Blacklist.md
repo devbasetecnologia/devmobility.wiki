@@ -12,7 +12,7 @@ A opção de BlackList, permite com que um prestador inclua um passageiro, assim
 
 Primeiramente, para ativar a funcionalidade da BlackList em sua plataforma, acesse o menu **"Configurações > Sistema"**, e marque a opção **"Utiliza Black List"**. Depois clique em "Gravar", para salvar as alterações.
 
-![image.png](/.attachments/image-bacf8599-3473-4cf4-bd62-6800eac8ccd5.png)
+<img src="./.attachments/image-bacf8599-3473-4cf4-bd62-6800eac8ccd5.png">
 
 # **Menu Black List**
 
@@ -22,12 +22,12 @@ O Menu Black List, mantém o registro de todos os casos que receberam baixa aval
 
 Para acessar, utilize o Menu "Gestão de Relacionamentos > Black List". 
 
-![image.png](/.attachments/image-51018bc9-0ecb-4b16-ba28-3194010ed16e.png =250x)
+<img src="./.attachments/image-51018bc9-0ecb-4b16-ba28-3194010ed16e.png" width="250">
 
 Nessa tela é possível consultar e excluir registros se necessário.
 A coluna "Origem Cliente" e "Origem Prestador", apresenta de onde originou a inclusão na black list. Se foi por parte do Cliente ou por parte do Prestador, ou também se foi de "Ambos", como apresentado no exemplo abaixo. Note que nas duas colunas estão marcados com "Sim".
 
-![image.png](/.attachments/image-05c9fa35-4f44-4296-8fbd-5225043598bd.png)
+<img src="./.attachments/image-05c9fa35-4f44-4296-8fbd-5225043598bd.png">
 
 Dessa forma, tanto o motorista não receberá solicitações desse cliente, como esse cliente não será atendido por esse motorista. 
 - Lembrando que basta apenas um deles (prestador ou cliente) definirem uma nota baixa na avaliação e marcarem a opção para incluir na blacklist (veja exemplos abaixo), que o sistema não enviará solicitações do cliente para o prestador (que estejam na mesma lista), mesmo que este seja o mais próximo da solicitação.
@@ -39,7 +39,7 @@ No aplicativo do Prestador, quando ele avalia o Cliente com apenas uma estrela, 
 - Se ele marcar essa opção, o sistema incluirá esse "relacionamento" na Black List (conforme apresentado acima), e apartir desse momento, o prestador não mais receberá solicitações originárias desse passageiro.
 - Lembrando que o prestador, pode utilizar o campo para informar um motivo, mas não é obrigatório.
 
-![image.png](/.attachments/image-7892bd34-7f5c-40ed-a843-eabe3879a048.png =350x)
+<img src="./.attachments/image-7892bd34-7f5c-40ed-a843-eabe3879a048.png" width="350">
 
 ##**App do Passageiro**
 
@@ -48,7 +48,7 @@ No aplicativo do Passageiro, quando ele avalia o Prestador com apenas uma estrel
 - Lembrando que sempre que um passageiro, avalia o prestador com apenas uma estrela, mesmo que ele não marque essa opção, o sistema solicitará que ele descreva o motivo.
 
 
-![image.png](/.attachments/image-7972b6f5-1801-4373-88a8-23a3cba7da23.png =350x)
+<img src="./.attachments/image-7972b6f5-1801-4373-88a8-23a3cba7da23.png" width="350">
 
 
 .

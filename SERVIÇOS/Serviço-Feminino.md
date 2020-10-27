@@ -6,7 +6,7 @@ O sistema está preparado para trabalhar com a modalidade "apenas para mulheres"
 Para utilizar essa função, é necessário que ela esteja habilitada no menu "Configurações > Sistema".
 - **Atenção:** Deixar essa opção **desmarcada**, NÃO afeta os serviços femininos (Ex.: Pink, Mulheres, etc). Somente não será apresentado na tela das prestadoras, a opção de atender "Apenas mulheres", conforme explicado abaixo.
 
-![image.png](/.attachments/image-8a2e0490-f6f6-4482-8d9c-5a5262ddc3b7.png)
+<img src="./.attachments/image-8a2e0490-f6f6-4482-8d9c-5a5262ddc3b7.png">
 
 
 # **Aplicativo do Prestador**
@@ -17,7 +17,7 @@ Para utilizar essa função, é necessário que ela esteja habilitada no menu "C
 
 - Se essa opção **não estiver marcada**, mas seja um prestador do genero "Feminino", ela continuará recebendo solicitações do serviço feminino, porém, **receberá também solicitações dos outros serviços** que estejam definidos para ela.
 
-![image.png](/.attachments/image-2ebf8207-7e39-4f61-a7f5-2c52c132702e.png =250x)
+<img src="./.attachments/image-2ebf8207-7e39-4f61-a7f5-2c52c132702e.png" width="250">
 
 
 # **Aplicativo do Passageiro**

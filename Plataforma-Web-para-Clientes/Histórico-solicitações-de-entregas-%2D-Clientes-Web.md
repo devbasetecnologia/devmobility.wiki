@@ -5,7 +5,7 @@
 O cliente pode acessar o sistema pela web, com seu login e senha, e verificar o Histórico de solicitações de entrega.
 Acesse o menu "Histórico Entregas" (veja imagem abaixo).
 
-![image.png](/.attachments/image-ee847de7-95e4-45eb-aabf-76582d0ddd84.png)
+<img src="./.attachments/image-ee847de7-95e4-45eb-aabf-76582d0ddd84.png">
 
 Nessa tela é possivel verificar todas as solicitações realizadas por esse cliente, inclusive as que estão com status "Finalizada" e "Cancelada".
 
@@ -18,7 +18,7 @@ Nessa tela é possivel verificar todas as solicitações realizadas por esse cli
 
 4- **Detalhe da Solicitação**: Caso queira verificar mais detalhes do pedido, basta clicar no ultimo ícone da linha de cada pedido. Será apresentado uma tela com todos os detalhes da solicitação (conforme imagem abaixo).
 
-![image.png](/.attachments/image-a334a0cc-e162-4d0c-8f31-2c0c9818e2e8.png)
+<img src="./.attachments/image-a334a0cc-e162-4d0c-8f31-2c0c9818e2e8.png">
 
 .
 Copyright © 2019 DevBase Tecnologia. Todos os direitos reservados.

@@ -9,15 +9,15 @@ Para acessar a plataforma, o cliente deverá utilizar o link informado pelo admi
 Após acessar o link, será apresentada a tela de login, parecida com essa imagem abaixo:
 É importante que verifique, se está utilizando a tela "Login - Área de cliente", conforme marcado na imagem.
 
-![image.png](/.attachments/image-6caf8025-7642-4caa-a594-50de08c9d758.png =350x)
+<img src="./.attachments/image-6caf8025-7642-4caa-a594-50de08c9d758.png" width="350">
 
 Se por acaso, o link fornecido seja referente ao "Login para a área de administradores" (conforme exemplo abaixo), basta clicar no texto "Área de Login para Cliente", que será redirecionado para a área correta.
 
-![image.png](/.attachments/image-1a503178-8cf4-4234-9415-aa89664ce87e.png =350x)
+<img src="./.attachments/image-1a503178-8cf4-4234-9415-aa89664ce87e.png" width="350">
 
 Após acessar a área do cliente, o sistema apresentará o menu lateral conforme imagem abaixo:
 
-![image.png](/.attachments/image-a5d97854-8273-4d20-866f-fd0756128cda.png =250x)
+<img src="./.attachments/image-a5d97854-8273-4d20-866f-fd0756128cda.png" width="250">
 
 1- **Nova Entrega**: Clique nesse menu para fazer uma solicitação de coleta e entrega. ([veja aqui mais explicações](/Plataforma-Web-para-Clientes/Solicitar-Nova-Entrega))
 

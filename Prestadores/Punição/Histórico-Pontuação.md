@@ -15,14 +15,14 @@ Essa tela apresenta o histórico de pontuação recebida por cada prestador, con
 
 Com as pontuações já configuradas, é possivel verificar o histórico de pontuação, através do menu: "Prestadores > Punição > Histórico Pontuação"
 
-![image.png](/.attachments/image-145fa96e-bba0-448a-bf7d-b603587a6047.png =200x)
+<img src="./.attachments/image-145fa96e-bba0-448a-bf7d-b603587a6047.png" width="200">
 
 
 ##**Relatório de Histórico da Pontuação**
 
 Nessa tela, pode ser consultado o histórico de pontuação e a solicitação que gerou a pontuação para cada prestador. Também podemos realizar algumas ações e exportar o relatório para o excel, além de utilizar filtros para facilitar a pesquisa.
 
-![image.png](/.attachments/image-357382bb-9b9b-4267-b56d-f4ec20a6a475.png)
+<img src="./.attachments/image-357382bb-9b9b-4267-b56d-f4ec20a6a475.png">
 
 1- **Período:** Nesse campo podemos definir um período para facilitar a pesquisa. Por padrão, o sistema apresenta sempre a data atual ao acessar a tela.
 

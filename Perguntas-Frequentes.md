@@ -177,7 +177,7 @@ Os motoristas deverão ser cadastrados e aprovados um a um, por se tratar de um 
 
 *Abaixo, segue uma imagem de exemplo do email que o sistema envia para o cliente que foi importado.*
 
-![image.png](/.attachments/image-053c40bc-8ba7-4710-ae87-e95eff6e0747.png)
+<img src="./.attachments/image-053c40bc-8ba7-4710-ae87-e95eff6e0747.png">
 
 #**Quantos motoristas, clientes e corridas o sistema suporta?**
 R: O sistema fica hospedado na nuvem da Microsoft, o Microsft Azure Clouds (este servidor está entre as duas melhores do planeta). Sendo assim é possível escalar o servidor de banco de dados e servidor de aplicação quase que ilimitadamente. Esse escalonamento é feito pelo equipe de suporte e desenvolvimento da DevBase, que diariamente verifica a utilização dos recursos, e quando está perto de atingir o limite, os recursos são escalados, aumentando capacidade de armazenamento, processamento e memória, se necessário.
@@ -192,7 +192,7 @@ R: Após feita a customização, enviaremos links para baixar os aplicativos par
 
 Se, ao clicar no link, você for redirecionado para uma tela semelhante à demonstrada abaixo:
 
-![image.png](/.attachments/image-b1c4cb08-7248-4383-96a7-8b44af732041.png)
+<img src="./.attachments/image-b1c4cb08-7248-4383-96a7-8b44af732041.png">
 
 No celular vá em "Configurações".
 Se tiver uma barra de pesquisa digite "desconhecido" e veja se encontra alguma opção como:
@@ -202,7 +202,7 @@ Se não tiver a barra de pesquisa, dentro de "Configurações" procure pelo menu
 
 Na tela de configuração, será apresentada uma lista semelhante a demostrada na imagem abaixo. Encontre a opção "Drive", clique nela e selecione "Permitir desta fonte".
 
-![image.png](/.attachments/image-51c97b20-81a2-4b59-a69e-930ffff99177.png)
+<img src="./.attachments/image-51c97b20-81a2-4b59-a69e-930ffff99177.png">
 
 Agora basta clicar novamente no link de download do app, e fazer a instalação normalmente.
 
@@ -219,7 +219,7 @@ A integração é feita separadamente por tipo de consulta: Places (responsável
 É possível configurar cada tipo de consulta para uma API diferente, com isso é possível utilizar o melhor e/ou o mais barato, para cada funcionalidade.
 O Google Maps oferece um crédito de U$ 300,00 no momento da criação da conta de faturamento e mais U$ 200,00 mensais em créditos, o Here oferece até 250 mil consultas gratuitas por mês e o MapBox oferece até 100 mil consultas gratuitas por mês. Abaixo está uma tabela de preços por consulta. Nos casos do Here e MapBox os valores começam a contar depois da utilização dos limites gratuitos:
 
-![image.png](/.attachments/image-5ae27683-9f59-49a1-ac05-94b97ac842ef.png) ![image.png](/.attachments/image-a4ca75b3-30bb-4a8a-a6bc-dac043b5db6f.png)
+<img src="./.attachments/image-5ae27683-9f59-49a1-ac05-94b97ac842ef.png"> <img src="./.attachments/image-a4ca75b3-30bb-4a8a-a6bc-dac043b5db6f.png">
 
 Além dessas configurações separadas para utilizar o melhor de cada Mapa, o sistema também conta com uma tabela de gravação de endereços utilizados. Depois de um endereço utilizado (no campo de informar destinos), ele fica gravado no banco de dados do sistema, e na próxima consulta (autocompletar de endereços) por este endereço, o sistema irá consultar desta tabela e não da API configurada, para reduzir o número de consultas e desta forma, também o custo com mapas. Além disso, alguns pontos não cruciais do sistema utilizam cálculos de tempo e distância matematicamente, que também trazem economia no consumo de API's;
 
@@ -231,11 +231,11 @@ Se prestador ainda não tiver realizado nenhuma solicitação , é possível rea
 
 Ambos os procedimentos são feitos em **Prestadores > Listar** :
 
-![image.png](/.attachments/image-bcb6dd38-48bd-480f-b178-46db369b1944.png)
+<img src="./.attachments/image-bcb6dd38-48bd-480f-b178-46db369b1944.png">
 
 Será exibida uma tela que lista os prestadores cadastrados no sistema. Para excluir ou suspender um prestador, basta acionar a opção **Ações** e escolher a ação desejada:
 
-![image.png](/.attachments/image-164134ad-c4bd-4fa6-80ba-7a4ffff6cff8.png)
+<img src="./.attachments/image-164134ad-c4bd-4fa6-80ba-7a4ffff6cff8.png">
 
 - **Atenção: temos um motorista para testes cadastrado com o e-mail prestador@devbase.com.br. Este motorista é utilizado pela DevBase para fazer testes no sistema, e não é contabilizado na cobrança, portanto pedimos que não seja feita exclusão ou suspensão desse cadastro.**
 
@@ -257,10 +257,10 @@ Mais informações sobre os requisitos para a execução do aplicativo do presta
 
 #**Posso remover o nome da DevBase do painel web e aplicativos?**
 R: Por padrão o nome da DevBase como empresa desenvolvedora aparece em todas as páginas do painel web, como na imagem abaixo:
-![image.png](/.attachments/image-e2eb9d2d-404f-4aa9-997d-537a24507a4b.png)
+<img src="./.attachments/image-e2eb9d2d-404f-4aa9-997d-537a24507a4b.png">
 E também é exibido nos aplicativos em **Menu > Configurações > Sobre**, como na imagem abaixo (área marcada em vermelho):
 
-![image.png](/.attachments/image-9ffad071-0006-4f05-a4b1-cf7e9494c944.png =350x)
+<img src="./.attachments/image-9ffad071-0006-4f05-a4b1-cf7e9494c944.png" width="350">
 
 Para remover o nome da empresa desenvolvedora (DevBase), o custo é de R$ 2.499,00. 
 Obs: À vista no boleto e sem opção de parcelamento.

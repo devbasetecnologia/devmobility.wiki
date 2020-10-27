@@ -9,7 +9,7 @@ Para mais informações, consulte os tópicos sobre [SERVIÇOS](/SERVIÇOS), e t
 
 O caminho para acessar esse cadastro é: **Configurações > Serviços > Serviços por Região**
 
-![image.png](/.attachments/image-89031d1f-a5f2-4ed5-a636-3d1cf2dd2090.png =200x)
+<img src="./.attachments/image-89031d1f-a5f2-4ed5-a636-3d1cf2dd2090.png" width="200">
 
 Esse cadastro é importante, pois concentra muitas configurações que impactam diretamente no funcionamento da plataforma. Aqui são definidas a maioria das regras para o cálculo do valor da corrida, e outras configurações que mudam o comportamento do aplicativo para o usuário e para o prestador (raio de atendimento, regras para cobrança de cancelamento, cobrança de retirada em longas distâncias, etc)
 
@@ -17,7 +17,7 @@ Ao acessar a função, será apresentada uma tela em modo de inclusão de novo r
 
 ## **Gravar Serviço por Região**
 
-![image.png](/.attachments/image-05978a3c-95a7-477b-80cf-e1f6026fd917.png)
+<img src="./.attachments/image-05978a3c-95a7-477b-80cf-e1f6026fd917.png">
 
 - **Atenção:** Quando um novo serviço é criado, o sistema já **"replica"** esses serviços para cada região **automaticamente**, ou seja, o sistema cria os "Serviços por região", bastando apenas acessar essa tela e configurá-los conforme sua necessidade (através do icone de "editar"). 
 **Não é necessário "criar" o serviço por região**. O mesmo acontece quando é criado uma nova Região (os serviços cadastrados são replicados para a nova região).
@@ -49,23 +49,23 @@ Para incluir um novo registro, caso ele tenha sido excluído conforme explicado 
 Irá aparecer uma mensagem em cima dos ícones dos serviços disponíveis. Quando o usuário clicar em cima do nome do serviço (X, nesse exemplo), será aberta uma janela PopUp com a mensagem que tiver cadastrada no parâmetro Mensagem.
 
 
-![image.png](/.attachments/image-84a89d1d-c993-472a-9d08-66fb8033b1bd.png =300x)
+<img src="./.attachments/image-84a89d1d-c993-472a-9d08-66fb8033b1bd.png" width="300">
 
 12- **Corrida Prestador** (Maçaneta): Esse parâmetro permite ao prestador iniciar uma corrida, mesmo sem que um cliente realize uma solicitação (conhecido também como "maçaneta"). 
 Quando o parâmetro estiver marcado, o aplicativo do prestador apresentará um botão "Abrir Corrida".
 
-![image.png](/.attachments/image-6be89fe1-ff10-47ff-b8e7-10d09410d8f2.png =300x)
+<img src="./.attachments/image-6be89fe1-ff10-47ff-b8e7-10d09410d8f2.png" width="300">
 
 13- **Valor Combinado**: Atenção: Essa opção funciona apenas se a opção "Corrida prestador" estiver marcada. Ao marcar esse parâmetro, o prestador tem a opção de definir um valor para a Corrida prestador (maçaneta). O aplicativo mostrará o botão "Valor Combinado". Se preferir não definir o valor, o prestador ainda poderá clicar em "Calcular Valor", que o sistema realizará o cálculo normalmente. 
 
-![image.png](/.attachments/image-210bd99c-fd96-41d7-b65f-71d3b9b30c79.png =300x)
+<img src="./.attachments/image-210bd99c-fd96-41d7-b65f-71d3b9b30c79.png" width="300">
 
 
 
 No final da tela, existe uma Grid que lista os Serviços por Região já cadastrados. No canto direito estão os comandos 1) editar e 2) excluir.
 
 
-![image.png](/.attachments/image-5cf9bcc5-cb2b-4771-86b3-d1cad984014c.png)
+<img src="./.attachments/image-5cf9bcc5-cb2b-4771-86b3-d1cad984014c.png">
 
 ## **Detalhamento dos Parâmetros**
 
@@ -73,7 +73,7 @@ A seguir, será apresentada uma descrição detalhada de cada um dos parâmetros
 
 ## **Parâmetros para Cálculo do Valor da Corrida**
 
-![image.png](/.attachments/image-68dbde86-694b-4f8f-870d-9cb716af772b.png)
+<img src="./.attachments/image-68dbde86-694b-4f8f-870d-9cb716af772b.png">
 
 
 1- **Tarifa Mínima**: valor mínimo a ser cobrado do cliente em uma corrida. Caso o valor calculado pelo sistema seja inferior ao valor definido nesse parâmetro, será cobrado, ao invés disso, o valor da Tarifa Mínima.
@@ -133,7 +133,7 @@ Valor final da corrida: 12,00
 
 ## **Retirada/Retorno**
 
-![image.png](/.attachments/image-7f531512-ac42-4247-adb2-f5ee9c217774.png)
+<img src="./.attachments/image-7f531512-ac42-4247-adb2-f5ee9c217774.png">
 
 1- **Distância Retirada Passageiro**: Define a partir de quantos km será cobrada uma taxa de retirada para o passageiro (que será adicionada ao valor estimado da corrida).
 
@@ -153,17 +153,17 @@ Caso o prestador mais próximo não atender a solicitação e ela for enviada pa
 
 - Dentro do **Detalhe da solicitação**, é possivel visualizar a distância para retirada que foi considerada e também o prestador utilizado para esse cálculo, através do botão do **"Cód. Simulação"**. Fica acima do "Analisar rota no mapa". Veja imagem abaixo:
 
-![image.png](/.attachments/image-339a3c99-b109-4401-8379-ca8df4e28743.png =300x)
+<img src="./.attachments/image-339a3c99-b109-4401-8379-ca8df4e28743.png" width="300">
 
 - Exemplo da Tela "Detalhe da Simulação", com as informações "Distância para Retirada do Passageiro" e o "Prestador" que foi utilizado para o cálculo no momento da simulação:
 
-![image.png](/.attachments/image-63f7af09-6fa2-404a-b599-3f87f0b22019.png)
+<img src="./.attachments/image-63f7af09-6fa2-404a-b599-3f87f0b22019.png">
 
 ## **Cancelamento**
 
 
 
-![image.png](/.attachments/image-be4a5d18-d482-493b-99a1-e18ed20e23b0.png)
+<img src="./.attachments/image-be4a5d18-d482-493b-99a1-e18ed20e23b0.png">
 
 20.	**Tipo de Taxa de Cancelamento (Cliente/Prestador)**: Escolher entre "Porcentagem" ou "Valor Fixo". Note que existe um campo para Cliente e um para Prestador. Porém, não são obrigatórios, escolha apenas no qual será cobrado multa de cancelamento de solicitação, seguindo os demais critérios dos outros campos (ver abaixo)
  
@@ -184,11 +184,11 @@ Caso o motorista cancele uma solicitação e esteja próximo do endereço de ori
  -- Se ele não marcar essa opção, quando ele cancelar, não será cobrado multa do cliente, e o app do cliente vai continuar procurando outros motoristas (para solicitações via app). 
 **Atenção:** se for uma solicitação criada pela web, o sistema não continuará procurando por outro motorista após o cancelamento. Essa função está disponível apenas para solicitações criadas pelos apps.
 
-![image.png](/.attachments/image-f39b8c1b-0c14-471a-9c6e-cea369fbbb78.png =350x)
+<img src="./.attachments/image-f39b8c1b-0c14-471a-9c6e-cea369fbbb78.png" width="350">
 
 ## **Recálculo do Valor da Corrida**
 
-![image.png](/.attachments/image-f2094d33-0f76-4996-ab7a-7c8b65d2e178.png)
+<img src="./.attachments/image-f2094d33-0f76-4996-ab7a-7c8b65d2e178.png">
 
 
 
@@ -206,11 +206,11 @@ Caso o motorista cancele uma solicitação e esteja próximo do endereço de ori
 - A opção **"Permite Informar destino depois"** fica em "Configurações > Sistema". Veja o tópico [Configurações Sistema](/Configurações/Configurações-Sistema).
 - ***Exceção***: Caso o cliente queira **alterar o destino, ou acrescentar paradas** durante uma corrida, o sistema não cobrará mais o valor que foi estimado (se a opção estiver marcada), e a corrida será recalculada. O passageiro será informado no app (conforme imagem abaixo), que o preço da corrida pode ser alterado, e o prestador também receberá a mensagem dizendo que o trajeto foi alterado. 
 
-![image.png](/.attachments/image-ca3260a2-c2c2-48f9-81bd-e8859c75bcef.png =350x)
+<img src="./.attachments/image-ca3260a2-c2c2-48f9-81bd-e8859c75bcef.png" width="350">
  
 - **Importante:** Se a opção "Valor pré calculado" estiver marcada, **os campos "Distância Estimada" e "Distância Total"**, dentro do detalhe da solicitação, **apresentarão sempre a mesma informação** (baseado no que foi estimado inicialmente). O mesmo acontece para os campos do **Tempo (Estimado e Total)**. Pois conforme informado mais acima, o valor que será cobrado na solicitação será sempre o estimado. Veja imagem abaixo de exemplo:
 
-![image.png](/.attachments/image-1cbb63d4-7288-4017-abf3-c62812f1a7a4.png)
+<img src="./.attachments/image-1cbb63d4-7288-4017-abf3-c62812f1a7a4.png">
 
 28.	**Recalcular para Valor Menor que o Estimado**: Se esse indicador for marcado, o sistema irá ignorar o Valor mínimo da corrida que foi estimado inicialmente na tela do app do passageiro.
 * Exemplo: 
@@ -220,7 +220,7 @@ Caso o motorista cancele uma solicitação e esteja próximo do endereço de ori
 ## **Outros Dados**
 ***Atenção - Alguns Campos atualmente obsoletos.***
 
-![image.png](/.attachments/image-4d4a76b5-3672-45c6-ae0f-bf555ca70384.png)
+<img src="./.attachments/image-4d4a76b5-3672-45c6-ae0f-bf555ca70384.png">
 
 1- **Custo km**: Campo meramente informativo. ***Atualmente esse campo não é utilizado no sistema.***
 
@@ -233,7 +233,7 @@ Caso o motorista cancele uma solicitação e esteja próximo do endereço de ori
 ===============
 ## **Faixas de Preço**
 
-![image.png](/.attachments/image-47473524-0b29-4594-8a53-05b9bc83c68e.png)
+<img src="./.attachments/image-47473524-0b29-4594-8a53-05b9bc83c68e.png">
 
 31. **Faixas de Preço**: A faixa de preços por km serve para configurar valores para as corridas, só que ao invés de KM e minuto, permite colocar valores fixos para faixas de KM:
 
@@ -246,7 +246,7 @@ Obs: a tarifa mínima ainda vale e o preço base também, então se a faixa esti
 R: Sim, se tiver faixa de preços configurada e a corrida cair numa faixa da tabela, o sistema cobrará pelo valor definido na faixa. 
 Se não tiver, ou se não cair em uma faixa, o cálculo será por km e minuto;
 
-![image.png](/.attachments/image-8635fbd5-60ef-4592-8aa6-d3bc9a07f8e4.png)
+<img src="./.attachments/image-8635fbd5-60ef-4592-8aa6-d3bc9a07f8e4.png">
 
 32.	**Tipos de Pagamento**: Aqui devem ser selecionados quais tipos de pagamento são válidos para esse tipo de serviço, nesta filial/região.
 
@@ -254,7 +254,7 @@ Se não tiver, ou se não cair em uma faixa, o cálculo será por km e minuto;
 
 ## **Faixa Preço Cidade**
 
-![image.png](/.attachments/image-1f5a2ced-28f1-43e5-b3dd-091d03a59b3e.png)
+<img src="./.attachments/image-1f5a2ced-28f1-43e5-b3dd-091d03a59b3e.png">
 
 34. **ID**: O código identificador, ele é gerado automaticamente pelo sistema.
 
@@ -276,7 +276,7 @@ Se não tiver, ou se não cair em uma faixa, o cálculo será por km e minuto;
 ## **Parametros para Cálculo de Espera**
 *(FUNÇÃO ATUALMENTE EM DESENVOLVIMENTO, NÃO DISPONIVEL PARA USO NO SISTEMA)
 
-![image.png](/.attachments/image-bffd9485-7522-4fa2-b751-c78649ef335c.png)
+<img src="./.attachments/image-bffd9485-7522-4fa2-b751-c78649ef335c.png">
 
 **(FUNÇÃO ATUALMENTE EM DESENVOLVIMENTO, NÃO DISPONIVEL PARA USO NO SISTEMA)**
 

@@ -13,11 +13,11 @@ Abaixo segue um resumo do que cada função faz, e para que serve.
 
 Para acessar a tela de configuração dos mapas da sua plataforma, utilize o menu "Configurações > APIs/Integrações > Configurações Maps".
 
-![image.png](/.attachments/image-af9a3c25-62ad-4e26-8243-c63874b5a305.png =200x)
+<img src="./.attachments/image-af9a3c25-62ad-4e26-8243-c63874b5a305.png" width="200">
 
 Após acessar esse menu, será apresentada a tela de "Configuração do Sistema dos Mapas", conforme abaixo:
 
-![image.png](/.attachments/image-6679d742-d70e-4708-a596-36453f54fbca.png)
+<img src="./.attachments/image-6679d742-d70e-4708-a596-36453f54fbca.png">
 
 1- **Configurações da Filial:** Selecione aqui a filial que deseja configurar. Por padrão, o sistema sempre apresentará a Matriz assim que acessar a tela (ou seja, a primeira filial que foi criada).
 
@@ -64,20 +64,20 @@ Ex: em uma corrida de 10 minutos, o sistema fará uma contagem regressiva, sem u
 Ao clicar no ícone correspondente a linha da Google, será necessário informar os campos "WebserviceKey" e "WebserviceKeyHttp", com as chaves que foram geradas no projeto pela equipe DevBase. Após informar é necessário clicar em "Gravar" para salvar as informações dos campos que foram alterados/cadastrados. 
 
 
-![image.png](/.attachments/image-8a586908-da8e-44ef-877d-72adcc65309f.png)
+<img src="./.attachments/image-8a586908-da8e-44ef-877d-72adcc65309f.png">
 
 
 - **Mapbox:**
 Ao clicar no ícone correspondente a linha da Mapbox, será necessário informar somente o campo "WebserviceKey", com a chave que foi gerada ao criar a conta no site da MapBox pelo proprio administrador da plataforma. Após informar é necessário clicar em "Gravar" para salvar as informações dos campos que foram alterados/cadastrados. 
 
 
-![image.png](/.attachments/image-6d463d65-6bfa-45f7-8683-2d1484d35300.png)
+<img src="./.attachments/image-6d463d65-6bfa-45f7-8683-2d1484d35300.png">
 
 
 - **HERE:**
 Ao clicar no ícone correspondente a linha da "api" HERE, será necessário informar os campos "WebserviceKey", "AppID" e "AppCode", com as chaves que foram geradas ao criar a conta no site da HERE pelo proprio administrador da plataforma. Após informar é necessário clicar em "Gravar" para salvar as informações dos campos que foram alterados/cadastrados. 
 
-![image.png](/.attachments/image-56184651-962a-4162-93ab-edf596a780b1.png)
+<img src="./.attachments/image-56184651-962a-4162-93ab-edf596a780b1.png">
 
 
 20- **Gravar**: No final da tela, terá outro botão "gravar" para Salvar as demais alterações dos campos que foram realizadas nessa tela.

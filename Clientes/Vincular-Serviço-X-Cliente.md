@@ -11,11 +11,11 @@ Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/1K
 O sistema permite Vincular um Serviço por Região ao Cliente. Para realizar o Vínculo, clique no menu "Clientes > Vincular Serviço por Região".
 - Atenção: para fazer esse procedimento, primeiramente é necessário ter um serviço cadastrado (veja tópico [SERVIÇOS](/SERVIÇOS)), e também o cliente desejado.
 
-![image.png](/.attachments/image-a00188a6-4df6-45be-8384-46d59e0c75af.png =250x)
+<img src="./.attachments/image-a00188a6-4df6-45be-8384-46d59e0c75af.png" width="250">
 
 Após acessar esse menu, o sistema apresentará a tela de "Vincular Tipo de Serviço e Clientes", bem como a lista de vínculos que já estejam cadastrados. Conforme imagem abaixo:
 
-![image.png](/.attachments/image-a07f0780-5a8f-4d3d-9183-5d5eb6ea7184.png)
+<img src="./.attachments/image-a07f0780-5a8f-4d3d-9183-5d5eb6ea7184.png">
 
 
 1- **Filial**: Selecione a Filial que deseja criar o vínculo.
@@ -33,7 +33,7 @@ Atenção: os serviços desse campos devem ser previamente cadastrados. Você po
 
 7- **Gravar**: Após informar os campos necessários, clique em "Gravar", para salvar as informações e assim criar o vínculo entre serviço e empresa.
 
-![image.png](/.attachments/image-01be6662-3d51-4db2-8cc3-b4956f9151a6.png)
+<img src="./.attachments/image-01be6662-3d51-4db2-8cc3-b4956f9151a6.png">
 
 
 1- **Tipos Serviços/Clientes**: Esse campo mostra todos os Vínculos já cadastrados na plataforma, além das informações deles. Caso queira ver todos os detalhes referente a um vínculo específico, clique no ícone "Editar", conforme explicado abaixo.

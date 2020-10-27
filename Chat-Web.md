@@ -11,17 +11,17 @@ O chat web pode ser acessado através do ícone de chat, no canto superior direi
 
 Na lista de conversas, à esquerda da janela do chat, são listadas os contatos dos prestadores e clientes das solicitações em andamento. Para selecionar uma conversa, basta efetuar um clique nessa conversa.
 
-![image.png](/.attachments/image-cadc504f-cafd-4584-a19f-0c1c092018bc.png)
+<img src="./.attachments/image-cadc504f-cafd-4584-a19f-0c1c092018bc.png">
 
 Quando um cliente ou prestador enviar uma mensagem para o administrador, será emitido um sinal sonoro, e uma notificação na área de trabalho.
 
 Também será exibido um sinal de notificação no ícone de chat, no canto superior direito:
 
-![image.png](/.attachments/image-acfe8631-1675-409d-842b-2924a5eb7983.png)
+<img src="./.attachments/image-acfe8631-1675-409d-842b-2924a5eb7983.png">
 
 Na caixa de mensagens, também será exibido um sinal identificando quais conversas receberam novas mensagens:
 
-![image.png](/.attachments/image-4575b80a-2f4a-4b47-bdd4-f973764e4034.png)
+<img src="./.attachments/image-4575b80a-2f4a-4b47-bdd4-f973764e4034.png">
 
 Esse sinal de notificação irá persistir até que sejam verificadas todas as novas mensagens:
 
@@ -35,13 +35,13 @@ As seguintes configurações estão disponíveis, para determinar o comportament
 
 Essa flag (em **Configurações > Sistema**) determina se o cliente/prestador terá acesso a aba "Administrador" no chat (e por consequência, vai ser capaz de iniciar a conversa com o Administrador)
 
-![image.png](/.attachments/image-727f494e-fd2a-4147-970d-b46f1d6603ab.png)
+<img src="./.attachments/image-727f494e-fd2a-4147-970d-b46f1d6603ab.png">
 
 ### Administrador padrão
 O administrador padrão determina qual usuário administrador será exibido no app, na aba administrador (quando a flag **Exibe Chat Admin no App** estiver ativa).
 Essa configuração fica localizada em **Configurações > Sistema** :
 
-![image.png](/.attachments/image-d07a69c8-38a7-4eea-9605-ddb2e0dc03de.png)
+<img src="./.attachments/image-d07a69c8-38a7-4eea-9605-ddb2e0dc03de.png">
 
 ## Chat do administrador - aplicativos
 

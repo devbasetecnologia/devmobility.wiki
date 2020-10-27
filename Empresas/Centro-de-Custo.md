@@ -4,11 +4,11 @@
 
 O sistema permite realizar o Cadastro de Centro de Custo para Empresas. Para Cadastrar, clique no menu "Empresas > Centros de Custo".
 
-![image.png](/.attachments/image-0c1b5af7-9442-4914-8390-18470223490e.png)
+<img src="./.attachments/image-0c1b5af7-9442-4914-8390-18470223490e.png">
 
 Após acessar esse menu, o sistema apresentará a tela de cadastro de novo centro de custo, bem como a lista de centros que já estejam cadastrados. Conforme imagem abaixo:
 
-![image.png](/.attachments/image-f89bc711-0c94-47c5-81b0-981e85a033d9.png)
+<img src="./.attachments/image-f89bc711-0c94-47c5-81b0-981e85a033d9.png">
 
 1- **Filial**: Selecione a Filial que terá esse centro de custo.
 

@@ -12,7 +12,7 @@ O que define que uma solicitação será um agendamento é a ação do usuário 
 
 Após o usuário clicar nesse botão, serão revelados na tela os campos de **Data e Hora** do agendamento:
 
-![image.png](/.attachments/image-04302b4f-7d4a-4601-a3d8-403649675fa9.png)
+<img src="./.attachments/image-04302b4f-7d4a-4601-a3d8-403649675fa9.png">
 
 # **Definir Prestadores**
 
@@ -20,7 +20,7 @@ Após a escolha do serviços, será apresentada uma tela em que é possível ao 
 
 Caso sejam definidos, o sistema irá enviar o chamado da corridar respeitando a ordem que for cadastrada aqui, começando pelo primeiro da lista, depois o segundo, etc..
 
-![image.png](/.attachments/image-6288a403-b05a-4d30-a83a-f0ecbe64ca76.png)
+<img src="./.attachments/image-6288a403-b05a-4d30-a83a-f0ecbe64ca76.png">
 
 #**Conclusão**
 

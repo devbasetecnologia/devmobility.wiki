@@ -10,11 +10,11 @@ Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/sn
 
 O sistema permite realizar o Cadastro de empresas, e criar vinculos com clientes. Para Cadastrar, clique no menu "Empresas > Cadastrar".
 
-![image.png](/.attachments/image-849cb42a-b652-422d-bc3c-cef69695cb23.png)
+<img src="./.attachments/image-849cb42a-b652-422d-bc3c-cef69695cb23.png">
 
 Após acessar esse menu, o sistema apresentará a tela de cadastro de nova empresa, bem como a lista de empresas que já estejam cadastradas (no final da página). Conforme imagem abaixo:
 
-![image.png](/.attachments/image-64daed64-00e4-4898-be93-b8615b5e40ca.png)
+<img src="./.attachments/image-64daed64-00e4-4898-be93-b8615b5e40ca.png">
 
 **Atenção: Ao cadastrar a empresa, o sistema cria automaticamente um usuário administrador para a empresa.**
 
@@ -67,7 +67,7 @@ Dessa forma, o admin da plataforma pode extrair um relatório das solicitações
 
 O quadro mais abaixo apresenta as opções referentes ao "Endereço" da empresa, conforme essa imagem:
 
-![image.png](/.attachments/image-94b2c54a-8c92-4f6f-99fe-8309cfc74bca.png)
+<img src="./.attachments/image-94b2c54a-8c92-4f6f-99fe-8309cfc74bca.png">
 
 21- **ID**: Número identificador, gerado automaticamente pelo sistema.
 
@@ -93,7 +93,7 @@ O quadro mais abaixo apresenta as opções referentes ao "Endereço" da empresa,
 
 ##**Lista de Empresas Cadastradas na Plataforma**
 
-![image.png](/.attachments/image-992161a0-11b6-4445-8e1d-d97221a25cdb.png)
+<img src="./.attachments/image-992161a0-11b6-4445-8e1d-d97221a25cdb.png">
 
 32- **Empresas**: Esse campo mostra todas as Empresas já cadastradas na plataforma, bem como seu status atual (Coluna "Ativo?"... sim ou não), além de outras informações. Caso queira ver todos os detalhes referente a empresa, clique no ícone "Editar", conforme explicado abaixo.
 

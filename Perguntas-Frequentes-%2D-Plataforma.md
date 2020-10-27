@@ -6,7 +6,7 @@
 
 Os mapas do Google na painel do admin pararam de carregar, dando uma mensagem **"Esta página não carregou o Google Maps corretamente."**. O que pode ser?
 
-![FeziNTo.png](/.attachments/FeziNTo-19469456-4853-4b65-b1df-aac8c95a4601.png)
+![FeziNTo.png](/.attachments/FeziNTo-19469456-4853-4b65-b1df-aac8c95a4601.png">
 
 R - Esta mensagem nos mapas geralmente é motivada pela ausência de alguma configuração na conta de faturamento do projeto Google do app.
 

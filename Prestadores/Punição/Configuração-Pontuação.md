@@ -14,11 +14,11 @@ Nessa tela é possivel configurar a quantidade de pontos que cada prestador rece
 
 Acesse o Menu: "Prestadores > Punição > Configuração Pontuação"
 
-![image.png](/.attachments/image-7067c7e1-1d35-42d8-a460-42631813c3dd.png =200x)
+<img src="./.attachments/image-7067c7e1-1d35-42d8-a460-42631813c3dd.png" width="200">
 
 Após acessar esse menu, será apresentada a tela "Gravar Configuração da Pontuação", conforme imagem abaixo:
 
-![image.png](/.attachments/image-d133e980-0f7e-418b-a981-75b0c455a6fc.png)
+<img src="./.attachments/image-d133e980-0f7e-418b-a981-75b0c455a6fc.png">
 
 1- **ID**: Número identificador, gerado automaticamente pelo sistema.
 
@@ -54,7 +54,7 @@ Após acessar esse menu, será apresentada a tela "Gravar Configuração da Pont
 
 Também é possível verificar a lista de todas as "pontuações" cadastradas, mais abaixo na mesma tela. Pode-se utilizar filtos para auxiliar na identificação, caso tenha várias cadastradas, e também editá-las ou exclui-las se necessário.
 
-![image.png](/.attachments/image-2ec89728-ccda-494c-a5c2-a72aefd88623.png)
+<img src="./.attachments/image-2ec89728-ccda-494c-a5c2-a72aefd88623.png">
 
 1- **Editar:** Caso queira alterar as informações de uma Pontuação cadastrada, ou apenas consultar todos os detalhes dela, clique nesse ícone que representa uma "pequena caneta", na linha da Pontuação desejada.
 
@@ -72,7 +72,7 @@ Nesse caso de pontuação, o sistema assumirá a seguinte situação:
 - Solicitações Finalizadas (1 ponto positivo): será adicionado 1 ponto para o prestador, por solicitações que ele "aceite" e "Finalize".
 - Filial e Região: Essa pontuação abrangerá somente os prestadores dessa filial e região. 
 
-![image.png](/.attachments/image-85f22fc4-0ac7-41bc-9097-14aad910d8d6.png)
+<img src="./.attachments/image-85f22fc4-0ac7-41bc-9097-14aad910d8d6.png">
 
 Resumindo, dessa forma que está configurado, o prestador será punido quando "Cancelar" e "Não aceitar" as solicitação. Não ganhará pontos ao apenas aceitar, e somente ganhará 1 ponto ao finalizar uma solicitação. Ou seja, se ele cancelar uma solicitação (4 pontos negativos), ele terá que Finalizar pelo menos 4 solicitações para "compensar" esse cancelamento e "recuperar" a sua pontuação.
 **Lembrando**, conforme explicado mais acima, o sistema NÃO punirá o prestador que "Cancelar" ou "Não aceitar" uma solicitação, caso ele já esteja "em andamento" em outra solicitação.
@@ -82,7 +82,7 @@ Resumindo, dessa forma que está configurado, o prestador será punido quando "C
 Dentro do detalhe do prestador, é possivel verificar a quantidade de pontos que ele possui, bem como alterar se necessário.
 Acesse o detalhe do prestador, no menu "Prestador > Listar > Ações (na linha do prestador desejado) > "Aprovar/Detalhe" (primeira opção)"
 
-![image.png](/.attachments/image-cb1c8393-2d8f-4a94-ad7f-1dcbc7a4041c.png)
+<img src="./.attachments/image-cb1c8393-2d8f-4a94-ad7f-1dcbc7a4041c.png">
 
 1- **Pontos:** Esse campo mostra a quantidade de pontos que esse prestador tem. Caso queira alterar, basta digitar o novo valor e clicar em "Gravar" no final da página para salvar a nova informação.
 - **Lembrando que cada prestador pode ter no máximo "100 pontos"**. 
@@ -97,15 +97,15 @@ Sempre que um prestador é cadastrado na plataforma, por padrão, o sistema já 
 O prestador pode verificar a sua pontuação, bem como o histórico e também as regras de punição através do próprio app, sempre que precisar.
 No app do prestador, essa informação fica no menu "Financeiro".
 
-![image.png](/.attachments/image-4ac3ca97-2078-40d5-bb20-e510027cd1a8.png =250x)
+<img src="./.attachments/image-4ac3ca97-2078-40d5-bb20-e510027cd1a8.png" width="250">
 
 Após acessar essa tela, é possivel clicar sobre a opção "Pontos", e o app apresentará a tela com a relação de pontos que cada solicitação aplicou ao prestador. Veja imagem abaixo:
 
-![image.png](/.attachments/image-de153ef2-c700-4cf4-a7bf-da228e2b8edc.png =350x)
+<img src="./.attachments/image-de153ef2-c700-4cf4-a7bf-da228e2b8edc.png" width="350">
 
 Nessa tela, além da relação de pontos recebidos por cada solicitação, é possivel verificar as regras de pontuação e também as regras de suspensão que estão vigentes no sistema. Basta clicar em "Regras" na parte superior da tela, e o app apresentará uma nova tela, conforme imagem abaixo:
 
-![image.png](/.attachments/image-adbc68e4-9fff-4992-90cd-d5494b996ba3.png =350x)
+<img src="./.attachments/image-adbc68e4-9fff-4992-90cd-d5494b996ba3.png" width="350">
 
 - Note que nessa tela, informa a pontuação máxima permitida para cada prestador **(100 pontos)**, e a informação de quantos pontos perdidos em cada solicitação "cancelada" e "não aceita", assim como os pontos "ganhos" para as solicitações "aceitas" e "finalizadas". 
 - Também é exibido todas as **regras de suspensão** que estão vigente no sistema, para que o prestador consiga acompanhar em quais regras ele possa estar "ficando" e não tenha dúvida de como trabalhar da melhor forma possível.

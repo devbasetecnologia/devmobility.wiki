@@ -14,13 +14,13 @@ R: Ao abrir o aplicativo do prestador, pode ser que apareça um banner azul no a
 
 Para remover essa mensagem, primeiro deve ser dado um toque na própria mensagem, conforme a própria mensagem já orienta.
 
-![image.png](/.attachments/image-73e0f16f-4c9d-42d0-b2ce-2b19fb99410a.png =350x)
+<img src="./.attachments/image-73e0f16f-4c9d-42d0-b2ce-2b19fb99410a.png" width="350">
 
 Em seguida, será apresentada uma tela com orientações detalhadas do procedimento a ser feito. Essas orientações devem ser lidas com atenção, apesar de ser um procedimento simples, podem existir pequenas diferenças nas telas de configuração em diferentes modelos de celular, mas o conceito é sempre o mesmo, então o procedimento será simples em qualquer aparelho.
 
  No canto inferior da tela, existe o botão "Configurar", que deve ser clicado para iniciar a configuraçção:
 
-![image.png](/.attachments/image-865e8f4f-a8f0-4a45-a5ff-df122aeea19a.png =350x)
+<img src="./.attachments/image-865e8f4f-a8f0-4a45-a5ff-df122aeea19a.png" width="350">
 
 A seguir, exemplo da configuração sendo feita em um aparelho Xiaomi Redmi Note 7:
 
@@ -49,13 +49,13 @@ Para fazer isso, o procedimento é:
 
 Existe uma configuração no painel do adm, em **Configurações > Sistema**, que define o seguinte:
 
-![image.png](/.attachments/image-fd79c83f-c937-4708-82d5-94f16e3ec365.png)
+<img src="./.attachments/image-fd79c83f-c937-4708-82d5-94f16e3ec365.png">
 
 - **Abrir Rota Automatico** define se o app do motorista vai executar a ação de abrir o GPS automaticamente, quando o motorista clicar no botão "Cheguei no local de partida".
 
 O que acontece exatamente nessa ação de abrir o GPS, depende do que estiver configurado no app do motorista:
 
-![image.png](/.attachments/image-9ef15b82-6d7c-4f4a-92fb-073742a6af1a.png =300x)
+<img src="./.attachments/image-9ef15b82-6d7c-4f4a-92fb-073742a6af1a.png" width="300">
 
 Se **Escolher aplicativo mapa** estiver marcado, o app exibirá uma janela com opções listando os aplicativos de mapas. 
 
@@ -76,31 +76,31 @@ Para evitar problemas de comunicação e ausência de recebimento de chamadas de
 (Atenção: dependo da versão do sistema ou do modelo do aparelho, alguns textos/palavras podem ser um pouco diferentes, por exemplo: “Configurações > Aplicativos”)
 
 
- ![image.png](/.attachments/image-3a17d6c8-3a6d-425f-8977-b35ca916109f.png)
+ <img src="./.attachments/image-3a17d6c8-3a6d-425f-8977-b35ca916109f.png">
 
 
  
 2-	Clique em “Gerenciar apps”
 
- ![image.png](/.attachments/image-d4c02308-18b6-4bf5-bd82-a8b671dd4139.png)
+ <img src="./.attachments/image-d4c02308-18b6-4bf5-bd82-a8b671dd4139.png">
  
 3-	Após isso, pesquise pelo aplicativo do motorista (ou do cliente), e “clique” nele.
 
- ![image.png](/.attachments/image-54c423bb-605f-48c2-bf4e-eecfbbbac56a.png)
+ <img src="./.attachments/image-54c423bb-605f-48c2-bf4e-eecfbbbac56a.png">
  
 4-	Na próxima tela, clique em “Outras permissões”.
 
- ![image.png](/.attachments/image-00bc57b4-35b3-4989-a429-b82a914e66e2.png)
+ <img src="./.attachments/image-00bc57b4-35b3-4989-a429-b82a914e66e2.png">
 
  
 5-	Localizar as opções “Mostrar na Tela de bloqueio” e “Mostrar janelas pop-up enquanto executar em segundo plano”
 
- ![image.png](/.attachments/image-1b94b195-55f9-4591-9a60-57e7c399cf8e.png)
+ <img src="./.attachments/image-1b94b195-55f9-4591-9a60-57e7c399cf8e.png">
 
  
 6-	E marcar ambas opções “Mostrar na Tela de bloqueio” e “Mostrar janelas pop-up enquanto executar em segundo plano” (conforme imagem abaixo)
 
- ![image.png](/.attachments/image-a6a730fd-f594-414c-b41c-e8732fe660d4.png)
+ <img src="./.attachments/image-a6a730fd-f594-414c-b41c-e8732fe660d4.png">
 
 ##**Permissão para o app acessar o local do dispositivo**
 
@@ -116,7 +116,7 @@ O usuário pode escolher entre essas opções:
 
 *(veja imagem de exemplo abaixo, pode ser diferente em outros celulares)*.
 
-![image.png](/.attachments/image-943a9145-e2ee-40d4-bd10-9b320f80de09.png =350x)
+<img src="./.attachments/image-943a9145-e2ee-40d4-bd10-9b320f80de09.png" width="350">
 
 Para que o app funcione corretamente, o prestador (principalmente) precisa escolher a opção **"PERMITIR O TEMPO TODO"**. 
 Atenção: Não marque a opção "apenas durante o uso" e muito menos a opção "negar".
@@ -125,7 +125,7 @@ Caso não lembre qual opção foi escolhida, ou queira confirmar, é possível v
 Segue um exemplo do caminho para fazer essa verificação:
 **No Android acesse: => Configurações -> Aplicativos -> {*Nome do app do prestador*} -> Permissões -> "Local"**
 
-![image.png](/.attachments/image-4face85e-f43e-4f74-92eb-900e11b91151.png =250x)
+<img src="./.attachments/image-4face85e-f43e-4f74-92eb-900e11b91151.png" width="250">
 
 **Atenção:** Lembrando que cada celular pode ser diferente, e algumas versões podem não apresentar essas opções.
 
@@ -136,4 +136,4 @@ Caso apareça uma mensagem ao tentar utilizar o App (tanto no motorista, como ta
 No link abaixo, encontra-se o Google Play Services para download ou atualização (caso  esteja desatualizado).
 https://play.google.com/store/apps/details?id=com.google.android.gms&hl=pt_BR
 
-![image.png](/.attachments/image-7b214cdd-79c5-4172-9b99-1a3c9ae8805d.png)
+<img src="./.attachments/image-7b214cdd-79c5-4172-9b99-1a3c9ae8805d.png">

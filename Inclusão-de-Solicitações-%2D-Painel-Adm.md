@@ -12,7 +12,7 @@ Para incluir uma solicitação, o caminho é:
 
 <B>Solicitações > Novo Pedido </b>
 
-![image.png](/.attachments/image-7165aca9-4c17-4393-b982-56c47df6a9e4.png)
+<img src="./.attachments/image-7165aca9-4c17-4393-b982-56c47df6a9e4.png">
 
 
 #Como incluir um pedido 
@@ -23,7 +23,7 @@ A inclusão de pedidos pelo painel do administrador é um processo simples e int
 
 Ao acessar a função, a primeira tela apresentada ao usuário é seguinte:
 
-![image.png](/.attachments/image-757f615e-5926-4de4-93b5-50a6fba30274.png)
+<img src="./.attachments/image-757f615e-5926-4de4-93b5-50a6fba30274.png">
 
 Nessa etapa, devem ser definidas as seguintes informações:
 
@@ -75,7 +75,7 @@ Será apresentada uma relação dos serviços disponíveis para atender a solici
 
 
 
-![image.png](/.attachments/image-bffba5dc-ab32-4227-90f0-e9e8be341b8c.png)
+<img src="./.attachments/image-bffba5dc-ab32-4227-90f0-e9e8be341b8c.png">
 
 ##Etapa 3 - Definição do(s) prestadore(s)
 
@@ -84,7 +84,7 @@ Etapa disponível apenas para agendamentos. Para maiores detalhes, consultar a [
 ##Etapa 4 - Forma de pagamento
 Deve ser escolhida a forma de pagamento, porém essa etapa não será necessária caso o serviço seja **Faturado**.
 
-![image.png](/.attachments/image-6f3ba1d1-2482-4477-9b43-43ad66c94286.png)
+<img src="./.attachments/image-6f3ba1d1-2482-4477-9b43-43ad66c94286.png">
 
 ##Etapa 5 - Finalização e acompanhamento dos pedidos
 Após a inclusão do pedido, será apresentada uma tela que exibe o número desta solicitação. Este número é um link, que pode ser clicado para navegar para o detalhe do pedido.
@@ -93,4 +93,4 @@ Nesta mesma tela existe também uma grid que apresenta os *Pedidos em andamento*
 
 É também possível fazer a inclusão de um novo pedido, bastanto para isso clicar no botão de mesmo nome.
 
-![image.png](/.attachments/image-f21891b0-0ceb-4082-9ced-bace72ba5365.png)
+<img src="./.attachments/image-f21891b0-0ceb-4082-9ced-bace72ba5365.png">

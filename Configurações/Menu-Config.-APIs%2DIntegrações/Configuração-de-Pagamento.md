@@ -9,7 +9,7 @@ Caso já tenha uma conta Cielo, você precisará das informações que constam n
 
 Para configurar, acesse o menu: **"Configurações > API Pagamentos"**
 
-![image.png](/.attachments/image-c9570601-7ddd-4482-bc1b-d8d5696e189a.png =200x)
+<img src="./.attachments/image-c9570601-7ddd-4482-bc1b-d8d5696e189a.png" width="200">
 
 ##Gravar Configuração de Pagamento 
 
@@ -18,11 +18,11 @@ Para configurar, acesse o menu: **"Configurações > API Pagamentos"**
 
 Após acessar o menu, será apresentada uma tela conforme a imagem abaixo, com os tipos de APIs. Para alterar ou incluir para uma nova filial, clique no ícone de "Editar", trata-se do ícone que representa uma "pequena caneta", na linha da API desejada (nesse caso Cielo).
 
-![image.png](/.attachments/image-92f40fd1-f0ec-4661-b357-242ddf46f199.png)
+<img src="./.attachments/image-92f40fd1-f0ec-4661-b357-242ddf46f199.png">
 
 Após clicar no icone de editar, será apresentado a tela conforme imagem abaixo. Com isso você pode editar o registro da Cielo e incluir uma conta para cada filial.
 
-![image.png](/.attachments/image-0812da1e-fbd7-430d-bb37-4ac89a24170e.png)
+<img src="./.attachments/image-0812da1e-fbd7-430d-bb37-4ac89a24170e.png">
 
 **Atenção: Para a Cielo, somente os campos "Gateway Merchant" e "Gateway ApiKey" serão necessários. 
 Os outros campos somente estão disponíveis para outros gateways quando estiverem liberados na plataforma futuramente (sem previsão).**
@@ -34,7 +34,7 @@ Os outros campos somente estão disponíveis para outros gateways quando estiver
 3- **"Gateway_ Api Key"**: Informe nesse campo o **Merchant Key** que foi fornecido pela Cielo, após ter feito a conta com eles. Normalmente essa informação é enviada no email de "Boas Vindos" da Cielo. Veja exemplo abaixo.
 
 Exemplo das informações da Cielo enviada por email:
-![image.png](/.attachments/image-1fbd8e4d-cadc-49be-b286-6a657c8a1c39.png)
+<img src="./.attachments/image-1fbd8e4d-cadc-49be-b286-6a657c8a1c39.png">
 
 4- **"Configuração por Filial"**: Caso queira utilizar contas diferentes para cada filial, basta preencher os campos dessa "caixa" e informar qual é a filial correspondente. Igual explicado acima, apenas com o campo "Filial" adicional.
 

@@ -12,11 +12,11 @@ Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/Lz
 O sistema permite Vincular um Serviço por Região. Para realizar o Vínculo, clique no menu "Empresas > Vincular Serviço por Região".
 - Atenção: para fazer esse procedimento, primeiramente é necessário ter a empresa cadastrada (veja tópico [Cadastrar Empresa](/Empresas/Cadastrar-Empresa)), e também um serviço cadastrado (veja tópico [SERVIÇOS](/SERVIÇOS)).
 
-![image.png](/.attachments/image-05e06329-2f20-48be-a590-0b8bb7a47722.png)
+<img src="./.attachments/image-05e06329-2f20-48be-a590-0b8bb7a47722.png">
 
 Após acessar esse menu, o sistema apresentará a tela de Vincular Serviço por Região e Empresas, bem como a lista de vínculos que já estejam cadastrados. Conforme imagem abaixo:
 
-![image.png](/.attachments/image-41572d45-6056-4bb7-bd16-4ee24da97d3b.png)
+<img src="./.attachments/image-41572d45-6056-4bb7-bd16-4ee24da97d3b.png">
 
 
 1- **Filial**: Selecione a Filial que deseja criar o vínculo.

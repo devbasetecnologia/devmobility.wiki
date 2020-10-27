@@ -5,7 +5,7 @@
 O cliente pode acessar o sistema pela web, com seu login e senha, e obter um relatório de todas as solicitações que ele realizou (entregas e viagens)
 Acesse o menu "Relatório" (veja imagem abaixo).
 
-![image.png](/.attachments/image-205563e0-a007-4d3c-9796-bbd905d5a591.png)
+<img src="./.attachments/image-205563e0-a007-4d3c-9796-bbd905d5a591.png">
 
 Nessa tela é possivel verificar todas as solicitações realizadas por esse cliente, tanto solicitações de entrega, como também as viagens realizadas, em todos os status.
 

@@ -13,11 +13,11 @@ O sistema permite que sejam cadastradas novas categorias de mercadorias, assim c
 
 Para acessar essa tela, vá em "Cadastros > Entregas > Categoria Mercadoria". 
 
-![image.png](/.attachments/image-898216ce-91e5-4cc1-81e4-c73354b3fafb.png =200x)
+<img src="./.attachments/image-898216ce-91e5-4cc1-81e4-c73354b3fafb.png" width="200">
 
 Após acessar esse menu, será apresentada uma tela conforme imagem abaixo, com as opções de gravar novas categorias, ou editar as existentes.
 
-![image.png](/.attachments/image-ccdf92c4-02cf-4834-b69b-57ba25886f08.png)
+<img src="./.attachments/image-ccdf92c4-02cf-4834-b69b-57ba25886f08.png">
 
 1- **ID**: Número identificador, gerado automaticamente pelo sistema.
 

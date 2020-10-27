@@ -4,7 +4,7 @@
 
 Menu destinado ao cadastro do Tipo e Agrupamento de Veículos.
 
-![image.png](/.attachments/image-05bb8952-ba90-4392-83e6-ffe093961b6c.png =200x)
+<img src="./.attachments/image-05bb8952-ba90-4392-83e6-ffe093961b6c.png" width="200">
 
 Acesse o menu: "Cadastros > Veículos", e escolha o submenu desejado:
 

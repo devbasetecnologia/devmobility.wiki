@@ -10,11 +10,11 @@ Tela destinada a criação de notificações em forma de banner para o aplicativ
 
 Abaixo como acessar a tela de cadastro de banner de notificação. Menu: "Marketing > Banner de notificações".
 
-![image.png](/.attachments/image-cfc11e20-3661-46fb-b875-6e3410196834.png =200x)
+<img src="./.attachments/image-cfc11e20-3661-46fb-b875-6e3410196834.png" width="200">
 
 **Detalhamento dos Campos**
 
-![image.png](/.attachments/image-79863007-0dcd-408d-b957-ab7ab9f6c250.png)
+<img src="./.attachments/image-79863007-0dcd-408d-b957-ab7ab9f6c250.png">
 
 1. Código do Registro preenchido pelo sistema;
 2. **(obrigatório)** Campo para informar o texto que será exibido para o usuário como banner no aplicativo;
@@ -29,7 +29,7 @@ Abaixo como acessar a tela de cadastro de banner de notificação. Menu: "Market
 ## **Exemplo**
 Abaixo é possível visualizar um exemplo de como um banner de notificação é exibido:
 
-![image.png](/.attachments/image-b8ef7008-46d2-4135-ad2b-ad3d7ef4eab4.png)
+<img src="./.attachments/image-b8ef7008-46d2-4135-ad2b-ad3d7ef4eab4.png">
 
 <br></br>
 
@@ -45,13 +45,13 @@ Abaixo é possível visualizar um exemplo de como um banner de notificação é 
 
 ## **<center>Inativando um Banner</center>**
 
-![image.png](/.attachments/image-4eb785d5-9f06-4c6a-a82b-1da33f77e327.png)
+<img src="./.attachments/image-4eb785d5-9f06-4c6a-a82b-1da33f77e327.png">
 
-Caso a plataforma queira que um banner deixe de ser exibido antes de sua expiração, poderá inativar ou alterar sua data de expiração. Para alterações basta ir na parte inferior da tela onde é exibida uma listagem com todos os registros criados, achar o registro que será alterado e clicar na botão ![image.png](/.attachments/image-d0e0ff5f-e800-4a4e-b6de-5c7aa0666834.png).
+Caso a plataforma queira que um banner deixe de ser exibido antes de sua expiração, poderá inativar ou alterar sua data de expiração. Para alterações basta ir na parte inferior da tela onde é exibida uma listagem com todos os registros criados, achar o registro que será alterado e clicar na botão <img src="./.attachments/image-d0e0ff5f-e800-4a4e-b6de-5c7aa0666834.png">.
 Após carregado basta alterar o campo desejado ou selecionando o campo abaixo e selecionar como inativo.
- ![image.png](/.attachments/image-81e15349-068e-4baf-8d14-f84cece124aa.png)
+ <img src="./.attachments/image-81e15349-068e-4baf-8d14-f84cece124aa.png">
 
 ## **<center>Excluindo Banner</center>**
 
-Para exclusões basta ir na parte inferior da tela onde é exibida uma listagem com todos os registros criados, achar o registro que será excluído e clicar na botão ![image.png](/.attachments/image-1c6d2323-db4d-4ea6-8ce3-cdfb1765a262.png). 
+Para exclusões basta ir na parte inferior da tela onde é exibida uma listagem com todos os registros criados, achar o registro que será excluído e clicar na botão <img src="./.attachments/image-1c6d2323-db4d-4ea6-8ce3-cdfb1765a262.png">. 
 

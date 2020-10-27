@@ -4,7 +4,7 @@
 
 Menu destinado aos Cadastros de diversos itens do sistema.
 
-![image.png](/.attachments/image-2ae55fb5-ce9b-47b1-9589-9e4900cdc12c.png =200x)
+<img src="./.attachments/image-2ae55fb5-ce9b-47b1-9589-9e4900cdc12c.png" width="200">
 
 Acesse o menu: "Cadastros", e escolha o submenu desejado.
 Verifique os tópicos referente a esse menu, no indice ao lado (esquerdo), conforme assunto desejado.

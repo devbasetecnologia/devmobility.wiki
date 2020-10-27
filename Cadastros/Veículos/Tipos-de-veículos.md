@@ -12,11 +12,11 @@ O sistema permite que sejam cadastrados e configurados os tipos de veículos par
 
 **Para acessar essa tela, vá em "Cadastros > Veículos > Tipo".**
 
-![image.png](/.attachments/image-548a76d9-0d4e-43e1-8d41-fe7fadb3a750.png =200x)
+<img src="./.attachments/image-548a76d9-0d4e-43e1-8d41-fe7fadb3a750.png" width="200">
 
 Após acessar esse menu, será apresentada uma tela conforme imagem abaixo, com as opções de incluir novos tipos de veículos, ou editar os existentes.
 
-![image.png](/.attachments/image-872a146a-4145-47ff-87d4-fe76025cb32c.png)
+<img src="./.attachments/image-872a146a-4145-47ff-87d4-fe76025cb32c.png">
 
 1- **ID**: Número identificador, gerado automaticamente pelo sistema.
 
@@ -50,14 +50,14 @@ Após acessar esse menu, será apresentada uma tela conforme imagem abaixo, com 
 
 10- **Pin**: Trata-se da imagem correspondente ao tipo de veículo, que será apresentada no mapa, para acompanhamento. Recomendamos sempre utilizar imagens pequenas, com a frente do veículo apontando para cima, sem bordas (com o contorno do veículo em transparência) e "leves" para que não demore a ser apresentada na tela do cliente. (veja exemplo abaixo).
 
-![image.png](/.attachments/image-87a75326-1d3e-4dc1-903a-60982798a19e.png =50x)    .  ![image.png](/.attachments/image-e529a84d-6929-405c-a7cc-7f6f38ffa2a5.png =50x)
+<img src="./.attachments/image-87a75326-1d3e-4dc1-903a-60982798a19e.png" width="50">    .  <img src="./.attachments/image-e529a84d-6929-405c-a7cc-7f6f38ffa2a5.png" width="50">
 
 11- **Ativo**: Marque essa opção para deixar esse tipo de veículo Ativo. 
 
 12- **Gravar**: Após informar todos os campos (ou alterar os desejados), clique no botão "Gravar" para salvar o tipo de veículo.
 
 
-![image.png](/.attachments/image-4fb46e8c-30ab-46ed-9d94-42b6e355394d.png)
+<img src="./.attachments/image-4fb46e8c-30ab-46ed-9d94-42b6e355394d.png">
 
 
 13- **Tipos de Veículos**: Esse campo mostra todos os Tipos de Veículos já cadastrados na plataforma, bem como seu status atual.

@@ -3,21 +3,21 @@
 ---
 Para que a opção **"Adicionar Saldo"** esteja presente no app do passageiro (conforme mostrado mais abaixo), primeiramente é necessário acessar o menu **"Financeiro > Tipo de pagamento acerto"**, e marcar a opção **"Utiliza Recarga Cliente" dentro do tipo "Cartão de Crédito"**.
 
-![image.png](/.attachments/image-cf6fd1e2-8c79-4369-b8ee-b28336f94981.png)
+<img src="./.attachments/image-cf6fd1e2-8c79-4369-b8ee-b28336f94981.png">
 
 - Com essa opção marcada, no menu do cliente, é necessário tocar na opção **Forma de Pagamento** como demonstra a imagem abaixo.
 
-![image.png](/.attachments/image-9d923d80-89f1-405c-b925-f10b75e41781.png =240x)
+<img src="./.attachments/image-9d923d80-89f1-405c-b925-f10b75e41781.png" width="240">
 
 - Na tela que irá abrir, o cliente dever clicar em **"Adicionar Saldo"**
 
-![image.png](/.attachments/image-e6855cbc-c90e-4c10-9630-c70957374d15.png =240x)
+<img src="./.attachments/image-e6855cbc-c90e-4c10-9630-c70957374d15.png" width="240">
 
 - Uma nova tela será aberta onde ele poderá escolher o valor e a forma de pagamento (cartão) que ele usará para pagar pelo saldo que será creditado a ele.
 
 - **Atenção: os valores que são apresentados na tela de "adicionar saldo", são definidos na plataforma, dentro do menu "Financeiro > Valores Recarga".** Nessa tela, além de definir os valores para recarga, é possivel definir também os descontos em cada valor, se desejar.
 
-![image.png](/.attachments/image-77f5d30f-7abc-4e0b-bce8-6c8c5413713b.png =240x)   ![image.png](/.attachments/image-2850a781-6f2b-484e-96ff-3e1477169d3a.png =240x)  ![image.png](/.attachments/image-879a4563-2c3d-4466-8cf7-4dfc4f69394b.png  =240x)
+<img src="./.attachments/image-77f5d30f-7abc-4e0b-bce8-6c8c5413713b.png" width="240">   <img src="./.attachments/image-2850a781-6f2b-484e-96ff-3e1477169d3a.png" width="240">  <img src="./.attachments/image-879a4563-2c3d-4466-8cf7-4dfc4f69394b.png  =240x)
 
 # Painel do Administrador
 ---

@@ -8,11 +8,11 @@ O sistema permite que seja consultado os cálculos realizados por uma Tabela Din
 
 Para consultar esse cálculos (ou cadastrar um novo), acesse o Menu "Configurações > Tabela Dinâmica > Cálculos".
 
-![image.png](/.attachments/image-2121fa8d-005e-4deb-9a66-f16eb3ebda65.png =200x)
+<img src="./.attachments/image-2121fa8d-005e-4deb-9a66-f16eb3ebda65.png" width="200">
 
 Após acessar esse menu, o sistema apresentará a tela de "Gravar Tabela Dinâmica Cálculos", e mais abaixo a lista de "Cálculos" (item 11) que já foram cadastradas. Conforme imagen abaixo:
 
-![image.png](/.attachments/image-ce850916-9f3c-427c-8af2-ec688f966c2d.png)
+<img src="./.attachments/image-ce850916-9f3c-427c-8af2-ec688f966c2d.png">
 
 1- **ID**: Número identificador, gerado automaticamente pelo sistema.
 
@@ -46,7 +46,7 @@ Após acessar esse menu, o sistema apresentará a tela de "Gravar Tabela Dinâmi
 É possível criar uma cálculo "manualmente" para que o sistema aplique um fator de precificação dinâmico, por um derteminado período, em determinada data e endereço específico.
 Isso pode ser utilizado, por exemplo, quando sabemos que em um determinado endereço terá um "evento" (ou por outro motivo qualquer), ou seja, uma maior demanda, e queremos que os prestadores se "desloquem" para essa área. 
 
-![image.png](/.attachments/image-411000b5-f255-423a-81ff-ce145ae3abdc.png)
+<img src="./.attachments/image-411000b5-f255-423a-81ff-ce145ae3abdc.png">
 
 No exemplo acima, escolhemos primeiramente:
 - a **tabela dinâmica** que será utilizada (lembrando que ela deve ser previamente cadastrada, conforme explicado no tópico [**Tabela   Tarifa Dinâmica**](/Configurações/Tabela-Dinâmica-%2D-Cadastrar-Tarifa).

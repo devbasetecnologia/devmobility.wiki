@@ -16,7 +16,7 @@ Trata-se da tela onde é possível verificar o mapa de suas regiões que estão 
 
 Acesse o menu "Ver Mapa", para acessar a tela com as informações conforme imagem abaixo:
 
-![image.png](/.attachments/image-eece60d7-537b-4c1b-9c0f-a10337131133.png)
+<img src="./.attachments/image-eece60d7-537b-4c1b-9c0f-a10337131133.png">
 
 Atenção: Os filtros dessa tela não são de uso obrigatório. Eles foram criados apenas para facilitar na localização e identificação dos prestadores.
 
@@ -44,7 +44,7 @@ Atenção: Os filtros dessa tela não são de uso obrigatório. Eles foram criad
 10- **Marcador do prestador**: Esse icone representa a localização do prestador, e a cor ajuda a definir o status. O número apresentado abaixo é referente ao identificador desse prestador, que pode ser definido dentro dos detalhes dos prestadores. Caso não esteja preenchido o campo identificador, o número que aparecerá no mapa é o ID do prestador.
 Ao clicar sobre o marcardor, o sistema apresentará mais informações sobre o prestador, conforme a imagem abaixo de exemplo.
 
-![image.png](/.attachments/image-c1009981-94ff-47e1-9e0f-393873cb55ab.png =550x)
+<img src="./.attachments/image-c1009981-94ff-47e1-9e0f-393873cb55ab.png" width="550">
 
 .
 Copyright © 2019 DevBase Tecnologia. Todos os direitos reservados.

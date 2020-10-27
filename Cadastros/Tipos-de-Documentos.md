@@ -12,7 +12,7 @@ Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/d9
 Tela destinada aos tipos de documentos que é solicitado do prestador ao se cadastrar através do app (prestador). É possível alterar os documentos já cadastrados, como também adicionar novos documentos se necessário.
 Por padrão, o sistema já contém uma lista de documentos mais importantes que são utilizados pelas plataformas.
 
-![image.png](/.attachments/image-3480d373-0b37-4305-b4fa-e81033ef6423.png)
+<img src="./.attachments/image-3480d373-0b37-4305-b4fa-e81033ef6423.png">
 
 1- **Descrição:** Campo para informar (ou alterar) a descrição do documento.
 

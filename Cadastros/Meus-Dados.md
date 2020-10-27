@@ -12,7 +12,7 @@ Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/SR
 
 Trata-se do menu com os dados do usuário que está logado na plataforma. É possível alterar algumas dessas informações, como foto, email e senha. Veja imagem e explicações abaixo:
 
-![image.png](/.attachments/image-700dd596-74a6-4c39-96a0-d3d51b774907.png)
+<img src="./.attachments/image-700dd596-74a6-4c39-96a0-d3d51b774907.png">
 
 1- **Alterar Foto:** Para alterar a foto do perfil, basta clicar nessa opção e escolher a nova foto/imagem desejada.
 
@@ -25,7 +25,7 @@ Trata-se do menu com os dados do usuário que está logado na plataforma. É pos
 
 5- **Alterar Senha:** Campos para alterar a senha, caso necessário. 
 - **Atenção:** é necessário **"clicar"** sobre o texto "Alterar senha", para que os campos sejam apresentados logo abaixo.
-![image.png](/.attachments/image-6af5426b-bb80-44d3-bedb-aaebd08fad52.png)
+<img src="./.attachments/image-6af5426b-bb80-44d3-bedb-aaebd08fad52.png">
 
 6- **Nova senha:** Após clicar sobre o texto "Alterar senha", será apresentado o campo para digitar a nova senha que será utilizada. Após isso, basta redigitar a mesma senha no campo abaixo **"Confirma nova senha"**.
 

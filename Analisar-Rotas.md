@@ -12,7 +12,7 @@ Para uma melhor visualização, também é possível ver no mapa onde o Motorist
 Dentro dos "detalhes da solicitação", clique no botão "Analisar rota no mapa". Conforme imagem abaixo.
 Esse botão, somente está disponível para solicitações com status "Viagem Finalizada".
 
-![image.png](/.attachments/image-36da75c8-0eab-423e-b92f-b816abc00f4c.png)
+<img src="./.attachments/image-36da75c8-0eab-423e-b92f-b816abc00f4c.png">
 
 ## **Detalhes da Rota**
 
@@ -23,7 +23,7 @@ Após clicar no botão de Analisar rota, o sistema mostrará uma tela com as rot
 
 Por padrão, assim que essa tela é apresentada, o sistema traz as 3 rotas marcadas (caso existam), mas o administrador pode marcar ou desmarcar as opções de rotas, conforme sua necessidade para facilitar na sua análise.
 
-![image.png](/.attachments/image-5da18492-f929-437e-9aa1-3b5844dc2992.png)
+<img src="./.attachments/image-5da18492-f929-437e-9aa1-3b5844dc2992.png">
 
 
 

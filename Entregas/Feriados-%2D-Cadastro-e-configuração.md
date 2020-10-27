@@ -14,12 +14,12 @@ O sistema permite que sejam cadastrados feriados (nacionais e regionais), assim 
 
 Para acessar essa tela, vá em "Cadastro > Entregas > Feriados". 
 
-![image.png](/.attachments/image-82343101-9663-4def-9ebf-2675f189f24a.png =200x)
+<img src="./.attachments/image-82343101-9663-4def-9ebf-2675f189f24a.png" width="200">
 
 
 Após acessar esse menu, será apresentada uma tela conforme imagem abaixo, com as opções de gravar novos feriados, ou editar os existentes.
 
-![image.png](/.attachments/image-f9977787-37bc-4539-b0fa-ab37b14a1778.png)
+<img src="./.attachments/image-f9977787-37bc-4539-b0fa-ab37b14a1778.png">
 
 1- **ID**: Número identificador, gerado automaticamente pelo sistema.
 

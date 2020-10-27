@@ -13,20 +13,20 @@ Um serviço conveniado pode ser vinculado a uma empresa cadastrada no sistema, o
 
 ## 2. Cenários de Uso
 
-![image.png](/.attachments/image-e0b309ba-69e6-42d8-8fcf-50254c232c42.png)
+<img src="./.attachments/image-e0b309ba-69e6-42d8-8fcf-50254c232c42.png">
 
-![image.png](/.attachments/image-49ed5da3-e3d2-4e91-a037-33c36a17d86a.png)
+<img src="./.attachments/image-49ed5da3-e3d2-4e91-a037-33c36a17d86a.png">
 
 ## 3. Configuração do Serviço Conveniado
 
 
 A criação do serviço conveniado é feita na função padrão de criação de Serviços. Localizada em **Configurações > Serviços > Serviços**
 
-![image.png](/.attachments/image-d4819c6d-26c9-44d4-b7aa-14158efd840b.png =200x)
+<img src="./.attachments/image-d4819c6d-26c9-44d4-b7aa-14158efd840b.png" width="200">
 
 Após definir as configurações do tipo de serviço, é necessário marcar o indicador de **Serviço Conveniado**, conforme demonstrado:
 
-![image.png](/.attachments/image-7c49d5a4-418f-4d6d-a8e0-56e4d34ca1ae.png)
+<img src="./.attachments/image-7c49d5a4-418f-4d6d-a8e0-56e4d34ca1ae.png">
 
 
 Para concluir a configuração, clique no botão **Gravar**.
@@ -34,31 +34,31 @@ Para concluir a configuração, clique no botão **Gravar**.
 
 Em seguida, deve ser criado/alterado o **Serviço por Região**. Localizada em **Configurações > Serviços > Serviços por Região**.
 
-![image.png](/.attachments/image-0c7bbc28-94bc-49cd-844f-caf0d7bc1c56.png =200x)
+<img src="./.attachments/image-0c7bbc28-94bc-49cd-844f-caf0d7bc1c56.png" width="200">
 
 A configuração dos valores e outros parâmetros deve ser feita da mesma forma que um serviço convencional. Dúvidas sobre esse procedimento podem ser esclarecidas na documentação específica para configuração de serviços por região.
 
 Existe entretanto uma configuração importante a ser feita neste cadastro, caso exista intenção de usar a modalidade de solicitação por agendamento: **Minutos Antecedência Agendamento**.
 
-![image.png](/.attachments/image-314e6d6f-efeb-4476-af79-fa3c8b0f0125.png)
+<img src="./.attachments/image-314e6d6f-efeb-4476-af79-fa3c8b0f0125.png">
 
 Esse parâmetro define quantos minutos antes do horário agendado, será iniciado o processo de chamada dos prestadores. No exemplo, as chamadas começariam 10 minutos antes do horário definido para a corrida.
 
 
 É aqui também que se define se o tipo de serviço será cobrado na modalidade Faturado:
-![image.png](/.attachments/image-9cfbb6d3-0af6-474e-b1f0-45ac1822c0c2.png)
+<img src="./.attachments/image-9cfbb6d3-0af6-474e-b1f0-45ac1822c0c2.png">
 
 ## 4. Autorização de Prestadores para o Atendimento do Serviço Conveniado
 
 Após configurar o serviço conveniado, é necessário autorizar os prestadores que farão o atendimento. Isso é feito em **Prestadores - > Listar**.
 
-![image.png](/.attachments/image-510d95f3-335a-43a5-98fe-1aebab2e7eb5.png)
+<img src="./.attachments/image-510d95f3-335a-43a5-98fe-1aebab2e7eb5.png">
 
 Será exibida uma lista dos prestadores. Essa lista pode ser filtrada através dos campos acima da Grid. 
 
 Após encontrar o prestador desejado, o usuário deve acionar o menu **Ações - > Aprovar/Detalhe**.
 
-![image.png](/.attachments/image-d886d2cc-ea2a-4b4a-80ef-073c383f101a.png)
+<img src="./.attachments/image-d886d2cc-ea2a-4b4a-80ef-073c383f101a.png">
 
 
 Na tela de detalhe do cadastro do prestador, existe o grupo de informações **Tipos de Serviço**.
@@ -67,21 +67,21 @@ _Obs: Este grupo de informações só é exibido na consulta caso o prestador es
 
 O usuário deve então ativar o tipo de serviço conveniado desejado, e clicar no botão **Gravar Serviços**.
 
-![image.png](/.attachments/image-4d65a21a-ed2c-4f36-8c6e-074aa3967701.png)
+<img src="./.attachments/image-4d65a21a-ed2c-4f36-8c6e-074aa3967701.png">
 
 ## 5. Vínculo do Serviço Conveniado com Clientes
 
 Uma das opções para liberar o serviço conveniado para clientes é fazer o vínculo direto de cada um desses clientes com os serviços conveniados desejados.
 
 Existe uma função específica para essa finalidade. Localizada em **Clientes - > Vincular Serviço por Região**
-![image.png](/.attachments/image-0dcaf0d5-2fa4-470d-aa34-9bc79b5816ad.png)
+<img src="./.attachments/image-0dcaf0d5-2fa4-470d-aa34-9bc79b5816ad.png">
 
 
 Na tela apresentada, devem ser informados primeiro a **Filial e Região**, para que sejam preenchidas na tela as opções **Serviço** e **Cliente**, com os serviços disponíveis.
 
 Após encontrar o serviço e cliente desejados, o usuário deve clicar no botão Gravar para concluir a configuração.
 
-![image.png](/.attachments/image-1352548f-2b29-4df2-a1c4-8256359e0fa1.png)
+<img src="./.attachments/image-1352548f-2b29-4df2-a1c4-8256359e0fa1.png">
 
 
 ## 6. Cadastro de Empresas Conveniadas
@@ -90,16 +90,16 @@ Outra forma de liberar serviços conveniados para clientes é fazendo primeiro o
 
 O cadastro das empresas. Localizada em **Empresas - > Cadastrar**.
 
-![image.png](/.attachments/image-bcd382bb-89b6-4220-9db6-73242335affc.png)
+<img src="./.attachments/image-bcd382bb-89b6-4220-9db6-73242335affc.png">
 
 Devem ser preenchidos os campos do cadastro de empresa normalmente. Podem ser definidos aqui, opcionalmente, limites mensais de quantidade e/ou valor para criação de solicitações. 
 
-![image.png](/.attachments/image-507b99ce-2e21-4667-88d3-9a880913694a.png)
+<img src="./.attachments/image-507b99ce-2e21-4667-88d3-9a880913694a.png">
 
 
 Já devem ser populados também os campos de endereço:
 
-![image.png](/.attachments/image-2407e27e-d234-4d19-b098-9c9795d87b8f.png)
+<img src="./.attachments/image-2407e27e-d234-4d19-b098-9c9795d87b8f.png">
 
 Para mais orientações e informações sobre o **cadastro de empresas**, verifique em nossa wiki ["Cadastrar Empresa" ou **clique aqui**.](/Empresas/Cadastrar-Empresa)
 
@@ -107,19 +107,19 @@ Para mais orientações e informações sobre o **cadastro de empresas**, verifi
 
 O vínculo dos tipos de serviço com a empresa é feito na função localizada em **Empresas - > Vincular Serviço por Região**.
 
-![image.png](/.attachments/image-6e28cefc-493e-4697-8222-a4a7f8985377.png)
+<img src="./.attachments/image-6e28cefc-493e-4697-8222-a4a7f8985377.png">
 
 Na tela apresentada, devem ser informados primeiro a **Filial** e **Região**, para que sejam preenchidas na tela as opções **Serviço** e **Empresa**, com os dados disponíveis para a filial e região.
 
 Após encontrar o serviço e empresa desejados, o usuário deve clicar no botão **Gravar** para concluir a configuração.
 
-![image.png](/.attachments/image-0d59a406-d8b8-43db-a19d-83673fa280db.png)
+<img src="./.attachments/image-0d59a406-d8b8-43db-a19d-83673fa280db.png">
 
 ## 8. Vínculo De Clientes com Empresas Conveniadas
 
 Por fim, é necessário associar os clientes a essa empresa. Para tanto existe a função localizada em **Empresas - > Vincular Clientes/Empresas**.
 
-![image.png](/.attachments/image-e39ef275-1809-4593-aab4-5c953268b217.png)
+<img src="./.attachments/image-e39ef275-1809-4593-aab4-5c953268b217.png">
 
 Na tela apresentada, devem ser informados primeiro a 1) **Filial** e 2) **Região**.
 
@@ -129,13 +129,13 @@ A **Empresa** deve ser definida no combo 5). Os limites mensais de 6) quantidade
 
 Para concluir a configuração, o usuário deve acionar o botão 8) **Gravar**.
 
-![image.png](/.attachments/image-171bdce7-a479-40c0-977a-17c38eed91a8.png)
+<img src="./.attachments/image-171bdce7-a479-40c0-977a-17c38eed91a8.png">
 
 ## 9. Centros de Custos
 
 É possível fazer o cadastro de centros de custos para as empresas cadastradas. Essa funcionalidade é localizada em **Empresas -> Centros de Custo**.
 
-![image.png](/.attachments/image-2c9a04ab-0cd0-4192-a847-c9a193ea00a7.png)
+<img src="./.attachments/image-2c9a04ab-0cd0-4192-a847-c9a193ea00a7.png">
 
 
 Após feito o cadastro dos centros de custos, existem duas formas de associá-los às solicitações:
@@ -151,7 +151,7 @@ Após feito o cadastro dos centros de custos, existem duas formas de associá-lo
 
 Em **Relatórios -> Relatórios**, é possível listar as solicitações que têm centros de custos associados . Conforme demonstrado no exemplo:
 
-![image.png](/.attachments/image-64ab8db1-e093-4712-8e74-5f1abda81853.png)
+<img src="./.attachments/image-64ab8db1-e093-4712-8e74-5f1abda81853.png">
 
 
 ## 10. Acesso de Clientes Conveniados ao Painel Web
@@ -160,12 +160,12 @@ Após habilitar serviços conveniados para um cliente, somente serviços conveni
 
 Clientes conveniados também passam a ter acesso ao painel admin do sistema, em uma área de login exclusiva para clientes. Para ter acesso a essa área de login, o usuário deve clicar no link **Área de Login para Clientes**, conforme ilustrado:
 
-![image.png](/.attachments/image-bf3360c3-e109-4750-a767-93a176e32cb6.png =400x)
+<img src="./.attachments/image-bf3360c3-e109-4750-a767-93a176e32cb6.png" width="400">
 
 
 Na tela de login para clientes, o usuário deve informar as mesmas credenciais que usa para logar no aplicativo:
 
-![image.png](/.attachments/image-0e04ae9a-fa5b-485b-a38e-d58ead16cb4e.png =400x)
+<img src="./.attachments/image-0e04ae9a-fa5b-485b-a38e-d58ead16cb4e.png" width="400">
 
 Na área de clientes do painel admin, são oferecidas várias funcionalidades, incluindo:
 
@@ -179,11 +179,11 @@ Na área de clientes do painel admin, são oferecidas várias funcionalidades, i
 Ao realizar o acesso, será apresentado ao usuário um menu com diversas opções. 
 Para incluir uma nova solicitação, o usuário deverá acionar a opção **Nova Viagem** (ou "Nova Entrega" se for um serviço de coleta e entrega), no menu:
 
-![image.png](/.attachments/image-e39bcd43-b8dc-427e-8bf9-b684ef2bd61f.png =250x)
+<img src="./.attachments/image-e39bcd43-b8dc-427e-8bf9-b684ef2bd61f.png" width="250">
 
 Será apresentada uma tela com os seguintes campos a serem preenchidos:
 
-![image.png](/.attachments/image-12351b99-73af-4cee-872b-d02d8e538cfe.png)
+<img src="./.attachments/image-12351b99-73af-4cee-872b-d02d8e538cfe.png">
 
 1- **Endereço**: Informar o endereço de partida
 
@@ -207,11 +207,11 @@ Será apresentada uma tela com os seguintes campos a serem preenchidos:
 
 Na tela seguinte, serão listados os serviços disponíveis para esse usuário/raio de atendimento. Para escolher o serviço desejado, deve ser acionado o botão **Selecionar** logo abaixo do serviço:
 
-![image.png](/.attachments/image-9ee0a398-cc1b-430b-9f28-df10ed826378.png)
+<img src="./.attachments/image-9ee0a398-cc1b-430b-9f28-df10ed826378.png">
 
 A tela seguinte mostra a confirmação de criação da solicitação:
 
-![image.png](/.attachments/image-a8710603-c705-40c6-ae2c-f469218f24d2.png)
+<img src="./.attachments/image-a8710603-c705-40c6-ae2c-f469218f24d2.png">
 
 O número da solicitação exibido abaixo do rótulo "**Número do Pedido**" é um link, que ao ser clicado direciona o usuário para uma tela que mostra um detalhamento dos dados da solicitação.
 

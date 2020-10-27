@@ -5,7 +5,7 @@
 O cliente pode acessar o sistema pela web, com seu login e senha, e verificar (e alterar) seus dados.
 Acesse o menu "Meus Dados" (veja imagem abaixo).
 
-![image.png](/.attachments/image-a2c4c668-c177-4446-b978-176305b82d17.png)
+<img src="./.attachments/image-a2c4c668-c177-4446-b978-176305b82d17.png">
 
 Nessa tela é possivel verificar os dados do cliente, como também alterar se necessário.
 
@@ -19,7 +19,7 @@ Nessa tela é possivel verificar os dados do cliente, como também alterar se ne
 
 Na mesma tela de "Meus Dados", também é possível alterar a senha do cliente.
 
-![image.png](/.attachments/image-03853d62-b7d4-4d66-b0aa-5e4675aabcd1.png)
+<img src="./.attachments/image-03853d62-b7d4-4d66-b0aa-5e4675aabcd1.png">
 
 4- **Alterar Senha**: Para alterar a senha, basta digitar ela no campo "Nova Senha", e repeti-la no campo "Confirma nova senha". Após isso, clique no botão "Alterar Senha".
 

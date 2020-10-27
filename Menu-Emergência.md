@@ -13,16 +13,16 @@ A tela "Emergência" apresenta os alertas de emergência, que possam acontecer, 
 
 Essa tela é acessível através do menu: "Emergência".
 
-![image.png](/.attachments/image-c34f5cbc-c26b-4a12-94fb-27ca4ee71c98.png =250x)
+<img src="./.attachments/image-c34f5cbc-c26b-4a12-94fb-27ca4ee71c98.png" width="250">
 
 
 Para uma melhor visualização dessa tela, recomendamos clicar no botão "Abrir Emergência em Tela Cheia" (veja imagem abaixo). Dessa forma, a tela será aberta em uma nova "guia" do navegador, isso permite um melhor controle das emergências, além de aumentar o campo de visão, e também permite continuar utilizando o sistema, mesmo com essa outra "aba" aberta.
 
-![image.png](/.attachments/image-b175fc27-2b82-44d5-b2c1-8f2582092e73.png)
+<img src="./.attachments/image-b175fc27-2b82-44d5-b2c1-8f2582092e73.png">
 
 Após visualizar em tela cheia
 
-![image.png](/.attachments/image-1a9c705d-2627-4d76-a680-db0cd76ee342.png)
+<img src="./.attachments/image-1a9c705d-2627-4d76-a680-db0cd76ee342.png">
 
 - ***Atenção:** caso os ícones acima (mapa e solicitação), não estejam aparecendo na linha da emergência, tente diminuir o "zoom" da tela de seu navegador. Nas **configurações do navegador utilizado**, opção **"zoom"**.*
 
@@ -34,28 +34,28 @@ Após visualizar em tela cheia
 
 Assim que um prestador enviar um alerta de Emergência, ela será recebida na plataforma e estará com o status "Criada".
 
-![image.png](/.attachments/image-cd36e37c-5a2f-4fbc-b8c0-befe9edad5c1.png =400x)
+<img src="./.attachments/image-cd36e37c-5a2f-4fbc-b8c0-befe9edad5c1.png" width="400">
 
 Após o administrador clicar para visualizar o mapa dessa emergência ou a solicitação, o status dela ficará como "Lida" :
 
-![image.png](/.attachments/image-91ad96e6-9e5c-411d-83ef-6d5694f310a1.png =400x)
+<img src="./.attachments/image-91ad96e6-9e5c-411d-83ef-6d5694f310a1.png" width="400">
 
 
 ##**Botão "Emergência" no App do Prestador**
 
 Dentro do app do prestador, **durante uma "viagem"** (enquanto a solicitação estiver "em andamento"), será apresentádo um ícone, com formato de um **"escudo"**, conforme imagem abaixo. Esse é o **botão de "emergência"** do prestador.
 
-![image.png](/.attachments/image-405cf3fc-09b7-4bfa-8ef9-e8acb0345574.png =350x)
+<img src="./.attachments/image-405cf3fc-09b7-4bfa-8ef9-e8acb0345574.png" width="350">
 
 Após ele clicar nesse botão, será apresentada as seguintes opções:
 
-![image.png](/.attachments/image-84f4d837-708b-4f8b-a1a2-cd57765c75dd.png =350x)
+<img src="./.attachments/image-84f4d837-708b-4f8b-a1a2-cd57765c75dd.png" width="350">
 
 1- **Avisar Segurança do [*nome do app*]:** Essa é a opção que enviará o alerta para a plataforma, onde o administrador dela deverá tomar as providências que achar necessário.
 
 2- **Compartilhar minha viagem:** Caso o prestador queira apenas enviar o link para alguém acompanhar a viagem, basta clicar nessa opção, que o sistema irá gerar um link e mostrar as opções de compartilhamento (whatsapp, email, ...), conforme exemplo abaixo:
 
-![image.png](/.attachments/image-32ff2adb-ac11-4382-b713-a3cb79ab7f1b.png =500x)
+<img src="./.attachments/image-32ff2adb-ac11-4382-b713-a3cb79ab7f1b.png" width="500">
 
 .
 Copyright © 2019 DevBase Tecnologia. Todos os direitos reservados.

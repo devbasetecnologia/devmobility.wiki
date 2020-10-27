@@ -8,11 +8,11 @@ Tela destinada a criação de promoções (cupons de descontos) para clientes.
 
 Abaixo como acessar a tela de cadastro de promoção.
 
-![image.png](/.attachments/image-ff27d9cf-b695-49c5-8043-a69801697ba8.png)
+<img src="./.attachments/image-ff27d9cf-b695-49c5-8043-a69801697ba8.png">
 
 **Detalhamento dos Campos**
 
-![image.png](/.attachments/image-8f1b1ef5-7cb7-41a1-8970-e1b66c62f92f.png)
+<img src="./.attachments/image-8f1b1ef5-7cb7-41a1-8970-e1b66c62f92f.png">
 
 1. Código do Registro preenchido pelo sistema;
 2. Data/Hora de criação do registro, gerado pelo sistema;
@@ -24,7 +24,7 @@ Abaixo como acessar a tela de cadastro de promoção.
 8. **(obrigatório)** Data de validade do uso do cupom, após esta data não poderá mais ser aplicado o cupom.
 9. Horário de validade de uso do cupom, após a data e este horário não poderá mais ser aplicado o cupom.
 
-![image.png](/.attachments/image-6f8dc2f5-36c5-4860-b67d-ce39946f16b3.png)
+<img src="./.attachments/image-6f8dc2f5-36c5-4860-b67d-ce39946f16b3.png">
 
 1. Campo para definir quantidade de vezes que o cupom gerado poderá ser utilizado. Caso este campo seja informado o mesmo cupom poderá ser utilizado a quantidade de vezes informado neste campo.
 2. Horário de inicio da vigência do uso do cupom. Este horário define a partir de que hora do "dia" que aquele cupom poderá ser aplicado.
@@ -54,7 +54,7 @@ Abaixo como acessar a tela de cadastro de promoção.
 <br></br>
 
 ## **<center>Detalhamento dos Filtros</center>**
-![image.png](/.attachments/image-c670825d-2a65-4e12-bc89-2048a18c93c1.png)
+<img src="./.attachments/image-c670825d-2a65-4e12-bc89-2048a18c93c1.png">
 
 1. Campo para definir o filtro de filial para aplicação do cupom. **Se campo for selecionado o cupom só será aplicado para clientes nesta filial**;
 2. Campo para definir o filtro de região para aplicação do cupom, **caso selecionado o cupom só será aplicado para clientes nesta região**. Para selecionar região necessário que campo de filial tenha sido selecionado anteriormente;
@@ -67,11 +67,11 @@ Exemplo Uso do filtro de cliente:
 
 Após informado o documento ele irá carregar somente aquele cliente que possuir o documento informado, conforme abaixo na imagem.
 
-![image.png](/.attachments/image-aed9f85f-6239-4ede-a6d8-83985d524a52.png)
+<img src="./.attachments/image-aed9f85f-6239-4ede-a6d8-83985d524a52.png">
 
 Se não informado CPF/CNPJ ele mostrará todos os clientes cadastrados no sistema, conforme imagem abaixo.
 
-![image.png](/.attachments/image-90be9446-865f-48c4-a4e6-b5e48251fa22.png)
+<img src="./.attachments/image-90be9446-865f-48c4-a4e6-b5e48251fa22.png">
 
 <br></br>
 
@@ -81,51 +81,51 @@ Nesta tela existe a opção de geração de cupom em lote para geração de camp
 
 1. Necessário o preenchimento dos campos obrigatórios, conforme abaixo:
 
-![image.png](/.attachments/image-297ad47a-3ed1-4315-885f-37b27a1c2aa3.png)
+<img src="./.attachments/image-297ad47a-3ed1-4315-885f-37b27a1c2aa3.png">
 
 _**Obs: Para geração em lote o campo de cupom não deve ser preenchido, ele será gerado pelo sistema tornando-os únicos.**_
 
 2. Clicar no botão de "Geração campanha em lote", após clicar neste campo o sistema irá ocultar filtros que não podem ser utilizados e exibira novos campos, abaixo imagem de como ficará a tela.
 
  - Imagem da tela antes de clicar no botão "Geração campanha em lote":
-![image.png](/.attachments/image-dd313311-67d7-4501-9e51-23cb03c6e682.png)
+<img src="./.attachments/image-dd313311-67d7-4501-9e51-23cb03c6e682.png">
 
  - Imagem da tela após de clicar no botão "Geração campanha em lote":
-![image.png](/.attachments/image-b0b1b3c6-0d95-4f9f-826e-3897078a09e7.png)
+<img src="./.attachments/image-b0b1b3c6-0d95-4f9f-826e-3897078a09e7.png">
 
 _**Obs: Verifique que os filtros de cliente, quantidade de uso e opção de marcar reutilização foram ocultados, estes filtros não podem ser utilizados nesta geração em lote.**_
 
 
 3. Após clicar no botão de "Geração campanha em lote" o sistema irá habilitar os campos e botão de confirmação da geração, e também passará a tornar o campo de lote um campo obrigatório preenchimento senão não irá deixar gerar em lote. Abaixo imagem com os campos e detalhamento dos mesmos.
 
-![image.png](/.attachments/image-f7d62d4c-1fc6-4963-b460-5f2507a6e59e.png)
+<img src="./.attachments/image-f7d62d4c-1fc6-4963-b460-5f2507a6e59e.png">
 
 1. Campo para informar uma breve descrição da campanha. Nos cupons normais pode ser usado como um campo informativo porém para geração em lote ele se torna obrigatório ser preenchido.
 2. Campo para informar quantidade de cupons que serão gerados em lote, no exemplo o sistema ira gerar 10 cupons com esta campanha e com números de cupons distintos e únicos.
 
 4. Para geração em lote basta clicar no botão "Gerar" e o sistema gerará os cupons conforme o preenchimento.
-![image.png](/.attachments/image-3619400e-d49a-4c74-8db2-b28ee36597d3.png)
+<img src="./.attachments/image-3619400e-d49a-4c74-8db2-b28ee36597d3.png">
 
  - Caso queira abortar a geração é so clicar no botão "Cancelar" que o sistema irá ocultar os campos e exibir os filtros ocultos novamente
  
-![image.png](/.attachments/image-30e274a7-708f-4704-9ace-1bd467e1676e.png)
+<img src="./.attachments/image-30e274a7-708f-4704-9ace-1bd467e1676e.png">
 
 5. Após clicar em "Gerar" poderá verificar na listagem a geração do lote, conforme imagem abaixo:
 
-![image.png](/.attachments/image-08fa536f-de5d-473e-a0a5-c0898b952cb1.png)
+<img src="./.attachments/image-08fa536f-de5d-473e-a0a5-c0898b952cb1.png">
 
 <br></br>
 
 ## **<center>Alterando uma Promoção</center>**
 
-Para alterações da promoção basta ir na parte inferior da tela onde é exibida uma listagem com todos os registros criados, achar o registro que será alterado e clicar na botão ![image.png](/.attachments/image-d0e0ff5f-e800-4a4e-b6de-5c7aa0666834.png). Após carregado basta alterar o campo desejado e gravar novamente.
+Para alterações da promoção basta ir na parte inferior da tela onde é exibida uma listagem com todos os registros criados, achar o registro que será alterado e clicar na botão <img src="./.attachments/image-d0e0ff5f-e800-4a4e-b6de-5c7aa0666834.png">. Após carregado basta alterar o campo desejado e gravar novamente.
 **Obs: Caso queira alterar uma promoção gerada em lote terá que fazer um registro por vez.**
 
 <br></br>
 
 ## **<center>Excluindo uma Promoção</center>**
 
-Para exclusões basta ir na parte inferior da tela onde é exibida uma listagem com todos os registros criados, achar o registro que será excluído e clicar na botão ![image.png](/.attachments/image-1c6d2323-db4d-4ea6-8ce3-cdfb1765a262.png). 
+Para exclusões basta ir na parte inferior da tela onde é exibida uma listagem com todos os registros criados, achar o registro que será excluído e clicar na botão <img src="./.attachments/image-1c6d2323-db4d-4ea6-8ce3-cdfb1765a262.png">. 
 **Obs: Caso esta promoção já tenha sido utilizado por algum cliente o sistema não deixará a mesma ser excluída, em caso de tentativa ira dar mensagem informando o usuário.**  
 
 <br></br>
@@ -133,8 +133,8 @@ Para exclusões basta ir na parte inferior da tela onde é exibida uma listagem 
 ## **Exemplo**
 Abaixo é um exemplo de como cupom é utilizado no app:
 
-![image.png](/.attachments/image-bfb8e30c-7fb8-416a-887b-09400531c813.png)
+<img src="./.attachments/image-bfb8e30c-7fb8-416a-887b-09400531c813.png">
 
-![image.png](/.attachments/image-29e9d284-8a00-45c6-b565-eaef993e95cd.png)
+<img src="./.attachments/image-29e9d284-8a00-45c6-b565-eaef993e95cd.png">
 
 Ao clicar em aplicar o sistema ira fazer as validações dos filtros e datas/horas de validade e as vigências.

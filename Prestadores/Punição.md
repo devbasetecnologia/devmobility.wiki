@@ -4,7 +4,7 @@
 
 Primeiramente, para ativar o menu "Punição" em sua plataforma, o admin precisa acessar o menu "Configurações > Sistema", e marcar a opção **"Utiliza Suspensão"**, e em seguida clicar em "Gravar".
 
-![image.png](/.attachments/image-e6f564da-fc44-455a-8647-75ff222202c5.png)
+<img src="./.attachments/image-e6f564da-fc44-455a-8647-75ff222202c5.png">
 
 Após fazer esse procedimento, o menu "Punição", suas funções e configurações, estarão liberados em na plataforma.
 
@@ -14,7 +14,7 @@ O sistema permite que seja cadastrado formas de punição de prestadores, atrav�
 
 Para cadastrar e configurar as punições acesse o Menu "Prestadores > Punição".
 
-![image.png](/.attachments/image-4e457395-16d5-44a2-ae1a-ffcb1b92d173.png)
+<img src="./.attachments/image-4e457395-16d5-44a2-ae1a-ffcb1b92d173.png">
 
 
 Dentro do menu "Punição", podemos encontrar os seguintes Submenus:

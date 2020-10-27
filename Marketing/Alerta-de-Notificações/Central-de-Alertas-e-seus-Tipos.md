@@ -7,11 +7,11 @@ Central de alerta, mostra em tempo real as informações importantes relacionada
 Para acessar a Central de Alerta, clique no ícone com simbolo de um "sino" na parte superior da tela, dentro do login Admin. Abrirá uma caixa com uma lista, contendo as ultimas Notificações recebidas pelo sistema (conforme imagem de exemplo abaixo).
 - **Atenção:** A "central de alertas" tem um limite de 100 alertas. Caso atinja esse limite, os mais antigos não serão apresentados na central, mas continuarão visíveis no menu "Marketing > Alertas" durante sua validade (explicado mais abaixo).
 
-![image.png](/.attachments/image-1545a443-bb09-4c6f-825d-7bf970e9e571.png)
+<img src="./.attachments/image-1545a443-bb09-4c6f-825d-7bf970e9e571.png">
 
 Para consultar todas as Notificações de Alertas enviadas para o sistema, utilize o menu: "Marketing > Alertas". 
 
-![image.png](/.attachments/image-3ffc9aa1-4c25-4822-ab35-d0cc73cb6028.png)
+<img src="./.attachments/image-3ffc9aa1-4c25-4822-ab35-d0cc73cb6028.png">
 
 - **Atenção:** Quando os alertas são criados, eles tem "data de início" e "data de validade". O sistema exclui todos os "alertas expirados", ou seja, quando passar da data de validade serão excluídos definitivamente.
 

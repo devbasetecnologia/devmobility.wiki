@@ -21,7 +21,7 @@ O menu "Dashboards" tem 3 tipos diferentes de dashboards, com informações "sep
 Cada Dashboard possue filtros (parte superior) e campos ("Caixinhas") diferentes, com informações referente ao dashboard escolhido. Verifique a informação que deseja consultar e escolha a dashboard que melhor atender.
 Abaixo segue um resumo sobre os campos disponíveis nas dashboards.
 
-**![image.png](/.attachments/image-96ba90d9-85c7-41ce-81bf-58f0fb53471c.png)**
+**<img src="./.attachments/image-96ba90d9-85c7-41ce-81bf-58f0fb53471c.png">**
 
 
 
@@ -35,22 +35,22 @@ Abaixo segue um resumo sobre os campos disponíveis nas dashboards.
 
 - Alguns campos, possuem um ícone **"i"**, conforme imagem abaixo. Esse ícone contém mais informações sobre o campo em questão, para facilitar o entendimento:
 
-![image.png](/.attachments/image-e7426a06-1ab0-4342-8ace-b1c48a80fda8.png =650x)
+<img src="./.attachments/image-e7426a06-1ab0-4342-8ace-b1c48a80fda8.png" width="650">
 
 - Ao clicar sobre o ícone **"i"**, será apresentado uma "caixinha" com a descrição mais detalhada sobre o campo escolhido. Veja imagem de exemplo abaixo:
 
-![image.png](/.attachments/image-d373bfde-0bbb-4ef6-ba57-d946580b24fb.png =650x)
+<img src="./.attachments/image-d373bfde-0bbb-4ef6-ba57-d946580b24fb.png" width="650">
 
 ##**Gráficos**
 
 Além dos campos informativos, mais abaixo desses campos, é apresentado alguns gráficos no formato "Donut", para facilitar a visualização. Cada gráfico contém um tipo de informação devidamente identificada, tanto no nome do gráfico, como também nas "fatias" e no explicação de cada cor da fatia do gráfico. Veja imagem abaixo de exemplo:
 
-![image.png](/.attachments/image-64c9893e-a461-4863-96cd-1b38dd4e1246.png)
+<img src="./.attachments/image-64c9893e-a461-4863-96cd-1b38dd4e1246.png">
 
 - Ao "parar" com o ponteiro do mouse, sobre uma determinada fatia do gráfico, será apresentado um quadro com a quantidade e descrição daquela fatia, para facilitar o entendimendo, conforme a imagem abaixo:
 
 
-![image.png](/.attachments/image-657e35f2-5d5b-4abe-be56-d8fd08ca74c2.png =500x)
+<img src="./.attachments/image-657e35f2-5d5b-4abe-be56-d8fd08ca74c2.png" width="500">
 .
 .
 Copyright © 2019 DevBase Tecnologia. Todos os direitos reservados.

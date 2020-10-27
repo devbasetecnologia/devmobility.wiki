@@ -102,14 +102,14 @@ R: Envio de email para Clientes na situação Zero Auth.
 
 _Exemplo de email:_
 ___________
-![image.png](/.attachments/image-b5994043-1753-4a1d-82ba-dd843cb161c3.png)
+<img src="./.attachments/image-b5994043-1753-4a1d-82ba-dd843cb161c3.png">
 _____
 
 ##Prestadores Inadimplentes
 No menu **Prestadores > Prestadores Inadimplentes** é possível ver quais são os prestadores com o status inadimplente (não pagaram o saldo devedor até o dia solicitado).
-![image.png](/.attachments/image-28e08c74-b339-464c-9915-4645f3476c56.png)
+<img src="./.attachments/image-28e08c74-b339-464c-9915-4645f3476c56.png">
 É possível através desta tela postergar o pagamento para o próximo vencimento para que ele volte a ficar em dia. Bastar clicar em **Ações > Postergar**.
-![image.png](/.attachments/image-f93e7daf-924d-4aa7-9be8-51dc6c731d88.png)
+<img src="./.attachments/image-f93e7daf-924d-4aa7-9be8-51dc6c731d88.png">
 
 ##Financeiro Prestadores
 Esta tela mostra quanto deveria ser pago para os prestadores filtrados no período selecionado. Para mais detalhes veja esta documentação: [Financeiro Prestadores](https://dev.azure.com/devbasetecnologia/cluber/_wiki/wikis/cluber.wiki/69/Financeiro-Prestadores)

@@ -13,11 +13,11 @@ O sistema permite que sejam cadastrados (e alterados) CEPs não atendidos para e
 
 Para acessar essa tela, vá em "Cadastros > Entregas > CEPs não Atendidos". 
 
-![image.png](/.attachments/image-fdcda5dd-af8c-4fb1-998f-0b26bd7c7040.png =200x)
+<img src="./.attachments/image-fdcda5dd-af8c-4fb1-998f-0b26bd7c7040.png" width="200">
 
 Após acessar esse menu, será apresentada uma tela conforme imagem abaixo, com as opções de gravar os CEPs não atendidos para entrega, ou editar os existentes.
 
-![image.png](/.attachments/image-cc5c7c4b-f236-4447-b16b-11cbcf394c0f.png)
+<img src="./.attachments/image-cc5c7c4b-f236-4447-b16b-11cbcf394c0f.png">
 
 1- **ID**: Número identificador, gerado automaticamente pelo sistema.
 

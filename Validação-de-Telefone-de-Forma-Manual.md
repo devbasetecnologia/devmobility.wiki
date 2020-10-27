@@ -11,7 +11,7 @@ O sistema possui uma opção para Validação do Telefone (de forma manual) para
 
 Para validar o telefone manualmente para um cliente, acesse a consulta à clientes, localizada em: **Clientes** -> **Listar**
 
-![image.png](/.attachments/image-85095168-ad62-404f-acb6-7be3ff5789c0.png)
+<img src="./.attachments/image-85095168-ad62-404f-acb6-7be3ff5789c0.png">
 
 
 Será apresentada uma tela contendo uma Grid, que lista todos os clientes cadastrados no sistema.
@@ -20,11 +20,11 @@ Será apresentada uma tela contendo uma Grid, que lista todos os clientes cadast
 
 Após encontrar o cliente que deseja efetuar a validação do telefone, clique na opção **Ações** da linha correspondente ao cliente e depois em **Alterar Cadastro**:
 
-![image.png](/.attachments/image-8d4fe45e-b472-4eab-b9df-d0f94ba7cc81.png)
+<img src="./.attachments/image-8d4fe45e-b472-4eab-b9df-d0f94ba7cc81.png">
 
 Para fazer a Validação na próxima tela, basta marcar a opção "Telefone Válido" (veja imagem abaixo. Em seguida, clicar no botão **Gravar** localizado mais abaixo, no final da tela.
 
-![image.png](/.attachments/image-84c51548-5435-4f66-afb7-08271b3787c8.png)
+<img src="./.attachments/image-84c51548-5435-4f66-afb7-08271b3787c8.png">
 
 Após isso, basta informar o cliente, para que continue o cadastro através do app.
 
@@ -34,7 +34,7 @@ Após isso, basta informar o cliente, para que continue o cadastro através do a
 
 Para validar o telefone manualmente para um prestador, deve se acessar a consulta aos prestadores, localizada em: **Prestadores** -> **Listar**:
 
-![image.png](/.attachments/image-fa81a4c8-282c-4d9c-8a3d-2ac75b5b7268.png)
+<img src="./.attachments/image-fa81a4c8-282c-4d9c-8a3d-2ac75b5b7268.png">
 
 Será apresentada uma tela contendo uma Grid, que lista todos os prestadores cadastrados.
 
@@ -42,11 +42,11 @@ Será apresentada uma tela contendo uma Grid, que lista todos os prestadores cad
 
 Após encontrar o prestador que se deseja validar o telefone, clique na opção **Ações** da linha correspondente ao prestador e depois em **Aprovar/Detalhes**:
 
-![image.png](/.attachments/image-eb825c08-6e98-4c43-90d1-678507b55f21.png)
+<img src="./.attachments/image-eb825c08-6e98-4c43-90d1-678507b55f21.png">
 
 Para fazer a Validação na próxima tela, basta marcar a opção "Telefone Válido" (veja imagem abaixo. Em seguida, clicar no botão **Gravar** localizado mais abaixo, no final da tela.
 
-![image.png](/.attachments/image-5077a415-9956-4681-8ec0-4a032b5922fc.png)
+<img src="./.attachments/image-5077a415-9956-4681-8ec0-4a032b5922fc.png">
 
 Após isso, basta informar o prestador, para que continue o cadastro através do app.
 

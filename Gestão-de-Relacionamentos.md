@@ -4,7 +4,7 @@
 
 Menu destinado às funcionalidades e opções referente a Gestão de Relacionamento.
 
-![image.png](/.attachments/image-e9d2b2e0-085a-46b3-b0f4-fe8d0a81db9e.png =200x)
+<img src="./.attachments/image-e9d2b2e0-085a-46b3-b0f4-fe8d0a81db9e.png" width="200">
 
 Acesse o menu: "Gestão de Relacionamentos", e escolha o submenu desejado.
 Verifique os tópicos referente a esse menu, no indice ao lado (esquerdo), conforme assunto desejado.

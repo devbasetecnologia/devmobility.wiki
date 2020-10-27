@@ -13,12 +13,12 @@ O sistema permite que sejam configurados os horários de entrega.
 
 Para acessar essa tela, vá em "Cadastros > Entregas > Horários de Entrega". 
 
-![image.png](/.attachments/image-bb2a2ff6-606a-41aa-880e-6b773730b400.png =200x)
+<img src="./.attachments/image-bb2a2ff6-606a-41aa-880e-6b773730b400.png" width="200">
 
 
 Após acessar esse menu, será apresentada uma tela conforme imagem abaixo, com as opções de gravar os horários de entrega, ou editar os existentes.
 
-![image.png](/.attachments/image-3667cced-04ce-4e99-9e3a-5af4049beb12.png)
+<img src="./.attachments/image-3667cced-04ce-4e99-9e3a-5af4049beb12.png">
 
 1- **Filial**: Informe a Filial desejada para cadastrar o horário de entrega.
 

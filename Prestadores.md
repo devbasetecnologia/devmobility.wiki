@@ -11,7 +11,7 @@ Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/RP
 
 Menu destinado às funcionalidades e opções referente aos Prestadores.
 
-![image.png](/.attachments/image-bc9b7805-da68-4ebc-ba3c-22e919f03a55.png =200x)
+<img src="./.attachments/image-bc9b7805-da68-4ebc-ba3c-22e919f03a55.png" width="200">
 
 Acesse o menu: "Prestadores", e escolha o submenu desejado.
 Verifique os tópicos referente a esse menu, no indice ao lado (esquerdo), conforme assunto desejado.

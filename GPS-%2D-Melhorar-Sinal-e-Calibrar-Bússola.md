@@ -4,7 +4,7 @@
 
 Depois de um tempo de uso das funcionalidades no smartphone, o sinal do GPS pode apresentar falhas e a bússola apontar para direções incorretas. Isso faz com que a rota registrada no mapa, fique incorreta e sem precisão. Veja exemplo abaixo:
 
-![image.png](/.attachments/image-6656b563-e241-4f06-928f-5da2b8a5747e.png)
+<img src="./.attachments/image-6656b563-e241-4f06-928f-5da2b8a5747e.png">
 
 Infelizmente, esse tipo de situação, ocorre por **falha no GPS** do prestador, e **não por um problema no sistema**. 
 A falha ocorre entre a comunicação do GPS com o "satélite" e as torres, na hora de identificar a geolocalização.
@@ -21,7 +21,7 @@ Para melhorar o sinal e precisão do GPS, vá até "Configurações > Localizaç
 Os textos e termos no exemplo abaixo, podem ser diferentes em cada celular.
 Este recurso, apesar de consumir um pouco mais de bateria, utiliza diversas redes disponíveis para obter o melhor sinal possível.
 
-![image.png](/.attachments/image-9b78717d-3f22-4417-93d5-9f6f37bad327.png =350x)
+<img src="./.attachments/image-9b78717d-3f22-4417-93d5-9f6f37bad327.png" width="350">
 
 
 ##**Calibrar a Bússola**
@@ -29,16 +29,16 @@ Este recurso, apesar de consumir um pouco mais de bateria, utiliza diversas rede
 Para calibrar a bússola, abra o aplicativo "Google Maps" no seu smartphone. No centro do app, terá um pequeno ponto azul indicando sua atual localização (veja imagema abaixo). Toque nesse ponto.
 Os textos e termos no exemplo abaixo, podem ser diferentes em cada celular. 
 
-![image.png](/.attachments/image-d4aece10-7bf9-4558-bd08-f931c4dba839.png =350x)
+<img src="./.attachments/image-d4aece10-7bf9-4558-bd08-f931c4dba839.png" width="350">
 
 Após clicar nesse ícone (ponto azul), toque em “Calibrar bússola”, como indica a imagem abaixo.
 
-![image.png](/.attachments/image-79fd7784-ccf5-420d-9731-dfe9e735eba2.png =350x)
+<img src="./.attachments/image-79fd7784-ccf5-420d-9731-dfe9e735eba2.png" width="350">
 
 
 Será apresentado uma animação, mostrando exatamente movimento que deve ser feito para calibrar a bússola. Execute esse procedimento, e após finalizar, irá aparecer um novo status “alta”, em "verde" no nível de precisão da bússola.
 
-![image.png](/.attachments/image-28d4cd02-5e14-4f97-a692-b16dd6bf8c1d.png =650x)
+<img src="./.attachments/image-28d4cd02-5e14-4f97-a692-b16dd6bf8c1d.png" width="650">
 
 Após isso, os apps, deverão voltar a funcionar melhor e com mais precisão, e com isso registrar uma melhor rota.
 
@@ -51,11 +51,11 @@ Para isso, dentro do app do prestador, clique no menu "Configurações", depois 
 Infelizmente, nem todos os aparelhos possuem a bússola magnética, que é a responsável por essa função (calibragem). 
 **Se o aparelho não tiver essa bússola, a opção "Calibrar GPS" NÃO estará disponível** nas configurações do app, pois o app realiza essa verificação antes de apresentar a opção ao prestador.
 
-![image.png](/.attachments/image-96e8820d-044e-4645-aec8-173a5c232f7a.png =250x)
+<img src="./.attachments/image-96e8820d-044e-4645-aec8-173a5c232f7a.png" width="250">
 
 - Após isso, bastar seguir as orientações apresentadas na tela, e verificar se a mensagem "Precisão do GPS" é alterada para "Alta". Veja imagem abaixo:
 
-![image.png](/.attachments/image-332ebfe6-b64f-4ef8-a9b4-7871eba95966.png =250x)
+<img src="./.attachments/image-332ebfe6-b64f-4ef8-a9b4-7871eba95966.png" width="250">
 
 - Talvez seja necessário repetir o processo algumas vezes, para melhorar a precisão da bussola do GPS.
 
@@ -73,7 +73,7 @@ O usuário pode escolher entre essas opções:
 
 *(veja imagem de exemplo abaixo, pode ser diferente em outros celulares)*.
 
-![image.png](/.attachments/image-943a9145-e2ee-40d4-bd10-9b320f80de09.png =350x)
+<img src="./.attachments/image-943a9145-e2ee-40d4-bd10-9b320f80de09.png" width="350">
 
 Para que o app funcione corretamente, o prestador (principalmente) precisa escolher a opção **"PERMITIR O TEMPO TODO"**. 
 Atenção: Não marque a opção "apenas durante o uso" e muito menos a opção "negar".
@@ -82,7 +82,7 @@ Caso não lembre qual opção foi escolhida, ou queira confirmar, é possível v
 Segue um exemplo do caminho para fazer essa verificação:
 **No Android acesse: => Configurações -> Aplicativos -> {*Nome do app do prestador*} -> Permissões -> "Local"**
 
-![image.png](/.attachments/image-4face85e-f43e-4f74-92eb-900e11b91151.png =250x)
+<img src="./.attachments/image-4face85e-f43e-4f74-92eb-900e11b91151.png" width="250">
 
 **Atenção:** Lembrando que cada celular pode ser diferente, e algumas versões podem não apresentar essas opções.
 

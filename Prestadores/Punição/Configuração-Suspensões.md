@@ -13,13 +13,13 @@ Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/gC
 
 Para configurar como serão realizadas as suspensões baseadas nas pontuações, conforme explicadas no tópico [**Configuração Pontuação**](/Prestadores/Punição/Configuração-Pontuação), é necessário acessar o menu "Prestadores > Punição > Configuração Suspensões".
 
-![image.png](/.attachments/image-12c9e114-2882-4637-bd9e-ee1df33f6c81.png =200x)
+<img src="./.attachments/image-12c9e114-2882-4637-bd9e-ee1df33f6c81.png" width="200">
 
 Após acessar esse menu, será apresentada a tela "Gravar Configuração de Suspensão", conforme imagem abaixo:
 
-![image.png](/.attachments/image-1afca7a3-2bde-4a64-ae91-e4479f6943e4.png)
+<img src="./.attachments/image-1afca7a3-2bde-4a64-ae91-e4479f6943e4.png">
 
-![image.png](/.attachments/image-4780cd89-fd3c-4801-a4dd-b5a242e945f8.png)
+<img src="./.attachments/image-4780cd89-fd3c-4801-a4dd-b5a242e945f8.png">
 
 
 1- **ID:** Número identificador, gerado automaticamente pelo sistema.
@@ -58,16 +58,16 @@ Após acessar esse menu, será apresentada a tela "Gravar Configuração de Susp
 
 - **Marcar "Ativo"**: Primeiramente, para facilitar o entendimento das regras, recomendamos sempre marcar a opção **"Ativo"**, antes de configurar os campos, pois assim, conforme for digitando as informações nos campos, o sistema irá apresentar como funcionará a regra com base no que foi informado, dentro do próprio quadro do item (parte inferior). Veja exemplo abaixo:
 
-![image.png](/.attachments/image-9f9b7003-4a83-4121-997a-f7b1f61f2efd.png =400x)
+<img src="./.attachments/image-9f9b7003-4a83-4121-997a-f7b1f61f2efd.png" width="400">
 
 - **Suspensão Temporária**: Caso queira utilizar a "Suspensão Temporária", ao marcar a opção, serão apresentados novos "quadros" para preenchimento, e a descrição da regra será acrescentada com essas outras informações. Veja exemplo abaixo:
 
-![image.png](/.attachments/image-d4412801-2fe7-4a13-b31e-133d5be79569.png =400x)
+<img src="./.attachments/image-d4412801-2fe7-4a13-b31e-133d5be79569.png" width="400">
 
 - **Tipo Prazo Suspensão**: Esse campo faz parte da "Suspensão temporária", e pode ser preenchido com as opções "Dias" ou "Horas", conforme imagem abaixo.
 Lembrando que o próximo campo (Prazo Suspensão) está vinculado ao "tipo", portanto ele deve ser preenchido conforme escolhido no tipo, ou seja, em "Dias" ou "Horas". 
 
-![image.png](/.attachments/image-a4800ddd-4528-49a5-a913-1c1888a823d0.png =400x)
+<img src="./.attachments/image-a4800ddd-4528-49a5-a913-1c1888a823d0.png" width="400">
 
 - **Pontos após Término da Suspensão**: Nesse campo, é possivel definir quantos pontos o prestador voltará a ter após terminar a supensão. 
 - **Lembrando** que alguns tipos de suspensão, apresentam a opção de **"Pontos GANHOS Após Término da Suspensão"**, nesse caso deve ser informado a quantidade de pontos que será **"somada"** ao total de pontos que esse prestador já possui.
@@ -76,7 +76,7 @@ Lembrando que o próximo campo (Prazo Suspensão) está vinculado ao "tipo", por
 
 Também é possível verificar a lista de todas as "regras de suspensões" cadastradas, mais abaixo na mesma tela. Pode-se utilizar filtos para auxiliar na identificação, caso tenha várias já cadastradas, e também editá-las ou exclui-las se necessário.
 
-![image.png](/.attachments/image-7aba47f8-cc37-4f4c-b810-63e3d89209c8.png)
+<img src="./.attachments/image-7aba47f8-cc37-4f4c-b810-63e3d89209c8.png">
 
 1- **Editar:** Caso queira alterar as informações de uma regra cadastrada, ou apenas consultar todos os detalhes dela, clique nesse ícone que representa uma "pequena caneta", na linha da Regra de Suspensão desejada.
 
@@ -98,9 +98,9 @@ Nesse caso de Suspensão, o sistema assumirá a seguinte situação para os pres
 
 Note na imagem abaixo, que a própria tela apresenta em cada quadro, como funcionará a regra para casa um dos itens, tornando assim mais compreensível para o administrador, no momento em que estiver configurando as regras de suspensões.
 
-![image.png](/.attachments/image-68e2663f-80b9-4a19-94f0-6e73df60eb6d.png)
+<img src="./.attachments/image-68e2663f-80b9-4a19-94f0-6e73df60eb6d.png">
 
-![image.png](/.attachments/image-12e5cd32-4769-4004-b4e1-c3f777c544d3.png)
+<img src="./.attachments/image-12e5cd32-4769-4004-b4e1-c3f777c544d3.png">
 
 - **Atenção:** Essa é apenas uma sugestão de configuração para ter um "ponto de partida". Cabe a cada administrador saber o que é melhor para sua plataforma, caso queira trabalhar com as "Punições".
 

@@ -11,7 +11,7 @@ Para configurar essas opções no sistema é necessário seguir alguns passos:
 
 Para auxiliar, abaixo criamos um exemplo de serviço de Entrega.
 
-![image.png](/.attachments/image-9a8d7f7f-b004-454f-a998-9ce85482b2d3.png)
+<img src="./.attachments/image-9a8d7f7f-b004-454f-a998-9ce85482b2d3.png">
 
 1- **ID**: Número identificador, gerado automaticamente pelo sistema.
 
@@ -43,7 +43,7 @@ Para auxiliar, abaixo criamos um exemplo de serviço de Entrega.
 Após criar o Serviço de Entrega, é necessário acessar o menu "Serviços por Região", e configurar os detalhes e valores desse tipo de serviço, para cada região atendida (e criadas) em sua plataforma.
 Abaixo tem um exemplo de alguns detalhes que cadastramos nesse exemplo. Mas para ter as informações de cada item dessa tela, acesse a página [Serviços por Região clicando aqui](/SERVIÇOS/Serviços-Por-Região).
 
-![image.png](/.attachments/image-5061c11b-3691-4b58-82f8-5be514415dd1.png)
+<img src="./.attachments/image-5061c11b-3691-4b58-82f8-5be514415dd1.png">
 
 Após configurar o Serviço por Região, conforme suas necessidades, será necessário vincular os prestadores para esse serviço.
 
@@ -54,7 +54,7 @@ Para aprovar para o serviço o caminho é:
 **"Menu > Prestadores > Listar > Filtrar pelo prestador > Botão Ações > Aprovar"**
 Após isso, marcar o **Serviço de Entrega** que este prestador deverá atender e clicar em **"Gravar Serviços"**
 
-![image.png](/.attachments/image-99e8f971-2ef8-49e2-b5c4-6c378d6a2464.png)
+<img src="./.attachments/image-99e8f971-2ef8-49e2-b5c4-6c378d6a2464.png">
 
 Após isso, o serviço de entrega estará disponivel para solicitação através do app, ou via web (para clientes que possuem o link da sua plataforma), e os prestadores estarão aptos a receberem chamadas desse tipo de serviço. 
 
