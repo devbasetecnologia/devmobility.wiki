@@ -56,4 +56,4 @@ Ex: em uma corrida de 10 minutos, o sistema fará uma contagem regressiva, sem u
 - A utilização do Google nos demais campos, pode gerar maiores gastos devido a quantidade de consultas que será realizada na conta. 
 
 .
-Copyright © 2019 DevBase Tecnologia. Todos os direitos reservados.
+

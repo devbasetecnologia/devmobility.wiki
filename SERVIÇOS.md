@@ -31,7 +31,7 @@ O caminho para acessar essa tela é: **Configurações > Serviços > Serviços**
 <img src="./.attachments/image-2aabadf4-16e8-48a0-86c7-e727b38aa443.png" width="200">
 ...
 
-##**Opçôes dos tipos de serviços**
+## **Opçôes dos tipos de serviços**
 
 
 <img src="./.attachments/image-75d609de-c714-44c9-a9ff-8c7a3329d6a0.png">
@@ -66,7 +66,7 @@ Quando o usuário clicar em cima do nome do serviço (X, nesse exemplo), será a
 
 19- **Gravar**: Após informar todos os campos (ou alterar os desejados), clique no botão "Gravar" para salvar o Serviço.
 
-##**Serviços Cadastrados**
+## **Serviços Cadastrados**
 
 <img src="./.attachments/image-5b484e92-c106-4826-91d3-2c38054371cc.png">
 
@@ -79,4 +79,4 @@ Quando o usuário clicar em cima do nome do serviço (X, nesse exemplo), será a
 
 
 .
-Copyright © 2019 DevBase Tecnologia. Todos os direitos reservados.
+

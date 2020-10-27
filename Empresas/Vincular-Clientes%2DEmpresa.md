@@ -49,4 +49,4 @@ Após acessar esse menu, o sistema apresentará a tela de Vincular Clientes a Em
 **Atenção: se o vínculo em questão já tiver sido utilizado no sistema, ou criado solicitações com ele, por segurança o sistema NÃO permitirá a sua exclusão.**
 
 .
-Copyright © 2019 DevBase Tecnologia. Todos os direitos reservados.
+

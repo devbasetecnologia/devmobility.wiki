@@ -30,4 +30,3 @@ Dentro do menu "Punição", podemos encontrar os seguintes Submenus:
 
 .
 .
-Copyright © 2019 DevBase Tecnologia. Todos os direitos reservados.

@@ -2,12 +2,12 @@
 
 [[_TOC_]]
 
-##**Quais são os requisitos mínimos de sistema para o aplicativo do Prestador?**
+## **Quais são os requisitos mínimos de sistema para o aplicativo do Prestador?**
 R: A versão mínima do sistema Android é a 4.4.
 
 Qualquer aparelho Android operacional que esteja nesta versão do sistema ou superior deve ser capaz de executar o aplicativo corretamente, só é necessário que sejam concedidas as permissões que o app solicita, e o GPS do aparelho deve estar configurado com o modo de alta precisão e capaz de detectar a localização do aparelho corretamente.
 
-##**Como remover o banner azul na tela do mapa?**
+## **Como remover o banner azul na tela do mapa?**
 R: Ao abrir o aplicativo do prestador, pode ser que apareça um banner azul no aplicativo, na parte superior da tela do mapa:
 
 "Precisamos adicionar o aplicativo na lista de não monitorados para otimização de energia. Toque aqui para configurar"
@@ -27,7 +27,7 @@ A seguir, exemplo da configuração sendo feita em um aparelho Xiaomi Redmi Note
 ![ezgif-2-89285a0b70f7.gif](/.attachments/ezgif-2-89285a0b70f7-b976197a-594d-4f52-ade1-417e8792adea.gif =350x)
 
 
-##**Posso cadastrar veículos de tipo diferente? (por ex., carro e moto)**
+## **Posso cadastrar veículos de tipo diferente? (por ex., carro e moto)**
 
 O prestador consegue cadastrar pelo app veículos de qualquer tipo (carro e moto, por ex), porém não é possível aprovar veículos de tipos diferentes, simultaneamente.
 
@@ -45,7 +45,7 @@ Para fazer isso, o procedimento é:
 - Liberar os serviços desejados para o motoristas (serão listados agora apenas os serviços para o novo tipo de veículos escolhido);
 - Aprovar o prestador;
 
- ##**Como funciona o recurso de abrir o aplicativo de mapas (GPS) durante a corrida?**
+ ## **Como funciona o recurso de abrir o aplicativo de mapas (GPS) durante a corrida?**
 
 Existe uma configuração no painel do adm, em **Configurações > Sistema**, que define o seguinte:
 
@@ -65,7 +65,7 @@ Se essa opção for desmarcada, existem duas possibilidades de comportamento:
 
 - se não for definido mapa nenhum na configuração **Aplicativo mapa**, nenhum mapa é aberto
 
-##**Orientações específicas para usuários de celulares da marca Xiaomi**
+## **Orientações específicas para usuários de celulares da marca Xiaomi**
 
 Os celulares da marca “Xiaomi” normalmente necessitam de algumas configurações adicionais, para o correto funcionamento dos aplicativos (cliente e principalmente o do prestador).
 Para evitar problemas de comunicação e ausência de recebimento de chamadas de corrida no aplicativo do prestador, siga as orientações conforme as imagens abaixo:
@@ -102,7 +102,7 @@ Para evitar problemas de comunicação e ausência de recebimento de chamadas de
 
  <img src="./.attachments/image-a6a730fd-f594-414c-b41c-e8732fe660d4.png">
 
-##**Permissão para o app acessar o local do dispositivo**
+## **Permissão para o app acessar o local do dispositivo**
 
 ***Leia mais informações no tópico: [Permissão para o app acessar o local do dispositivo](/Permissão-para-o-app-acessar-o-local-do-dispositivo).***
 
@@ -129,7 +129,7 @@ Segue um exemplo do caminho para fazer essa verificação:
 
 **Atenção:** Lembrando que cada celular pode ser diferente, e algumas versões podem não apresentar essas opções.
 
-##**Problemas com o Google Play Services**
+## **Problemas com o Google Play Services**
 
 Caso apareça uma mensagem ao tentar utilizar o App (tanto no motorista, como também no Cliente), informando que **"o app ... está com problemas com o Google Play Services"** (ver imagem exemplo abaixo), orientamos a atualizar o google play services, e todos os apps relacionados com os serviços do google. Isso deve solucionar o erro e eliminar a mensagem.
 

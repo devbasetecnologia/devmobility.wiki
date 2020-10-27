@@ -26,5 +26,5 @@ Ou [clique aqui para ver o video sobre Tipo.](https://youtu.be/IAggBW01fq0)
 :::
 
 .
-Copyright © 2019 DevBase Tecnologia. Todos os direitos reservados.
+
 

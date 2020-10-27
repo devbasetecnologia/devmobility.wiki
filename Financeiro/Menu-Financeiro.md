@@ -44,7 +44,7 @@ Dessa forma a plataforma "deixará" de receber esse valor (no caso receberá "a 
 9- **Gravar:** Para incluir um novo registro, basta popular cada um dos campos, e **Gravar**.
 
 
-##**Relação de Tipos de pagamento**
+## **Relação de Tipos de pagamento**
 No final da tela, existe uma Grid que lista os Serviços por Região já cadastrados. 
 - **Atenção:** Os registros que não tem o ícone de excluir, são obrigatórios no sistema, eles não devem ser editados, apenas inativados caso o administrador do sistema não queira utilizar esse tipo de pagamento.
 
@@ -110,4 +110,4 @@ As telas acessadas através do menu **Financeiro** chamadas de **Hist. Saldo Pre
 Na mesma página existe uma explicação detalhada sobre os motivos encontrados em cada registro de histórico.
 
 .
-Copyright © 2019 DevBase Tecnologia. Todos os direitos reservados.
+

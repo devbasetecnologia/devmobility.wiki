@@ -7,7 +7,7 @@ O sistema possui um menu onde é possível realizar as configurações de vário
 
 <img src="./.attachments/image-ec89c72b-50e5-4597-9613-cb9df5e8bb72.png">
 
-##**Submenus do menu "Configurações"**
+## **Submenus do menu "Configurações"**
 
 - Sistema: Tela para configurar inúmeras funcionalidades e parâmetros, que tem impacto a nível de sistema, verifique o tópico [**"Configurações Sistema"**](/Configurações/Configurações-Sistema), para mais informações.
 
@@ -23,4 +23,3 @@ O sistema possui um menu onde é possível realizar as configurações de vário
 
 .
 .
-Copyright © 2019 DevBase Tecnologia. Todos os direitos reservados.

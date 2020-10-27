@@ -5,7 +5,7 @@
 
 O sistema possui a tela para controle de mensagens do SAC, que permite que clientes (passageiros) e prestadores (motoristas) possam relatar algum fato ocorrido ou entrar em contato com os administradores da plataforma.
 
-##**Funcionamento nos apps**
+## **Funcionamento nos apps**
 Para que um cliente ou prestador envie uma mensagem para o SAC da plataforma, o caminho é o mesmo nos respectivos apps. Menu "Configurações > Fale conosco".
 
 <img src="./.attachments/image-691e98b4-93f0-43a7-ada0-49994fc4d8c7.png" width="250">.> .> .> .> <img src="./.attachments/image-7728bb9c-ec3c-4f2c-9c06-0606254e574f.png" width="246">
@@ -19,7 +19,7 @@ Após clicar em "Enviar Mensagem", o usuário receberá uma confirmação, confo
 
 <img src="./.attachments/image-c38c00d5-1487-4912-bad1-a7e66f01d2c5.png" width="350">
 
-##**Recebimento de mensagem no SAC**
+## **Recebimento de mensagem no SAC**
 
 Quando uma ocorrência é relatada, o sistema envia um e-mail com os dados do usuário em questão (nome, telefone, e email) caso estejam cadastrados, além do assunto e mensagem, para a conta de e-mail cadastrado na tela de configurações do sistema.
 Consultem em: **Menu > Configurações > Sistema > no campo "E-mail SAC"**:
@@ -30,7 +30,7 @@ Consultem em: **Menu > Configurações > Sistema > no campo "E-mail SAC"**:
 
 <img src="./.attachments/image-b2783660-7ff2-478c-9ffe-99eaaba6e6e1.png" width="450">
 
-##**Tela do SAC na plataforma**
+## **Tela do SAC na plataforma**
 
 Além do e-mail enviado, um registro é gerado para verificação, análise e consulta. É possível acessar esses registros através do menu: "Gestão de Relacionamentos > SAC"
 
@@ -76,7 +76,7 @@ Apenas digite o texto desejado, e clique em "Enviar Resposta".
 
 
 
-##**Resposta recebida no app**
+## **Resposta recebida no app**
 
 Quando a resposta é enviada, o usuário solicitante (passageiro ou prestador) irá receber um alerta de notificação no "sino" localizado no canto superior direito do aplicativo, como nas imagens de exemplo abaixo:
 

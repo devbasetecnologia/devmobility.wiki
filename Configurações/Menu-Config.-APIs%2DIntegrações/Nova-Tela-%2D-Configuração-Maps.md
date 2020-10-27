@@ -86,4 +86,4 @@ Ao clicar no ícone correspondente a linha da "api" HERE, será necessário info
 - A utilização do Google nos demais campos, pode gerar maiores gastos devido a quantidade de consultas que será realizada na conta. 
 
 .
-Copyright © 2019 DevBase Tecnologia. Todos os direitos reservados.
+

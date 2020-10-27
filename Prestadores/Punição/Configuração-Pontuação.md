@@ -50,7 +50,7 @@ Após acessar esse menu, será apresentada a tela "Gravar Configuração da Pont
 11- **Gravar**: Após informar os campos necessários, clique em "Gravar", para salvar as informações e assim cadastrar a pontuação.
 
 
-##**Pontuações cadastradas**
+## **Pontuações cadastradas**
 
 Também é possível verificar a lista de todas as "pontuações" cadastradas, mais abaixo na mesma tela. Pode-se utilizar filtos para auxiliar na identificação, caso tenha várias cadastradas, e também editá-las ou exclui-las se necessário.
 
@@ -62,7 +62,7 @@ Também é possível verificar a lista de todas as "pontuações" cadastradas, m
 
 
 
-#**Exemplo de Configuração Pontuação**
+# **Exemplo de Configuração Pontuação**
 
 Abaixo segue um exemplo de Configuração da pontuação, caso queira começar a utilizar em sua plataforma.
 Nesse caso de pontuação, o sistema assumirá a seguinte situação:
@@ -77,7 +77,7 @@ Nesse caso de pontuação, o sistema assumirá a seguinte situação:
 Resumindo, dessa forma que está configurado, o prestador será punido quando "Cancelar" e "Não aceitar" as solicitação. Não ganhará pontos ao apenas aceitar, e somente ganhará 1 ponto ao finalizar uma solicitação. Ou seja, se ele cancelar uma solicitação (4 pontos negativos), ele terá que Finalizar pelo menos 4 solicitações para "compensar" esse cancelamento e "recuperar" a sua pontuação.
 **Lembrando**, conforme explicado mais acima, o sistema NÃO punirá o prestador que "Cancelar" ou "Não aceitar" uma solicitação, caso ele já esteja "em andamento" em outra solicitação.
 
-#**Pontos do prestador**
+# **Pontos do prestador**
 
 Dentro do detalhe do prestador, é possivel verificar a quantidade de pontos que ele possui, bem como alterar se necessário.
 Acesse o detalhe do prestador, no menu "Prestador > Listar > Ações (na linha do prestador desejado) > "Aprovar/Detalhe" (primeira opção)"
@@ -92,7 +92,7 @@ Sempre que um prestador é cadastrado na plataforma, por padrão, o sistema já 
 
 3- **Suspenso Punição:** Também apenas informativo. Caso este campo esteja marcado, significa que o prestador está atualmente "suspenso" devido alguma punição.
 
-#**App do prestador**
+# **App do prestador**
 
 O prestador pode verificar a sua pontuação, bem como o histórico e também as regras de punição através do próprio app, sempre que precisar.
 No app do prestador, essa informação fica no menu "Financeiro".
@@ -111,11 +111,10 @@ Nessa tela, além da relação de pontos recebidos por cada solicitação, é po
 - Também é exibido todas as **regras de suspensão** que estão vigente no sistema, para que o prestador consiga acompanhar em quais regras ele possa estar "ficando" e não tenha dúvida de como trabalhar da melhor forma possível.
 
 
-#**Configuração da Suspensão**
+# **Configuração da Suspensão**
 
 Para configurar como serão realizadas as suspensões baseadas nas pontuações que foram explicadas acima, é necessário acessar o menu **"Prestadores > Punição > Configuração Suspensões"**.
 Verifique as explicações sobre essa tela na nossa wiki especifica sobre [**Configuração Suspensões, ou clique aqui**](/Prestadores/Punição/Configuração-Suspensões).
 
 .
 .
-Copyright © 2019 DevBase Tecnologia. Todos os direitos reservados.

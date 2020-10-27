@@ -5,7 +5,7 @@
 O sistema permite configurar serviços (categorias) específicos para Entregas. Com isso é possível tratar os serviços de entregas de forma parecida com os serviços de transporte de passageiros, mas com algumas diferenças que podem ser importantes para o atendimento deste tipo de serviço.
 
 Para configurar essas opções no sistema é necessário seguir alguns passos:
-###**Criar um serviço com a opção de "Entrega" marcada:**
+### **Criar um serviço com a opção de "Entrega" marcada:**
 
 **Menu > Configurações > Serviços**
 
@@ -38,7 +38,7 @@ Para auxiliar, abaixo criamos um exemplo de serviço de Entrega.
 
 12- **Gravar**: Após informar todos os campos (ou alterar os desejados), clicamos no botão "Gravar" para salvar o Serviço de Entrega.
 
-###**Configurar o preço do produto ou serviço na tela [Serviços Por Região](/SERVIÇOS/Serviços-Por-Região)**
+### **Configurar o preço do produto ou serviço na tela [Serviços Por Região](/SERVIÇOS/Serviços-Por-Região)**
 
 Após criar o Serviço de Entrega, é necessário acessar o menu "Serviços por Região", e configurar os detalhes e valores desse tipo de serviço, para cada região atendida (e criadas) em sua plataforma.
 Abaixo tem um exemplo de alguns detalhes que cadastramos nesse exemplo. Mas para ter as informações de cada item dessa tela, acesse a página [Serviços por Região clicando aqui](/SERVIÇOS/Serviços-Por-Região).
@@ -47,7 +47,7 @@ Abaixo tem um exemplo de alguns detalhes que cadastramos nesse exemplo. Mas para
 
 Após configurar o Serviço por Região, conforme suas necessidades, será necessário vincular os prestadores para esse serviço.
 
-###**Vincular um (no mínimo) ou vários prestadores (pelo app) e aprovar para o serviço em questão.**
+### **Vincular um (no mínimo) ou vários prestadores (pelo app) e aprovar para o serviço em questão.**
 
 Para aprovar para o serviço o caminho é:
 
@@ -60,7 +60,7 @@ Após isso, o serviço de entrega estará disponivel para solicitação através
 
 
 
-Copyright © 2019 DevBase Tecnologia. Todos os direitos reservados.
+
 
 
 

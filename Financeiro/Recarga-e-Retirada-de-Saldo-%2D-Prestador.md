@@ -1,11 +1,11 @@
 [[_TOC_]]
 
-#**Realizar Recarga ou solicitar retirada de saldo**
+# **Realizar Recarga ou solicitar retirada de saldo**
 
 É possível fazer a recarga para o Prestador tanto pelo aplicativo quanto pela área do administrador. Assim como um prestador também pode solicitar a "retirada de saldo" através do seu app.
 Abaixo encontra-se um passo a passo de como se adicionar um valor ao saldo do prestador através da recarga, e o funcionamento da retirada de saldo através do app.
 
-##**Recarga através do app do Prestador**
+## **Recarga através do app do Prestador**
 
 No menu do prestador, é necessário tocar na opção **Financeiro** como demonstra a imagem abaixo
 <img src="./.attachments/image-3d7d9100-58c9-4363-b0dd-094fe90ecc94.png" width="240">
@@ -15,7 +15,7 @@ Na tela que irá abrir, o prestador dever clicar em **Adcionar Saldo**
 Uma nova tela será aberta onde ele poderá escolher o valor e a forma de pagamento (cartão) que ele usará para pagar pelo saldo que será creditado a ele.
 <img src="./.attachments/image-21cf73e6-392d-43be-ae99-ff31310f322f.png" width="240">   <img src="./.attachments/image-2850a781-6f2b-484e-96ff-3e1477169d3a.png" width="240">  <img src="./.attachments/image-e206a66d-4444-4cad-88f4-89950093ff5a.png" width="240">
 
-##**Painel do Administrador**
+## **Painel do Administrador**
 
 Através do painel do administrador, no menu **Prestador> Listar** utilize os filtros para encontrar o prestador desejado, e clicando no botão **Ações** escolha a opção **Realizar Acerto**.
 Escolha o Tipo de pagamento desejado (não é possível realizar um pagamento por cartão de crédito no painel do administrador), o valor e a operação. Para **ADICIONAR** um saldo a prestador, escolha a operação **Adicionar ao Saldo**.
@@ -23,7 +23,7 @@ Após gravar o prestador terá este valor adicionado ao seu saldo. O vídeo abai
 ![QAImH88oUD.gif](/.attachments/QAImH88oUD-2cd2e7f1-8958-4bc9-b38c-88f8e84b0391.gif)
 Caso o saldo esteja negativo anteriormente, a tela irá trazer automaticamente a operação preenchida como **Adicionar ao Saldo** e o valor suficiente para **zerar** o saldo, podendo ser alterado para o valor que o administrador desejar
 
-##**Prestador Solicitar Retirada de saldo através do app**
+## **Prestador Solicitar Retirada de saldo através do app**
 
 O prestador também pode solicitar a "retirada de saldo" através do seu app.
 Para liberar essa opção no app do prestador, primeiramente é necessário marcar o item **"Exibe Retirar Saldo (Prestador)"**, no menu "Configurações > Sistema", e clicar em "Gravar". Veja abaixo:
@@ -60,4 +60,3 @@ Após isso, basta o admin da plataforma realizar o acerto conforme sua necessida
 
 .
 .
-Copyright © 2019 DevBase Tecnologia. Todos os direitos reservados.

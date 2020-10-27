@@ -7,8 +7,7 @@ Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/R9
 :::
 - **Atenção: Menu - "Prestadores > Consulta de Documentos"**
 
-#**Consulta de Documentos**
+# **Consulta de Documentos**
 
 .
 .
-Copyright © 2019 DevBase Tecnologia. Todos os direitos reservados.

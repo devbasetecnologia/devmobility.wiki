@@ -115,5 +115,5 @@ No menu **Prestadores > Prestadores Inadimplentes** é possível ver quais são 
 Esta tela mostra quanto deveria ser pago para os prestadores filtrados no período selecionado. Para mais detalhes veja esta documentação: [Financeiro Prestadores](https://dev.azure.com/devbasetecnologia/cluber/_wiki/wikis/cluber.wiki/69/Financeiro-Prestadores)
 
 
-Copyright © 2019 DevBase Tecnologia. Todos os direitos reservados.
+
 

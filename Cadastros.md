@@ -1,6 +1,6 @@
 [[_TOC_]]
 
-#**Menu Cadastros**
+# **Menu Cadastros**
 
 Menu destinado aos Cadastros de diversos itens do sistema.
 
@@ -20,4 +20,3 @@ Verifique os tópicos referente a esse menu, no indice ao lado (esquerdo), confo
 
 .
 .
-Copyright © 2019 DevBase Tecnologia. Todos os direitos reservados.

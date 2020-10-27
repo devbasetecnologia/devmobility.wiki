@@ -7,7 +7,7 @@ Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/nd
 :::
 - **Atenção: Menu - "Dashboard > (Ver submenus)"**
 
-#**Dashboards**
+# **Dashboards**
 
 O menu "Dashboards" tem 3 tipos diferentes de dashboards, com informações "separadas", para facilitar a visualização e agilizar na identificação dos itens e números registrados na plataforma.
 
@@ -16,7 +16,7 @@ O menu "Dashboards" tem 3 tipos diferentes de dashboards, com informações "sep
 - **Clientes:** Informações focadas principalmente em clientes.
 
 
-##**Resumo dos campos das Dashboards**
+## **Resumo dos campos das Dashboards**
 
 Cada Dashboard possue filtros (parte superior) e campos ("Caixinhas") diferentes, com informações referente ao dashboard escolhido. Verifique a informação que deseja consultar e escolha a dashboard que melhor atender.
 Abaixo segue um resumo sobre os campos disponíveis nas dashboards.
@@ -41,7 +41,7 @@ Abaixo segue um resumo sobre os campos disponíveis nas dashboards.
 
 <img src="./.attachments/image-d373bfde-0bbb-4ef6-ba57-d946580b24fb.png" width="650">
 
-##**Gráficos**
+## **Gráficos**
 
 Além dos campos informativos, mais abaixo desses campos, é apresentado alguns gráficos no formato "Donut", para facilitar a visualização. Cada gráfico contém um tipo de informação devidamente identificada, tanto no nome do gráfico, como também nas "fatias" e no explicação de cada cor da fatia do gráfico. Veja imagem abaixo de exemplo:
 
@@ -53,4 +53,3 @@ Além dos campos informativos, mais abaixo desses campos, é apresentado alguns 
 <img src="./.attachments/image-657e35f2-5d5b-4abe-be56-d8fd08ca74c2.png" width="500">
 .
 .
-Copyright © 2019 DevBase Tecnologia. Todos os direitos reservados.

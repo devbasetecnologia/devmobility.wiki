@@ -56,4 +56,3 @@ E finalmente clicar no botão **Gravar** que fica localizado no final da tela (a
 Pronto, prestador estará aprovado e apto a realizar corridas.
 
 .
-Copyright © 2019 DevBase Tecnologia. Todos os direitos reservados.

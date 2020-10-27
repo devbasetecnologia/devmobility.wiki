@@ -1,6 +1,6 @@
 [[_TOC_]]
 
-##**Acompanhar Solicitações de Entregas - Cliente Web**
+## **Acompanhar Solicitações de Entregas - Cliente Web**
 
 O cliente pode acessar o sistema pela web, com seu login e senha, e acompanhar as solicitações de entrega.
 Acesse o menu "Acompanhar Entrega" (veja imagem abaixo).
@@ -21,4 +21,3 @@ Nessa tela é possivel acompanhar todas as solicitações realizadas por esse cl
 <img src="./.attachments/image-a334a0cc-e162-4d0c-8f31-2c0c9818e2e8.png">
 
 .
-Copyright © 2019 DevBase Tecnologia. Todos os direitos reservados.

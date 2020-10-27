@@ -15,12 +15,12 @@ Se preferir, [clique aqui para ver um video sobre PLACES](https://youtu.be/cDGBI
 Places da DevBase. 
 Trata-se de um repositório, com os endereços que já foram utilizados em sua plataforma e ficaram gravados em uma base de dados, para otimizar as consultas e diminuir os custos gerados por pesquisas que são mais utilizadas.
 
-##**Como funciona**
+## **Como funciona**
 
 Sempre que uma solicitação é realizada, o sistema verifica se esse endereço já está cadastrado no Places. Se sim, ele utiliza a informação cadastrada nesse repositório. 
 Caso seja um endereço "novo" (que nunca tenha sido solicitado), o sistema cadastra essas informações nesse repositório para solicitações futuras.
 
-##**Alterando / Corrigindo um endereço**
+## **Alterando / Corrigindo um endereço**
 
 Se necessário, é possível alterar um endereço que não esteja aparecendo corretamente ao solicitar uma corrida.
 Para fazer isso, primeiramente é necessário ter "em mãos" o endereço com a sua latitude e longitude corretos. 
@@ -60,4 +60,3 @@ Nesse caso, **NÃO se deve apagar as informações do campo "PlacesID"**.
 
 
 .
-Copyright © 2019 DevBase Tecnologia. Todos os direitos reservados.

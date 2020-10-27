@@ -1,6 +1,6 @@
 [[_TOC_]]
 
-##**Solicitar Nova Entrega**
+## **Solicitar Nova Entrega**
 
 Após logar no sistema, o cliente pode solicitar uma nova entrega, clicando no menu lateral "+Nova Entrega". Por padrão, o sistema já apresenta essa tela após logar na plataforma.
 
@@ -15,11 +15,11 @@ Essa tela contém as duas opções de entregas para serem solicitadas:
 2- **Entregas em até 24 hrs**: Trata-se das entregas de cargas e pacotes de maior volume e/ou dimensão. Dependendo do horário da solicitação, a entrega pode ser realizada no mesmo dia, caso contrário será no dia seguinte (salvo algumas excessões). Recomendamos sempre consultar a disponibilidade na cidade de origem.
 
 
-##**Solicitando uma entrega em até 24 hrs**
+## **Solicitando uma entrega em até 24 hrs**
 
 Após clicar na opção "Entregas em até 24hrs, será apresentado a tela conforme imagem abaixo:
 
-###**Coleta**
+### **Coleta**
 
 <img src="./.attachments/image-18666a38-589b-4d16-abb3-31aa055440f3.png">
 
@@ -37,7 +37,7 @@ Após clicar na opção "Entregas em até 24hrs, será apresentado a tela confor
 
 6- **Próximo**: Clique aqui para seguir para o próximo passo.
 
-###**Entrega**
+### **Entrega**
 
 <img src="./.attachments/image-1f597bfa-5c50-49c7-b9a2-9d6788811826.png">
 
@@ -51,7 +51,7 @@ Após clicar na opção "Entregas em até 24hrs, será apresentado a tela confor
 
 5- **Próximo**: Clique aqui para seguir para o próximo passo.
 
-###**Mercadorias**
+### **Mercadorias**
 
 <img src="./.attachments/image-6934c4a3-80e9-49ad-a2fd-156cc58ea59c.png">
 
@@ -67,7 +67,7 @@ Após clicar na opção "Entregas em até 24hrs, será apresentado a tela confor
 
 6- **Incluir Mercadoria**: Após preencher todos os campos acima, clique em "Incluir mercadoria". Caso queira informar outros tipos de mercadorias que deverão ser coletados e entregues, basta preencher novamente os campos e clicar novamente em "Incluir mercadoria, caso contrário, basta clicar em "Avançar" no rodapé da tela, para seguir para o final da simulação.
 
-###**Serviços Disponíveis**
+### **Serviços Disponíveis**
 
 <img src="./.attachments/image-12069d48-aafa-4639-9a25-21d3e5693bd7.png">
 
@@ -80,7 +80,7 @@ Aqui já é possível consultar também o valor que ficará a entrega para cada 
 2- **Entrega Amanhã**: Serviço de entrega em até 24hrs dentro da mesma região, e 48 hrs para regiões mais distantes, sempre baseado em dias úteis. Esse tipo de serviço também é utilizado para Volumes maiores.
 
 
-###**Forma de Pagamento** 
+### **Forma de Pagamento** 
 
 <img src="./.attachments/image-a75d0f1a-471b-4fd4-a460-ab1a64672a87.png">
 
@@ -90,7 +90,7 @@ Aqui já é possível consultar também o valor que ficará a entrega para cada 
 
 Após selecionar a forma de pagamento, clique em "Avançar" no rodapé da página, para seguir para a tela de resumo do pedido.
 
-###**Resumo do Pedido**
+### **Resumo do Pedido**
 
 Nessa tela, é possível visualizar e alterar caso necessário, todos os itens do pedido.
 
@@ -104,11 +104,10 @@ Nessa tela, é possível visualizar e alterar caso necessário, todos os itens d
 
 4- **Finalizar Pedido**: Após confirmar todos os dados do resumo do pedido, clique em "Finalizar pedido". 
 
-###**Pedido Finalizado**
+### **Pedido Finalizado**
 
 O sistema apresentará a tela do "Pedido Finalizado", onde é possível ver o "Número do pedido", os pedidos em andamento, os status deles, e também a opção de criar um "Novo Pedido".
 
 <img src="./.attachments/image-510b2177-d748-4d13-99ee-de0a0357a8f4.png">
 
 .
-Copyright © 2019 DevBase Tecnologia. Todos os direitos reservados.

@@ -4,7 +4,7 @@
 
 O sistema possui um relatório para análise de motivos de cancelamento de chamadas, onde é possível identificar porque as solicitações não estão sendo atendidas e finalizadas.
 
-#**Solicitações Análise Canceladas**
+# **Solicitações Análise Canceladas**
 
 Para acessar essa tela, vá em "Relatórios" e depois "Análise Canceladas".
 
@@ -12,7 +12,7 @@ Para acessar essa tela, vá em "Relatórios" e depois "Análise Canceladas".
 
 <img src="./.attachments/image-37f99c11-6305-4211-92cb-12359c03e32d.png">
 
-#**Status de Solicitações Canceladas**
+# **Status de Solicitações Canceladas**
 
 Esse relatório apresenta solicitações canceladas, que ficaram com os seguintes status:
 - Cancelado pelo Cliente
@@ -23,7 +23,7 @@ Esse relatório apresenta solicitações canceladas, que ficaram com os seguinte
 
 <img src="./.attachments/image-d5a8de92-8cef-4860-b530-8f6053041d11.png" width="250">
 
-#**Tela Solicitações Canceladas**
+# **Tela Solicitações Canceladas**
 
 Essa é outra tela do sistema, para verificação de solicitações cancelas. Essa tela contém um pouco menos informações do que a tela de Análise (explicada acima). Para acessar essa tela, vá em "Solicitações" e depois "Canceladas".
 
@@ -31,7 +31,7 @@ Essa é outra tela do sistema, para verificação de solicitações cancelas. Es
 
 <img src="./.attachments/image-f6e1ba37-30c3-4736-ad45-533746f6c3e8.png">
 
-#**Tipos de Solicitações Canceladas**
+# **Tipos de Solicitações Canceladas**
 
 Esse relatório apresenta os 3 tipos de solicitações canceladas.
 - Cancelado pelo Cliente

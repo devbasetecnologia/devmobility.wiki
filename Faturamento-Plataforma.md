@@ -7,21 +7,21 @@ A última versão do sistema possui um dashboard com os dados para o faturamento
 Caminho: **Menu > Fat. Plataforma >**
 <img src="./.attachments/image-00a72fec-23a0-4a0d-abd1-928fd2c5be15.png">
 
-###**Gráfico de linha com a quantidade de motoristas aprovados durante o mês selecionado**
+### **Gráfico de linha com a quantidade de motoristas aprovados durante o mês selecionado**
 <img src="./.attachments/image-36439e33-a8ff-4428-846f-a8446f33064d.png">
 
-###**Dados para geração da Nota Fiscal e Boleto**
+### **Dados para geração da Nota Fiscal e Boleto**
 <img src="./.attachments/image-ce3c629d-3c39-45eb-90f4-39dde508b1f6.png">
 
-###**Valor por motorista, dia do vencimento mensal, adicional e desconto**
+### **Valor por motorista, dia do vencimento mensal, adicional e desconto**
 <img src="./.attachments/image-8adbf135-8c65-4e3f-b001-ac37b4a3fcd3.png">
 
-###**Memória de Cálculo, quantidade média utilizada para o cálculo e valor**
+### **Memória de Cálculo, quantidade média utilizada para o cálculo e valor**
 <img src="./.attachments/image-a1cd0f10-9a0c-493e-8044-2c3a206f7f80.png">
 
-###**Tabela com os registros de faturamento dos meses**
+### **Tabela com os registros de faturamento dos meses**
 <img src="./.attachments/image-363e3173-9a1f-4528-879d-e949f7eeab32.png">
 
 OBS: para os clientes com negociações ou valores fixados, somente esta última tabela com os dados do faturamento serão levando em consideração. Será onde os boletos e faturas de cada mês ficarão armazenados para pagamento e consultas posteriores;
 
-Copyright © 2019 DevBase Tecnologia. Todos os direitos reservados.
+

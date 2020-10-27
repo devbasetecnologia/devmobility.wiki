@@ -7,7 +7,7 @@ Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/wK
 :::
 - **Atenção: Menu> "Clientes > Listar"**
 
-#**Menu Clientes**
+# **Menu Clientes**
 
 Menu destinado às funcionalidades e opções referente aos Clientes.
 
@@ -17,4 +17,3 @@ Acesse o menu: "Clientes", e escolha o submenu desejado.
 
 .
 .
-Copyright © 2019 DevBase Tecnologia. Todos os direitos reservados.

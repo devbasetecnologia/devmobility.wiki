@@ -21,4 +21,3 @@ Caso queira ver um exemplo dos passos de uma simulação de entrega, veja o tóp
 
 .
 .
-Copyright © 2019 DevBase Tecnologia. Todos os direitos reservados.

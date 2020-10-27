@@ -20,4 +20,3 @@ Ou seja, esse admim **precisa ter um "Perfil" com a tela "Dashboard" liberada**.
 
 .
 .
-Copyright © 2019 DevBase Tecnologia. Todos os direitos reservados.

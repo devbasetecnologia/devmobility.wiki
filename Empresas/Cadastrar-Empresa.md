@@ -91,7 +91,7 @@ O quadro mais abaixo apresenta as opções referentes ao "Endereço" da empresa,
 
 31- **Cancelar**: Caso queira cancelar as alterações e informações recem digitadas, clique em Cancelar.
 
-##**Lista de Empresas Cadastradas na Plataforma**
+## **Lista de Empresas Cadastradas na Plataforma**
 
 <img src="./.attachments/image-992161a0-11b6-4445-8e1d-d97221a25cdb.png">
 
@@ -103,4 +103,3 @@ O quadro mais abaixo apresenta as opções referentes ao "Endereço" da empresa,
 **Atenção: se a empresa já tiver vínculos criados, ou solicitações realizadas, por segurança o sistema NÃO permitirá sua exclusão. Para esses casos, apenas "inative" a empresa (desmarcando a opção "Ativo" dentro dos detalhes dela).**
 
 .
-Copyright © 2019 DevBase Tecnologia. Todos os direitos reservados.

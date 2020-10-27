@@ -33,7 +33,7 @@ Para acessar esta tela basta ir em **Prestadores > Financeiro Prestadores**.
 - Prestador: Para analisar o detalhe do prestador; 
 - Histórico do saldo: Será direcionado para a tela "Movimentações Financeiras - Motorista" (menu: Financeiro >[Histórico do Saldo do Prestador](https://dev.azure.com/devbasetecnologia/cluber/_wiki/wikis/cluber.wiki/36/Hist%C3%B3rico-de-Saldo?anchor=painel-do-administrador)).
 
-##**Realizando acertos de múltiplos prestadores**
+## **Realizando acertos de múltiplos prestadores**
 
 Para efetuar o Acerto de múltiplos prestadores, basta selecionar cada prestador que deseja realizar o acerto (conforme mostrado mais acima, na opção "Selecionar Individualmente"), e pressionar uma das opções, conforme imagem abaixo:
 
@@ -55,4 +55,4 @@ Uma mensagem de confirmação aparecerá, para prosseguir basta confirmar que de
 
 .
 .
-Copyright © 2019 DevBase Tecnologia. Todos os direitos reservados.
+

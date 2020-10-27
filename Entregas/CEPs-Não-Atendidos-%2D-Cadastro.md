@@ -7,7 +7,7 @@ Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/YK
 :::
 - **Atenção: Menu - "Cadastros > Entregas > CEPs não Atendidos"**
 
-#**Cadastro de CEP não atendido**
+# **Cadastro de CEP não atendido**
 
 O sistema permite que sejam cadastrados (e alterados) CEPs não atendidos para entrega.
 
@@ -32,4 +32,3 @@ Após acessar esse menu, será apresentada uma tela conforme imagem abaixo, com 
 6- **Deletar**: Caso queira excluir um CEP cadastrado, clique na palavra "Deletar" da linha correspondente.
 
 .
-Copyright © 2019 DevBase Tecnologia. Todos os direitos reservados.

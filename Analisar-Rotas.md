@@ -29,4 +29,3 @@ Por padrão, assim que essa tela é apresentada, o sistema traz as 3 rotas marca
 
 
 
-Copyright © 2019 DevBase Tecnologia. Todos os direitos reservados.

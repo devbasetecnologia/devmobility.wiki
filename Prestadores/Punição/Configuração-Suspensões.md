@@ -54,7 +54,7 @@ Após acessar esse menu, será apresentada a tela "Gravar Configuração de Susp
 
 12- **Gravar**: Após informar os campos necessários, clique em "Gravar", para salvar as informações e assim cadastrar as regras da suspensão.
 
-##**Dica para configuração de uma nova regra**
+## **Dica para configuração de uma nova regra**
 
 - **Marcar "Ativo"**: Primeiramente, para facilitar o entendimento das regras, recomendamos sempre marcar a opção **"Ativo"**, antes de configurar os campos, pois assim, conforme for digitando as informações nos campos, o sistema irá apresentar como funcionará a regra com base no que foi informado, dentro do próprio quadro do item (parte inferior). Veja exemplo abaixo:
 
@@ -72,7 +72,7 @@ Lembrando que o próximo campo (Prazo Suspensão) está vinculado ao "tipo", por
 - **Pontos após Término da Suspensão**: Nesse campo, é possivel definir quantos pontos o prestador voltará a ter após terminar a supensão. 
 - **Lembrando** que alguns tipos de suspensão, apresentam a opção de **"Pontos GANHOS Após Término da Suspensão"**, nesse caso deve ser informado a quantidade de pontos que será **"somada"** ao total de pontos que esse prestador já possui.
 
-##**Regras de Suspensões cadastradas**
+## **Regras de Suspensões cadastradas**
 
 Também é possível verificar a lista de todas as "regras de suspensões" cadastradas, mais abaixo na mesma tela. Pode-se utilizar filtos para auxiliar na identificação, caso tenha várias já cadastradas, e também editá-las ou exclui-las se necessário.
 
@@ -83,7 +83,7 @@ Também é possível verificar a lista de todas as "regras de suspensões" cadas
 2- **Excluir:** Caso queira excluir uma Regra existente, clique nesse ícone que representa uma "lixeira", na linha da Regra desejada.
 
 
-#**Exemplo de Configuração de Suspensão**
+# **Exemplo de Configuração de Suspensão**
 
 Abaixo segue um exemplo de Configuração de Suspensão, caso queira começar a utilizar em sua plataforma.
 Não esqueça de seguir a **"Dica"** que foi explicada acima.
@@ -107,4 +107,3 @@ Note na imagem abaixo, que a própria tela apresenta em cada quadro, como funcio
 
 .
 .
-Copyright © 2019 DevBase Tecnologia. Todos os direitos reservados.

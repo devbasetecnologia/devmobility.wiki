@@ -6,7 +6,7 @@ Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/8A
 <iframe width="560" height="315" src="https://www.youtube.com/embed/8A0dCgPpPSE" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 :::
 
-#**Cadastro e configuração de agrupamentos de veículos**
+# **Cadastro e configuração de agrupamentos de veículos**
 
 O sistema permite que sejam cadastrados e configurados os agrupamentos de veículos para solicitações de novos pedidos de entregas. Também permite que sejam alterados os agrupamentos já existentes.
 
@@ -68,4 +68,3 @@ Após acessar esse menu, será apresentada uma tela conforme imagem abaixo, com 
 <img src="./.attachments/image-0d8639c2-3ecd-4c14-9604-70c6233a88ee.png">
 
 .
-Copyright © 2019 DevBase Tecnologia. Todos os direitos reservados.

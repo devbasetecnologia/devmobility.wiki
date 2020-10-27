@@ -53,4 +53,4 @@ Exemplo das informações da Cielo enviada por email:
 
 .
 .
-Copyright © 2019 DevBase Tecnologia. Todos os direitos reservados.
+

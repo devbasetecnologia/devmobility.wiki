@@ -8,7 +8,7 @@ Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/SR
 
 - **Atenção: Menu> "Cadastros > Meus Dados"**
 
-#**Meus Dados**
+# **Meus Dados**
 
 Trata-se do menu com os dados do usuário que está logado na plataforma. É possível alterar algumas dessas informações, como foto, email e senha. Veja imagem e explicações abaixo:
 
@@ -33,4 +33,3 @@ Trata-se do menu com os dados do usuário que está logado na plataforma. É pos
 
 .
 .
-Copyright © 2019 DevBase Tecnologia. Todos os direitos reservados.

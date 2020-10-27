@@ -59,9 +59,9 @@ Após acessar esse menu, o sistema apresentará a tela de "Gravar Campanha de Pr
 14- **Gravar**: Após informar os campos necessários, clique em "Gravar", para salvar as informações e assim cadastrar a campanha.
 
 
-##**Consultar Campanhas de Premiação cadastradas**
+## **Consultar Campanhas de Premiação cadastradas**
 
-- ###**Campanhas "Vigentes"**
+- ### **Campanhas "Vigentes"**
 
 Mais abaixo, na mesma tela de "Premiação", ficam registradas as campanhas cadastradas que estão "Vigentes".
 
@@ -74,7 +74,7 @@ Além de consultá-las e verificar se estão "ativas", é possivel também edit�
 2- **Excluir**: Caso queira excluir uma Campanha existente, clique nesse ícone que representa uma "lixeira", na linha da Campanha desejada.
 
 
-- ###**Campanhas "Não Vigentes"** (Consulta de Histórico)
+- ### **Campanhas "Não Vigentes"** (Consulta de Histórico)
 
 Caso queira consultar também as campanhas que foram cadastradas e não estão mais "vigentes", basta marcar a opção "Exibe Histórico".
 O sistema apresentará, além da campanha vigente, também as campanhas não vigentes, porém apenas para efeito de consulta, pois elas não poderão ser editadas e nem "reativadas". Note na imagem de exemplo abaixo, que elas ficam com um status definido como "Hist" (Histórico), e as datas de fim delas são inferiores à data atual.
@@ -84,7 +84,7 @@ O sistema apresentará, além da campanha vigente, também as campanhas não vig
 
 
 
-##**Orientações sobre a Premiação no App do Prestador**
+## **Orientações sobre a Premiação no App do Prestador**
 
 Quando há uma campanha cadastrada e vigente, um ícone (troféu) é exibido no aplicativo do motorista, onde ele poderá clicar e consultar as regras da campanha cadastrada e vigente. (Veja imagem abaixo)
 
@@ -115,7 +115,7 @@ Após o prestador ter atingido a meta da campanha e recebido o alerta, ele pode 
 - A **premiação de cada campanha** é feita apenas **UMA vez por prestador**. Caso ele seja premiado, ele não participará mais dessa campanha.**
 -  Solicitações realizada com a função **"Corrida Prestador"** (maçaneta), **NÃO são contabilizadas** nas campanhas de premiação.
 
-##**Verificar Prestadores que foram Premiados**
+## **Verificar Prestadores que foram Premiados**
 
 Para o administrador da plataforma, verificar quais prestadores foram premiados, ele deve acessar o menu "Financeiro > Hist.Saldo Motorista".
 Trata-se da tela "Movimentações Financeiras - Motorista". Basta selecionar o período desejado (período da campanha) e filtrar pelo motivo "Gratificação Campanha de Premiação". Veja imagem abaixo:
@@ -123,7 +123,7 @@ Trata-se da tela "Movimentações Financeiras - Motorista". Basta selecionar o p
 <img src="./.attachments/image-98a60cbe-c808-41c7-a193-f790f240fb1f.png">
 
 
-##**Exemplo de Campanha de Premiação**
+## **Exemplo de Campanha de Premiação**
 
 No exemplo abaixo, definimos que essa campanha de premiação, irá durar apenas 1 dia (17/07/2020), começando as 12:00 hrs e finalizando as 23:59 hrs.
 Durante esse período, o prestador que conseguir finalizar 20 corridas (veja campo "Quantidade Finalizada e Quant. Aceitas"), receberá o valor Fixo de R$ 50,00 em saldo em seu cadastro.
@@ -134,4 +134,3 @@ Lembrando novamente, que Solicitações realizada com a função "Corrida Presta
 
 .
 .
-Copyright © 2019 DevBase Tecnologia. Todos os direitos reservados.

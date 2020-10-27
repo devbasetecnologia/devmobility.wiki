@@ -84,4 +84,3 @@ Essa situação é mais comum quando o motorista demora muito para aceitar a sol
 <img src="./.attachments/image-5be04500-e56d-4157-a17e-5c6190ce64c6.png" width="250">
 
 .
-Copyright © 2019 DevBase Tecnologia. Todos os direitos reservados.

@@ -44,4 +44,4 @@ Atenção: os serviços desse campos devem ser previamente cadastrados. Você po
 **Atenção: se o vínculo em questão já ter sido utilizado no sistema, ou criado solicitações com ele, por segurança o sistema NÃO permitirá a sua exclusão.**
 
 .
-Copyright © 2019 DevBase Tecnologia. Todos os direitos reservados.
+

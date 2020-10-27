@@ -7,7 +7,7 @@ Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/d9
 :::
 - **Atenção: Menu - "Cadastros - Tipos de Documentos"**
 
-#**Tipos de Documentos**
+# **Tipos de Documentos**
 
 Tela destinada aos tipos de documentos que é solicitado do prestador ao se cadastrar através do app (prestador). É possível alterar os documentos já cadastrados, como também adicionar novos documentos se necessário.
 Por padrão, o sistema já contém uma lista de documentos mais importantes que são utilizados pelas plataformas.
@@ -31,4 +31,3 @@ Por padrão, o sistema já contém uma lista de documentos mais importantes que 
 
 .
 .
-Copyright © 2019 DevBase Tecnologia. Todos os direitos reservados.

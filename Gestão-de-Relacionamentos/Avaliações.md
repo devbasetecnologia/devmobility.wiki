@@ -6,7 +6,7 @@ Para verificar as avaliações dos passageiros e prestadores, acesse o menu "Ges
 
 <img src="./.attachments/image-65a7898c-7d06-4430-897a-1a98e7c919ef.png" width="200">
 
-##**Alterar ou Remover Comentários e Notas**
+## **Alterar ou Remover Comentários e Notas**
 
 Foram adicionadas novas funcionalidades na tela Avaliações: agora é possível editar o comentário e/ou nota registrado em uma avaliação. Também é possível fazer a completa remoção de uma avaliação.
 

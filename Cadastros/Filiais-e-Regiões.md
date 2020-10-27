@@ -10,11 +10,11 @@ Se preferir, [clique aqui para ver um video sobre FILIAIS](https://youtu.be/7NOz
 <iframe width="560" height="315" src="https://www.youtube.com/embed/NMcJoE7yhdo" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 :::
 
-#**Filiais e Regiões**
+# **Filiais e Regiões**
 
 O sistema permite a configuração de uma ou várias filiais e regiões, possibilitando delegar a administração de uma determinada região para uma pessoa ou grupo, que terá seu papel restrito aos dados daquela filial ou região. A configurações de inúmeras regiões por sua vez, permite a configuração de uma tabela de preços e condições para cada cidade.
 
-##**Filial**
+## **Filial**
 
 Acesse o menu: "Cadastros > Filiais".
 
@@ -24,7 +24,7 @@ Para criar uma filial basta informar um nome ou descrição para a filial que de
 <img src="./.attachments/image-86bf80e1-ad3a-4390-8a2e-c50eecd1ae10.png">
 
 
-##**Região**
+## **Região**
 
 Acesse o menu: "Cadastros > Regiões".
 
@@ -48,7 +48,7 @@ Com esta opção marcada, quando houver uma solicitação em uma cidade da regi�
 **Exemplo:** O prestador "Fulano" aprovado para a região "Central de São Paulo", que contém apenas a cidade de São Paulo vai levar um cliente para Guarulhos, onde há a região "Central de Guarulhos" configurada, que está com a opção **Região atendida exclusivamente por prestadores locais** marcada. Enquanto o prestador fulano estiver em Guarulhos o sistema não irá enviar chamadas para ele, mesmo estando mais próximo dos endereços de origem das solicitações. Ele só será chamado caso seja o mais próximo do endereço de origem **E** o endereço de destino da solicitação seja para a "Central de São Paulo";
 
 
-#**Replicação de Serviços**
+# **Replicação de Serviços**
 Quando uma região é criada, o sistema replica todos os serviços atuais para esta nova região, para facilitar o cadastro, bastando apenas a configuração dos valores e condições, sem necessidade de criar os registros "do zero".
 Quando um serviço novo é criado, essa replicação também ocorre, porém é do serviço para todas as regiões existentes.
 
@@ -60,7 +60,7 @@ Após a configuração dos [Serviços por Região](/SERVIÇOS/Serviços-Por-Regi
 
 <img src="./.attachments/image-fe976a11-0ae3-4e06-9816-6e3f3435eccf.png">
 
-##**Administradores da Filial / Região**
+## **Administradores da Filial / Região**
 
 Após filial e região criadas, se necessário, é possivel criar o(s) usuário(s) administrador(es) que será(ão) responsável(is) por esta filial;
 É possível criar o(s) administrador(es) através do menu **Cadastros > Administradores**, preenchendo os campos como na imagem abaixo:
@@ -72,4 +72,4 @@ Assim que o administrador for criado, receberá um e-mail para cadastrar uma sen
 
 .
 .
-Copyright © 2019 DevBase Tecnologia. Todos os direitos reservados.
+

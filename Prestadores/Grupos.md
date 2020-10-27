@@ -10,7 +10,7 @@ Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/QA
 
 Na tela de grupos poderão ser criados/excluídos/alterados “Grupos” de prestadores, tanto para a finalidade de um simples agrupamento, quanto para configurar repasses diferentes para certo tipo de prestadores.
 
-##**Tela para criar os Grupos** 
+## **Tela para criar os Grupos** 
 Acesse o Menu "Prestadores > Grupos", para criar os grupos específicos.
 
 <img src="./.attachments/image-49a0ab83-343e-4c57-a886-de19d3f7afe5.png" width="200">
@@ -32,7 +32,7 @@ Se o campo Taxa Percentual do Grupo “Porcentagem” estiver configurado com o 
 - **Atenção**: Este campo pode ser configurado com valor **positivo e negativo**. Neste mesmo exemplo, se o campo estivesse configurado com o valor -5% (5 negativo), o valor do repasse para a plataforma seria de 5% (10% do repasse do serviço por região, menos 5% do grupo).
 Ou seja, o valor positivo retira do prestador e passa para a plataforma (soma ao repasse do serviço por região), e o valor negativo retira da plataforma e passa para o prestador (subtrai do repasse da plataforma).
 
-##**Incluir um prestador no grupo criado** 
+## **Incluir um prestador no grupo criado** 
 
 Para incluir um prestador no grupo, acesse o "Detalhe do Prestador" desejado (Prestadores > Listar > Detalhe/Aprovar), e selecione o grupo escolhido no campo correspondente dentro dos detalhes desse prestador (campo "Grupo", veja imagem abaixo).
 
@@ -42,4 +42,4 @@ Para incluir um prestador no grupo, acesse o "Detalhe do Prestador" desejado (Pr
 
 .
 .
-Copyright © 2019 DevBase Tecnologia. Todos os direitos reservados.
+

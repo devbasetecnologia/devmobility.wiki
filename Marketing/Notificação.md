@@ -6,7 +6,7 @@ Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/6F
 <iframe width="560" height="315" src="https://www.youtube.com/embed/6Fqcd0smYro" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 :::
 
-#**Notificação**
+# **Notificação**
 
 Tela destinada a envio de notificação por e-mail, SMS e push (mensagens clicáveis enviadas por um site) para clientes e motoristas. Após envio o sistema grava o que foi enviado e grava o alcance desta notificação.
 
@@ -79,4 +79,4 @@ Ao tocar na notificação, o app será aberto automaticamente, e a notificação
 <img src="./.attachments/image-3b972a42-9eab-42e5-8d2b-83854ad6a986.png" width="300">
 
 .
-Copyright © 2019 DevBase Tecnologia. Todos os direitos reservados.
+

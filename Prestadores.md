@@ -7,7 +7,7 @@ Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/RP
 :::
 - **Atenção: Menu> "Prestadores > Listar"**
 
-#**Menu Prestadores**
+# **Menu Prestadores**
 
 Menu destinado às funcionalidades e opções referente aos Prestadores.
 
@@ -26,4 +26,3 @@ Verifique os tópicos referente a esse menu, no indice ao lado (esquerdo), confo
 
 .
 .
-Copyright © 2019 DevBase Tecnologia. Todos os direitos reservados.

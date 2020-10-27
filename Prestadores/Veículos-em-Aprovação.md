@@ -7,8 +7,7 @@ Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/R8
 :::
 - **Atenção: Menu - "Prestadores > Veículos em Aprovação"**
 
-#**Veículos em Aprovação**
+# **Veículos em Aprovação**
 
 .
 .
-Copyright © 2019 DevBase Tecnologia. Todos os direitos reservados.

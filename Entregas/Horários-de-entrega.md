@@ -7,7 +7,7 @@ Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/ds
 :::
 - **Atenção: Menu - "Cadastros > Entregas > Horários de Entrega"** 
 
-#**Configuração dos horários de entrega**
+# **Configuração dos horários de entrega**
 
 O sistema permite que sejam configurados os horários de entrega.
 
@@ -38,4 +38,3 @@ Após acessar esse menu, será apresentada uma tela conforme imagem abaixo, com 
 
 
 .
-Copyright © 2019 DevBase Tecnologia. Todos os direitos reservados.

@@ -1,6 +1,6 @@
 [[_TOC_]]
 
-#**APIs/Integrações**
+# **APIs/Integrações**
 
 Trata-se de um sub-menu, dentro de "configurações", exclusivo para configurar as API´s que fazem as integrações no sistema.
 Normalmente, essas configurações são realizadas pela equipe DevBase, e após cadastradas, essas informações **não precisam ser alteradas**, a menos que seja alterado algo por parte da empresa terceira, exemplo: conta cielo, conta do SMS (marktel, otimatel), ou conta dos Mapas (here, mapbox).
@@ -21,4 +21,4 @@ Atualmente somente é possivel utilizar a integração com a Cielo. Mais explica
 - **SMS API:** Trata-se da tela onde é configurada as chaves para integração das API´s de SMS (Marktel ou OtimaTel). Essas chaves são fornecidas após a contratação com uma das empresas terceiras. Os admins devem repassar as informações para a equipe DevBase, e depois de configurada, dificilmente será necessário realizar uma alteração. Recomendamos que os admins das plataformas, não alterem essas essas informações sem antes confirmar com a Equipe DevBase.
 
 .
-Copyright © 2019 DevBase Tecnologia. Todos os direitos reservados.
+

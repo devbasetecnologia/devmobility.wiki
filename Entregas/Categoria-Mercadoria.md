@@ -7,7 +7,7 @@ Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/tv
 :::
 - **Atenção: Menu - "Cadastros > Entregas > Categoria Mercadoria"**
 
-#**Cadastro e alteração de categorias**
+# **Cadastro e alteração de categorias**
 
 O sistema permite que sejam cadastradas novas categorias de mercadorias, assim como configuradas e alteradas as categorias já existente.
 
@@ -33,4 +33,3 @@ Após acessar esse menu, será apresentada uma tela conforme imagem abaixo, com 
 
 
 .
-Copyright © 2019 DevBase Tecnologia. Todos os direitos reservados.

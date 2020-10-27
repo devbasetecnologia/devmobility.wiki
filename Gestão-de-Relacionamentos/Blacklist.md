@@ -6,7 +6,7 @@ Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/es
 <iframe width="560" height="315" src="https://www.youtube.com/embed/esHSwRxNT0s" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 :::
 
-#**BlackList**
+# **BlackList**
 
 A opção de BlackList, permite com que um prestador inclua um passageiro, assim como o passageiro inclua um prestador, em uma lista, para que não ocorra mais solicitações entre ambos (prestador X cliente). Isso é feito através de uma avaliação ao final da corrida, com nota baixa (uma estrela), e marcando a opção que é apresentada (conforme explicado mais abaixo).
 
@@ -33,7 +33,7 @@ Dessa forma, tanto o motorista não receberá solicitações desse cliente, como
 - Lembrando que basta apenas um deles (prestador ou cliente) definirem uma nota baixa na avaliação e marcarem a opção para incluir na blacklist (veja exemplos abaixo), que o sistema não enviará solicitações do cliente para o prestador (que estejam na mesma lista), mesmo que este seja o mais próximo da solicitação.
 - É possível **excluir** um item da black list, clicando no ícone de "lixeira" no final da linha correspondente. Porém, se for excluída, o sistema voltará a realizar as solicitações normalmente entre os clientes e prestadores que foram excluidos da black list.
 
-##**App do Prestador**
+## **App do Prestador**
 
 No aplicativo do Prestador, quando ele avalia o Cliente com apenas uma estrela, é exibida a opção **"Não atender mais este cliente"**. 
 - Se ele marcar essa opção, o sistema incluirá esse "relacionamento" na Black List (conforme apresentado acima), e apartir desse momento, o prestador não mais receberá solicitações originárias desse passageiro.
@@ -41,7 +41,7 @@ No aplicativo do Prestador, quando ele avalia o Cliente com apenas uma estrela, 
 
 <img src="./.attachments/image-7892bd34-7f5c-40ed-a843-eabe3879a048.png" width="350">
 
-##**App do Passageiro**
+## **App do Passageiro**
 
 No aplicativo do Passageiro, quando ele avalia o Prestador com apenas uma estrela, é exibida a opção **"Não chamar este motorista nas próximas corridas"**. 
 - Se ele marcar essa opção, o sistema incluirá esse "relacionamento" na Black List (conforme apresentado acima), e apartir desse momento, esse cliente não será mais atendido por esse prestador nas próximas solicitações. 
@@ -53,4 +53,3 @@ No aplicativo do Passageiro, quando ele avalia o Prestador com apenas uma estrel
 
 .
 .
-Copyright © 2019 DevBase Tecnologia. Todos os direitos reservados.

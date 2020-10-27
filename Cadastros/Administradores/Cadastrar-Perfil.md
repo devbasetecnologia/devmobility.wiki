@@ -16,14 +16,14 @@ Após cadastrar um novo perfil, ele já estará disponível para ser selecionado
 **Atenção:** Na tela de cadastro de administradores, além do campo "Perfil", existe também o campo "Tipo". Dependendo do perfil selecionado, o Tipo de administrador será ignorado.
 Por exemplo, o tipo pode ser sempre "master", **o sistema sempre vai respeitar as permissões cadastradas no perfil** e ignorar as permissões do campo "tipo".
 
-##**Tela para configuração de perfis e suas permissões** 
+## **Tela para configuração de perfis e suas permissões** 
 Para acessar a Tela para configuração de perfis e suas permissões, utilize o Menu "Config. Permissão > Cadastrar Perfis".
 
 <img src="./.attachments/image-318617bf-9fb7-4760-8e62-851b4640f652.png">
 
 Após acessar esse menu, será apresentada a tela de "Gravar Perfis", conforme imagem abaixo.
 
-###**Tela Gravar Perfis**
+### **Tela Gravar Perfis**
 
 <img src="./.attachments/image-8d6b94d0-75f9-4679-8cde-22709eaa62d7.png">
 
@@ -39,7 +39,7 @@ Após acessar esse menu, será apresentada a tela de "Gravar Perfis", conforme i
 
 6- **Perfis**: Esse campo mostra todos os perfis já existentes na plataforma para consulta ou alteração caso necessário.
 
-###**Cadastrando um Novo Perfil**
+### **Cadastrando um Novo Perfil**
 
 <img src="./.attachments/image-c13972d9-9640-4f5b-80d4-857a3cd48720.png">
 
@@ -64,7 +64,7 @@ Marque as opções desejadas (conforme o exemplo acima), e após terminar clique
 **Atenção: As Opções são diferentes para cada tela, conforme a funcionalidade de cada uma.**
 Após clicar em "Gravar", será apresentado uma mensagem de "Gravado com sucesso". 
 
-###**Lista de Perfis**
+### **Lista de Perfis**
 
 O perfil gravado será incluído na lista de "Perfis", nessa mesma tela, mais abaixo, conforme essa imagem:
 
@@ -78,7 +78,7 @@ O botão **Ações**, apresentará as opções de "Alterar o Perfil", "Criar uma
 
 .
 .
-Copyright © 2019 DevBase Tecnologia. Todos os direitos reservados.
+
 
 
 

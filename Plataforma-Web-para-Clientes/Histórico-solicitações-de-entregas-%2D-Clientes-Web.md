@@ -1,6 +1,6 @@
 [[_TOC_]]
 
-##**Histórico solicitações de entregas - Clientes Web**
+## **Histórico solicitações de entregas - Clientes Web**
 
 O cliente pode acessar o sistema pela web, com seu login e senha, e verificar o Histórico de solicitações de entrega.
 Acesse o menu "Histórico Entregas" (veja imagem abaixo).
@@ -21,4 +21,3 @@ Nessa tela é possivel verificar todas as solicitações realizadas por esse cli
 <img src="./.attachments/image-a334a0cc-e162-4d0c-8f31-2c0c9818e2e8.png">
 
 .
-Copyright © 2019 DevBase Tecnologia. Todos os direitos reservados.

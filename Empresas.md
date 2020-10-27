@@ -6,7 +6,7 @@ O sistema permite Cadastrar empresas, Centro de custo, bem como Vincular cliente
 
 <img src="./.attachments/image-33517034-66a6-4342-987f-ecffd62f17c6.png">
 
-##**Submenus do menu empresas.**
+## **Submenus do menu empresas.**
 
 - Para Cadastrar ou alterar uma empresa, acesse o menu "Empresas > Cadastrar". Para maiores informações consulte ["Cadastrar Empresa" clicando aqui](/Empresas/Cadastrar-Empresa).
 
@@ -17,4 +17,3 @@ O sistema permite Cadastrar empresas, Centro de custo, bem como Vincular cliente
 - Para Vincular um serviço a uma empresa, ou alterar um vinculo existente, acesse o menu "Empresas > Vincular Serviço por Região". Para maiores informações consulte ["Vincular Serviço por Região" clicando aqui](/Empresas/Vincular-Serviço-por-Região).
 
 .
-Copyright © 2019 DevBase Tecnologia. Todos os direitos reservados.

@@ -8,7 +8,7 @@ O menu "Parceria" serve para cadastrar estabelecimentos conveniados que oferecem
 - **Atenção:** atualmente as parcerias estão presentes **apenas nos apps android**. No iOS elas ainda não estão disponíveis. 
 A função será desenvolvida também no iOS, porém, sem previsão no momento.
 
-###**Tipo de Parceiros**
+### **Tipo de Parceiros**
 Para criar um tipo de parceiro, basta acessar o menu "Parcerias > Tipo de Parceiros". Após isso, verificar se esse tipo já está disponivel, e caso não esteja, você pode criar um novo.
 
 <img src="./.attachments/image-7f772428-9707-4212-8462-333281d6c00b.png">
@@ -26,7 +26,7 @@ Caso queira criar um novo, apenas escreva a descrição dele (no campo "Descriç
 
 Após isso acesse a opção "Listar Parceiros".
 
-###**Como criar uma nova Parceria / Listar Parceiros**
+### **Como criar uma nova Parceria / Listar Parceiros**
 
 Acesse a opção "Listar Parceiro".
 Além dessa tela listar os parceiros cadastrados, você pode criar um novo parceiro, para isso apenas clique no botão "Cadastrar Novo Parceiro".
@@ -37,7 +37,7 @@ A seguir, basta preencher as informações constantes na tela e escolher as imag
 
 <img src="./.attachments/image-c2027090-af0e-4d2a-b231-e7ff29b9283c.png">
 
-###**Tipos de imagens**
+### **Tipos de imagens**
 
 - **Essa é a Foto de Perfil (imagem menor)**
 Esse imagem (logo), trata-se da bolinha do meio da tela. É importante que seja uma imagem quadrada, com medidas iguais de todos os lados. 
@@ -59,11 +59,11 @@ Ex.: 750px de largura por 250px de altura. Ou na proporção 3 por 1.
 <img src="./.attachments/image-967f8213-a9a6-4c4b-8e7d-5bc03e86ccef.png" width="350">
 
 
-###**Configuração Parcerias**
+### **Configuração Parcerias**
 
 Na tela "Configuração Parcerias, você pode definir as regras das parcerias. Veja um exemplo abaixo para a parceria com o bar "João Gol".
 
 <img src="./.attachments/image-bbb6ff01-a641-4be0-8028-531425137f0a.png">
 
 
-Copyright © 2019 DevBase Tecnologia. Todos os direitos reservados.
+

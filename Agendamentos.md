@@ -6,7 +6,7 @@
 
 Existe uma modalidade especial de solicitação, que pode ser criada através da funcionalidade de [Inclusão de Solicitações - Painel Adm](/Inclusão-de-Solicitações-%2D-Painel-Adm): **Agendamentos**.
 
-#**Data/hora**
+# **Data/hora**
 
 O que define que uma solicitação será um agendamento é a ação do usuário clicar no botão **Agendamento** durante a inclusão da solicitação (e de forma análoga, clicar denovo no botão fará a solicitação "voltar a ser" uma solicitação comum, chamada imediatamente)
 
@@ -22,6 +22,6 @@ Caso sejam definidos, o sistema irá enviar o chamado da corridar respeitando a 
 
 <img src="./.attachments/image-6288a403-b05a-4d30-a83a-f0ecbe64ca76.png">
 
-#**Conclusão**
+# **Conclusão**
 
 São somente estes os dados necessários para um agendamento. O restante do processo é o mesmo descrito em [Inclusão de Solicitações - Painel Adm](/Inclusão-de-Solicitações-%2D-Painel-Adm).

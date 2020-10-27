@@ -1,6 +1,6 @@
 [[_TOC_]]
 
-##**Plataforma Web para Clientes**
+## **Plataforma Web para Clientes**
 
 O cliente pode acessar a plataforma pela web, com seu login e senha. Nessa plataforma ele terá acesso a vários menus para acompanhamento e novas solicitações.
 
@@ -32,4 +32,4 @@ Após acessar a área do cliente, o sistema apresentará o menu lateral conforme
 6- **Sair**: Apenas para deslogar do sistema.
 
 .
-Copyright © 2019 DevBase Tecnologia. Todos os direitos reservados.
+

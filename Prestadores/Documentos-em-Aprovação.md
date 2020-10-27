@@ -7,8 +7,7 @@ Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/Qb
 :::
 - **Atenção: Menu - "Prestadores > Doc. em Aprovação"**
 
-#**Doc. em Aprovação**
+# **Doc. em Aprovação**
 
 .
 .
-Copyright © 2019 DevBase Tecnologia. Todos os direitos reservados.

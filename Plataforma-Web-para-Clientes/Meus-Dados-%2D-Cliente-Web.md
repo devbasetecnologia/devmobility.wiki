@@ -1,6 +1,6 @@
 [[_TOC_]]
 
-##**Meus Dados - Cliente Web**
+## **Meus Dados - Cliente Web**
 
 O cliente pode acessar o sistema pela web, com seu login e senha, e verificar (e alterar) seus dados.
 Acesse o menu "Meus Dados" (veja imagem abaixo).
@@ -15,7 +15,7 @@ Nessa tela é possivel verificar os dados do cliente, como também alterar se ne
 
 3- **Endereço**: Esses campos tem os dados gerais, também podem ser alterados se necessário. Após alterar, basta clicar no botão "Atualizar" logo abaixo do campo "Complemente".
 
-###**Alterar Senha Cliente**
+### **Alterar Senha Cliente**
 
 Na mesma tela de "Meus Dados", também é possível alterar a senha do cliente.
 
@@ -24,4 +24,3 @@ Na mesma tela de "Meus Dados", também é possível alterar a senha do cliente.
 4- **Alterar Senha**: Para alterar a senha, basta digitar ela no campo "Nova Senha", e repeti-la no campo "Confirma nova senha". Após isso, clique no botão "Alterar Senha".
 
 .
-Copyright © 2019 DevBase Tecnologia. Todos os direitos reservados.

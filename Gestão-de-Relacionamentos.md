@@ -1,6 +1,6 @@
 [[_TOC_]]
 
-#**Gestão de Relacionamentos**
+# **Gestão de Relacionamentos**
 
 Menu destinado às funcionalidades e opções referente a Gestão de Relacionamento.
 
@@ -17,4 +17,3 @@ Verifique os tópicos referente a esse menu, no indice ao lado (esquerdo), confo
 
 .
 .
-Copyright © 2019 DevBase Tecnologia. Todos os direitos reservados.

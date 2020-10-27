@@ -2,7 +2,7 @@
 
 [[_TOC_]]
 
-###**Mapas do Google no painel Admin não estão carregando!**
+### **Mapas do Google no painel Admin não estão carregando!**
 
 Os mapas do Google na painel do admin pararam de carregar, dando uma mensagem **"Esta página não carregou o Google Maps corretamente."**. O que pode ser?
 
@@ -20,7 +20,7 @@ Acessar https://console.developers.google.com/billing e:
 
 - Se ainda não houver um cartão de crédito internacional cadastrado e aceito pelo Google, será preciso adicionar um cartão, conforme descrito [aqui](https://dev.azure.com/devbasetecnologia/cluber/_wiki/wikis/cluber.wiki/11/Entreg%C3%A1veis-Para-Customiza%C3%A7%C3%A3o?anchor=**configurar-o-cart%C3%A3o-na-conta-google**).
 
-###**Mensagem "Credenciais Inválidas" ao usar pagamento Cartão de Crédito**
+### **Mensagem "Credenciais Inválidas" ao usar pagamento Cartão de Crédito**
 
 Caso o app do passageiro, apresente a seguinte mensagem **"Credenciais Inválidas"**, ao tentar usar a forma de pagamento Cartão de Crédito, trata-se de algum bloqueio na sua conta da Cielo. É necessário entrar em contato com eles (cielo) e verificar o que houve para solicitar a normalização.
 
@@ -33,4 +33,3 @@ Tenha em mãos os dados do seu estabelecimento no momento do contato.
 
 .
 .
-Copyright © 2019 DevBase Tecnologia. Todos os direitos reservados.

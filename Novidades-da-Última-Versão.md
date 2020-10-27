@@ -51,7 +51,7 @@
 
 **- Botão para desistir de um agendamento assumido (app prestador);**
 
-##***- Novidades Adicionais nesta versão - Após 28.08.20 - (4.2.5)***
+## ***- Novidades Adicionais nesta versão - Após 28.08.20 - (4.2.5)***
 - Correções e melhorias gerais;
 - Obrigatoriedade na permissão do GPS (verificar "o tempo todo") ao abrir o app prestador [(Conforme Documentação)](/Permissão-para-o-app-acessar-o-local-do-dispositivo);
 - Melhoria no Ícone flutuante (abrir a tela atual do app, mesmo estando "em viagem");
@@ -261,4 +261,3 @@
 
 
 
-Copyright © 2019 DevBase Tecnologia. Todos os direitos reservados.

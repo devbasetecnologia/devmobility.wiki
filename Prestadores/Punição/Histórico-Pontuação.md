@@ -18,7 +18,7 @@ Com as pontuações já configuradas, é possivel verificar o histórico de pont
 <img src="./.attachments/image-145fa96e-bba0-448a-bf7d-b603587a6047.png" width="200">
 
 
-##**Relatório de Histórico da Pontuação**
+## **Relatório de Histórico da Pontuação**
 
 Nessa tela, pode ser consultado o histórico de pontuação e a solicitação que gerou a pontuação para cada prestador. Também podemos realizar algumas ações e exportar o relatório para o excel, além de utilizar filtros para facilitar a pesquisa.
 
@@ -34,4 +34,3 @@ Nessa tela, pode ser consultado o histórico de pontuação e a solicitação qu
 
 .
 .
-Copyright © 2019 DevBase Tecnologia. Todos os direitos reservados.

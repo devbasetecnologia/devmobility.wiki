@@ -1,6 +1,6 @@
 [[_TOC_]]
 
-##**Relatórios Geral de Solicitações - Clientes Web**
+## **Relatórios Geral de Solicitações - Clientes Web**
 
 O cliente pode acessar o sistema pela web, com seu login e senha, e obter um relatório de todas as solicitações que ele realizou (entregas e viagens)
 Acesse o menu "Relatório" (veja imagem abaixo).

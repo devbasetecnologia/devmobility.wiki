@@ -6,7 +6,7 @@ Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/IA
 <iframe width="560" height="315" src="https://www.youtube.com/embed/IAggBW01fq0" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 :::
 
-#**Cadastro e configuração dos Tipos de veículos**
+# **Cadastro e configuração dos Tipos de veículos**
 
 O sistema permite que sejam cadastrados e configurados os tipos de veículos para solicitações de novos pedidos de entregas, e também para viagens. Também permite que sejam alterados os tipos já existentes.
 
@@ -71,4 +71,4 @@ Após acessar esse menu, será apresentada uma tela conforme imagem abaixo, com 
 17- **Excluir**: Caso queira excluir um tipo de veículo existente, clique nesse ícone que representa uma "lixeira", na linha do tipo desejado.
 
 .
-Copyright © 2019 DevBase Tecnologia. Todos os direitos reservados.
+

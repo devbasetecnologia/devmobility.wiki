@@ -54,4 +54,3 @@ Após isso, basta informar o prestador, para que continue o cadastro através do
 
 .
 .
-Copyright © 2019 DevBase Tecnologia. Todos os direitos reservados.

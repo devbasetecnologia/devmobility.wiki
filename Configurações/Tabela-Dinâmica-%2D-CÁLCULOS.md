@@ -2,7 +2,7 @@
 
 - **Atenção:** Para utilizar e consultar essa tela, primeiramente é necessário ter criado uma "Tabela de Tarifa Dinâmica", através da opção cadastrar. Consulte o tópico [**Tabela   Tarifa Dinâmica**](/Configurações/Tabela-Dinâmica-%2D-Cadastrar-Tarifa) para mais informações.
 
-#**Cálculos da Tabela Dinâmica**
+# **Cálculos da Tabela Dinâmica**
 
 O sistema permite que seja consultado os cálculos realizados por uma Tabela Dinâmica, assim como cadastrar um cálculo "manualmente" para um determinada região (por um período) caso seja necessário.
 
@@ -41,7 +41,7 @@ Após acessar esse menu, o sistema apresentará a tela de "Gravar Tabela Dinâmi
 
 13- **Excluir**: Caso queira excluir uma Cálculo existente, clique nesse ícone que representa uma "lixeira", na linha da Cálculo desejado.
 
-##**Exemplo de como criar um Cáculo para Tabela Dinâmica**
+## **Exemplo de como criar um Cáculo para Tabela Dinâmica**
 
 É possível criar uma cálculo "manualmente" para que o sistema aplique um fator de precificação dinâmico, por um derteminado período, em determinada data e endereço específico.
 Isso pode ser utilizado, por exemplo, quando sabemos que em um determinado endereço terá um "evento" (ou por outro motivo qualquer), ou seja, uma maior demanda, e queremos que os prestadores se "desloquem" para essa área. 
@@ -65,4 +65,3 @@ Depois escolhemos:
 Pronto, dessa forma o sistema aplicará o fator informado, durante o tempo e na data que foi definida, no raio escolhido desse endereço.
 
 .
-Copyright © 2019 DevBase Tecnologia. Todos os direitos reservados.

@@ -7,7 +7,7 @@ Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/H6
 :::
 - **Atenção: Menu - "Marketing > Alertas"**
 
-#**Alertas de Notificação**
+# **Alertas de Notificação**
 
 Tela destinada criação e envio de alerta de notificação ao cliente/prestador, sendo possível agendamento deste alerta. Objetivo é poder notificar os usuário de algo que esta ocorrendo, por exemplo "um agendamento", e também retornos ao usuário de alguma reclamação ou solicitação.
 
@@ -49,4 +49,3 @@ Abaixo é possível visualizar um exemplo de como um alerta de notificação é 
 
 .
 .
-Copyright © 2019 DevBase Tecnologia. Todos os direitos reservados.

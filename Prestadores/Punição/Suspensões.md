@@ -46,7 +46,7 @@ Caso esteja consultando uma suspensão que tenha ocorrido por causa de uma puni�
 12- **Gravar**: Após informar os campos necessários, clique em "Gravar", para suspender o prestador desejado.
 
 
-##**Consultar Suspensões Realizadas**
+## **Consultar Suspensões Realizadas**
 
 Mais abaixo, na mesma tela de "Suspensões", ficam registradas as suspensões realizadas na plataforma.
 
@@ -88,4 +88,3 @@ Além do aviso de suspensão, quando a suspensão for encerrada e ele for novame
 
 .
 .
-Copyright © 2019 DevBase Tecnologia. Todos os direitos reservados.

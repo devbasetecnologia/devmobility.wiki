@@ -36,4 +36,3 @@ Após acessar esse menu, o sistema apresentará a tela de cadastro de novo centr
 **Atenção: se o centro de custo já tiver vínculos criados, ou solicitações realizadas, por segurança o sistema NÃO permitirá sua exclusão.**
 
 .
-Copyright © 2019 DevBase Tecnologia. Todos os direitos reservados.

@@ -41,7 +41,7 @@ Após o administrador clicar para visualizar o mapa dessa emergência ou a solic
 <img src="./.attachments/image-91ad96e6-9e5c-411d-83ef-6d5694f310a1.png" width="400">
 
 
-##**Botão "Emergência" no App do Prestador**
+## **Botão "Emergência" no App do Prestador**
 
 Dentro do app do prestador, **durante uma "viagem"** (enquanto a solicitação estiver "em andamento"), será apresentádo um ícone, com formato de um **"escudo"**, conforme imagem abaixo. Esse é o **botão de "emergência"** do prestador.
 
@@ -58,7 +58,7 @@ Após ele clicar nesse botão, será apresentada as seguintes opções:
 <img src="./.attachments/image-32ff2adb-ac11-4382-b713-a3cb79ab7f1b.png" width="500">
 
 .
-Copyright © 2019 DevBase Tecnologia. Todos os direitos reservados.
+
 
 
 

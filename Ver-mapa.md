@@ -47,4 +47,3 @@ Ao clicar sobre o marcardor, o sistema apresentará mais informações sobre o p
 <img src="./.attachments/image-c1009981-94ff-47e1-9e0f-393873cb55ab.png" width="550">
 
 .
-Copyright © 2019 DevBase Tecnologia. Todos os direitos reservados.

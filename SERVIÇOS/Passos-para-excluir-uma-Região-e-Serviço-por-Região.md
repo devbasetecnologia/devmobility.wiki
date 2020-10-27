@@ -7,7 +7,7 @@ Por questões de segurança, o sistema não permite que seja excluido uma "Regi�
 
 **Atenção: Se tiver uma corrida sequer com ele, não será possível apagar.**
 
-##**Passos para excluir**
+## **Passos para excluir**
 
 Caso não haja solicitações utilizando esses dados, é necessário, seguir os passos abaixo, para tirar todas as "dependencias" deles primeiro:
 
@@ -26,5 +26,5 @@ Se ainda assim, não conseguir apagar esses itens, é bem provavel que haja algu
 
 .
 ..
-Copyright © 2019 DevBase Tecnologia. Todos os direitos reservados.
+
 

@@ -97,7 +97,7 @@ Cores (exemplo: "**#FF0000** = branco"; "**#000000** = Preto")
 - **suporte@devbase.com.br**
 
 
-#**FUNCIONALIDADES A CONTRATAR COM TERCEIROS**
+# **FUNCIONALIDADES A CONTRATAR COM TERCEIROS**
 
 ## **CONTA DE EMAIL SMTP**
 **Você vai contratar uma conta de email SMTP?**
@@ -119,7 +119,7 @@ Essa conta é configurada dentro do sistema, conforme as informações fornecida
 **Obs:** Para um envio de e-mails massivo indicamos a contratação da plataforma transacional de envio de E-mail SMTP da SendinBlue, ou outra de sua preferencia que seja similar. 
 O envio de e-mail massivo feito diretamente por um servidor comum de e-mails pode causar bloqueio do e-mail e até mesmo do domínio, por isso a indicação do SendinBlue pode ser em alguns casos a única maneira de evitar tal transtorno.
 
-##**VALIDAÇÃO DE TELEFONE VIA SMS**
+## **VALIDAÇÃO DE TELEFONE VIA SMS**
 
 **Você vai querer validação de telefone via SMS (para passageiros e motoristas)?**
 
@@ -137,7 +137,7 @@ Será necessário você entrar em contato com a empresa e contratar um pacote
 Email: comercial@marktel.com.br e o telefone é (11)4063-7993
 Diga que você quer contratar um pacote de envio de SMS que você utilizará em um sistema desenvolvido pela DevBase Tecnologia.
 
-##**VALIDAÇÃO DE CPF**
+## **VALIDAÇÃO DE CPF**
 **Você vai querer validação de CPF na receita (para passageiros e motoristas)?**
 
 Se sim, precisamos informar que utilizamos a plataforma CPF.CNPJ para isso. 
@@ -302,4 +302,3 @@ Vincular conta de faturamento
 A partir dessa parte, basta seguir as orientações da tela para realizar o vínculo da conta de faturamento com cartão de crédito internacional.
 
 .
-Copyright © 2019 DevBase Tecnologia. Todos os direitos reservados.

@@ -28,7 +28,7 @@ Todo consumo da webapi deve ser realizado acompanhando do envio das credenciais 
 
 <IMG  src="https://i.stack.imgur.com/8B6Dh.png"/>
 
-#**Criação de Solicitação de Viagem**
+# **Criação de Solicitação de Viagem**
 
 URL: [https://webapiexterna-{NOMEAPP}.azurewebsites.net/api/External/CriarSolicitacaoViagem](https://webapiexterna-NOMEAPP.azurewebsites.net/api/External/CriarSolicitacaoViagem)
 Méotodo: POST
@@ -133,7 +133,7 @@ Ex. de retorno com erro:
 }
 ```
 
-#**Criação de Solicitação de Entrega**
+# **Criação de Solicitação de Entrega**
 
 URL: [https://webapiexterna-{NOMEAPP}.azurewebsites.net/api/External/CriarSolicitacaoEntrega](https://webapiexterna-NOMEAPP.azurewebsites.net/api/External/CriarSolicitacaoEntrega)
 Método: POST

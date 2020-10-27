@@ -1,6 +1,6 @@
 [[_TOC_]]
 
-#**Publicidade**
+# **Publicidade**
 
 Destinada a criação de publicidade, para que esta possa fazer parte de estratégias de marketing para conectar consumidores e marcas através do aplicativo. Sendo possível cadastro dos anunciantes, tela de cadastro dos anúncios e relatórios com dados do alcance desta publicidade.
 
@@ -107,4 +107,4 @@ Foi criado um relatório referente aos anúncios para que seja possível o acomp
 
 .
 .
-Copyright © 2019 DevBase Tecnologia. Todos os direitos reservados.
+

@@ -10,7 +10,7 @@ Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/UG
 
 O sistema possui uma tela para configurar inúmeras funcionalidades e parâmetros que tem impacto a nível de sistema (**Menu > Configurações > Sistema**). São configurações diversas, para diferentes situações, finalidades e funcionalidades.
 
-##**Conta de E-mail SMTP:**
+## **Conta de E-mail SMTP:**
 O sistema envia alguns e-mails automaticamente, como recibo, e-mail de redefinição de senha e etc.
 A conta utilizada para este envio deve ser configurada nos campos abaixo:
 <img src="./.attachments/image-3859c9d2-4186-4f2e-b11f-a690165a00aa.png">
@@ -21,7 +21,7 @@ Na parte inferior da tela é possível efetuar um teste se as informações info
 
 Obs: Para um envio de e-mails massivo indicamos a contratação da plataforma transacional de envio de E-mail SMTP da [SendinBlue](https://pt.sendinblue.com/). O envio de e-mail massivo feito diretamente por um servidor comum de e-mails pode causar bloqueio do e-mail e até mesmo do domínio, por isso a indicação do SendinBlue pode ser em alguns casos a única maneira de evitar tal transtorno.
 
-##**Campos diversos**
+## **Campos diversos**
 <img src="./.attachments/image-70bdf223-1846-4466-9e32-5b8df09b9713.png">
 
 1- **Contato:** Email para contato com a plataforma, exibido em templates de e-mail;
@@ -70,7 +70,7 @@ Obs: Para um envio de e-mails massivo indicamos a contratação da plataforma tr
 <img src="./.attachments/image-61223a88-8bfe-4679-949f-3d946dd43e9e.png" width="250">  ...  <img src="./.attachments/image-7bdae762-8bb4-49a1-8cea-0a72ffb851a8.png" width="270">
 
 
-##**Configurações Agendamento**
+## **Configurações Agendamento**
 
 <img src="./.attachments/image-1b4735dd-c181-4cfb-9104-9ef371352841.png">
 
@@ -83,7 +83,7 @@ Configuração Assumir Agendamento:
 Tempo (em minutos) após o horário agendado, que o prestador poderá iniciar a corrida diretamente pela tela de agendamento. Este tempo configurado impacta nas 3 opções anteriores. Nas opções 1 e 2 caso o prestador seja o responsável pela solicitação tendo sido escolhido pelo criador da solicitação ou tendo assumido posteriormente, e na opção 3 independentemente de ser o responsável;
 
 
-##**Carros apresentados no Mapa do cliente**
+## **Carros apresentados no Mapa do cliente**
 
 É possivel definir a quantidade de carros que será apresentado no mapa do cliente, quando ele for realizar uma solicitação.
 
@@ -105,7 +105,7 @@ Se o número de prestadores online nessa região e raio informado for menor do q
 <img src="./.attachments/image-1bb8b54f-78b5-4b8e-9302-87b427faabb2.png" width="350">
 
 
-##**Checks diversos**
+## **Checks diversos**
 
 <img src="./.attachments/image-a95973f6-7379-4e41-8bbd-c2cf4ccf1a97.png">
 
@@ -186,7 +186,7 @@ Obs: Antes de ativar essa validação, verifique se o cadastro no serviço Markt
 19- **Lista serviço comum para cliente conveniado:** Um cliente conveniado a uma empresa por padrão não tem acesso a visualizar e fazer pedidos para outros serviços (categoria). Quando esta opção está marcada, o cliente vinculado a uma empresa conveniada terá acesso aos serviços comuns, como **X**, **Select** e **Black**;
 
 
-###**Fluxo de consulta na abertura dos aplicativos (Splash)**
+### **Fluxo de consulta na abertura dos aplicativos (Splash)**
 
 >> se instalação nova ou atualização (ou sharedpreferences foi limpo) <<
 - verifica se precisa atualizar -> chama config sistema e espera retorno;
@@ -199,4 +199,3 @@ Obs: Antes de ativar essa validação, verifique se o cadastro no serviço Markt
 - não espera retorno e segue a vida;
 
 .
-Copyright © 2019 DevBase Tecnologia. Todos os direitos reservados.

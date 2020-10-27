@@ -8,7 +8,7 @@ Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/qL
 :::
 - **Atenção: Menu - "Cadastro > Entregas > Feriados"**
 
-#**Cadastro e alteração de feriados**
+# **Cadastro e alteração de feriados**
 
 O sistema permite que sejam cadastrados feriados (nacionais e regionais), assim como configurar e alterar os feriados já cadastrados se precisar.
 
@@ -44,4 +44,3 @@ Após acessar esse menu, será apresentada uma tela conforme imagem abaixo, com 
 11- **Excluir**: Caso queira excluir um feriado, clique nesse ícone que representa uma "pequena caneta", na linha do feriado desejado.
 
 .
-Copyright © 2019 DevBase Tecnologia. Todos os direitos reservados.

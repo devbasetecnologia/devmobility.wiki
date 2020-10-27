@@ -9,18 +9,18 @@ Obs: a conta deve ser criada a partir de um CNPJ, **contas de pessoa física pod
 Obs: uma conta bancária deve ser vinculada à conta da Cielo, onde você irá receber o saldo das corridas que foram feitas no cartão de crédito. **Esta conta deverá estar vinculada ao CNPJ da sua conta Cielo**.
 
 
-##**Qual a taxa da Cielo?**
+## **Qual a taxa da Cielo?**
 R: Essa contratação é feita entre você a Cielo, nesse caso a DevBase não tem interferência no valor da sua taxa, nem com outras questões relacionadas a sua conta.
 Você pode verificar a taxa diretamente no site da Cielo **E** até mesmo tentar uma negociação para obter taxas melhores. No link abaixo você pode conferir as taxas padrões e verificar os números para contato telefônico diretamente com a Cielo:
 https://www.cielo.com.br/e-commerce/api/
 
-##**Como faço para criar uma conta na Cielo?**
+## **Como faço para criar uma conta na Cielo?**
 R: Basta utilizar o link abaixo e clicar em **"Criar uma conta"**, ou **"Solicitar agora"** (mais abaixo na mesma tela):
 https://www.cielo.com.br/e-commerce/api/
 
 - **Atenção:** Certifique-se de estar contratando o serviço **"API Cielo e-Commerce NEW COMMERCE"** (veja imagem mais abaixo).
 
-##**Após criar a conta o que devo fazer?**
+## **Após criar a conta o que devo fazer?**
 R: A Cielo pode levar alguns dias para aprovar sua conta. Quando aprovada você receberá um e-mail de boas vindas, que deverá conter o seu número de estabelecimento, Merchant ID e Merchant Key, parecido com a imagem abaixo: 
 
 - **ATENÇÃO:** Você deverá encaminhar este e-mail para **suporte@devbase.com.br.**
@@ -30,7 +30,7 @@ R: A Cielo pode levar alguns dias para aprovar sua conta. Quando aprovada você 
 
 Ao receber o e-mail, a equipe da DevBase fará a configuração dessas chaves da conta Cielo no sistema, e ele passará a aceitar pagamento em cartão de crédito via App.
 
-##**Como faço para calcular o saldo do prestador levando em consideração recebimentos em cartão e dinheiro?**
+## **Como faço para calcular o saldo do prestador levando em consideração recebimentos em cartão e dinheiro?**
 R: Você não precisa calcular o saldo, o sistema faz este cálculo. O prestador poderá verificar o seu saldo no menu do aplicativo **Menu > Finaceiro > Saldo**: 
 
 <img src="./.attachments/image-de66a04c-6add-4ed9-a18a-c19b9eba54d3.png" width="225">
@@ -53,7 +53,7 @@ Para efetuar uma baixa do saldo, selecione o período que deseja acertar, o moto
 <img src="./.attachments/image-eb22d8bf-41aa-4c25-ba04-54e529454c42.png">
 
 
-##**Mensagem "Credenciais Inválidas" ao usar pagamento Cartão de Crédito**
+## **Mensagem "Credenciais Inválidas" ao usar pagamento Cartão de Crédito**
 
 Caso o app do passageiro, apresente a seguinte mensagem **"Credenciais Inválidas"** (veja imagem abaixo), ao tentar usar a forma de pagamento Cartão de Crédito, trata-se de algum bloqueio na sua conta da Cielo. É necessário entrar em contato com eles (cielo) e verificar o que houve para solicitar a normalização.
 
@@ -67,7 +67,7 @@ Tenha em mãos os dados do seu estabelecimento no momento do contato.
 <img src="./.attachments/image-55350eab-10e0-4eea-ba3d-5fe9b69bcdd0.png" width="250">
 .
 
-##**Caso a Cielo solicite algum "COMPROVANTE DE TRANSAÇÃO" e/ou "AUTORIZAÇÃO de PAGAMENTO"**
+## **Caso a Cielo solicite algum "COMPROVANTE DE TRANSAÇÃO" e/ou "AUTORIZAÇÃO de PAGAMENTO"**
 
 Após algum tempo que a conta Cielo esteja cadastrada e sendo utilizada no sistema, a cielo pode solicitar um "comprovante de transação" ou uma "autorização de pagamento" do sistema, para verificação.
 Caso isso aconteça, sugerimos montar um documento word, com o print do "detalhe da solicitação", um print do conteúdo do "análisar rota realizada" dessa solicitação, e o print do "orderID" da mesma solicitação (dentro dos detalhes da solicitação, parte "Pagamento", veja mais abaixo o exemplo)
@@ -83,5 +83,5 @@ Com essa "Order ID" é possível ver/consultar essa transação dentro de sua co
 
 
 .
-Copyright © 2019 DevBase Tecnologia. Todos os direitos reservados.
+
 

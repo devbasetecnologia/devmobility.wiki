@@ -83,4 +83,3 @@ Com tudo validado, mude o status para **Aprovado** clique em **Gravar** e o pres
 <img src="./.attachments/image-0676e076-4111-498f-ab3e-1ee11dcd1f16.png">
 
 .
-Copyright © 2019 DevBase Tecnologia. Todos os direitos reservados.

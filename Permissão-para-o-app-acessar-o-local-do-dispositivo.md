@@ -1,6 +1,6 @@
 [[_TOC_]]
 
-#**Permissão para o app acessar o local do dispositivo**
+# **Permissão para o app acessar o local do dispositivo**
 
 Nas versões mais recentes do android, ao acessar o app (cliente E prestador) pela primeira vez, o celular solicita a permissao de utilizar a localização do dispositivo (ativar o GPS). 
 
@@ -25,7 +25,7 @@ Segue um exemplo do caminho para fazer essa verificação:
 
 - **Atenção:** Lembrando que cada celular pode ser diferente, e algumas versões podem não apresentar essas opções.
 
-##**Novas versões do app**
+## **Novas versões do app**
 
 Para facilitar, e agilizar essa situação, incluímos nas últimas versões do app do prestador, uma verificação (com aviso) sempre que ele abrir o app, "forçando" ele a colocar a opção correta, que é **"Permitir o tempo todo"**.
 **Atenção:** Essa função está presente apenas em aparelhos androids com a versão mais recente (provavelente a partir da "10"), e com a última versão do app instalado.
@@ -53,4 +53,3 @@ Para facilitar, e agilizar essa situação, incluímos nas últimas versões do 
 
 .
 ..
-Copyright © 2019 DevBase Tecnologia. Todos os direitos reservados.
