@@ -25,7 +25,7 @@ Na caixa de mensagens, também será exibido um sinal identificando quais conver
 
 Esse sinal de notificação irá persistir até que sejam verificadas todas as novas mensagens:
 
-![mBB7gCr.gif](/.attachments/mBB7gCr-1fa8f06c-b0f9-460b-bf0f-86030ecb3929.gif)
+<img src="./.attachments/mBB7gCr-1fa8f06c-b0f9-460b-bf0f-86030ecb3929.gif">
 
 ## Novas configurações da funcionalidade de chat
 
@@ -47,14 +47,14 @@ Essa configuração fica localizada em **Configurações > Sistema** :
 
 Exemplo de como é exibido o chat no app com a opção **Exibe Chat Admin no App** ativa:
 
-![Screenshot_2019-12-26-10-47-05-563_br.com.devbase.cluber.jpg](/.attachments/Screenshot_2019-12-26-10-47-05-563_br.com.devbase.cluber-779bd976-be61-4725-b388-82dd42c2d1d0.jpg =300x)
+<img src="./.attachments/Screenshot_2019-12-26-10-47-05-563_br.com.devbase.cluber-779bd976-be61-4725-b388-82dd42c2d1d0.jpg" width="300">
 
 Exemplo de como é exibido o chat no app com a opção **Exibe Chat Admin no App** desativada:
 
-![Screenshot_2019-12-26-11-27-10-238_br.com.devbase.cluber.debug.jpg](/.attachments/Screenshot_2019-12-26-11-27-10-238_br.com.devbase.cluber.debug-db71c115-8844-4257-9865-01c9bfa95623.jpg =300x)
+<img src="./.attachments/Screenshot_2019-12-26-11-27-10-238_br.com.devbase.cluber.debug-db71c115-8844-4257-9865-01c9bfa95623.jpg" width="300">
 
 O exemplo a seguir demonstra que mesmo quando **Exibe Chat Admin no App** está desativada, ainda é possível a conversa entre o usuário e o app, desde que o Administrador inicie a conversa:
 
-![Screenshot_2019-12-26-11-47-11-581_br.com.devbase.cluber.debug.jpg](/.attachments/Screenshot_2019-12-26-11-47-11-581_br.com.devbase.cluber.debug-848aa888-197b-48d5-a80c-92347c755e39.jpg =300x)
+<img src="./.attachments/Screenshot_2019-12-26-11-47-11-581_br.com.devbase.cluber.debug-848aa888-197b-48d5-a80c-92347c755e39.jpg" width="300">
 
 
