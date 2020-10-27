@@ -1,4 +1,4 @@
-[[_TOC_]]
+- [**Cadastro e configuração de agrupamentos de veículos**](#--cadastro-e-configura--o-de-agrupamentos-de-ve-culos--)
 
 Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/8A0dCgPpPSE)
 
