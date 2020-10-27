@@ -1,8 +1,26 @@
-# Table of Contents
-
-- [Table of Contents](#Table-of-contents)
-
-- [Perguntas Frequentes](#Perguntas-frequentes)
+# Conteúdo
+- [Conteúdo](#Conteúdo)
+- [Como posso adquirir o Dev Mobility e o Dev Entregas?](#como-posso-adquirir-o-dev-mobility-e-o-dev-entregas)
+- [Posso fazer um teste no sistema para verificar se atende as minhas necessidades?](#posso-fazer-um-teste-no-sistema-para-verificar-se-atende-as-minhas-necessidades)
+- [O que preciso para receber uma proposta/contrato para a contratação do sistema?](#o-que-preciso-para-receber-uma-propostacontrato-para-a-contratação-do-sistema)
+- [Posso utilizar o sistema em várias cidades? Isso tem um custo adicional?](#posso-utilizar-o-sistema-em-várias-cidades-isso-tem-um-custo-adicional)
+- [O aplicativo iOS (para iPhone) é publicado com a minha marca? Tem custo adicional?](#o-aplicativo-ios-para-iphone-é-publicado-com-a-minha-marca-tem-custo-adicional)
+- [O que quer dizer publicidade integrada (plataforma de anúncios)?](#o-que-quer-dizer-publicidade-integrada-plataforma-de-anúncios)
+- [Quais são as principais funcionalidades do Sistema?](#quais-são-as-principais-funcionalidades-do-sistema)
+- [O que é preciso para a customização?](#o-que-é-preciso-para-a-customização)
+- [O que posso alterar/customizar no meu aplicativo?](#o-que-posso-alterarcustomizar-no-meu-aplicativo)
+- [O que NÃO posso alterar/customizar no meu aplicativo?](#o-que-não-posso-alterarcustomizar-no-meu-aplicativo)
+- [Como funciona o Suporte da DevBase para este sistema?](#como-funciona-o-suporte-da-devbase-para-este-sistema)
+- [Quantos motoristas, clientes e corridas o sistema suporta?](#quantos-motoristas-clientes-e-corridas-o-sistema-suporta)
+- [Fechamos o contrato. Quanto tempo leva para me entregarem os Apps?](#fechamos-o-contrato-quanto-tempo-leva-para-me-entregarem-os-apps)
+- [Recebi os links dos aplicativos para avaliação. Como baixar/instalar?](#recebi-os-links-dos-aplicativos-para-avaliação-como-baixarinstalar)
+- [A primeira mensalidade vence quando?](#a-primeira-mensalidade-vence-quando)
+- [Os custos com as API's de mapas são meus?](#os-custos-com-as-apis-de-mapas-são-meus)
+- [Como excluir os prestadores criados para teste do sistema?](#como-excluir-os-prestadores-criados-para-teste-do-sistema)
+- [Por que a busca pelo nome não encontra o meu aplicativo na loja?](#por-que-a-busca-pelo-nome-não-encontra-o-meu-aplicativo-na-loja)
+- [Quais os requisitos mínimos para execução dos aplicativos?](#quais-os-requisitos-mínimos-para-execução-dos-aplicativos)
+- [Posso remover o nome da DevBase do painel web e aplicativos?](#posso-remover-o-nome-da-devbase-do-painel-web-e-aplicativos)
+- [Responsabilidades do cliente](#responsabilidades-do-cliente)
 
 
 # **Como posso adquirir o Dev Mobility e o Dev Entregas?**
@@ -53,129 +71,129 @@ OU
 
 
 # **Posso fazer um teste no sistema para verificar se atende as minhas necessidades?**
-R: Claro!
-Caso tenha interesse em fazer um teste, sem compromisso, temos uma versão de demonstração para você instalar e testar.
-Abaixo os links para instalação dos aplicativos da PlayStore:
+R: Claro!  
+Caso tenha interesse em fazer um teste, sem compromisso, temos uma versão de demonstração para você instalar e testar.  
+Abaixo os links para instalação dos aplicativos da PlayStore:  
 
 ## Ambiente de demonstração do Dev Mobility
 
-Passageiro: (Android)
+Passageiro: (Android)  
 https://play.google.com/store/apps/details?id=br.com.devbase.cluber
 
-Motorista: (Android)
+Motorista: (Android)  
 https://play.google.com/store/apps/details?id=br.com.devbase.cluber.prestador
 
-Passageiro: (iOS/iPhone):
+Passageiro: (iOS/iPhone)  
 https://apps.apple.com/us/app/devbase-mobility/id1446623811?l=pt&ls=1
 
-Você pode criar os usuários de passageiro e motorista.
-O cadastro do motorista deverá ser aprovado pelo painel administrativo, nesse caso solicite aprovação pelo Whatsapp (11)9 3399-0344 ou pelo e-mail contato@devbase.com.br.
+Você pode criar os usuários de passageiro e motorista.  
+O cadastro do motorista deverá ser aprovado pelo painel administrativo, nesse caso solicite aprovação pelo Whatsapp (11)9 3399-0344 ou pelo e-mail contato@devbase.com.br.  
 
-Para acessar o painel com um usuário de demonstração (com permissão limitada), estas são as credenciais:
-Painel Administrativo:
-https://adm-devmobility.azurewebsites.net/
-usuário: adm@devbase.com
-senha: 123
+Para acessar o painel com um usuário de demonstração (com permissão limitada), estas são as credenciais:  
+Painel Administrativo:  
+https://adm-devmobility.azurewebsites.net/  
+usuário: adm@devbase.com  
+senha: 123  
 
 ## Ambiente de demonstração do Dev Entregas
 
-Cliente: (Android)
-https://play.google.com/store/apps/details?id=br.com.devbase.deventregas
+Cliente: (Android)  
+https://play.google.com/store/apps/details?id=br.com.devbase.deventregas  
 
-Entregador: (Android)
-https://play.google.com/store/apps/details?id=br.com.devbase.deventregas.prestador
+Entregador: (Android)  
+https://play.google.com/store/apps/details?id=br.com.devbase.deventregas.prestador  
 
-Você pode criar os usuários de cliente e entregador.
-O cadastro do entregador deverá ser aprovado pelo painel administrativo, nesse caso solicite aprovação pelo Whatsapp (11)9 3399-0344 ou pelo e-mail contato@devbase.com.br.
+Você pode criar os usuários de cliente e entregador.  
+O cadastro do entregador deverá ser aprovado pelo painel administrativo, nesse caso solicite aprovação pelo Whatsapp (11)9 3399-0344 ou pelo e-mail contato@devbase.com.br.  
 
-Para acessar o painel com um usuário de demonstração (com permissão limitada), estas são as credenciais:
-Painel Administrativo:
-https://adm-deventregas.azurewebsites.net/
-usuário: adm@devbase.com
-senha: 123
+Para acessar o painel com um usuário de demonstração (com permissão limitada), estas são as credenciais:  
+Painel Administrativo:  
+https://adm-deventregas.azurewebsites.net/  
+usuário: adm@devbase.com  
+senha: 123  
 
 # **O que preciso para receber uma proposta/contrato para a contratação do sistema?**
-R: Para confecção do contrato, é necessário enviar os dados abaixo para o e-mail contato@devbase.com.br ou pelo Whatsapp (11)9 3399-0344:
+R: Para confecção do contrato, é necessário enviar os dados abaixo para o e-mail contato@devbase.com.br ou pelo Whatsapp (11)9 3399-0344:  
 
-EMPRESA
-Razão Social:
-Nome Fantasia:
-CNPJ: 
-ENDEREÇO EMPRESARIAL
-Rua:
-Número:
-Bairro:
-Cidade:
-Estado:
-CEP:
+EMPRESA  
+Razão Social:  
+Nome Fantasia:  
+CNPJ:   
+ENDEREÇO EMPRESARIAL  
+Rua:   
+Número:  
+Bairro:  
+Cidade:  
+Estado:  
+CEP:  
 
-REPRESENTANTE
-Nome:
-RG:
-CPF:
-Estado Civil:
-Nacionalidade:
-ENDEREÇO RESIDENCIAL
-Rua:
-Número:
-Bairro:
-Cidade:
-Estado:
-CEP:
+REPRESENTANTE  
+Nome:  
+RG:  
+CPF:  
+Estado Civil:  
+Nacionalidade:  
+ENDEREÇO RESIDENCIAL  
+Rua:  
+Número:  
+Bairro:  
+Cidade:  
+Estado:  
+CEP:  
 
-Um email para enviar o contrato e nos informar o nome do aplicativo.
+Um email para enviar o contrato e nos informar o nome do aplicativo.  
 
 # **Posso utilizar o sistema em várias cidades? Isso tem um custo adicional?**
 R: Sim, o sistema trabalha com a configuração de Filiais e regiões, assim é possível configurar preços e condições diferentes para cada cidade, além de criar usuários administradores separados para cada Filial. Essa funcionalidade **NÃO** tem custo adicional, cobramos somente pelos motoristas aprovados, independente de quantas cidades você trabalhar.
 
 # **O aplicativo iOS (para iPhone) é publicado com a minha marca? Tem custo adicional?**
-R: O app é publicado na appstore com sua identidade visual e nome e não tem custo adicional.
-Obs: versão iOS somente para passageiros.
+R: O app é publicado na appstore com sua identidade visual e nome e não tem custo adicional.  
+Obs: versão iOS somente para passageiros.  
 
 # **O que quer dizer publicidade integrada (plataforma de anúncios)?**
-R: O sistema possui uma plataforma de anúncios integrada. é possível pelo painel admin cadastrar anunciantes e anúncios. Isso permite ao administrador comercializar esses anúncios nas cidades em que trabalhar.
-Você fica responsável por isso, então pode incluir e excluir quantos anúncios quiser.
+R: O sistema possui uma plataforma de anúncios integrada. é possível pelo painel admin cadastrar anunciantes e anúncios. Isso permite ao administrador comercializar esses anúncios nas cidades em que trabalhar.  
+Você fica responsável por isso, então pode incluir e excluir quantos anúncios quiser.  
 
 # **Quais são as principais funcionalidades do Sistema?**
 R: 
-- Navegação via Google Maps, MapBox e/ou Here
-- Botão de pânico (com central de emergências)
-- Serviços exclusivos para mulheres
-- Serviços exclusivos para clientes conveniados (hotéis, empresas, prefeituras)
-- Vendas de produtos e serviços (gás, água, etc)
-- Sistema de Avaliações
-- Verificação por E-mail
-- Notificações do Aplicativo
-- Publicação nas lojas virtuais
-- Otimização de Rotas
-- Gateway de Pagamento: Cielo e/ou Moip
-- Diferentes Métodos de Pagamento (Dinheiro, cartão de crédito, máquina de cartão, e etc)
-- Chat entre motorista e passageiro
-- Tela para importação de clientes provenientes de outras plataforma (via planilha excel)
-- Inúmeras configurações e parametrizações para tabelas de preços e funcionalidades
+- Navegação via Google Maps, MapBox e/ou Here  
+- Botão de pânico (com central de emergências)  
+- Serviços exclusivos para mulheres  
+- Serviços exclusivos para clientes conveniados (hotéis, empresas, prefeituras)  
+- Vendas de produtos e serviços (gás, água, etc)  
+- Sistema de Avaliações  
+- Verificação por E-mail  
+- Notificações do Aplicativo  
+- Publicação nas lojas virtuais  
+- Otimização de Rotas  
+- Gateway de Pagamento: Cielo e/ou Moip  
+- Diferentes Métodos de Pagamento (Dinheiro, cartão de crédito, máquina de cartão, e etc)  
+- Chat entre motorista e passageiro  
+- Tela para importação de clientes provenientes de outras plataforma (via planilha excel)  
+- Inúmeras configurações e parametrizações para tabelas de preços e funcionalidades  
 
 **Opcionais:**
-- Plataforma de publicidade própria
-- Validação de telefone via SMS (parceiro Marktel)
-- Validação de CPF na Receita (parceiro CPF.CNPJ)
+- Plataforma de publicidade própria  
+- Validação de telefone via SMS (parceiro Marktel)  
+- Validação de CPF na Receita (parceiro CPF.CNPJ)  
 
 # **O que é preciso para a customização?**
 R: Precisamos de várias informações e materiais para a customização. Verifique a lista de [Entregáveis para customização](/Entregáveis-Para-Customização)
 
 
 # **O que posso alterar/customizar no meu aplicativo?**
-R: As cores de fundo de tela, imagens, ícones, cores de botões e etc. Enfim, quase tudo relacionado a identidade visual do aplicativo.
+R: As cores de fundo de tela, imagens, ícones, cores de botões e etc. Enfim, quase tudo relacionado a identidade visual do aplicativo.  
 
 # **O que NÃO posso alterar/customizar no meu aplicativo?**
 R: O sistema conta com várias configurações que podem alterar o comportamento dos aplicativos, como algumas informações são exibidas, os serviços/categorias são configuráveis entre outras coisas. No entanto, o fluxo de telas do aplicativo e algumas regras de funcionamento não podem ser alteradas.
 
 
 # **Como funciona o Suporte da DevBase para este sistema?**
-R: O suporte é prestado das 09:00 as 18:00 de segunda a sexta-feira (exceto Feriados).
+R: O suporte é prestado das 09:00 as 18:00 de segunda a sexta-feira (exceto Feriados).  
 Utilizamos um aplicativo próprio para suporte, que é como o Whatsapp, com chat, que permite fazer as solicitações e esclarecer dúvidas;
 
 # **Já possuo um aplicativo, mas gostaria de mudar para o Dev Mobility. É possível migrar os meus passageiros e motoristas?**
-R: O sistema conta com uma funcionalidade para importar passageiros através de uma planilha Excel. O sistema faz a importação, cria uma senha nova para cada cliente e envia um email com informações sobre a alteração de aplicativo e instruções sobre download dos novos aplicativos Android e iOS. 
+R: O sistema conta com uma funcionalidade para importar passageiros através de uma planilha Excel. O sistema faz a importação, cria uma senha nova para cada cliente e envia um email com informações sobre a alteração de aplicativo e instruções sobre download dos novos aplicativos Android e iOS.  
 Os motoristas deverão ser cadastrados e aprovados um a um, por se tratar de um cadastro mais complicado e com várias configurações mais complexas.
 
 *Abaixo, segue uma imagem de exemplo do email que o sistema envia para o cliente que foi importado.*
@@ -183,50 +201,50 @@ Os motoristas deverão ser cadastrados e aprovados um a um, por se tratar de um 
 ![image.png](https://user-images.githubusercontent.com/73498763/97230160-37a65100-17b8-11eb-9ce6-9c4cd237b26b.png)
 
 # **Quantos motoristas, clientes e corridas o sistema suporta?**
-R: O sistema fica hospedado na nuvem da Microsoft, o Microsft Azure Clouds (este servidor está entre as duas melhores do planeta). Sendo assim é possível escalar o servidor de banco de dados e servidor de aplicação quase que ilimitadamente. Esse escalonamento é feito pelo equipe de suporte e desenvolvimento da DevBase, que diariamente verifica a utilização dos recursos, e quando está perto de atingir o limite, os recursos são escalados, aumentando capacidade de armazenamento, processamento e memória, se necessário.
+R: O sistema fica hospedado na nuvem da Microsoft, o Microsft Azure Clouds (este servidor está entre as duas melhores do planeta). Sendo assim é possível escalar o servidor de banco de dados e servidor de aplicação quase que ilimitadamente. Esse escalonamento é feito pelo equipe de suporte e desenvolvimento da DevBase, que diariamente verifica a utilização dos recursos, e quando está perto de atingir o limite, os recursos são escalados, aumentando capacidade de armazenamento, processamento e memória, se necessário.  
 No modelo de locação (pago-pelo-uso), o custo de servidores fica sob responsabilidade da DevBase.
 
 # **Fechamos o contrato. Quanto tempo leva para me entregarem os Apps?**
-R: Depois do contrato assinado, taxa de geração paga e todos os materiais enviados (ver [lista de entregáveis](/Entregáveis-Para-Customização)), em até 3 dias úteis entregamos a plataforma pré-configurada com os apps pra teste. 
+R: Depois do contrato assinado, taxa de geração paga e todos os materiais enviados (ver [lista de entregáveis](/Entregáveis-Para-Customização)), em até 3 dias úteis entregamos a plataforma pré-configurada com os apps pra teste.   
 Após isso, aguardamos o seu "OK" para publicar nas lojas. A liberação das lojas não está sob nosso controle. Na Playstore (Android) geralmente os apps são liberados no mesmo dia (Google informa que pode levar até 7 dias). Na appstore (iOS/iPhone) geralmente o app leva uns 4 dias para ser liberado (Apple informa que pode levar até 15 dias). Infelizmente as lojas não garantem prazo, isso é apenas uma estimativa.
 
 # **Recebi os links dos aplicativos para avaliação. Como baixar/instalar?**
-R: Após feita a customização, enviaremos links para baixar os aplicativos para teste (DEV) para você avaliar e aprovar antes de serem enviados para as lojas do Google e Apple. Como neste momento os aplicativos ainda não estão na loja, virão em links do Google Drive, e para instalar no seu celular, devem ser seguidas as seguintes orientações:
+R: Após feita a customização, enviaremos links para baixar os aplicativos para teste (DEV) para você avaliar e aprovar antes de serem enviados para as lojas do Google e Apple. Como neste momento os aplicativos ainda não estão na loja, virão em links do Google Drive, e para instalar no seu celular, devem ser seguidas as seguintes orientações:  
 
-Se, ao clicar no link, você for redirecionado para uma tela semelhante à demonstrada abaixo:
+Se, ao clicar no link, você for redirecionado para uma tela semelhante à demonstrada abaixo:  
 
 ![image.png](https://user-images.githubusercontent.com/73498763/97230399-9cfa4200-17b8-11eb-9082-a018c83a93e1.png)
 
-No celular vá em "Configurações".
-Se tiver uma barra de pesquisa digite "desconhecido" e veja se encontra alguma opção como:
-- "Instalar apps desconhecidos" ou "Download apps de fontes desconhecidas" (os textos podem variar de acordo com o celular).
+No celular vá em "Configurações".  
+Se tiver uma barra de pesquisa digite "desconhecido" e veja se encontra alguma opção como:  
+- "Instalar apps desconhecidos" ou "Download apps de fontes desconhecidas" (os textos podem variar de acordo com o celular).  
 
-Se não tiver a barra de pesquisa, dentro de "Configurações" procure pelo menu de "Segurança" e veja se encontra essas opções.
+Se não tiver a barra de pesquisa, dentro de "Configurações" procure pelo menu de "Segurança" e veja se encontra essas opções.  
 
-Na tela de configuração, será apresentada uma lista semelhante a demostrada na imagem abaixo. Encontre a opção "Drive", clique nela e selecione "Permitir desta fonte".
+Na tela de configuração, será apresentada uma lista semelhante a demostrada na imagem abaixo. Encontre a opção "Drive", clique nela e selecione "Permitir desta fonte".  
 
 ![image.png](https://user-images.githubusercontent.com/73498763/97230444-b0a5a880-17b8-11eb-85b9-c937e480c6a6.png)
 
 Agora basta clicar novamente no link de download do app, e fazer a instalação normalmente.
 
 # **A primeira mensalidade vence quando?**
-R: 30 dias depois da liberação vence a primeira mensalidade, mas nossas datas de recebimento são dia 10, 15 e 20 de cada mês.
-Supomos que a gente feche e o app seja entregue no dia 01/10, sua primeira parcela poderá ser paga no dia 10/11, 15/11 ou 20/11, conforme sua escolha. No caso do dia 20, você teria até 50 dias para pagar a primeira mensalidade.
+R: 30 dias depois da liberação vence a primeira mensalidade, mas nossas datas de recebimento são dia 10, 15 e 20 de cada mês.  
+Supomos que a gente feche e o app seja entregue no dia 01/10, sua primeira parcela poderá ser paga no dia 10/11, 15/11 ou 20/11, conforme sua escolha. No caso do dia 20, você teria até 50 dias para pagar a primeira mensalidade.  
 
 # **Os custos com as API's de mapas são meus?**
 R: **Sim**, o cliente é responsável pelos eventuais custos com API's de mapas.
 
-O sistema está integrado com 3 API's de mapas: Google Maps, Here e Mapbox.
-A integração é feita separadamente por tipo de consulta: Places (responsável pelo autocompletar e busca de endereços), Directions (responsável pelo cálculo de tempo e distância entre pontos), Geocode (responsável por transformar um endereço em Latitude e Longitude e vice-versa), e StaticMaps (responsável pelas imagens de mapas exibidas no históricos de corridas nos aplicativos mobile).
+O sistema está integrado com 3 API's de mapas: Google Maps, Here e Mapbox.  
+A integração é feita separadamente por tipo de consulta: Places (responsável pelo autocompletar e busca de endereços), Directions (responsável pelo cálculo de tempo e distância entre pontos), Geocode (responsável por transformar um endereço em Latitude e Longitude e vice-versa), e StaticMaps (responsável pelas imagens de mapas exibidas no históricos de corridas nos aplicativos mobile).  
 
-É possível configurar cada tipo de consulta para uma API diferente, com isso é possível utilizar o melhor e/ou o mais barato, para cada funcionalidade.
-O Google Maps oferece um crédito de U$ 300,00 no momento da criação da conta de faturamento e mais U$ 200,00 mensais em créditos, o Here oferece até 250 mil consultas gratuitas por mês e o MapBox oferece até 100 mil consultas gratuitas por mês. Abaixo está uma tabela de preços por consulta. Nos casos do Here e MapBox os valores começam a contar depois da utilização dos limites gratuitos:
+É possível configurar cada tipo de consulta para uma API diferente, com isso é possível utilizar o melhor e/ou o mais barato, para cada funcionalidade.  
+O Google Maps oferece um crédito de U$ 300,00 no momento da criação da conta de faturamento e mais U$ 200,00 mensais em créditos, o Here oferece até 250 mil consultas gratuitas por mês e o MapBox oferece até 100 mil consultas gratuitas por mês. Abaixo está uma tabela de preços por consulta. Nos casos do Here e MapBox os valores começam a contar depois da utilização dos limites gratuitos:  
 
 ![image.png](https://user-images.githubusercontent.com/73498763/97230503-ce730d80-17b8-11eb-98f5-204b55e1b279.png)  
 ![image.png](https://user-images.githubusercontent.com/73498763/97230523-da5ecf80-17b8-11eb-80e8-8e81f7ba6012.png)
 
 
-Além dessas configurações separadas para utilizar o melhor de cada Mapa, o sistema também conta com uma tabela de gravação de endereços utilizados. Depois de um endereço utilizado (no campo de informar destinos), ele fica gravado no banco de dados do sistema, e na próxima consulta (autocompletar de endereços) por este endereço, o sistema irá consultar desta tabela e não da API configurada, para reduzir o número de consultas e desta forma, também o custo com mapas. Além disso, alguns pontos não cruciais do sistema utilizam cálculos de tempo e distância matematicamente, que também trazem economia no consumo de API's;
+Além dessas configurações separadas para utilizar o melhor de cada Mapa, o sistema também conta com uma tabela de gravação de endereços utilizados.   Depois de um endereço utilizado (no campo de informar destinos), ele fica gravado no banco de dados do sistema, e na próxima consulta (autocompletar de endereços) por este endereço, o sistema irá consultar desta tabela e não da API configurada, para reduzir o número de consultas e desta forma, também o custo com mapas. Além disso, alguns pontos não cruciais do sistema utilizam cálculos de tempo e distância matematicamente, que também trazem economia no consumo de API's;
 
 # **Como excluir os prestadores criados para teste do sistema?**
 
@@ -247,16 +265,16 @@ Será exibida uma tela que lista os prestadores cadastrados no sistema. Para exc
 
 # **Por que a busca pelo nome não encontra o meu aplicativo na loja?**
 
-Essa busca quem controla é a própria Play Store ou Apple Store, ela exibe de acordo com a quantidade de downloads e as condições buscadas.
-Com o tempo vai melhorando, conforme a popularidade do aplicativo vai aumentando. Agora no início recomendamos enviar o link direto pras pessoas fazerem download.
+Essa busca quem controla é a própria Play Store ou Apple Store, ela exibe de acordo com a quantidade de downloads e as condições buscadas.  
+Com o tempo vai melhorando, conforme a popularidade do aplicativo vai aumentando. Agora no início recomendamos enviar o link direto pras pessoas fazerem download.  
 
 # **Quais os requisitos mínimos para execução dos aplicativos?**
-R- As versões mínimas do sistema são:
+R- As versões mínimas do sistema são:  
 
-- Android 4.4
-- iOS 10
+- Android 4.4  
+- iOS 10  
 
-O aplicativo do cliente precisa de uma conexão de internet para poder realizar chamadas. Ter um sinal de GPS de boa qualidade, embora não seja obrigatório, melhora a experiência do usuário, pois permite a detecção automática do endereço de origem ao fazer uma solicitação.
+O aplicativo do cliente precisa de uma conexão de internet para poder realizar chamadas. Ter um sinal de GPS de boa qualidade, embora não seja obrigatório, melhora a experiência do usuário, pois permite a detecção automática do endereço de origem ao fazer uma solicitação.  
 
 Mais informações sobre os requisitos para a execução do aplicativo do prestador (e outras orientações úteis)  [aqui](/Perguntas-Frequentes-%2D-Prestadores).
 
@@ -268,13 +286,12 @@ E também é exibido nos aplicativos em **Menu > Configurações > Sobre**, como
 <img src="https://user-images.githubusercontent.com/73498763/97230732-3c1f3980-17b9-11eb-95e1-975a3eb78e02.png " alt="image.png" width="350" >
 
 
-
 Para remover o nome da empresa desenvolvedora (DevBase), o custo é de R$ 2.499,00. 
 Obs: À vista no boleto e sem opção de parcelamento.
 
 # Responsabilidades do cliente 
 
-- CASO QUEIRA QUE O APLICATIVO APAREÇA EM UMA CONTA PERSONALIZADA COM A SUA MARCA - É necessário possuir a sua própria conta na App Store e no Google Play. A criação dessas contas, suas exigências, prazos e custos são de total responsabilidade do cliente. É importante observar os pré-requisitos para realização desses procedimentos junto à Apple e à Google, uma vez que a DevBase só poderá publicar o seu aplicativo iPhone passageiro após o seu registro na loja de aplicativos.
+- CASO QUEIRA QUE O APLICATIVO APAREÇA EM UMA CONTA PERSONALIZADA COM A SUA MARCA - É necessário possuir a sua própria conta na App Store e no Google Play. A criação dessas contas, suas exigências, prazos e custos são de total responsabilidade do cliente. É importante observar os pré-requisitos para realização desses procedimentos junto à Apple e à Google, uma vez que a DevBase só poderá publicar o seu aplicativo iPhone passageiro após o seu registro na loja de aplicativos.  
 (caso não tenha uma conta, publicaremos na conta da DevBase sem nenhum custo adiciona);
  
 - É responsabilidade do cliente verificar a disponibilidade do nome de seu aplicativo nas lojas (Google e Apple), uma vez que não é possível publicar aplicativos com nomes iguais ou similares aos apps já existentes. As lojas da Google e da Apple são as responsáveis pela aprovação do nome do seu app.
