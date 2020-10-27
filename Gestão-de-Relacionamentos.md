@@ -1,0 +1,20 @@
+[[_TOC_]]
+
+#**Gestão de Relacionamentos**
+
+Menu destinado às funcionalidades e opções referente a Gestão de Relacionamento.
+
+![image.png](/.attachments/image-e9d2b2e0-085a-46b3-b0f4-fe8d0a81db9e.png =200x)
+
+Acesse o menu: "Gestão de Relacionamentos", e escolha o submenu desejado.
+Verifique os tópicos referente a esse menu, no indice ao lado (esquerdo), conforme assunto desejado.
+
+- **Ocorrências:** veja tópico sobre [Ocorrências](/Gestão-de-Relacionamentos/Ocorrências).
+- **Avaliações:** veja tópico sobre [Avaliações](/Gestão-de-Relacionamentos/Avaliações).
+- **Black List:** veja tópico sobre [Blacklist](/Gestão-de-Relacionamentos/Blacklist).
+- **SAC:** veja tópico sobre [SAC](/Gestão-de-Relacionamentos/SAC).
+
+
+.
+.
+Copyright © 2019 DevBase Tecnologia. Todos os direitos reservados.

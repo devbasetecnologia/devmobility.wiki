@@ -1,0 +1,340 @@
+# **<center>API de Integração</center>**
+
+[[_TOC_]]
+
+#Introdução
+
+Este é o manual para que você possa integrar sua empresa à Plataforma Digital da DevBase.
+
+Sugerimos que este documento seja lido com atenção, e usado como guia de referência para quaisquer dúvidas não somente no momento da implementação da integração de sua plataforma com a API da DevBase, mas para quaisquer mudanças nos sistemas.
+
+O conteúdo deste Manual de Integração se destina a programadores e desenvolvedores de plataformas de mobilidade urbana e/ou entregas que desejam realizar a criação de solicitações por integração via API no sistemas da família DevMobility e DevEntregas.
+
+Neste documento o desenvolvedor/analista terá acesso a todos os passos e processos referentes à integração via as funcionalidades da API.
+
+Sugerimos também que, periodicamente e sempre que for iniciar um desenvolvimento relacionado à criação de solicitações, utilize este portal para acompanhamento de mudanças e versionamento dos produtos de nossa plataforma.
+
+#Obtenção de chaves de autenticação
+Suas credencias de autenticação para o ambiente de produção devem ser solicitadas diretamente para o administrador da plataforma.
+
+#Obtenção de parâmetros internos
+- **"ServicoItemID"**: ID do Serviço por região (solicitar ao administrador da plataforma);
+- **"TipoPagamentoID"**: ID da forma de pagamento (solicitar ao administrador da plataforma);
+- **"CategoriaMercadoriaID"** (Somente para solicitação de entregas): ID da categoria de mercadoria (solicitar ao administrador da plataforma);
+
+#Autenticação da WebApi
+
+Todo consumo da webapi deve ser realizado acompanhando do envio das credenciais de autenticação. O sistema de autenticação utilizado é o Basic Authentication (Basic Auth), e deve ser feito em uma requisição segura HTTPS (TLS 1.2).
+
+<IMG  src="https://i.stack.imgur.com/8B6Dh.png"/>
+
+#**Criação de Solicitação de Viagem**
+
+URL: [https://webapiexterna-{NOMEAPP}.azurewebsites.net/api/External/CriarSolicitacaoViagem](https://webapiexterna-NOMEAPP.azurewebsites.net/api/External/CriarSolicitacaoViagem)
+Méotodo: POST
+
+Ex. de consumo:
+
+Header:
+```
+POST /api/External/CriarSolicitacaoViagem HTTP/1.1
+Host: webapiexterna-cluber2.azurewebsites.net
+Authorization: Basic aHDCQHNlVXNyVDV0OkcqT1U2czQwOCYldXNrMHMkIypnY2xqZg==
+Content-Type: application/json
+Cookie: ARRAffinity=0de3dfe0f956df48d150a3cc8506c1efae6a5e5a5e673891639f0556803020f3
+```
+JSON de requisição:
+```
+{
+    "ClienteID": 3,
+    "ServicoItemID": 5,
+    "TipoPagamentoID": 4,
+    "Valor": 12.54,
+    "enderecoOrigem": {
+        "Endereco": "Rua da Padroeira, 200 - Centro",
+        "CEP": "13218230",
+        "Cidade": "Jundiaí ",
+        "EstadoSigla": "SP",
+        "Observacao": "Próximo à padaria"
+    },
+    "lstDestino": [
+        {
+            "Endereco": "R. Euclídes da Cunha, 70 - Centro, Jundiaí - SP, 13201-833",
+            "CEP": "13201-833",
+            "Cidade": "Jundiaí",
+            "EstadoSigla": "SP",
+            "Observacao": "PA Unimed"
+        },
+        {
+            "Endereco": "R. Onze de Junho, 169 - Centro",
+            "CEP": "13201-038",
+            "Cidade": "Jundiaí",
+            "EstadoSigla": "SP"
+        }
+    ]
+}
+```
+
+##Solicitacao
+
+Propriedade	|	Tipo	|	Tamanho	|	Obrigatório	|	Descrição	
+|-----------|:-----------|:-----------|:-----------|:-----------|									
+ServicoItemID	|	Inteiro	|		|	Sim	|	O código do serviço desejado.	
+ClienteID	|	Inteiro	|		|	Sim *	|	Obrigatório para acessos de empresa (* Não é necessário informar esse campo se o cadastro de integração for de cliente) 	.
+enderecoOrigem	|	EnderecoSolicitacao	|		|	Sim	|		
+lstDestino	|	List<EnderecoSolicitacao>	|		|	Sim	|	Lista de destinos. Obrigatória a informação de ao menos 1 destino.	
+DataHoraAgendamento	|	Datahora	|		|	Não	|	Data/hora para agendamento da solicitação. Opcional. Se não informado, a solicitação será executada imediatamente.	
+Valor	|	Decimal	|	15,2	|	Não	|	Se o campo "Valor" não for informado, será calculado automaticamente pelo sistema com base nos parâmetros de preço do serviço.	
+TipoPagamentoID	|	Inteiro	|		|	Sim	|	ID do tipo de pagamento.	
+									
+									
+									
+##EnderecoSolicitacao									
+Propriedade	|	Tipo	|	Tamanho	|	Obrigatório	|	Descrição	Propriedade
+|-----------|:-----------|:-----------|:-----------|:-----------|							
+CEP	|	Texto	|	9	|	Sim	|	CEP do endereço.
+Endereco	|	Texto	|	300	|	Sim	|	Logradouro com número.
+Cidade	|	Texto	|	100	|	Sim	|	Cidade do endereço.
+EstadoSigla	|	Texto	|	100	|	Sim	|	Sigla do estado (SP, RJ, MG, etc)
+Latitude	|	Texto	|	20	|	Não	|	Latitude do endereço. ¹	
+Longitude	|	Texto	|	20	|	Não	|	Longitude do endereço. ¹	
+Observacao	|	Texto	|	300	|	Não	|		
+
+¹ Se latitude/longitude não forem informadas, serão definidas automaticamente com base nas informações do endereço.
+
+Ex. de retorno bem sucedido:
+
+##Status: <font color="green">201</font> Created
+```
+{
+    "Resultado": {
+        "ok": true,
+        "descricao": "Solicitação criada com sucesso.",
+        "resultado": {
+            "SolicitacaoID": 2086,
+            "DataHoraCriacao": "2020-05-22T18:33:24.1178131"
+        }
+    }
+}
+```
+
+Ex. de retorno com erro:
+##Status: <font color="red">400</font> Bad Request
+```
+{
+    "Resultado": {
+        "ok": false,
+        "descricao": "Verifique a mensagem de erro.",
+        "resultado": {
+            "codigo": 131,
+            "mensagemErro": "enderecoOrigem não pode ser nulo."
+        }
+    }
+}
+```
+
+#**Criação de Solicitação de Entrega**
+
+URL: [https://webapiexterna-{NOMEAPP}.azurewebsites.net/api/External/CriarSolicitacaoEntrega](https://webapiexterna-NOMEAPP.azurewebsites.net/api/External/CriarSolicitacaoEntrega)
+Método: POST
+
+Ex. de consumo:
+
+Header:
+```
+POST /api/External/CriarSolicitacaoEntrega HTTP/1.1
+Host: webapiexterna-cluber2.azurewebsites.net
+Authorization: Basic aHDCQHNlVXNyVDV0OkcqT1U2czQwOCYldXNrMHMkIypnY2xqZg==
+Content-Type: application/json
+Cookie: ARRAffinity=0de3dfe0f956df48d150a3cc8506c1efae6a5e5a5e673891639f0556803020f3
+```
+JSON de requisição:
+```
+{
+    "ClienteID": 10,
+    "ServicoItemID": 201,
+    "TipoPagamentoID": 25,
+    "Valor": 16.14,
+    "enderecoOrigem": {
+        "Endereco": "Rua do Rosário, 100 - Centro",
+        "CEP": "13218230",
+        "Cidade": "Jundiaí ",
+        "EstadoSigla": "SP",
+        "Observacao": "Portão cinza",
+        "NomeContato": "João",
+        "CelularContato": "11937732528",
+        "EmailContato": "joao@teste.com.br"
+    },
+    "lstDestino": [
+        {
+            "Endereco": "Avenida Antônio Frederico Ozanan, 6000, Vila Rio Branco",
+            "CEP": "13215900",
+            "Cidade": "Jundiaí",
+            "EstadoSigla": "SP",
+            "Observacao": "Casa dos fundos",
+            "NomeContato": "José",
+            "CelularContato": "11937362598",
+            "EmailContato": "jose@gmail.com",
+            "lstMercadoria": [
+                {
+                    "CategoriaMercadoriaID": 1,
+                    "Quantidade": 1,
+                    "Peso": 1.35,
+                    "Valor": 1200.35,
+                    "Altura": 65,
+                    "Largura": 112,
+                    "Comprimento": 15,
+                    "Descricao": "Televisão"
+                }
+            ]
+        },
+        {
+            "Endereco": "Rua Coronel Boaventura Mendes Pereira, 45 - Vila Boaventura",
+            "CEP": "13201-801",
+            "Cidade": "Jundiaí",
+            "EstadoSigla": "SP",
+            "lstMercadoria": [
+                {
+                    "CategoriaMercadoriaID": 1,
+                    "Quantidade": 1,
+                    "Peso": 0.45,
+                    "Valor": 750.99,
+                    "Altura": 20,
+                    "Largura": 10,
+                    "Comprimento": 1,
+                    "Descricao": "Celular"
+                },
+                {
+                    "CategoriaMercadoriaID": 2,
+                    "Quantidade": 2,
+                    "Peso": 0.312,
+                    "Valor": 35,
+                    "Altura": 2,
+                    "Largura": 2,
+                    "Comprimento": 20,
+                    "Descricao": "Cabos"
+                }
+            ]
+        }
+    ]
+}
+```
+##Solicitacao
+
+Propriedade	|	Tipo	|	Tamanho	|	Obrigatório	|	Descrição	
+|-----------|:-----------|:-----------|:-----------|:-----------|									
+ServicoItemID	|	Inteiro	|		|	Sim	|	O código do serviço desejado.	
+ClienteID	|	Inteiro	|		|	Sim *	|	Obrigatório para acessos de empresa (* Não é necessário informar esse campo se o cadastro de integração for de cliente) 	.
+enderecoOrigem	|	EnderecoSolicitacao	|		|	Sim	|		
+lstDestino	|	List<EnderecoSolicitacao>	|		|	Sim	|	Lista de destinos. Obrigatória a informação de ao menos 1 destino.	
+DataHoraAgendamento	|	Datahora	|		|	Não	|	Data/hora para agendamento da solicitação. Opcional. Se não informado, a solicitação será executada imediatamente.	
+Valor	|	Decimal	|	15,2	|	Não	|	Se o campo "Valor" não for informado, será calculado automaticamente pelo sistema com base nos parâmetros de preço do serviço.	
+TipoPagamentoID	|	Inteiro	|		|	Sim		|	ID do tipo de pagamento.	
+									
+									
+									
+##EnderecoSolicitacao									
+Propriedade	|	Tipo	|	Tamanho	|	Obrigatório	|	Descrição	Propriedade
+|-----------|:-----------|:-----------|:-----------|:-----------|							
+CEP	|	Texto	|	9	|	Sim	|	CEP do endereço.
+Endereco	|	Texto	|	300	|	Sim	|	Logradouro com número.
+Cidade	|	Texto	|	100	|	Sim	|	Cidade do endereço.
+EstadoSigla	|	Texto	|	100	|	Sim	|	Sigla do estado (SP, RJ, MG, etc)
+Latitude	|	Texto	|	20	|	Não	|	Latitude do endereço. ¹	
+Longitude	|	Texto	|	20	|	Não	|	Longitude do endereço. ¹	
+Observacao	|	Texto	|	300	|	Não	|		
+NomeContato	|	Texto	|	150	|	Não	|		
+EmailContato	|	Texto	|	100	|	Não	|		
+CelularContato	|	Texto	|	20	|	Não	|		
+lstMercadoria	|	List<Mercadoria>	|		|	Sim *	|	Obrigatoriedade definida de acordo com a parametrização do Serviço. Se não obrigatório, será desconsiderado.	
+
+¹ Se latitude/longitude não forem informadas, serão definidas automaticamente com base nas informações do endereço.
+									
+##Mercadoria									
+Propriedade	|	Tipo	|	Tamanho	|	Obrigatório	|	Descrição	
+|-----------|:-----------|:-----------|:-----------|:-----------|									
+Descricao	|	Texto	|	150	|	Sim	|	Descrição da mercadoria.	
+Altura	|	Inteiro	|		|	Sim ¹		|	Altura da mercadoria	
+Largura	|	Inteiro	|		|	Sim ¹		|	Largura da mercadoria	
+Comprimento	|	Inteiro	|		|	Sim ¹		|	Comprimento da mercadoria	
+Quantidade	|	Inteiro	|		|	Sim	|	Quantidade de itens.	
+Peso	|	Decimal	|	15,3	|	Sim	|	Peso da mercadoria	
+Valor	|	Decimal	|	15,2	|	Sim	|	Valor da mercadoria.	
+CategoriaMercadoriaID	|	Inteiro	|	|	Sim		|	ID da categoria de mercadoria.	
+
+¹ Obrigatórios caso o serviço esteja parametrizado para exigir informação das medidas.
+
+Ex. de retorno bem sucedido:
+##Status: <font color="green">201</font> Created
+```
+{
+    "Resultado": {
+        "ok": true,
+        "descricao": "Solicitação criada com sucesso.",
+        "resultado": {
+            "SolicitacaoID": 2087,
+            "DataHoraCriacao": "2020-05-22T18:36:48.1178131"
+        }
+    }
+}
+```
+
+Ex. de retorno com erro:
+##Status: <font color="red">400</font> Bad Request
+```
+{
+    "Resultado": {
+        "ok": false,
+        "descricao": "Verifique a mensagem de erro.",
+        "resultado": {
+            "codigo": 102,
+            "mensagemErro": "lstMercadoria - ServicoItemID exige que sejam informadas as medidas (Altura, Largura e Comprimento) das mercadorias."
+        }
+    }
+}
+```
+						
+									
+									
+
+
+
+#Códigos de Erros da API
+
+Códigos retornados em caso de erro, identificando o motivo do erro e suas respectivas mensagens.
+
+|<font color="#25396C">**Código**</font>|<font color="#25396C">**Descrição do erro**</font>
+|-----------|:-----------|
+|<font color="#25396C">**100**</font> |ServicoItemID não pode ser nulo.
+|<font color="#25396C">**101**</font> |ServicoItemID informado não foi encontrado no cadastro.
+|<font color="#25396C">**102**</font> |enderecoOrigem não pode ser nulo.
+|<font color="#25396C">**103**</font> |Não foi possivel recuperar as informações detalhadas com base no endereço de origem informado.
+|<font color="#25396C">**104**</font> |Não foi possivel definir a latitude/longitude com base no endereço de origem informado.
+|<font color="#25396C">**105**</font> |lstDestino não pode ser nulo.
+|<font color="#25396C">**106**</font> |lstDestino deve possuir ao menos um endereço.
+|<font color="#25396C">**107**</font> |Não foi possivel recuperar as informações detalhadas com base no endereço de destino informado.
+|<font color="#25396C">**108**</font> |Não foi possivel definir a latitude/longitude com base no endereço de destino informado.
+|<font color="#25396C">**110**</font> |TipoPagamentoID informado não foi encontrado no cadastro.
+|<font color="#25396C">**111**</font> |TipoPagamentoID informado não pode ser 0 (zero) ou nulo.
+|<font color="#25396C">**112**</font> |TipoPagamentoID informado não aceito pelo serviço.
+|<font color="#25396C">**113**</font> |TipoPagamentoID informado não aceito por solicitação do tipo viagem.
+|<font color="#25396C">**114**</font> |TipoPagamentoID informado não aceito em solicitações feitas via integração.
+|<font color="#25396C">**115**</font> |TipoPagamentoID informado não aceito por solicitação do tipo entrega.
+|<font color="#25396C">**120**</font> |ClienteID não pode ser nulo.
+|<font color="#25396C">**121**</font> |ClienteID informado não foi encontrado no cadastro.
+|<font color="#25396C">**122**</font> |ClienteID informado não está vinculado à empresa.
+|<font color="#25396C">**123**</font> |ClienteID informado é diferente do cadastro de integração.
+|<font color="#25396C">**124**</font> |ServicoItemID informado é do tipo conveniado, e não está vinculado ao cliente / empresa.
+|<font color="#25396C">**125**</font> |ServicoItemID informado deve ser do tipo viagem.
+|<font color="#25396C">**126**</font> |ServicoItemID informado deve ser do tipo entrega.
+|<font color="#25396C">**130**</font> |lstMercadoria - ServicoItemID exige pelo menos uma mercadoria informada em cada endereço de destino.
+|<font color="#25396C">**131**</font> |lstMercadoria - ServicoItemID exige que sejam informadas as medidas (Altura, Largura e Comprimento) das mercadorias.
+|<font color="#25396C">**132**</font> |lstMercadoria - ServicoItemID exige que a Quantidade seja informada (não pode ser 0 (zero) ou nulo).
+|<font color="#25396C">**133**</font> |lstMercadoria - ServicoItemID exige que o Valor seja informado (não pode ser 0 (zero) ou nulo).
+|<font color="#25396C">**134**</font> |lstMercadoria - ServicoItemID exige que CategoriaMercadoriaID seja informado (não pode ser 0 (zero) ou nulo).
+|<font color="#25396C">**135**</font> |lstMercadoria - CategoriaMercadoriaID informado não foi encontrado no cadastro.
+|<font color="#25396C">**136**</font> |lstMercadoria - Descricao deve ser informado e possuir 3 (três) ou mais caracteres.
+|<font color="#25396C">**137**</font> |lstMercadoria - ServicoItemID exige que o Peso seja informado (não pode ser 0 (zero) ou nulo).
+|<font color="#25396C">**140**</font> |Servico não disponível. Verifique se os parâmetros e as configurações atendem aos requisitos da solicitação.
+|<font color="#25396C">**199**</font> |Model ausente ou inválido. Verifique o layout do json de request, e se o Content-Length informado no header está correto.
+|<font color="#25396C">**200**</font> |Ocorreu um erro no processamento da requisição. ID do log: 
