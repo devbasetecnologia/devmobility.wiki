@@ -1,6 +1,6 @@
-[[_TOC_]]
+- [**Introdução**](#center-introdução-center)
 
-# **<center>Introdução</center>**
+# **Introdução**
 
 O aplicativo do motorista permite que o prestador possa abrir corridas sem que um cliente tenha chamado, funcionalidade em alguns casos conhecida como "**Maçaneta**".
 
