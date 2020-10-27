@@ -1,4 +1,4 @@
-- [**Vincular Clientes / Empresa**](#vincular-clientes--empresa-)
+- [**Vincular Clientes / Empresa**](#vincular-clientes--empresa)
 
 Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/VWprsUD_X3o)
 
