@@ -1,6 +1,6 @@
-[[_TOC_]]
+- [**Acompanhar Solicitações de Entregas - Cliente Web**](#acompanhar-solicitações-de-entregas---cliente-web)
 
-## **Acompanhar Solicitações de Entregas - Cliente Web**
+# **Acompanhar Solicitações de Entregas - Cliente Web**
 
 O cliente pode acessar o sistema pela web, com seu login e senha, e acompanhar as solicitações de entrega.
 Acesse o menu "Acompanhar Entrega" (veja imagem abaixo).
