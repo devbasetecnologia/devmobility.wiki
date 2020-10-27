@@ -17,8 +17,10 @@ Check Desmarcado:
 
  - - Check Marcado: (com essa opção, o aplicativo oferece duas opções para o prestador: o botão **Calcular o valor** que calcula o valor da corrida de acordo com os parâmetros configurados no [Serviço por Região](/SERVIÇOS/Serviços-Por-Região), e o botão **Valor combinado**, que permite que o prestador informe um valor acordado com o cliente.
 <img src="./.attachments/image-015dec12-ad6f-4f3f-8493-288f257e3952.png" width="250">
-Pelo botão ** Calcular o valor **, o sistema calcula com base nos parâmetros configurados, e caso haja alguma alteração no tempo e distância, de acordo com o configurado, ao finalizar a solicitação passa pelas mesmas regras de recálculo de uma solicitação normal, feita pelo aplicativo do cliente.
+
+Pelo botão **Calcular o valor** , o sistema calcula com base nos parâmetros configurados, e caso haja alguma alteração no tempo e distância, de acordo com o configurado, ao finalizar a solicitação passa pelas mesmas regras de recálculo de uma solicitação normal, feita pelo aplicativo do cliente.
 <img src="./.attachments/image-135db6f6-e466-406d-9863-72999e119809.png" width="250">
+
 Pelo botão **Valor combinado**, a solicitação ignora as regras de recálculo, e o valor final, independente de qualquer configuração, será sempre o valor informado pelo motorista ao fazer a solicitação.
 <img src="./.attachments/image-d509cfb9-53b1-47b0-ad11-986bf39d0320.png" width="250"> <img src="./.attachments/image-b827a3f7-0bba-4907-b36b-58af782cc27f.png" width="250">
 
