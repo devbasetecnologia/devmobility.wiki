@@ -4,8 +4,6 @@
 
 # **API de Integração**
 
-#Introdução
-
 Este é o manual para que você possa integrar sua empresa à Plataforma Digital da DevBase.
 
 Sugerimos que este documento seja lido com atenção, e usado como guia de referência para quaisquer dúvidas não somente no momento da implementação da integração de sua plataforma com a API da DevBase, mas para quaisquer mudanças nos sistemas.
