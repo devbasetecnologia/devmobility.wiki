@@ -11,12 +11,12 @@ Verifique os tópicos referente a esse menu, no indice ao lado (esquerdo), confo
 
 
 - **Meus Dados:** veja tópico sobre [Meus Dados](https://github.com/devbasetecnologia/devmobility/wiki/Meus-Dados)
-- **Administradores:** veja tópico sobre [Administradores](/Cadastros/Administradores)
-- **Filiais e Regiões:** veja tópico sobre [Filiais e Regiões](/Cadastros/Filiais-e-Regiões)
-- **Places:** veja tópico sobre [PLACES](/Cadastros/PLACES)
-- **Tipos de Documento:** veja tópico sobre [Tipos de Documentos](/Cadastros/Tipos-de-Documentos)
-- **Veículos:** veja tópico sobre [Veículos](/Cadastros/Veículos)
-- **Entregas:** veja tópico sobre [Entregas](/Entregas)
+- **Administradores:** veja tópico sobre [Administradores](https://github.com/devbasetecnologia/devmobility/wiki/Administradores)
+- **Filiais e Regiões:** veja tópico sobre [Filiais e Regiões](https://github.com/devbasetecnologia/devmobility/wiki/Filiais-e-Regiões)
+- **Places:** veja tópico sobre [PLACES](https://github.com/devbasetecnologia/devmobility/wikiPLACES)
+- **Tipos de Documento:** veja tópico sobre [Tipos de Documentos](https://github.com/devbasetecnologia/devmobility/wiki/Tipos-de-Documentos)
+- **Veículos:** veja tópico sobre [Veículos](https://github.com/devbasetecnologia/devmobility/wiki/Veículos)
+- **Entregas:** veja tópico sobre [Entregas](https://github.com/devbasetecnologia/devmobility/wiki/Entregas)
 
 .
 .
