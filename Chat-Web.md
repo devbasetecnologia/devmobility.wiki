@@ -1,5 +1,10 @@
+- [**Chat Web**](#chat-web)
+- [Acessando o chat no painel do admin](#acessando-o-chat-no-painel-do-admin)
+- [Novas configurações da funcionalidade de chat](#novas-configurações-da-funcionalidade-de-chat)
+  * [Exibe Chat Admin no App](#exibe-chat-admin-no-app)
+  * [Administrador padrão](#administrador-padrão)
+- [Chat do administrador - aplicativos](#chat-do-administrador--aplicativos)
 
-[[_TOC_]]
 
 ## **Chat Web**
 
