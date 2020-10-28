@@ -1,11 +1,11 @@
-[[_TOC_]]
+- [**Menu Places**](#menu-places)
+  * [**Como funciona**](#como-funciona)
+  * [**Alterando / Corrigindo um endereço**](#alterando---corrigindo-um-endereço)
 
 Se preferir, [clique aqui para ver um video sobre PLACES](https://youtu.be/cDGBI_pzyLU)
 
 
-::: video
-<iframe width="560" height="315" src="https://www.youtube.com/embed/cDGBI_pzyLU" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-:::
+
 - **Atenção: Menu> "Cadastros > Places"**
 
 
