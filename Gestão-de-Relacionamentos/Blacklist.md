@@ -5,9 +5,7 @@
 
 Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/esHSwRxNT0s)
 
-::: video
-<iframe width="560" height="315" src="https://www.youtube.com/embed/esHSwRxNT0s" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-:::
+
 
 # **BlackList**
 
