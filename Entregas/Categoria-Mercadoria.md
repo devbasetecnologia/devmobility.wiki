@@ -1,10 +1,7 @@
-[[_TOC_]]
+- [**Cadastro e alteração de categorias**](#cadastro-e-alteração-de-categorias)
 
 Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/tvds0aB_3rA)
 
-::: video
-<iframe width="560" height="315" src="https://www.youtube.com/embed/tvds0aB_3rA" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-:::
 - **Atenção: Menu - "Cadastros > Entregas > Categoria Mercadoria"**
 
 # **Cadastro e alteração de categorias**
