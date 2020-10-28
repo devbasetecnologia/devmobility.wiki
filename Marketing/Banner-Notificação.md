@@ -1,5 +1,5 @@
 - [**Introdução**](#introdução)
-- [**Acesso: Menu - Banner Notificação**](#acesso--menu---banner-notificação)
+- [**Acesso: Menu - Banner Notificação**](#acesso-menu---banner-notificação)
 - [**Exemplo**](#exemplo)
 - [**Atenção**](#atenção)
 - [**Inativando um Banner**](#inativando-um-banner)
