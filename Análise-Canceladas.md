@@ -1,6 +1,10 @@
-[[_TOC_]]
+- [Introdução](#introdução)
+- [**Solicitações Análise Canceladas**](#solicitações-análise-canceladas)
+- [**Status de Solicitações Canceladas**](#status-de-solicitações-canceladas)
+- [**Tela Solicitações Canceladas**](#tela-solicitações-canceladas)
+- [**Tipos de Solicitações Canceladas**](#tipos-de-solicitações-canceladas)
 
-# <center>Introdução</center>
+# Introdução
 
 O sistema possui um relatório para análise de motivos de cancelamento de chamadas, onde é possível identificar porque as solicitações não estão sendo atendidas e finalizadas.
 
