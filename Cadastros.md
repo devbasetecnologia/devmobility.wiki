@@ -10,7 +10,7 @@ Acesse o menu: "Cadastros", e escolha o submenu desejado.
 Verifique os tópicos referente a esse menu, no indice ao lado (esquerdo), conforme assunto desejado.
 
 
-- **Meus Dados:** veja tópico sobre [Meus Dados](/Cadastros/Meus-Dados)
+- **Meus Dados:** veja tópico sobre [Meus Dados](https://github.com/devbasetecnologia/devmobility/wiki/Meus-Dados)
 - **Administradores:** veja tópico sobre [Administradores](/Cadastros/Administradores)
 - **Filiais e Regiões:** veja tópico sobre [Filiais e Regiões](/Cadastros/Filiais-e-Regiões)
 - **Places:** veja tópico sobre [PLACES](/Cadastros/PLACES)
