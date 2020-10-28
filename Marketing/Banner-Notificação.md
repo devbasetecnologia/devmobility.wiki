@@ -1,6 +1,11 @@
-[[_TOC_]]
+- [**Introdução**](#introdução)
+- [**Acesso: Menu - Banner Notificação**](#acesso--menu---banner-notificação)
+- [**Exemplo**](#exemplo)
+- [**Atenção**](#atenção)
+- [**Inativando um Banner**](#inativando-um-banner)
+- [**Excluindo Banner**](#excluindo-banner)
 
-## **<center>Introdução</center>**
+## **Introdução**
 
 Tela destinada a criação de notificações em forma de banner para o aplicativo de cliente e prestador. Os banners cadastrados serão exibidos nos aplicativos quando forem abertos. 
 
