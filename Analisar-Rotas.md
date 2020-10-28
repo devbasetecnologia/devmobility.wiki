@@ -1,6 +1,9 @@
-[[_TOC_]]
+- [**Introdução**](#introdução)
+- [**Analisar Rota no Mapa**](#analisar-rota-no-mapa)
+- [**Detalhes da Rota**](#detalhes-da-rota)
 
-## **<center>Introdução</center>**
+
+## **Introdução**
 
 O botão "Analisar rota no mapa" se encontra dentro do "detalhe da solicitação". 
 Ele serve para que o Administrador da plataforma verifique as rotas geradas dentro da solicitação. Nele é possível ver a rota estimada (antes da corrida), a rota realizada após a finalização da corrida, e a rota que o prestador fez até o cliente. 
