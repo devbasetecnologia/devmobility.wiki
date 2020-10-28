@@ -5,9 +5,6 @@
 
 Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/H6KsdYXPz9w)
 
-::: video
-<iframe width="560" height="315" src="https://www.youtube.com/embed/H6KsdYXPz9w" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-:::
 - **Atenção: Menu - "Marketing > Alertas"**
 
 # **Alertas de Notificação**
