@@ -1,10 +1,8 @@
-[[_TOC_]]
+- [**Cadastrar Empresa**](#cadastrar-empresa)
+  * [**Lista de Empresas Cadastradas na Plataforma**](#lista-de-empresas-cadastradas-na-plataforma)
 
 Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/snELew0kRlc)
 
-::: video
-<iframe width="560" height="315" src="https://www.youtube.com/embed/snELew0kRlc" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-:::
 
 # **Cadastrar Empresa**
 
