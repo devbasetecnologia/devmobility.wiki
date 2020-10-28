@@ -1,10 +1,11 @@
-[[_TOC_]]
+- [**Cadastrar Perfil**](#cadastrar-perfil)
+- [**Tela para configuração de perfis e suas permissões**](#tela-para-configuração-de-perfis-e-suas-permissões)
+  * [**Tela Gravar Perfis**](#tela-gravar-perfis)
+  * [**Cadastrando um Novo Perfil**](#cadastrando-um-novo-perfil)
+  * [**Lista de Perfis**](#lista-de-perfis)
 
 Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/xZnmJ7118N8)
 
-::: video
-<iframe width="560" height="315" src="https://www.youtube.com/embed/xZnmJ7118N8" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-:::
 - **Atenção: Menu - "Cadastros > Administradores" e "Config. Permissão > Cadastrar Perfis".**
 
 ## **Cadastrar Perfil**
