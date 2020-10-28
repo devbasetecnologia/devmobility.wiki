@@ -1,4 +1,4 @@
-[[_TOC_]]
+- [**Menu Cadastros**](#menu-cadastros)
 
 # **Menu Cadastros**
 
