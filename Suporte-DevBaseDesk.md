@@ -1,4 +1,10 @@
-[[_TOC_]]
+- [**<center>Introdução</center>**](#introdução)
+- [**<center>Tela Inicial</center>**](#tela-inicial)
+- [**<center>Wiki</center>**](#wiki)
+- [**<center>Área de Suporte</center>**](#área-de-suporte)
+- [**Exemplo**](#exemplo)
+- [<center>**Dúvidas**</center>](#dúvidas)
+- [<center>**Boas Práticas**</center>](#boas-práticas)
 
 **ATENÇÃO: O horário de atendimento do suporte é, de Segunda a Sexta-feira (exceto feriados), das 09:00 hrs às 18:00 hrs. (Horário de Brasília)**
 
@@ -105,5 +111,3 @@ R: Não, para um tratamento mais impessoal e profissional, utilizaremos somente 
 
 **4 - Tente sempre enviar detalhes como Print de tela, ID da Solicitação, Nome ou ID do Prestador ou Cliente em questão, para facilitar no atendimento.**
 
-.
-Copyright © 2020 DevBase Tecnologia. Todos os direitos reservados.
