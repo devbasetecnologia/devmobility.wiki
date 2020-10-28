@@ -3,7 +3,7 @@
 - [Novas configurações da funcionalidade de chat](#novas-configurações-da-funcionalidade-de-chat)
   * [Exibe Chat Admin no App](#exibe-chat-admin-no-app)
   * [Administrador padrão](#administrador-padrão)
-- [Chat do administrador - aplicativos](#chat-do-administrador--aplicativos)
+- [Chat do administrador - aplicativos](#chat-do-administrador---aplicativos)
 
 
 ## **Chat Web**
