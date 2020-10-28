@@ -1,4 +1,5 @@
-[[_TOC_]]
+- [**Avaliações**](#avaliações)
+  * [**Alterar ou Remover Comentários e Notas**](#alterar-ou-remover-comentários-e-notas)
 
 # **Avaliações**
 
