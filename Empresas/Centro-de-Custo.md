@@ -1,4 +1,4 @@
-[[_TOC_]]
+- [**Cadastrar Centro de Custo**](#cadastrar-centro-de-custo)
 
 # **Cadastrar Centro de Custo**
 
