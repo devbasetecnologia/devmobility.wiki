@@ -1,5 +1,11 @@
-
-[[_TOC_]]
+- [Aprovação de Prestadores](#aprovação-de-prestadores)
+  * [1 - Definir filial, região e Cidade.](#1-definir-filial--região-e-cidade)
+  * [2 - Aprovar documentos do prestador e do Veículo.](#2-aprovar-documentos-do-prestador-e-do-veículo)
+  * [3 - Aprovar veículo.](#3-aprovar-veículo)
+  * [4 - Escolher Serviços Atendidos (Categorias)](#4-escolher-serviços-atendidos--categorias)
+  * [5 - Escolher Formas de Pagamento](#5-escolher-formas-de-pagamento)
+  * [6 - Escolhe tipo de Acerto](#6-escolhe-tipo-de-acerto)
+  * [7 - Conclusão da Aprovação](#7-conclusão-da-aprovação)
 
 # Aprovação de Prestadores 
 
