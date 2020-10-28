@@ -1,4 +1,15 @@
-[[_TOC_]]
+- [Cadastro pelo Aplicativo](#cadastro-pelo-aplicativo)
+- [Cadastro pelo Painel do Administrador](#cadastro-pelo-painel-do-administrador)
+- [Aprovação](#aprovação)
+  * [1 - Filial, Região e Cidade Atendida](#1---filial--região-e-cidade-atendida)
+  * [2 - Documentos do Prestador e do Veículo](#2---documentos-do-prestador-e-do-ve-culo)
+  * [3 - Veículos](#3---veículos)
+  * [4 - Serviços Atendidos](#4---serviços-atendidos)
+  * [5 - Formas de Pagamento](#5---formas-de-pagamento)
+  * [6 - Acerto](#6---acerto)
+    + [6.1 - Pré-Pago](#61---pré-pago)
+    + [6.2 - Pós-Pago](#62---pós-pago)
+  * [7 - Conclusão da Aprovação](#7---conclusão-da-aprovação)
 
 # Cadastro pelo Aplicativo
 Para fazer um cadastro pelo aplicativo, o prestador precisa apenas tocar no link destacado na imagem abaixo e se iniciará um passo a passo para que o cadastro seja efetuado
