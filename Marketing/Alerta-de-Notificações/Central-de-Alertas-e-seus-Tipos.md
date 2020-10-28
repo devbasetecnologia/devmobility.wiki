@@ -1,4 +1,5 @@
-[[_TOC_]]
+- [**Central de alertas**](#central-de-alertas)
+  * [**Tipos de notificações:**](#tipos-de-notificações)
 
 # **Central de alertas**
 
@@ -126,5 +127,3 @@ Solicitação nº '1981' feita por boleto, verifique e prepare o boleto para env
 "Solicitação via Transferência/Depósito realizada
 Solicitação nº '1989' feita por transferência/Depósito, verifique e aguarde o envio do comprovante"
 
-.
-Copyright © 2020 DevBase Tecnologia. Todos os direitos reservados.
