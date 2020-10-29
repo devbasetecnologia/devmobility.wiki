@@ -1,4 +1,5 @@
-[[_TOC_]]
+- [**Configurações do Sistema**](#configurações-do-sistema)
+  * [**Submenus do menu "Configurações"**](#submenus-do-menu--configurações)
 
 # **Configurações do Sistema**
 
@@ -21,5 +22,3 @@ O sistema possui um menu onde é possível realizar as configurações de vário
 
 - Log Sistema: Nessa tela consta o log que é gerado pelo sistema, com as informações sobre as alterações e inclusões que são realizadas no sistema.
 
-.
-.
