@@ -2,7 +2,7 @@
   * [**Filial**](#filial)
   * [**Região**](#região)
 - [**Replicação de Serviços**](#replicação-de-serviços)
-  * [**Administradores da Filial / Região**](#administradores-da-filial---região)
+  * [**Administradores da Filial / Região**](#administradores-da-filial--região)
 
 Se preferir, [clique aqui para ver um video sobre FILIAIS](https://youtu.be/7NOzCEBCtoM), ou [clique aqui para ver um video sobre REGIÕES](https://youtu.be/NMcJoE7yhdo).
 
