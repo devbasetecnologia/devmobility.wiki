@@ -1,6 +1,6 @@
-[[_TOC_]]
+- [**Introdução**](#introdução)
 
-# **<center>Introdução</center>**
+# **Introdução**
 
 O sistema permite que seja cadastrado vários Gatesways de Pagamento (se necessário), com chaves diferentes para cada filial. Trata-se da conta Cielo para utilização no app dos pagamentos via Cartão de Crédito.
 
