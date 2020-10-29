@@ -1,5 +1,5 @@
 - [**Configuração Pontuação**](#configuração-pontuação)
-  * [**Pontuações cadastradas**](#pontuaões-cadastradas)
+  * [**Pontuações cadastradas**](#pontuações-cadastradas)
 - [**Exemplo de Configuração Pontuação**](#exemplo-de-configuração-pontuação)
 - [**Pontos do prestador**](#pontos-do-prestador)
 - [**App do prestador**](#app-do-prestador)
