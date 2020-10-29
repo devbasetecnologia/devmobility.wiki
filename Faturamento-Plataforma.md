@@ -1,6 +1,12 @@
-[[_TOC_]]
+- [**Introdução**](#introdução)
+    + [**Gráfico de linha com a quantidade de motoristas aprovados durante o mês selecionado**](#gráfico-de-linha-com-a-quantidade-de-motoristas-aprovados-durante-o-mês-selecionado)
+    + [**Dados para geração da Nota Fiscal e Boleto**](#dados-para-geração-da-nota-fiscal-e-boleto)
+    + [**Valor por motorista, dia do vencimento mensal, adicional e desconto**](#valor-por-motorista--dia-do-vencimento-mensal--adicional-e-desconto)
+    + [**Memória de Cálculo, quantidade média utilizada para o cálculo e valor**](#memória-de-cálculo--quantidade-média-utilizada-para-o-cálculo-e-valor)
+    + [**Tabela com os registros de faturamento dos meses**](#tabela-com-os-registros-de-faturamento-dos-meses)
 
-# **<center>Introdução</center>**
+
+# **Introdução**
 
 A última versão do sistema possui um dashboard com os dados para o faturamento. Nesta tela é possível identificar a quantidade total e média de motoristas cobráveis, os valores por motorista, os valores adicionais, descontos, link para download do boleto e link para download da fatura.
 
