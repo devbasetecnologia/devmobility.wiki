@@ -1,10 +1,9 @@
-[[_TOC_]]
+- [**Configuração Suspensões**](#configuração-suspensões)
+  * [**Dica para configuração de uma nova regra**](#dica-para-configuração-de-uma-nova-regra)
+  * [**Regras de Suspensões cadastradas**](#regras-de-suspensões-cadastradas)
+- [**Exemplo de Configuração de Suspensão**](#exemplo-de-configuração-de-suspensão)
 
 Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/gCpCsvCojJ0)
-
-::: video
-<iframe width="560" height="315" src="https://www.youtube.com/embed/gCpCsvCojJ0" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-:::
 
 
 - **Atenção:** *antes de configurar as suspensões, recomendamos que primeiramente seja configurado as pontuações. Verifique a wiki  [**Configuração Pontuação**](/Prestadores/Punição/Configuração-Pontuação).*
@@ -105,5 +104,3 @@ Note na imagem abaixo, que a própria tela apresenta em cada quadro, como funcio
 - **Atenção:** Essa é apenas uma sugestão de configuração para ter um "ponto de partida". Cabe a cada administrador saber o que é melhor para sua plataforma, caso queira trabalhar com as "Punições".
 
 
-.
-.
