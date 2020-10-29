@@ -1,7 +1,10 @@
-[[_TOC_]]
+- [Introdução](#introdução)
+- [Edição de Saldo - Cliente](#edição-de-saldo-cliente)
+- [Edição de Saldo - Prestador](#edição-de-saldo-prestador)
+- [Edição de Pagamento](#edição-de-pagamento)
 
 # Introdução
----
+
 O administrador pode realizar a edição do saldo do prestador e do cliente diretamente através de seu cadastro, ou pode alterar o registro de pagamento da solicitação, para realizar alguma correção, e isso impactará no saldo do cliente e do motorista envolvido.
 
 # Edição de Saldo - Cliente
