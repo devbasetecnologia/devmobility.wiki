@@ -1,5 +1,5 @@
-- [**Configuração dos Mapas**](#configura--o-dos-mapas)
-  * [**Tela "Config Maps"**](#tela--config-maps)
+- [**Configuração dos Mapas**](#configuração-dos-mapas)
+  * [**Tela "Config Maps"**](#tela-config-maps)
 
 # **Configuração dos Mapas**
 
