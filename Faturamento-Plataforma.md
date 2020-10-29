@@ -10,7 +10,8 @@
 
 A última versão do sistema possui um dashboard com os dados para o faturamento. Nesta tela é possível identificar a quantidade total e média de motoristas cobráveis, os valores por motorista, os valores adicionais, descontos, link para download do boleto e link para download da fatura.
 
-Caminho: **Menu > Fat. Plataforma >**
+Caminho: **Menu > Fat. Plataforma >**  
+
 <img src="./.attachments/image-00a72fec-23a0-4a0d-abd1-928fd2c5be15.png">
 
 ### **Gráfico de linha com a quantidade de motoristas aprovados durante o mês selecionado**
