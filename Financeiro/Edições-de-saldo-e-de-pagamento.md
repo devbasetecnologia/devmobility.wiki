@@ -1,6 +1,6 @@
 - [Introdução](#introdução)
-- [Edição de Saldo - Cliente](#edição-de-saldo-cliente)
-- [Edição de Saldo - Prestador](#edição-de-saldo-prestador)
+- [Edição de Saldo - Cliente](#edição-de-saldo---cliente)
+- [Edição de Saldo - Prestador](#edição-de-saldo---prestador)
 - [Edição de Pagamento](#edição-de-pagamento)
 
 # Introdução
