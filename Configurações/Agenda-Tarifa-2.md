@@ -4,7 +4,7 @@
 
 Nesta tela é possível configurar o horário de início e fim da tarifa dois para os dias da semana. ESTA FUNCIONALIDADE NÃO PREVÊ FERIADOS.
 
-**Inclusão tela > Menu > Configurações > Agenda Tarifa 2**  
+**Inclusão tela > Menu > Configurações > Serviços > Agenda Tarifa 2**  
 
 <img src="./.attachments/image-62e06b9f-4a7e-4f63-b087-8c30873fa6d9.png">  
 
