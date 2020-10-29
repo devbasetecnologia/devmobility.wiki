@@ -1,11 +1,8 @@
-
-[[_TOC_]]
+- [**Cadastro e alteração de feriados**](#cadastro-e-alteração-de-feriados)
 
 Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/qLFWw6k67YU)
 
-::: video
-<iframe width="560" height="315" src="https://www.youtube.com/embed/qLFWw6k67YU" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-:::
+
 - **Atenção: Menu - "Cadastro > Entregas > Feriados"**
 
 # **Cadastro e alteração de feriados**
@@ -43,4 +40,4 @@ Após acessar esse menu, será apresentada uma tela conforme imagem abaixo, com 
 
 11- **Excluir**: Caso queira excluir um feriado, clique nesse ícone que representa uma "pequena caneta", na linha do feriado desejado.
 
-.
+
