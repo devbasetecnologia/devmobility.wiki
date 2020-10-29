@@ -1,10 +1,12 @@
-[[_TOC_]]
+- [**Configuração Pontuação**](#configuração-pontuação)
+  * [**Pontuações cadastradas**](#pontuaões-cadastradas)
+- [**Exemplo de Configuração Pontuação**](#exemplo-de-configuração-pontuação)
+- [**Pontos do prestador**](#pontos-do-prestador)
+- [**App do prestador**](#app-do-prestador)
+- [**Configuração da Suspensão**](#configuração-da-suspensão)
 
 Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/pk2umLmv2Ng)
 
-::: video
-<iframe width="560" height="315" src="https://www.youtube.com/embed/pk2umLmv2Ng" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-:::
 
 - **Atenção:** *caso o menu **Punição** e seus "submenus" ainda não estejam disponíveis, o admin precisará acessar o menu "Configurações > Sistema", e marcar a opção **"Utiliza Suspensão"**. Verifique a wiki [**Punição**](/Prestadores/Punição).*
 
