@@ -1,6 +1,7 @@
-[[_TOC_]]
+- [**Introdução**](#introdução)
+  * [**Submenus do menu empresas.**](#submenus-do-menu-empresas)
 
-# **<center>Introdução</center>**
+# **Introdução**
 
 O sistema permite Cadastrar empresas, Centro de custo, bem como Vincular clientes a uma empresa, ou vincular um serviço por região. Acesse o menu "Empresas" e os submenus referentes conforme sua necessidade.
 
@@ -15,5 +16,3 @@ O sistema permite Cadastrar empresas, Centro de custo, bem como Vincular cliente
 - Para Vincular um cliente a empresa, ou alterar um vinculo existente, acesse o menu "Empresas > Vincular Clientes/Empresas". Para maiores informações consulte ["Vincular Clientes/Empresa" clicando aqui](/Empresas/Vincular-Clientes%2DEmpresa).
 
 - Para Vincular um serviço a uma empresa, ou alterar um vinculo existente, acesse o menu "Empresas > Vincular Serviço por Região". Para maiores informações consulte ["Vincular Serviço por Região" clicando aqui](/Empresas/Vincular-Serviço-por-Região).
-
-.
