@@ -1,5 +1,5 @@
 - [**Configurações do Sistema**](#configurações-do-sistema)
-  * [**Submenus do menu "Configurações"**](#submenus-do-menu--configurações)
+  * [**Submenus do menu "Configurações"**](#submenus-do-menu-configurações)
 
 # **Configurações do Sistema**
 
