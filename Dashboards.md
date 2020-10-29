@@ -1,10 +1,11 @@
-[[_TOC_]]
+- [**Dashboards**](#dashboards)
+  * [**Resumo dos campos das Dashboards**](#resumo-dos-campos-das-dashboards)
+  * [**Gráficos**](#gráficos)
+
 
 Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/ndmn5oxw1ic)
 
-::: video
-<iframe width="560" height="315" src="https://www.youtube.com/embed/ndmn5oxw1ic" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-:::
+
 - **Atenção: Menu - "Dashboard > (Ver submenus)"**
 
 # **Dashboards**
@@ -51,5 +52,4 @@ Além dos campos informativos, mais abaixo desses campos, é apresentado alguns 
 
 
 <img src="./.attachments/image-657e35f2-5d5b-4abe-be56-d8fd08ca74c2.png" width="500">
-.
-.
+
