@@ -5,7 +5,7 @@
 A definição das particularidades de cada tipo de serviço, incluindo todas as tarifas e configurações de distância, raio de atendimento, tolerâncias, etc; são todas feitas no cadastro de Serviços por Região.
 
 - **Atenção:** Os "Serviços por região", são criados automaticamente pelo sistema, sempre que é cadastrada uma nova "Região", ou um novo "Serviço". 
-Para mais informações, consulte os tópicos sobre [SERVIÇOS](/SERVIÇOS), e também sobre [Filiais e Regiões](/Cadastros/Filiais-e-Regiões).
+Para mais informações, consulte os tópicos sobre [SERVIÇOS](https://github.com/devbasetecnologia/devmobility/wiki//SERVIÇOS), e também sobre [Filiais e Regiões](https://github.com/devbasetecnologia/devmobility/wiki/Filiais-e-Regiões).
 
 O caminho para acessar esse cadastro é: **Configurações > Serviços > Serviços por Região**
 
