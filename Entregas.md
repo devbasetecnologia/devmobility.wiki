@@ -1,4 +1,3 @@
-[[_TOC_]]
 
 #Entregas
 
@@ -19,5 +18,4 @@ Verifique os tópicos referente a esse menu, no indice ao lado (esquerdo), confo
 
 Caso queira ver um exemplo dos passos de uma simulação de entrega, veja o tópico [Simulação de entregas sem login](/Entregas/Simulação-de-entregas-sem-login).
 
-.
-.
+
