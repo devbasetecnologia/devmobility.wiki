@@ -1,14 +1,11 @@
-[[_TOC_]]
-
+- [**Filiais e Regiões**](#filiais-e-regiões)
+  * [**Filial**](#filial)
+  * [**Região**](#região)
+- [**Replicação de Serviços**](#replicação-de-serviços)
+  * [**Administradores da Filial / Região**](#administradores-da-filial---região)
 
 Se preferir, [clique aqui para ver um video sobre FILIAIS](https://youtu.be/7NOzCEBCtoM), ou [clique aqui para ver um video sobre REGIÕES](https://youtu.be/NMcJoE7yhdo).
 
-::: video
-<iframe width="560" height="315" src="https://www.youtube.com/embed/7NOzCEBCtoM" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-:::
-::: video
-<iframe width="560" height="315" src="https://www.youtube.com/embed/NMcJoE7yhdo" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-:::
 
 # **Filiais e Regiões**
 
@@ -69,7 +66,4 @@ Após filial e região criadas, se necessário, é possivel criar o(s) usuário(
 
 Assim que o administrador for criado, receberá um e-mail para cadastrar uma senha e assim também poder acessar o painel web.
 
-
-.
-.
 
