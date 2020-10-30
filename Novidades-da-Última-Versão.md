@@ -1,5 +1,5 @@
 - [**-Versão 4.2.***](#-versão-42)
-  * [Novidades nesta versão - App prestador, App cliente e Painel Admin:](#novidades-nesta-versão---app-prestador--app-cliente-e-painel-admin-)
+  * [Novidades nesta versão - App prestador, App cliente e Painel Admin:](#novidades-nesta-versão--app-prestador--app-cliente-e-painel-admin)
   * [***- Novidades Adicionais nesta versão - Após 28.08.20 - (4.2.5)***](#-----novidades-adicionais-nesta-vers-o---ap-s-280820----425----)
 - [**-Versão 4.1.***](#---vers-o-41---)
   * [Novidades nesta versão - App prestador, App cliente e Painel Admin:](#novidades-nesta-vers-o---app-prestador--app-cliente-e-painel-admin--1)
