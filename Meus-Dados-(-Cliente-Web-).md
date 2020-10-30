@@ -1,4 +1,5 @@
-[[_TOC_]]
+- [**Meus Dados - Cliente Web**](#meus-dados---cliente-web)
+  * [**Alterar Senha Cliente**](#alterar-senha-cliente)
 
 ## **Meus Dados - Cliente Web**
 
@@ -23,4 +24,4 @@ Na mesma tela de "Meus Dados", também é possível alterar a senha do cliente.
 
 4- **Alterar Senha**: Para alterar a senha, basta digitar ela no campo "Nova Senha", e repeti-la no campo "Confirma nova senha". Após isso, clique no botão "Alterar Senha".
 
-.
+
