@@ -87,9 +87,9 @@ Através do menu **Financeiro > Configurar Acertos**, é possível acessar a tel
 
 - **Exemplo:** O prestador foi cadastrado como **Pós Pago - Quinzenal** no dia 13, e o **Acerto Primeira Quinzena** é dia 15. Se o **Vencimento Dias Depois Deixar Para Próximo** for 3, ele terá seu acerto cobrado apenas na **Segunda Quinzena**
 
-8- **Pós Pago - Tolerância Negativo:** A tolerância negativa faz com que se o prestador esteja devendo um valor que esteja entre a tolerância e zero tenha seu pagamento postergado para a próxima data de vencimento e não fique inadimplente. Este campo também pode ser usado como filtro na tela [**Prestadores > Financeiro Prestadores**](https://dev.azure.com/devbasetecnologia/cluber/_wiki/wikis/cluber.wiki/69/Financeiro-Prestadores) para filtrar os prestadores que tem o valor a pagar abaixo desta tolerância.
+8- **Pós Pago - Tolerância Negativo:** A tolerância negativa faz com que se o prestador esteja devendo um valor que esteja entre a tolerância e zero tenha seu pagamento postergado para a próxima data de vencimento e não fique inadimplente. Este campo também pode ser usado como filtro na tela [**Prestadores > Financeiro Prestadores**](https://github.com/devbasetecnologia/devmobility/wiki/Financeiro-Prestadores) para filtrar os prestadores que tem o valor a pagar abaixo desta tolerância.
 
-9- **Pós Pago - Tolerância Positivo:** Este campo pode ser usado como filtro na tela [**Prestadores > Financeiro Prestadores**](https://dev.azure.com/devbasetecnologia/cluber/_wiki/wikis/cluber.wiki/69/Financeiro-Prestadores) para filtrar os prestadores que tem o valor a pagar a cima desta tolerância.
+9- **Pós Pago - Tolerância Positivo:** Este campo pode ser usado como filtro na tela [**Prestadores > Financeiro Prestadores**](https://github.com/devbasetecnologia/devmobility/wiki/Financeiro-Prestadores) para filtrar os prestadores que tem o valor a pagar a cima desta tolerância.
 
 10- **Pós Pago - Dias Tolerância:** Permite que o prestador pague a quantidade de dias configurada após a data de vencimento. Por exemplo: Se um prestador tem vencimento mensal para dia 20, e o campo **Pós Pago - Dias Tolerância** estiver com um valor de 3, o prestador poderá pagar até o dia 24.
 
