@@ -1,4 +1,8 @@
-[[_TOC_]]
+- [**Como melhorar o sinal de GPS e calibrar a bússola do smartphone**](#como-melhorar-o-sinal-de-gps-e-calibrar-a-bússola-do-smartphone)
+  * [**Melhorar sinal GPS - Alta Precisão**](#melhorar-sinal-gps---alta-precisão)
+  * [**Calibrar a Bússola**](#calibrar-a-bússola)
+    + [**Calibrar bússola pelo App do Prestador**](#calibrar-bússola-pelo-app-do-prestador)
+- [**Permissão para o app acessar o local do dispositivo**](#permissão-para-o-app-acessar-o-local-do-dispositivo)
 
 # **Como melhorar o sinal de GPS e calibrar a bússola do smartphone**
 
@@ -86,5 +90,4 @@ Segue um exemplo do caminho para fazer essa verificação:
 
 **Atenção:** Lembrando que cada celular pode ser diferente, e algumas versões podem não apresentar essas opções.
 
-.
-..
+
