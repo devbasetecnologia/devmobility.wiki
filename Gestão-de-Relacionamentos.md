@@ -1,4 +1,4 @@
-[[_TOC_]]
+- [**Gestão de Relacionamentos**](#gestão-de-relacionamentos)
 
 # **Gestão de Relacionamentos**
 
@@ -9,10 +9,10 @@ Menu destinado às funcionalidades e opções referente a Gestão de Relacioname
 Acesse o menu: "Gestão de Relacionamentos", e escolha o submenu desejado.
 Verifique os tópicos referente a esse menu, no indice ao lado (esquerdo), conforme assunto desejado.
 
-- **Ocorrências:** veja tópico sobre [Ocorrências](/Gestão-de-Relacionamentos/Ocorrências).
-- **Avaliações:** veja tópico sobre [Avaliações](/Gestão-de-Relacionamentos/Avaliações).
-- **Black List:** veja tópico sobre [Blacklist](/Gestão-de-Relacionamentos/Blacklist).
-- **SAC:** veja tópico sobre [SAC](/Gestão-de-Relacionamentos/SAC).
+- **Ocorrências:** veja tópico sobre [Ocorrências](https://github.com/devbasetecnologia/devmobility/wiki/Ocorrências).
+- **Avaliações:** veja tópico sobre [Avaliações](https://github.com/devbasetecnologia/devmobility/wiki/Avaliações).
+- **Black List:** veja tópico sobre [Blacklist](https://github.com/devbasetecnologia/devmobility/wiki/Blacklist).
+- **SAC:** veja tópico sobre [SAC](https://github.com/devbasetecnologia/devmobility/wiki/SAC).
 
 
 .
