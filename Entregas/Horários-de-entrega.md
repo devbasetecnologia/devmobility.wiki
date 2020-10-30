@@ -1,10 +1,8 @@
-[[_TOC_]]
+- [**Configuração dos horários de entrega**](#configuração-dos-horários-de-entrega)
 
 Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/ds0r-RucAc0)
 
-::: video
-<iframe width="560" height="315" src="https://www.youtube.com/embed/ds0r-RucAc0" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-:::
+
 - **Atenção: Menu - "Cadastros > Entregas > Horários de Entrega"** 
 
 # **Configuração dos horários de entrega**
@@ -37,4 +35,4 @@ Após acessar esse menu, será apresentada uma tela conforme imagem abaixo, com 
 8- **Gravar**: Após informar todos os campos acima, clique no botão "Gravar" para salvar o horário de entrega informado. Caso contrário, pode clicar em cancelar, para não salvar as informações digitadas.
 
 
-.
+
