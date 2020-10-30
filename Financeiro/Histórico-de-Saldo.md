@@ -1,4 +1,18 @@
-[[_TOC_]]
+- [Introdução](#introdução)
+- [Visualização do Saldo](#visualização-do-saldo)
+  * [App do Cliente](#app-do-cliente)
+  * [App do Prestador](#app-do-prestador)
+  * [Painel do Administrador](#painel-do-administrador)
+    + [Marcar movimentações do prestador como confirmadas](#marcar-movimentações-do-prestador-como-confirmadas)
+- [Motivos](#motivos)
+  * [Crédito -Cliente](#crédito--cliente)
+  * [Débito - Cliente](#débito---cliente)
+  * [Crédito - Prestador](#crédito---prestador)
+  * [Débito - Prestador](#débito---prestador)
+  * [Crédito - Plataforma](#crédito---plataforma)
+  * [Débito - Plataforma](#débito---plataforma)
+  * [Motivo Pendente - Pendente](#motivo-pendente---pendente)
+  * [Motivo Acerto - Pendente](#motivo-acerto---pendente)
 
 # Introdução
 ---
