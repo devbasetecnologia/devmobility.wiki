@@ -1,4 +1,4 @@
-- [**Histórico Pontuação**](#histórico-pontuacão)
+- [**Histórico Pontuação**](#histórico-pontuação)
   * [**Relatório de Histórico da Pontuação**](#relatório-de-histórico-da-pontuação)
 
 Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/2SufkH6V1Cs)
