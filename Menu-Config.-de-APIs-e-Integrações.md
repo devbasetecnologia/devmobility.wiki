@@ -1,4 +1,4 @@
-[[_TOC_]]
+- [**APIs/Integrações**](#apis-integrações)
 
 # **APIs/Integrações**
 
@@ -20,5 +20,5 @@ Atualmente somente é possivel utilizar a integração com a Cielo. Mais explica
 
 - **SMS API:** Trata-se da tela onde é configurada as chaves para integração das API´s de SMS (Marktel ou OtimaTel). Essas chaves são fornecidas após a contratação com uma das empresas terceiras. Os admins devem repassar as informações para a equipe DevBase, e depois de configurada, dificilmente será necessário realizar uma alteração. Recomendamos que os admins das plataformas, não alterem essas essas informações sem antes confirmar com a Equipe DevBase.
 
-.
+
 
