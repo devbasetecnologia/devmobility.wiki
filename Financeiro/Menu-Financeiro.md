@@ -110,11 +110,12 @@ Através do menu **Financeiro > Periodicidade de Acerto** é possível ver as Pe
 
 # Pagamentos Acerto
 ---
-Através do menu **Financeiro > Pagamentos Acerto** é possível ver os detalhes de cada acerto realizado pelo prestador, pelo cliente ou pelo administrador, e também para editar os acertos que ainda estão **pendentes**. Para mais detalhes da realização dos acertos veja as seguintes documentações: **[Recarga - Cliente](https://dev.azure.com/devbasetecnologia/cluber/_wiki/wikis/cluber.wiki/44/Recarga-Cliente), [Acerto - Cliente](https://dev.azure.com/devbasetecnologia/cluber/_wiki/wikis/cluber.wiki/48/Acerto-Cliente), [Recarga - Prestador](https://dev.azure.com/devbasetecnologia/cluber/_wiki/wikis/cluber.wiki/45/Recarga-Prestador), [Acerto - Prestador](https://dev.azure.com/devbasetecnologia/cluber/_wiki/wikis/cluber.wiki/49/Acerto-Prestador)**
+Através do menu **Financeiro > Pagamentos Acerto** é possível ver os detalhes de cada acerto realizado pelo prestador, pelo cliente ou pelo administrador, e também para editar os acertos que ainda estão **pendentes**. Para mais detalhes da realização dos acertos veja as seguintes documentações: **[Recarga - Cliente](https://github.com/devbasetecnologia/devmobility/wiki/
+Recarga-Cliente), [Acerto - Cliente](https://github.com/devbasetecnologia/devmobility/wiki/Acerto-Cliente), [Recarga - Prestador](https://github.com/devbasetecnologia/devmobility/wiki/Recarga-Prestador), [Acerto - Prestador](https://github.com/devbasetecnologia/devmobility/wiki/Acerto-Prestador)**
 
 # Históricos
 ---
-As telas acessadas através do menu **Financeiro** chamadas de **Hist. Saldo Prestador**, **Hist. Saldo Cliente**, **Hist. Saldo Pendente** e **Hist. Saldo Plataforma** são explicadas na documentação a seguir junto com um vídeo exemplificando sua utilização: **[Histórico de Saldo - Painel do Administrador](https://dev.azure.com/devbasetecnologia/cluber/_wiki/wikis/cluber.wiki/36/Hist%C3%B3rico-de-Saldo?anchor=painel-do-administrador)**
+As telas acessadas através do menu **Financeiro** chamadas de **Hist. Saldo Prestador**, **Hist. Saldo Cliente**, **Hist. Saldo Pendente** e **Hist. Saldo Plataforma** são explicadas na documentação a seguir junto com um vídeo exemplificando sua utilização: **[Histórico de Saldo - Painel do Administrador](https://github.com/devbasetecnologia/devmobility/wiki//Hist%C3%B3rico-de-Saldo?anchor=painel-do-administrador)**
 Na mesma página existe uma explicação detalhada sobre os motivos encontrados em cada registro de histórico.
 
 .
