@@ -1,4 +1,4 @@
-[[_TOC_]]
+- [**Funcionamento das Chamadas**](#funcionamento-das-chamadas)
 
 # **Funcionamento das Chamadas**
 
