@@ -1,10 +1,11 @@
-[[_TOC_]]
+- [**Notificação**](#notificação)
+  * [**Tela Notificação**](#tela-notificação)
+    + [**Filtros**](#filtros)
+  * [**Utilização**](#utilização)
+  * [**Notificação Push**](#notificação-push)  
 
 Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/6Fqcd0smYro)
 
-::: video
-<iframe width="560" height="315" src="https://www.youtube.com/embed/6Fqcd0smYro" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-:::
 
 # **Notificação**
 
@@ -77,6 +78,4 @@ Ao tocar na notificação, o app será aberto automaticamente, e a notificação
 <img src="./.attachments/image-110df3c0-3bbc-49c5-b9af-ff37abd3b5b0.png" width="300">
 
 <img src="./.attachments/image-3b972a42-9eab-42e5-8d2b-83854ad6a986.png" width="300">
-
-.
 
