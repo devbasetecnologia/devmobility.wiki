@@ -1,10 +1,7 @@
-[[_TOC_]]
+
 
 Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/SRX4lUAjrI0)
 
-::: video
-<iframe width="560" height="315" src="https://www.youtube.com/embed/SRX4lUAjrI0" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-:::
 
 - **Atenção: Menu> "Cadastros > Meus Dados"**
 
@@ -31,5 +28,4 @@ Trata-se do menu com os dados do usuário que está logado na plataforma. É pos
 
 7- **Alterar Senha:** Após digitar a nova senha e confirmar nos campos acima, bastar clicar nesse botão para "Alterar a senha" definitivamente.
 
-.
-.
+
