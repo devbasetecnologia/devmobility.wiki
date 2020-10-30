@@ -1,5 +1,5 @@
 - [**Emergência**](#emergência)
-  * [**Botão "Emergência" no App do Prestador**](#botão--emergência--no-app-do-prestador)
+  * [**Botão "Emergência" no App do Prestador**](#botão-emergência-no-app-do-prestador)
 
 Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/BZfwon99ajs)
 
