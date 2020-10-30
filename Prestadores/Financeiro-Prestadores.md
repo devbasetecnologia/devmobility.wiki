@@ -1,4 +1,6 @@
-[[_TOC_]]
+- [**Financeiro Prestadores**](#financeiro-prestadores)
+- [Funcionalidades](#funcionalidades)
+  * [**Realizando acertos de múltiplos prestadores**](#realizando-acertos-de-múltiplos-prestadores)
 
 # **Financeiro Prestadores**
 
@@ -52,7 +54,4 @@ Uma mensagem de confirmação aparecerá, para prosseguir basta confirmar que de
 - **Acerto por Período:**
 
 <img src="./.attachments/image-f6811040-d81b-479e-81d8-3f89584bdde3.png">
-
-.
-.
 
