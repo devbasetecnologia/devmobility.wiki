@@ -1,4 +1,5 @@
-[[_TOC_]]
+- [**Configuração dos Mapas**](#configuração-dos-mapas)
+  * [**Tela "Configurações Maps"**](#tela-configurações-maps)
 
 # **Configuração dos Mapas**
 
@@ -85,5 +86,4 @@ Ao clicar no ícone correspondente a linha da "api" HERE, será necessário info
 - **Atenção:** Conforme explicado mais acima, recomendamos utilizar o Google somente no campo "Places". 
 - A utilização do Google nos demais campos, pode gerar maiores gastos devido a quantidade de consultas que será realizada na conta. 
 
-.
 
