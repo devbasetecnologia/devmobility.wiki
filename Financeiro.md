@@ -17,38 +17,38 @@ A área financeira do sistema permite o controle de todas as movimentações de 
 # Menu Financeiro
 ---
 O sistema permite uma série de configurações dentro da área financeira, é possível configurar os dias para a realização do acerto, tipos de pagamentos aceitos para o acerto, os valores da recarga, etc.
-A página a seguir explica quais são as configurações e as exemplifica: **[Menu Financeiro](https://dev.azure.com/devbasetecnologia/cluber/_wiki/wikis/cluber.wiki/56/Menu-Financeiro)**
+A página a seguir explica quais são as configurações e as exemplifica: **[Menu Financeiro](https://github.com/devbasetecnologia/devmobility/wiki/Menu-Financeiro)**
 
 # Histórico de Saldos
 ----
-Cada movimentação que altera os saldos dos clientes, prestadores ou da plataforma cria um registro de histórico para que seja possível acompanhar estas transações, uma explicação mais detalhada do histórico pode ser encontrada através da seguinte página : **[Histórico de Saldo](https://dev.azure.com/devbasetecnologia/cluber/_wiki/wikis/cluber.wiki/36/Hist%C3%B3rico-de-Saldo)**
+Cada movimentação que altera os saldos dos clientes, prestadores ou da plataforma cria um registro de histórico para que seja possível acompanhar estas transações, uma explicação mais detalhada do histórico pode ser encontrada através da seguinte página : **[Histórico de Saldo](https://github.com/devbasetecnologia/devmobility/wiki/Hist%C3%B3rico-de-Saldo)**
 
 # Recarga - Cliente
 ---
-É possível fazer a recarga para o Cliente tanto pelo aplicativo quanto pela área do administrador. A página a seguir detalha como fazer a recarga através das duas modalidades: **[Recarga - Cliente](https://dev.azure.com/devbasetecnologia/cluber/_wiki/wikis/cluber.wiki/44/Recarga-Cliente)**
+É possível fazer a recarga para o Cliente tanto pelo aplicativo quanto pela área do administrador. A página a seguir detalha como fazer a recarga através das duas modalidades: **[Recarga - Cliente](https://github.com/devbasetecnologia/devmobility/wiki/Recarga-Cliente)**
 
 # Acerto - Cliente
 ---
-É possível também Receber saldo de um Cliente através área do administrador. A página a seguir detalha como fazer o acerto do pagamento: **[Acerto - Cliente](https://dev.azure.com/devbasetecnologia/cluber/_wiki/wikis/cluber.wiki/48/Acerto-Cliente)**
+É possível também Receber saldo de um Cliente através área do administrador. A página a seguir detalha como fazer o acerto do pagamento: **[Acerto - Cliente](https://github.com/devbasetecnologia/devmobility/wiki/Acerto-Cliente)**
 
 
 # Recarga - Prestador
 ---
-É possível fazer a recarga para o Prestador tanto pelo aplicativo quanto pela área do administrador. A página a seguir detalha como fazer a recarga através das duas modalidades: **[Recarga - Prestador](https://dev.azure.com/devbasetecnologia/cluber/_wiki/wikis/cluber.wiki/45/Recarga-Prestador)**
+É possível fazer a recarga para o Prestador tanto pelo aplicativo quanto pela área do administrador. A página a seguir detalha como fazer a recarga através das duas modalidades: **[Recarga - Prestador](https://github.com/devbasetecnologia/devmobility/wiki/Recarga-Prestador)**
 
 # Acerto - Prestador
 ---
-É possível também Receber saldo de um prestador através área do administrador. A página a seguir detalha como fazer o acerto do pagamento: **[Acerto - Prestador](https://dev.azure.com/devbasetecnologia/cluber/_wiki/wikis/cluber.wiki/49/Acerto-Prestador)**
+É possível também Receber saldo de um prestador através área do administrador. A página a seguir detalha como fazer o acerto do pagamento: **[Acerto - Prestador](https://github.com/devbasetecnologia/devmobility/wiki/Acerto-Prestador)**
 
 # Edição de Saldo ou Pagamento
 ---
-O administrador pode realizar a edição do saldo do prestador e do cliente diretamente através de seu cadastro, ou pode alterar o registro de pagamento da solicitação, para realizar alguma correção, e isso impactará no saldo do cliente e do motorista envolvido. Para mais detalhes, **[Clique Aqui](https://dev.azure.com/devbasetecnologia/cluber/_wiki/wikis/cluber.wiki/52/Edi%C3%A7%C3%B5es-de-saldo-e-de-pagamento)**
+O administrador pode realizar a edição do saldo do prestador e do cliente diretamente através de seu cadastro, ou pode alterar o registro de pagamento da solicitação, para realizar alguma correção, e isso impactará no saldo do cliente e do motorista envolvido. Para mais detalhes, **[Clique Aqui](https://github.com/devbasetecnologia/devmobility/wiki/Edi%C3%A7%C3%B5es-de-saldo-e-de-pagamento)**
 
 # Outras Informações Relevantes
 ---
 
 ## Modalidades de Acerto para o Prestador
-Para mais informações sobre as configurações de acerto do prestador, veja quais são as modalidades **[Clicando Aqui](https://dev.azure.com/devbasetecnologia/cluber/_wiki/wikis/cluber.wiki/60/Cadastro-e-Aprova%C3%A7%C3%A3o-de-Prestadores?anchor=6---acerto)**
+Para mais informações sobre as configurações de acerto do prestador, veja quais são as modalidades **[Clicando Aqui](https://github.com/devbasetecnologia/devmobility/wiki/Cadastro-e-Aprova%C3%A7%C3%A3o-de-Prestadores?anchor=6---acerto)**
 
 ## Fluxo de pagamento no Cartão de Crédito (Zero Auth)
 
@@ -122,7 +122,7 @@ No menu **Prestadores > Prestadores Inadimplentes** é possível ver quais são 
 <img src="./.attachments/image-f93e7daf-924d-4aa7-9be8-51dc6c731d88.png">
 
 ##Financeiro Prestadores
-Esta tela mostra quanto deveria ser pago para os prestadores filtrados no período selecionado. Para mais detalhes veja esta documentação: [Financeiro Prestadores](https://dev.azure.com/devbasetecnologia/cluber/_wiki/wikis/cluber.wiki/69/Financeiro-Prestadores)
+Esta tela mostra quanto deveria ser pago para os prestadores filtrados no período selecionado. Para mais detalhes veja esta documentação: [Financeiro Prestadores](https://github.com/devbasetecnologia/devmobility/wiki/Financeiro-Prestadores)
 
 
 
