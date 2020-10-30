@@ -110,8 +110,7 @@ Através do menu **Financeiro > Periodicidade de Acerto** é possível ver as Pe
 
 # Pagamentos Acerto
 ---
-Através do menu **Financeiro > Pagamentos Acerto** é possível ver os detalhes de cada acerto realizado pelo prestador, pelo cliente ou pelo administrador, e também para editar os acertos que ainda estão **pendentes**. Para mais detalhes da realização dos acertos veja as seguintes documentações: **[Recarga - Cliente](https://github.com/devbasetecnologia/devmobility/wiki/
-Recarga-Cliente), [Acerto - Cliente](https://github.com/devbasetecnologia/devmobility/wiki/Acerto-Cliente), [Recarga - Prestador](https://github.com/devbasetecnologia/devmobility/wiki/Recarga-Prestador), [Acerto - Prestador](https://github.com/devbasetecnologia/devmobility/wiki/Acerto-Prestador)**
+Através do menu **Financeiro > Pagamentos Acerto** é possível ver os detalhes de cada acerto realizado pelo prestador, pelo cliente ou pelo administrador, e também para editar os acertos que ainda estão **pendentes**. Para mais detalhes da realização dos acertos veja as seguintes documentações: **[Recarga - Cliente](https://github.com/devbasetecnologia/devmobility/wiki/Recarga-Cliente), [Acerto - Cliente](https://github.com/devbasetecnologia/devmobility/wiki/Acerto-Cliente), [Recarga - Prestador](https://github.com/devbasetecnologia/devmobility/wiki/Recarga-Prestador), [Acerto - Prestador](https://github.com/devbasetecnologia/devmobility/wiki/Acerto-Prestador)**
 
 # Históricos
 ---
