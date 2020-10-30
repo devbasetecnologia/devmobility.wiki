@@ -25,7 +25,7 @@ Cada movimentação que altera os saldos dos clientes, prestadores ou da platafo
 
 # Recarga - Cliente
 ---
-É possível fazer a recarga para o Cliente tanto pelo aplicativo quanto pela área do administrador. A página a seguir detalha como fazer a recarga através das duas modalidades: **[Recarga - Cliente](https://github.com/devbasetecnologia/devmobility/wiki/Recarga-Cliente)**
+É possível fazer a recarga para o Cliente tanto pelo aplicativo quanto pela área do administrador. A página a seguir detalha como fazer a recarga através das duas modalidades: **[Recarga - Cliente](https://github.com/devbasetecnologia/devmobility/wiki/Recarga-(Cliente))**
 
 # Acerto - Cliente
 ---
@@ -34,7 +34,7 @@ Cada movimentação que altera os saldos dos clientes, prestadores ou da platafo
 
 # Recarga - Prestador
 ---
-É possível fazer a recarga para o Prestador tanto pelo aplicativo quanto pela área do administrador. A página a seguir detalha como fazer a recarga através das duas modalidades: **[Recarga - Prestador](https://github.com/devbasetecnologia/devmobility/wiki/Recarga-Prestador)**
+É possível fazer a recarga para o Prestador tanto pelo aplicativo quanto pela área do administrador. A página a seguir detalha como fazer a recarga através das duas modalidades: **[Recarga - Prestador](https://github.com/devbasetecnologia/devmobility/wiki/Recarga-e-Retirada-de-Saldo-(-Prestador-))**
 
 # Acerto - Prestador
 ---
