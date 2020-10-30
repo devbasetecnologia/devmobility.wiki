@@ -3,10 +3,10 @@
   * [***- Novidades Adicionais nesta versão - Após 28.08.20 - (4.2.5)***](#--novidades-adicionais-nesta-versão---após-280820---425)
 - [**-Versão 4.1.***](#-versão-41)
 - [**-Versão 4.0.***](#-versão-40)
-- [**Versão 3.3***](#-versão-33)
-- [**Versão 3.2.***](#-versão-32)
-- [**Versão 3.1.***](#-versão-31)
-- [**Versão 3.0***](#-versão-30)
+- [**Versão 3.3***](#versão-33)
+- [**Versão 3.2.***](#versão-32)
+- [**Versão 3.1.***](#versão-31)
+- [**Versão 3.0***](#versão-30)
 
 # **-Versão 4.2.***
 
