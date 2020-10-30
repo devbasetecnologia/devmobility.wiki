@@ -1,4 +1,4 @@
-[[_TOC_]]
+- [**Histórico solicitações de entregas - Clientes Web**](#histórico-solicitações-de-entregas---clientes-web)
 
 ## **Histórico solicitações de entregas - Clientes Web**
 
@@ -20,4 +20,3 @@ Nessa tela é possivel verificar todas as solicitações realizadas por esse cli
 
 <img src="./.attachments/image-a334a0cc-e162-4d0c-8f31-2c0c9818e2e8.png">
 
-.
