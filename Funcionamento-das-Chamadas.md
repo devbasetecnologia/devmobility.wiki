@@ -1,4 +1,7 @@
 - [**Funcionamento das Chamadas**](#funcionamento-das-chamadas)
+  * [**Status de Solicitações**:](#status-de-solicitações)
+  * [**Status de Chamadas**:](#status-de-chamadas)
+  * [**Mensagens apresentadas no app**:](#mensagens-apresentadas-no-app)
 
 # **Funcionamento das Chamadas**
 
@@ -9,7 +12,7 @@ A cada passo de comunicação ou falta de comunicação, o servidor (WebJob) em 
 
 Para clarificar quais ações e quais status podem ser assumidos pelo sistema em conjunto com as decisões do prestador e cliente, abaixo segue uma lista de status possíveis e seus significados:
 
-##- **Status de Solicitações**:
+## **Status de Solicitações**:
 
    - **Pedido criado**
      (Solicitação que acabou de ser criada e está aguardando que o sistema o envie para o prestador disponível, aprovado para o serviço solicitado, dentro do raio de atendimento configurado no [serviço por região](/SERVIÇOS/Serviços-Por-Região), mais próximo do endereço de origem da solicitação);
@@ -45,7 +48,7 @@ Para clarificar quais ações e quais status podem ser assumidos pelo sistema em
 
 
 
-##- **Status de Chamadas**: 
+## **Status de Chamadas**: 
 
 ***(Estes status são verificáveis através da tela de detalhe da solicitação, no quadro Histórico da Solicitação e no relatório de análise canceladas)***
 
@@ -73,7 +76,7 @@ Para clarificar quais ações e quais status podem ser assumidos pelo sistema em
    - **Aceitou após timeout**
      (Ocorre quando a solicitação foi enviada para o prestador, mas o aplicativo recebeu atrasado, por motivos de conexão ou lentidão. Nesse caso o servidor já enviou para outro motorista ou alterou o status da solicitação para **Excedeu Raio de Atendimento** ou **Excedeu Tentativas**, e só depois disso o prestador recebeu e tentou aceitar. Como a solicitação já não está mais disponível para este prestador, o prestador receberá a mensagem de que a solicitação já foi cancelada ao pressionar o aceitar);
 
-##- **Mensagens apresentadas no app**: 
+## **Mensagens apresentadas no app**: 
 
  - **Solicitação já foi aceita por outro Motorista**
      (Ocorre quando a solicitação foi enviada para o prestador, o aplicativo recebeu, informou o servidor sobre isso, alertou o prestador com o alarme sonoro e exibiu a tela com as informações necessárias para o prestador tomar a decisão de aceitar ou rejeitar, e após isso ocorrer uma lentidão ou oscilação na internet, "atrasando" o envio das informações para o sistema. 
