@@ -1,5 +1,5 @@
 - [**Financeiro Prestadores**](#financeiro-prestadores)
-- [Funcionalidades](#funcionalidades)
+- [**Funcionalidades**](#funcionalidades)
   * [**Realizando acertos de múltiplos prestadores**](#realizando-acertos-de-múltiplos-prestadores)
 
 # **Financeiro Prestadores**
@@ -10,7 +10,7 @@ Para acessar esta tela basta ir em **Prestadores > Financeiro Prestadores**.
 <img src="./.attachments/image-83892275-d5f3-454d-a0be-0ca2f7e980d0.png" width="200">
 
 
-# Funcionalidades
+# **Funcionalidades**
 
 <img src="./.attachments/image-92c1e360-7741-4553-af66-6ee6ee54d589.png">
 
