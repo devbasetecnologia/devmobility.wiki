@@ -8,7 +8,7 @@
 - [Edição de Saldo ou Pagamento](#edição-de-saldo-ou-pagamento)
 - [Outras Informações Relevantes](#outras-informações-relevantes)
   * [Modalidades de Acerto para o Prestador](#modalidades-de-acerto-para-o-prestador)
-  * [Fluxo de pagamento no Cartão de Crédito (Zero Auth)](#fluxo-de-pagamento-no-cartão-de-crédito--zero-auth-)
+  * [Fluxo de pagamento no Cartão de Crédito (Zero Auth)](#fluxo-de-pagamento-no-cartão-de-crédito-zero-auth-)
 
 # Introdução
 ---
