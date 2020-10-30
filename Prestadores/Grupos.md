@@ -1,10 +1,9 @@
-[[_TOC_]]
+- [**Grupos**](#grupos)
+  * [**Tela para criar os Grupos**](#tela-para-criar-os-grupos)
+  * [**Incluir um prestador no grupo criado**](#incluir-um-prestador-no-grupo-criado)
 
 Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/QAKLnJtAFzI)
 
-::: video
-<iframe width="560" height="315" src="https://www.youtube.com/embed/QAKLnJtAFzI" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-:::
 
 # **Grupos**
 
@@ -40,6 +39,5 @@ Para incluir um prestador no grupo, acesse o "Detalhe do Prestador" desejado (Pr
 
 - Lembrando que esse **campo não é obrigatório**.
 
-.
-.
+
 
