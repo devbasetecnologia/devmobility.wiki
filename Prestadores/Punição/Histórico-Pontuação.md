@@ -1,10 +1,7 @@
-[[_TOC_]]
+- [**Histórico Pontuação**](#histórico-pontuacão)
+  * [**Relatório de Histórico da Pontuação**](#relatório-de-histórico-da-pontuação)
 
 Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/2SufkH6V1Cs)
-
-::: video
-<iframe width="560" height="315" src="https://www.youtube.com/embed/2SufkH6V1Cs" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-:::
 
 
 - **Atenção:** *Essa tela apresenta informações referente as pontuações dos prestadores, portanto, primeiramente deve ser configurado as pontuações. Verifique a wiki  [**Configuração Pontuação**](/Prestadores/Punição/Configuração-Pontuação).*
@@ -32,5 +29,3 @@ Nessa tela, pode ser consultado o histórico de pontuação e a solicitação qu
 - **Detalhe Prestador:** o sistema redicionará para a tela de detalhe do prestador em questão;
 - **Detalhe Solicitação:** o sistema redicionará para a tela de detalhes da solicitação que gerou a pontuação escolhida.
 
-.
-.
