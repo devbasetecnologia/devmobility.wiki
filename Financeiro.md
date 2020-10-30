@@ -1,10 +1,20 @@
-[[_TOC_]]
+- [Introdução](#introdução)
+  * [Menu Financeiro](#menu-financeiro)
+- [Histórico de Saldos](#histórico-de-saldos)
+- [Recarga - Cliente](#recarga---cliente)
+- [Acerto - Cliente](#acerto---cliente)
+- [Recarga - Prestador](#recarga---prestador)
+- [Acerto - Prestador](#acerto---prestador)
+- [Edição de Saldo ou Pagamento](#edição-de-saldo-ou-pagamento)
+- [Outras Informações Relevantes](#outras-informações-relevantes)
+  * [Modalidades de Acerto para o Prestador](#modalidades-de-acerto-para-o-prestador)
+  * [Fluxo de pagamento no Cartão de Crédito (Zero Auth)](#fluxo-de-pagamento-no-cartão-de-crédito--zero-auth-)
 
 # Introdução
 ---
 A área financeira do sistema permite o controle de todas as movimentações de valores que acontecem entre a plataforma, os prestadores e os clientes: Recargas, acertos de pagamentos, solicitações canceladas ou finalizadas, etc.
 
-#Menu Financeiro
+# Menu Financeiro
 ---
 O sistema permite uma série de configurações dentro da área financeira, é possível configurar os dias para a realização do acerto, tipos de pagamentos aceitos para o acerto, os valores da recarga, etc.
 A página a seguir explica quais são as configurações e as exemplifica: **[Menu Financeiro](https://dev.azure.com/devbasetecnologia/cluber/_wiki/wikis/cluber.wiki/56/Menu-Financeiro)**
