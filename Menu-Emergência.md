@@ -1,10 +1,8 @@
-[[_TOC_]]
+- [**Emergência**](#emergência)
+  * [**Botão "Emergência" no App do Prestador**](#botão--emergência--no-app-do-prestador)
 
 Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/BZfwon99ajs)
 
-::: video
-<iframe width="560" height="315" src="https://www.youtube.com/embed/BZfwon99ajs" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-:::
 
 # **Emergência**
 
@@ -56,8 +54,6 @@ Após ele clicar nesse botão, será apresentada as seguintes opções:
 2- **Compartilhar minha viagem:** Caso o prestador queira apenas enviar o link para alguém acompanhar a viagem, basta clicar nessa opção, que o sistema irá gerar um link e mostrar as opções de compartilhamento (whatsapp, email, ...), conforme exemplo abaixo:
 
 <img src="./.attachments/image-32ff2adb-ac11-4382-b713-a3cb79ab7f1b.png" width="500">
-
-.
 
 
 
