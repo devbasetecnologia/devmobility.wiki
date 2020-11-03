@@ -1,4 +1,6 @@
-# <center>Introdução<center>
+- [Introdução](#introdução)
+
+# Introdução
 
 O sistema possui a funcionalidade de relatar ocorrências, que permite que clientes (passageiros) e prestadores (motoristas) possam relatar algum fato ocorrido em alguma solicitação para os administradores da plataforma.
 
