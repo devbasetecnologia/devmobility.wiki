@@ -10,8 +10,9 @@
 - [**Versão 3.0***](#versão-30)
 
 # **-Versão 4.3.***
+
 ## **Antifraude**
-Conjunto de recursos destinados a aumentar a segurança em pagamentos feitos via gateway de pagamentos (cartão de crédito).
+Conjunto de recursos destinados a aumentar a segurança em pagamentos feitos via gateway de pagamentos (cartão de crédito). Obs.: Para ativar o sistema antifraude, é necessário a contratação e configuração de um serviço de validação de documentos (NewDbase ou CpfCNPJ - Pacote C)
 
 ## **Validação de e-mail**
 Adicionada uma flag nas Configurações do Sistema,  "Utiliza Validação por Email", que se ativa exige validação do e-mail para novos cadastros de clientes via aplicativo (é enviado para o cliente um e-mail com link de verificação).
