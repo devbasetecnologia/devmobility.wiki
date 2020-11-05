@@ -1,4 +1,7 @@
-[[_TOC_]]
+- [**Introdução - Serviço de Entregas**](#introdução---serviço-de-entregas)
+    + [**Criar um serviço com a opção de "Entrega" marcada:**](#criar-um-serviço-com-a-opção-de--entrega--marcada)
+    + [**Configurar o preço do produto ou serviço na tela [Serviços Por Região](/SERVIÇOS/Serviços-Por-Região)**](#configurar-o-preço-do-produto-ou-serviço-na-tela--serviços-por-região---serviços-serviços-por-região)
+    + [**Vincular um (no mínimo) ou vários prestadores (pelo app) e aprovar para o serviço em questão.**](#vincular-um--no-mínimo--ou-vários-prestadores--pelo-app--e-aprovar-para-o-serviço-em-questão)
 
 # **<center>Introdução - Serviço de Entregas</center>**
 
@@ -57,14 +60,4 @@ Após isso, marcar o **Serviço de Entrega** que este prestador deverá atender 
 <img src="./.attachments/image-99e8f971-2ef8-49e2-b5c4-6c378d6a2464.png">
 
 Após isso, o serviço de entrega estará disponivel para solicitação através do app, ou via web (para clientes que possuem o link da sua plataforma), e os prestadores estarão aptos a receberem chamadas desse tipo de serviço. 
-
-
-
-
-
-
-
-
-
-
 
