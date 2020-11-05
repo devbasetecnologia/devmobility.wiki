@@ -1,5 +1,3 @@
-[[_TOC_]]
-
 
 # Responsabilidades do cliente 
 
@@ -18,5 +16,4 @@ A criação dessas contas, suas exigências, prazos e custos são de total respo
 - Divulgar o aplicativo somente quando esse estiver efetivamente publicado nas lojas.
 É importante ressaltar que os prazos de lançamento do aplicativo também dependem de atividades de responsabilidade do contratante, como o envio da logo e criação da conta Apple, quando necessária.
 
-.
-Copyright © 2020 DevBase Tecnologia. Todos os direitos reservados.
+
