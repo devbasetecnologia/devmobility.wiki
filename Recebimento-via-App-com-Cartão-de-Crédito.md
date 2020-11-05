@@ -1,4 +1,10 @@
-[[_TOC_]]
+- [**Introdução**](#introdução)
+  * [**Qual a taxa da Cielo?**](#qual-a-taxa-da-cielo)
+  * [**Como faço para criar uma conta na Cielo?**](#como-faço-para-criar-uma-conta-na-cielo)
+  * [**Após criar a conta o que devo fazer?**](#após-criar-a-conta-o-que-devo-fazer)
+  * [**Como faço para calcular o saldo do prestador levando em consideração recebimentos em cartão e dinheiro?**](#como-faço-para-calcular-o-saldo-do-prestador-levando-em-consideração-recebimentos-em-cartão-e-dinheiro)
+  * [**Mensagem "Credenciais Inválidas" ao usar pagamento Cartão de Crédito**](#mensagem--credenciais-inválidas--ao-usar-pagamento-cartão-de-crédito)
+  * [**Caso a Cielo solicite algum "COMPROVANTE DE TRANSAÇÃO" e/ou "AUTORIZAÇÃO de PAGAMENTO"**](#caso-a-cielo-solicite-algum--comprovante-de-transação--e-ou--autorização-de-pagamento)
 
 # **Introdução**
 
@@ -80,8 +86,5 @@ Com essa "Order ID" é possível ver/consultar essa transação dentro de sua co
 
 <img src="./.attachments/image-a10a3c35-c143-4339-8079-79ed0aa92d0a.png">
 
-
-
-.
 
 
