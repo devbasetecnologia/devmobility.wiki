@@ -3,10 +3,10 @@
   * [**Alterando Anunciante**](#alterando-anunciante)
   * [**Excluindo Anunciante**](#excluindo-anunciante)
 - [**2 - Cadastro de Anúncios**](#2---cadastro-de-an-ncios)
-  * [**Alterando um Anúncio**](#alterando-um-an-ncio)
-  * [**Excluindo Anúncio**](#excluindo-an-ncio)
+  * [**Alterando um Anúncio**](#alterando-um-anúncio)
+  * [**Excluindo Anúncio**](#excluindo-anúncio)
     + [**Exemplo**](#exemplo)
-- [**3 - Relatório**](#3---relat-rio)
+- [**3 - Relatório**](#3---relatório)
 
 # **Publicidade**
 
