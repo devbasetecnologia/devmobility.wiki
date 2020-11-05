@@ -1,4 +1,4 @@
-- [**Perguntas Frequentes - Prestadores**](#perguntas-frequentes--prestadores)
+- [**Perguntas Frequentes - Prestadores**](#perguntas-frequentes---prestadores)
   * [**Quais são os requisitos mínimos de sistema para o aplicativo do Prestador?**](#quais-são-os-requisitos-mínimos-de-sistema-para-o-aplicativo-do-prestador)
   * [**Como remover o banner azul na tela do mapa?**](#como-remover-o-banner-azul-na-tela-do-mapa)
   * [**Posso cadastrar veículos de tipo diferente? (por ex., carro e moto)**](#posso-cadastrar-veículos-de-tipo-diferente--por-ex--carro-e-moto)
