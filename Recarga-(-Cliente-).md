@@ -1,3 +1,6 @@
+- [APP](#app)
+- [Painel do Administrador](#painel-do-administrador)
+
 É possível fazer a recarga para o Cliente tanto pelo aplicativo quanto pela área do administrador. Abaixo encontra-se um passo a passo de como se adicionar um valor ao saldo do cliente através da recarga.
 # APP
 ---
