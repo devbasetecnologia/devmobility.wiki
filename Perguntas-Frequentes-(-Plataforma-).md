@@ -1,6 +1,8 @@
-# **<center>Perguntas Frequentes - Plataforma</center>**
+- [**Perguntas Frequentes - Plataforma**](#perguntas-frequentes---plataforma--center)
+    + [**Mapas do Google no painel Admin não estão carregando!**](#mapas-do-google-no-painel-admin-não-estão-carregando)
+    + [**Mensagem "Credenciais Inválidas" ao usar pagamento Cartão de Crédito**](#mensagem--credenciais-inválidas--ao-usar-pagamento-cartão-de-crédito)
 
-[[_TOC_]]
+# **Perguntas Frequentes - Plataforma**
 
 ### **Mapas do Google no painel Admin não estão carregando!**
 
@@ -31,5 +33,3 @@ Tenha em mãos os dados do seu estabelecimento no momento do contato.
 
 - 0800 570 8472 (Demais regiões)
 
-.
-.
