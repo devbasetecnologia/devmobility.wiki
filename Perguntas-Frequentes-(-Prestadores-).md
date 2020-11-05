@@ -2,7 +2,7 @@
   * [**Quais são os requisitos mínimos de sistema para o aplicativo do Prestador?**](#quais-são-os-requisitos-mínimos-de-sistema-para-o-aplicativo-do-prestador)
   * [**Como remover o banner azul na tela do mapa?**](#como-remover-o-banner-azul-na-tela-do-mapa)
   * [**Posso cadastrar veículos de tipo diferente? (por ex., carro e moto)**](#posso-cadastrar-veículos-de-tipo-diferente-por-ex-carro-e-moto)
-  * [**Como funciona o recurso de abrir o aplicativo de mapas (GPS) durante a corrida?**](#como-funciona-o-recurso-de-abrir-o-aplicativo-de-mapas--gps--durante-a-corrida)
+  * [**Como funciona o recurso de abrir o aplicativo de mapas (GPS) durante a corrida?**](#como-funciona-o-recurso-de-abrir-o-aplicativo-de-mapas-gps-durante-a-corrida)
   * [**Orientações específicas para usuários de celulares da marca Xiaomi**](#orientações-específicas-para-usuários-de-celulares-da-marca-xiaomi)
   * [**Permissão para o app acessar o local do dispositivo**](#permissão-para-o-app-acessar-o-local-do-dispositivo)
   * [**Problemas com o Google Play Services**](#problemas-com-o-google-play-services)
