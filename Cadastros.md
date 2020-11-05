@@ -18,5 +18,3 @@ Verifique os tópicos referente a esse menu, no indice ao lado (esquerdo), confo
 - **Veículos:** veja tópico sobre [Veículos](https://github.com/devbasetecnologia/devmobility/wiki/Veículos)
 - **Entregas:** veja tópico sobre [Entregas](https://github.com/devbasetecnologia/devmobility/wiki/Entregas)
 
-.
-.
