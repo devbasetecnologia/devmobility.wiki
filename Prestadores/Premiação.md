@@ -1,15 +1,14 @@
-[[_TOC_]]
+- [**Premiação**](#premiação)
+  * [**Consultar Campanhas de Premiação cadastradas**](#consultar-campanhas-de-premiação-cadastradas)
+    + [**Campanhas "Vigentes"**](#campanhas--vigentes)
+    + [**Campanhas "Não Vigentes"** (Consulta de Histórico)](#campanhas--não-vigentes-----consulta-de-histórico)
+  * [**Orientações sobre a Premiação no App do Prestador**](#orientações-sobre-a-premiação-no-app-do-prestador)
+  * [**Verificar Prestadores que foram Premiados**](#verificar-prestadores-que-foram-premiados)
+  * [**Exemplo de Campanha de Premiação**](#exemplo-de-campanha-de-premiação)
 
 Se preferir, [clique aqui para ver o video sobre a configuração premiação.](https://youtu.be/RfiNTRpanHg) 
 
 Ou [clique aqui para ver o video sobre premiação no app motorista e realtório da premiação.](https://youtu.be/FMzJmh4Qz3A)
-
-::: video
-<iframe width="560" height="315" src="https://www.youtube.com/embed/RfiNTRpanHg" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-:::
-::: video
-<iframe width="560" height="315" src="https://www.youtube.com/embed/FMzJmh4Qz3A" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-:::
 
 # **Premiação**
 
@@ -132,5 +131,3 @@ Lembrando novamente, que Solicitações realizada com a função "Corrida Presta
 
 <img src="./.attachments/image-0c9a5153-eb37-482d-8397-5027632b8c0e.png">
 
-.
-.
