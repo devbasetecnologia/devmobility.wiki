@@ -27,12 +27,10 @@ Reenvio de SMS com código de verificação agora limitado a no máximo 3 (três
 Uma tela para geração de relatório de forma mais simples com foco na exportação de Excel.
 
 ## **Permitir configurações de Maps por filial**
-Unificado tela de configurações Maps e Maps API em uma só tela e permitindo configuração por filial.
-Tratando chamada das configurações por consulta WebApi.
+Agora é possível definir contas distintas para as APIs de mapas para cada filial. As telas de configurações Maps e Maps API foram unificadas em uma só tela e permitem a configuração por filial.
 
 ## **Campanha de Indicação**
-Criando funcionalidade para possibilitar a indicação de novos usuários para os aplicativos.
-
+Funcionalidade para possibilitar a indicação de novos usuários para os aplicativos, permitindo a oferta de incentivos em forma de benefícios/prêmios para os dois envolvidos (quem indicou, e indicado).
 
 # **-Versão 4.2.***
 
