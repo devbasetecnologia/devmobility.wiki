@@ -1,4 +1,4 @@
-- [**Excluir uma Região e Serviço por Região**](#excluir-uma-regi-o-e-servi-o-por-regi-o)
+- [**Excluir uma Região e Serviço por Região**](#excluir-uma-região-e-serviço-por-região)
 - [**Passos para excluir**](#passos-para-excluir)
 
 ## **Excluir uma Região e Serviço por Região**
