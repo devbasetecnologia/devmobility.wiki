@@ -1,4 +1,5 @@
-[[_TOC_]]
+- [**Excluir uma Região e Serviço por Região**](#excluir-uma-regi-o-e-servi-o-por-regi-o)
+- [**Passos para excluir**](#passos-para-excluir)
 
 ## **Excluir uma Região e Serviço por Região**
 
@@ -24,7 +25,5 @@ Se ainda assim, não conseguir apagar esses itens, é bem provavel que haja algu
 **Nesse caso, não será possível excluir.**
 - Lembrando que o **Serviço por Região**, pode apenas ser **"inativado"**, não é necessário excluí-lo.
 
-.
-..
 
 
