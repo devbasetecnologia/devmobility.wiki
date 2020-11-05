@@ -1,13 +1,13 @@
 - [**-Versão 4.3.***](#-versão-43)
   * [Novidades nesta versão - App prestador, App cliente e Painel Admin:](#novidades-nesta-versão---app-prestador-app-cliente-e-painel-admin)
-    + [Funcionalidades Gerais (para Viagens e Entregas)](#funcionalidades-gerais-para-viagens-e-entregas)
+    + [**Funcionalidades Gerais (para Viagens e Entregas)**](#funcionalidades-gerais-para-viagens-e-entregas)
     + [**Campanha de Indicação**](#campanha-de-indicação)
     + [**Permitir configurações de Maps por filial**](#permitir-configurações-de-maps-por-filial)
     + [**Integração com serviço de validação de CPF NewDbase**](#integração-com-serviço-de-validação-de-cpf-newdbase)
     + [**Antifraude**](#antifraude)
     + [**Validação de e-mail**](#validação-de-e-mail)
     + [**Integração com Gateway de Pagamentos BF Pay**](#integração-com-gateway-de-pagamentos-bf-pay)
-    + [**Limite diário de reenvio de SMS com código de verificação/ e-mail de verificação**](#limite-diário-de-reenvio-de-sms-com-código-de-verificação--email-de-verificação)
+    + [**Limite diário de reenvio de SMS com código de verificação/ e-mail de verificação**](#limite-diário-de-reenvio-de-sms-com-código-de-verificação-e-mail-de-verificação)
     + [**Tela geração de relatório em Excel dinâmico**](#tela-geração-de-relatório-em-excel-dinâmico)
     + [**Outras correções e melhorias**](#outras-correções-e-melhorias)
 - [**-Versão 4.2.***](#-versão-42)
@@ -20,7 +20,7 @@
 
 # **-Versão 4.3.***
 ## Novidades nesta versão - App prestador, App cliente e Painel Admin:
-### Funcionalidades Gerais (para Viagens e Entregas)
+### **Funcionalidades Gerais (para Viagens e Entregas)**
 **- Correções gerais;**
 
 ### **Campanha de Indicação**
