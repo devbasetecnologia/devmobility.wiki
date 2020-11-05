@@ -14,15 +14,15 @@ Neste documento o desenvolvedor/analista terá acesso a todos os passos e proces
 
 Sugerimos também que, periodicamente e sempre que for iniciar um desenvolvimento relacionado à criação de solicitações, utilize este portal para acompanhamento de mudanças e versionamento dos produtos de nossa plataforma.
 
-#Obtenção de chaves de autenticação
+# Obtenção de chaves de autenticação
 Suas credencias de autenticação para o ambiente de produção devem ser solicitadas diretamente para o administrador da plataforma.
 
-#Obtenção de parâmetros internos
+# Obtenção de parâmetros internos
 - **"ServicoItemID"**: ID do Serviço por região (solicitar ao administrador da plataforma);
 - **"TipoPagamentoID"**: ID da forma de pagamento (solicitar ao administrador da plataforma);
 - **"CategoriaMercadoriaID"** (Somente para solicitação de entregas): ID da categoria de mercadoria (solicitar ao administrador da plataforma);
 
-#Autenticação da WebApi
+# Autenticação da WebApi
 
 Todo consumo da webapi deve ser realizado acompanhando do envio das credenciais de autenticação. O sistema de autenticação utilizado é o Basic Authentication (Basic Auth), e deve ser feito em uma requisição segura HTTPS (TLS 1.2).
 
@@ -75,7 +75,7 @@ JSON de requisição:
 }
 ```
 
-##Solicitacao
+## Solicitacao
 
 Propriedade	|	Tipo	|	Tamanho	|	Obrigatório	|	Descrição	
 |-----------|:-----------|:-----------|:-----------|:-----------|									
@@ -89,7 +89,7 @@ TipoPagamentoID	|	Inteiro	|		|	Sim	|	ID do tipo de pagamento.
 									
 									
 									
-##EnderecoSolicitacao									
+## EnderecoSolicitacao									
 Propriedade	|	Tipo	|	Tamanho	|	Obrigatório	|	Descrição	Propriedade
 |-----------|:-----------|:-----------|:-----------|:-----------|							
 CEP	|	Texto	|	9	|	Sim	|	CEP do endereço.
@@ -104,7 +104,7 @@ Observacao	|	Texto	|	300	|	Não	|
 
 Ex. de retorno bem sucedido:
 
-##Status: <font color="green">201</font> Created
+## Status: <font color="green">201</font> Created
 ```
 {
     "Resultado": {
@@ -119,7 +119,7 @@ Ex. de retorno bem sucedido:
 ```
 
 Ex. de retorno com erro:
-##Status: <font color="red">400</font> Bad Request
+## Status: <font color="red">400</font> Bad Request
 ```
 {
     "Resultado": {
@@ -219,7 +219,7 @@ JSON de requisição:
     ]
 }
 ```
-##Solicitacao
+## Solicitacao
 
 Propriedade	|	Tipo	|	Tamanho	|	Obrigatório	|	Descrição	
 |-----------|:-----------|:-----------|:-----------|:-----------|									
@@ -233,7 +233,7 @@ TipoPagamentoID	|	Inteiro	|		|	Sim		|	ID do tipo de pagamento.
 									
 									
 									
-##EnderecoSolicitacao									
+## EnderecoSolicitacao									
 Propriedade	|	Tipo	|	Tamanho	|	Obrigatório	|	Descrição	Propriedade
 |-----------|:-----------|:-----------|:-----------|:-----------|							
 CEP	|	Texto	|	9	|	Sim	|	CEP do endereço.
@@ -250,7 +250,7 @@ lstMercadoria	|	List<Mercadoria>	|		|	Sim *	|	Obrigatoriedade definida de acordo
 
 ¹ Se latitude/longitude não forem informadas, serão definidas automaticamente com base nas informações do endereço.
 									
-##Mercadoria									
+## Mercadoria									
 Propriedade	|	Tipo	|	Tamanho	|	Obrigatório	|	Descrição	
 |-----------|:-----------|:-----------|:-----------|:-----------|									
 Descricao	|	Texto	|	150	|	Sim	|	Descrição da mercadoria.	
@@ -265,7 +265,7 @@ CategoriaMercadoriaID	|	Inteiro	|	|	Sim		|	ID da categoria de mercadoria.
 ¹ Obrigatórios caso o serviço esteja parametrizado para exigir informação das medidas.
 
 Ex. de retorno bem sucedido:
-##Status: <font color="green">201</font> Created
+## Status: <font color="green">201</font> Created
 ```
 {
     "Resultado": {
@@ -280,7 +280,7 @@ Ex. de retorno bem sucedido:
 ```
 
 Ex. de retorno com erro:
-##Status: <font color="red">400</font> Bad Request
+## Status: <font color="red">400</font> Bad Request
 ```
 {
     "Resultado": {
@@ -299,7 +299,7 @@ Ex. de retorno com erro:
 
 
 
-#Códigos de Erros da API
+# Códigos de Erros da API
 
 Códigos retornados em caso de erro, identificando o motivo do erro e suas respectivas mensagens.
 
