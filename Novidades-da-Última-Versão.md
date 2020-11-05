@@ -20,11 +20,11 @@ Funcionalidade para possibilitar a indicação de novos usuários para os aplica
 ### **Permitir configurações de Maps por filial**
 Agora é possível definir contas distintas para as APIs de mapas para cada filial. As telas de configurações Maps e Maps API foram unificadas em uma só tela e permitem a configuração por filial.
 
-### **Antifraude**
-Conjunto de recursos destinados a aumentar a segurança em pagamentos feitos via gateway de pagamentos (cartão de crédito). Obs.: Para ativar o sistema antifraude, é necessário a contratação e configuração de um serviço de validação de CPF (NewDbase ou CpfCNPJ - Pacote C)
-
 ### **Integração com serviço de validação de CPF NewDbase**
 Adicionado suporte ao uso de um novo serviço de validação de CPF: **NewDBase**.
+
+### **Antifraude**
+Conjunto de recursos destinados a aumentar a segurança em pagamentos feitos via gateway de pagamentos (cartão de crédito). Obs.: Para ativar o sistema antifraude, é necessário a contratação e configuração de um serviço de validação de CPF (NewDbase ou CpfCNPJ - Pacote C).
 
 ### **Validação de e-mail**
 Adicionada uma flag nas Configurações do Sistema,  "Utiliza Validação por Email", que se ativa exige validação do e-mail para novos cadastros de clientes via aplicativo (é enviado para o cliente um e-mail com link de verificação).
