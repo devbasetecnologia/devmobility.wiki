@@ -2,7 +2,7 @@
 - [**1 - Cadastro de Anunciantes**](#1---cadastro-de-anunciantes)
   * [**Alterando Anunciante**](#alterando-anunciante)
   * [**Excluindo Anunciante**](#excluindo-anunciante)
-- [**2 - Cadastro de Anúncios**](#2---cadastro-de-an-ncios)
+- [**2 - Cadastro de Anúncios**](#2---cadastro-de-anúncios)
   * [**Alterando um Anúncio**](#alterando-um-anúncio)
   * [**Excluindo Anúncio**](#excluindo-anúncio)
     + [**Exemplo**](#exemplo)
