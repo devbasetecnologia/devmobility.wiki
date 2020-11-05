@@ -1,4 +1,5 @@
-[[_TOC_]]
+- [**Ativar a Punição na plataforma**](#ativar-a-punição-na-plataforma)
+- [**Menu Punição**](#menu-punição)
 
 # **Ativar a Punição na plataforma**
 
@@ -28,5 +29,3 @@ Dentro do menu "Punição", podemos encontrar os seguintes Submenus:
 - **Histórico Pontuação:** Essa tela apresenta o histórico de pontuação dos prestadores em cada solicitação. É possivel verificar a quantidade de pontos de cada solicitação, e também o saldo do prestador. Para mais informações consulte a wiki sobre [Histórico Pontuação, ou clique aqui](/Prestadores/Punição/Histórico-Pontuação).
 
 
-.
-.
