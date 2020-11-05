@@ -1,6 +1,12 @@
-[[_TOC_]]
+- [**Introdução**](#introdu--o)
+- [**Acesso: Menu - Promoção**](#acesso--menu---promo--o)
+- [**Detalhamento dos Filtros**](#detalhamento-dos-filtros)
+- [**Geração cupom em lote**](#gera--o-cupom-em-lote)
+- [**Alterando uma Promoção**](#alterando-uma-promo--o)
+- [**Excluindo uma Promoção**](#excluindo-uma-promo--o)
+- [**Exemplo**](#exemplo)
 
-## **<center>Introdução</center>**
+## **Introdução**
 
 Tela destinada a criação de promoções (cupons de descontos) para clientes.
 <br></br>
