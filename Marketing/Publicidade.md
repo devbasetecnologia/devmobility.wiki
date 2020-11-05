@@ -1,4 +1,12 @@
-[[_TOC_]]
+- [**Publicidade**](#publicidade)
+- [**1 - Cadastro de Anunciantes**](#1---cadastro-de-anunciantes)
+  * [**Alterando Anunciante**](#alterando-anunciante)
+  * [**Excluindo Anunciante**](#excluindo-anunciante)
+- [**2 - Cadastro de Anúncios**](#2---cadastro-de-an-ncios)
+  * [**Alterando um Anúncio**](#alterando-um-an-ncio)
+  * [**Excluindo Anúncio**](#excluindo-an-ncio)
+    + [**Exemplo**](#exemplo)
+- [**3 - Relatório**](#3---relat-rio)
 
 # **Publicidade**
 
@@ -104,7 +112,4 @@ Menu: "Marketing > Publicidade > Relatório"
 <img src="./.attachments/image-21cf0267-7e74-4af1-b3ff-82b3e77520a3.png">
 
 Foi criado um relatório referente aos anúncios para que seja possível o acompanhamento da plataforma quanto ao alcance da mesma com valores de quantidade de visualizações e cliques assim como os valores referentes a esses dados se devidamente preenchidos na criação destas publicidades.
-
-.
-.
 
