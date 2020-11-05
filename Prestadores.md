@@ -13,7 +13,7 @@ Menu destinado às funcionalidades e opções referente aos Prestadores.
 Acesse o menu: "Prestadores", e escolha o submenu desejado.
 Verifique os tópicos referente a esse menu, no indice ao lado, conforme assunto desejado.
 
-- **Consulta de Documentos:** veja tópico sobre [Consulta de Documentos](/Prestadores/Consulta-de-Documentos)
+- **Consulta de Documentos:** veja tópico sobre [Consulta de Documentos](https://github.com/devbasetecnologia/devmobility/wiki/Consulta-de-Documentos)
 - **Doc. em Aprovação:** veja tópico sobre [Documentos em Aprovação](/Prestadores/Documentos-em-Aprovação)
 - **Veículos em Aprovação:** veja tópico sobre [Veículos em Aprovação](/Prestadores/Veículos-em-Aprovação)
 - **Grupos:** veja tópico sobre [Grupos](/Prestadores/Grupos)
