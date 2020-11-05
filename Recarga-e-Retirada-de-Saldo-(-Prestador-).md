@@ -1,4 +1,7 @@
-[[_TOC_]]
+- [**Realizar Recarga ou solicitar retirada de saldo**](#realizar-recarga-ou-solicitar-retirada-de-saldo)
+  * [**Recarga através do app do Prestador**](#recarga-através-do-app-do-prestador)
+  * [**Painel do Administrador**](#painel-do-administrador)
+  * [**Prestador Solicitar Retirada de saldo através do app**](#prestador-solicitar-retirada-de-saldo-através-do-app)
 
 # **Realizar Recarga ou solicitar retirada de saldo**
 
@@ -58,5 +61,4 @@ Na plataforma, aparesentará um aviso dentro da "Central de Notificações" info
 
 Após isso, basta o admin da plataforma realizar o acerto conforme sua necessidade, e registrar no sistema utilizando a opção explicada mais acima.
 
-.
-.
+
