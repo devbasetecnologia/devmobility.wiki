@@ -3,8 +3,8 @@
 
 ## **Excluir uma Região e Serviço por Região**
 
-Para excluir uma Região ou Serviço por Região cadastrado no sistema, é necessários seguir alguns passos, pois ele cria vinculos (dependencias) em outras tabelas.
-Por questões de segurança, o sistema não permite que seja excluido uma "Região" ou "Serviço por Região" que já tenha sido utilizado em alguma solicitação. 
+Para excluir uma Região ou Serviço por Região cadastrado na plataforma, é necessários seguir alguns passos, pois o sistema cria vinculos (dependencias) em outras tabelas.
+**Por questões de segurança, o sistema não permite que seja excluido uma "Região" ou "Serviço por Região" que já tenha sido utilizado em alguma solicitação.** 
 
 **Atenção: Se tiver uma corrida sequer com ele, não será possível apagar.**
 
