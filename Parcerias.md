@@ -1,4 +1,8 @@
-[[_TOC_]]
+- [**Parcerias / Convênios**](#parcerias---convênios)
+    + [**Tipo de Parceiros**](#tipo-de-parceiros)
+    + [**Como criar uma nova Parceria / Listar Parceiros**](#como-criar-uma-nova-parceria---listar-parceiros)
+    + [**Tipos de imagens**](#tipos-de-imagens)
+    + [**Configuração Parcerias**](#configuração-parcerias)
 
 # **Parcerias / Convênios**
 
