@@ -10,6 +10,9 @@
 - [**Versão 3.0***](#versão-30)
 
 # **-Versão 4.3.***
+## Novidades nesta versão - App prestador, App cliente e Painel Admin:
+### Funcionalidades Gerais (para Viagens e Entregas)
+**- Correções gerais;**
 
 ## **Antifraude**
 Conjunto de recursos destinados a aumentar a segurança em pagamentos feitos via gateway de pagamentos (cartão de crédito). Obs.: Para ativar o sistema antifraude, é necessário a contratação e configuração de um serviço de validação de CPF (NewDbase ou CpfCNPJ - Pacote C)
@@ -35,7 +38,7 @@ Funcionalidade para possibilitar a indicação de novos usuários para os aplica
 # **-Versão 4.2.***
 
 ## Novidades nesta versão - App prestador, App cliente e Painel Admin:
-###Funcionalidades Gerais (para Viagens e Entregas)
+### Funcionalidades Gerais (para Viagens e Entregas)
 **- Correções gerais;**
 **- Realocação de itens no menu**
 
@@ -127,7 +130,7 @@ Funcionalidade para possibilitar a indicação de novos usuários para os aplica
 # **-Versão 4.1.***
 
 ## Novidades nesta versão - App prestador, App cliente e Painel Admin:
-###Funcionalidades Gerais (para Viagens e Entregas)
+### Funcionalidades Gerais (para Viagens e Entregas)
 - Correções gerais;
 - WebApi de integração, com métodos para criação de pedidos de viagem e entrega (verificar custo de liberação);
 - Opção para solicitação de retirada de saldo no app do prestador;
@@ -146,7 +149,7 @@ Funcionalidade para possibilitar a indicação de novos usuários para os aplica
 # **-Versão 4.0.***
 
 ## Novidades nesta versão - App prestador, App cliente e Painel Admin:
-###Funcionalidades de Entrega
+### Funcionalidades de Entrega
 - Tela para cadastro e configuração de categorias de mercadorias no painel admin; ([documentação](/Entregas/Categoria-Mercadoria))
 - Tela para cadastro e configuração de feriados no painel admin; ([documentação](/Entregas/Feriados-%2D-Cadastro-e-configuração))
 - Tela para configuração dos horários de entrega no painel admin; ([documentação](/Entregas/Horários-de-entrega))
@@ -167,10 +170,10 @@ Funcionalidade para possibilitar a indicação de novos usuários para os aplica
 - Templates de mensagens com novos modelos para as necessidades de entrega;
 - Tela para cadastro e configuração de CEPs não atendidos; ([documentação](/Entregas/CEPs-Não-Atendidos-%2D-Cadastro))
 
-###Funcionalidades de Viagens
+### Funcionalidades de Viagens
 - Inclusão da opção Parâmetros para Cálculo de Espera;
 
-###Funcionalidades Gerais (para Viagens e Entregas)
+### Funcionalidades Gerais (para Viagens e Entregas)
 - Tela para cadastro e configuração dos tipos de veículos; ([documentação](/Cadastros/Veículos/Tipos-de-veículos))
 - Faixa de Preços por cidades e regiões;
 - Opção para validação do telefone de forma manual para prestadores e clientes; ([documentação](/Validação-de-Telefone-de-Forma-Manual))
