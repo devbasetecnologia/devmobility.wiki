@@ -1,9 +1,9 @@
 - [**Introdução**](#introdu--o)
-- [**Acesso: Menu - Promoção**](#acesso--menu---promo--o)
+- [**Acesso: Menu - Promoção**](#acesso--menu---promoção)
 - [**Detalhamento dos Filtros**](#detalhamento-dos-filtros)
-- [**Geração cupom em lote**](#gera--o-cupom-em-lote)
-- [**Alterando uma Promoção**](#alterando-uma-promo--o)
-- [**Excluindo uma Promoção**](#excluindo-uma-promo--o)
+- [**Geração cupom em lote**](#geração-cupom-em-lote)
+- [**Alterando uma Promoção**](#alterando-uma-promoção)
+- [**Excluindo uma Promoção**](#excluindo-uma-promoção)
 - [**Exemplo**](#exemplo)
 
 ## **Introdução**
