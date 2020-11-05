@@ -1,4 +1,6 @@
-[[_TOC_]]
+- [**Serviço Feminino**](#serviço-feminino)
+- [**Aplicativo do Prestador**](#aplicativo-do-prestador)
+- [**Aplicativo do Passageiro**](#aplicativo-do-passageiro)
 
 # **Serviço Feminino**
 
@@ -27,6 +29,3 @@ Para utilizar essa função, é necessário que ela esteja habilitada no menu "C
 - Se esse tipo de serviço não estiver aparecendo no app da passageira, significa que não há prestadoras disponíveis no raio de atendimento com esse tipo de serviço, ou o serviço não está habilitado na plataforma.
 
 - Somente Passageiros cadastrados no sistema com genero "Feminino", conseguirão solicitar a corridas utilizando o "serviço feminino". Caso seja um passageiro "masculino", esse tipo de serviço não será apresentado no app dele.
-
-.
-Copyright © 2020 DevBase Tecnologia. Todos os direitos reservados.
