@@ -73,7 +73,7 @@ Tenha em mãos os dados do seu estabelecimento no momento do contato.
 <img src="./.attachments/image-55350eab-10e0-4eea-ba3d-5fe9b69bcdd0.png" width="250">
 .
 
-## **Caso a Cielo solicite algum "COMPROVANTE DE TRANSAÇÃO" e/ou "AUTORIZAÇÃO de PAGAMENTO"**
+## **Caso a Cielo solicite algum "Comprovante de Transação" e/ou "Autorização de Pagamento"**
 
 Após algum tempo que a conta Cielo esteja cadastrada e sendo utilizada no sistema, a cielo pode solicitar um "comprovante de transação" ou uma "autorização de pagamento" do sistema, para verificação.
 Caso isso aconteça, sugerimos montar um documento word, com o print do "detalhe da solicitação", um print do conteúdo do "análisar rota realizada" dessa solicitação, e o print do "orderID" da mesma solicitação (dentro dos detalhes da solicitação, parte "Pagamento", veja mais abaixo o exemplo)
