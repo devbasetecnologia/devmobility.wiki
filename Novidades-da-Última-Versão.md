@@ -25,6 +25,11 @@ Adicionado suporte ao uso de um novo serviço de validação de CPF: **NewDBase*
 
 ### **Antifraude**
 Conjunto de recursos destinados a aumentar a segurança em pagamentos feitos via gateway de pagamentos (cartão de crédito). Obs.: Para ativar o sistema antifraude, é necessário a contratação e configuração de um serviço de validação de CPF (NewDbase ou CpfCNPJ - Pacote C).
+Modo Antifraude
+- **Modo Livre**: utiliza a validação padrão para pagamentos via cartão de crédito (verificação dos dados do cartão com o gateway de pagamento no momento da criação/finalização da corrida).
+- **Modo Médio**: além da validação padrão, exige validações adicionais para cadastrar um novo cartão: informação do CPF e nome da mãe do titular.
+- **Modo Severo**: Semelhante ao modo médio, porém exige que o cartão seja de titularidade do cliente (não permite cartões de terceiros).
+Obs. Modos médio e severo exigem contratação (e respectiva configuração no sistema) do serviço de consulta de documentos Newdbase ou do serviço www.cpfcnpj.com.br (pacote C).
 
 ### **Validação de e-mail**
 Adicionada uma flag nas Configurações do Sistema,  "Utiliza Validação por Email", que se ativa exige validação do e-mail para novos cadastros de clientes via aplicativo (é enviado para o cliente um e-mail com link de verificação).
@@ -34,6 +39,9 @@ Reenvio de SMS com código de verificação agora limitado a no máximo 3 (três
 
 ### **Tela geração de relatório em Excel dinâmico**
 Uma tela para geração de relatório de forma mais simples com foco na exportação de Excel. Disponível no menu do painel admin em: **Relatórios > Geração Excel**.
+
+### **Outras correções e melhorias**
+- Tela de Detalhe de Solicitações (Mobilidade) - Adicionado campo "fator dinâmica" na grid de informações de pagamento, que exibe o fator da tarifa dinâmica (quando aplicável)
 
 # **-Versão 4.2.***
 
