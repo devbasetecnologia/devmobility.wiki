@@ -1,5 +1,8 @@
-[[_TOC_]]
-
+- [**SAC**](#sac)
+  * [**Funcionamento nos apps**](#funcionamento-nos-apps)
+  * [**Recebimento de mensagem no SAC**](#recebimento-de-mensagem-no-sac)
+  * [**Tela do SAC na plataforma**](#tela-do-sac-na-plataforma)
+  * [**Resposta recebida no app**](#resposta-recebida-no-app)
 
 # **SAC**
 
@@ -85,7 +88,4 @@ Quando a resposta é enviada, o usuário solicitante (passageiro ou prestador) i
 Ao clicar no ícone, é possível ver a mensagem, e clicar nela para ler o texto enviado pelo administrador:
 
 <img src="./.attachments/image-9422570c-e6de-4f1d-94ad-494a0b1d74d3.png" width="300">
-
-.
-Copyright © 2020 DevBase Tecnologia. Todos os direitos reservados.
 
