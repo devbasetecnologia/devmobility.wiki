@@ -34,6 +34,9 @@ Obs. Modos médio e severo exigem contratação (e respectiva configuração no 
 ### **Validação de e-mail**
 Adicionada uma flag nas Configurações do Sistema,  "Utiliza Validação por Email", que se ativa exige validação do e-mail para novos cadastros de clientes via aplicativo (é enviado para o cliente um e-mail com link de verificação).
 
+### **Integração com Gateway de Pagamentos BF Pay**
+Adicionado suporte ao Gateway de Pagamentos BF Pay (cartão de crédito e boleto bancário). Obs.: **FUNCIONALIDADE AINDA NÃO LIBERADA, SERÁ DISPONIBILIZADA FUTURAMENTE**.
+
 ### **Limite diário de reenvio de SMS com código de verificação/ e-mail de verificação**
 Reenvio de SMS com código de verificação agora limitado a no máximo 3 (três) envios diários por cliente. E-mails de verificação também serão limitados a no máximo 3 (três) envios diários.
 
