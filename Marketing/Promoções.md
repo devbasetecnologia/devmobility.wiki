@@ -1,4 +1,4 @@
-- [**Introdução**](#introdu--o)
+- [**Introdução**](#introdução)
 - [**Acesso: Menu - Promoção**](#acesso--menu---promoção)
 - [**Detalhamento dos Filtros**](#detalhamento-dos-filtros)
 - [**Geração cupom em lote**](#geração-cupom-em-lote)
