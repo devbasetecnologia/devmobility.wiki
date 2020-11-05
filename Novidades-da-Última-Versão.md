@@ -18,7 +18,7 @@
 Funcionalidade para possibilitar a indicação de novos usuários para os aplicativos, permitindo oferecer incentivos em forma de benefícios/prêmios para os envolvidos (quem indicou, e indicado).
 
 ### **Permitir configurações de Maps por filial**
-Agora é possível definir contas distintas para as APIs de mapas para cada filial. As telas de configurações Maps e Maps API foram unificadas em uma só tela e permitem a configuração por filial.
+Agora é possível definir contas distintas para as APIs de mapas para cada filial, assim como definir um limite diário por cliente e motorista de uso das mesmas. As telas de configurações Maps e Maps API foram unificadas em uma só tela e permitem a configuração por filial.
 
 ### **Integração com serviço de validação de CPF NewDbase**
 Adicionado suporte ao uso de um novo serviço de validação de CPF: **NewDBase**.
