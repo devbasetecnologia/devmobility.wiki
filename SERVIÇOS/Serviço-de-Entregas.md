@@ -1,6 +1,6 @@
 - [**Introdução - Serviço de Entregas**](#introdução---serviço-de-entregas)
     + [**Criar um serviço com a opção de "Entrega" marcada:**](#criar-um-serviço-com-a-opção-de--entrega--marcada)
-    + [**Configurar o preço do produto ou serviço na tela [Serviços Por Região](/SERVIÇOS/Serviços-Por-Região)**](#configurar-o-preço-do-produto-ou-serviço-na-tela--serviços-por-região---serviços-serviços-por-região)
+    + [**Configurar o preço do produto ou serviço na tela Serviços Por Região**](#configurar-o-preço-do-produto-ou-serviço-na-tela--serviços-por-região)
     + [**Vincular um (no mínimo) ou vários prestadores (pelo app) e aprovar para o serviço em questão.**](#vincular-um--no-mínimo--ou-vários-prestadores--pelo-app--e-aprovar-para-o-serviço-em-questão)
 
 # **<center>Introdução - Serviço de Entregas</center>**
