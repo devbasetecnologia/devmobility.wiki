@@ -1,6 +1,6 @@
 - [**-Versão 4.3.***](#versão-43)
-  * [Novidades nesta versão - App prestador, App cliente e Painel Admin:](##novidades-nesta-versão---app-prestador-app-cliente-e-painel-admin)
-    + [Funcionalidades Gerais (para Viagens e Entregas)](#funcionalidades-gerais--para-viagens-e-entregas)
+  * [Novidades nesta versão - App prestador, App cliente e Painel Admin:](#novidades-nesta-versão---app-prestador-app-cliente-e-painel-admin)
+    + [Funcionalidades Gerais (para Viagens e Entregas)](#funcionalidades-gerais-para-viagens-e-entregas)
     + [**Campanha de Indicação**](#campanha-de-indicação)
     + [**Permitir configurações de Maps por filial**](#permitir-configurações-de-maps-por-filial)
     + [**Integração com serviço de validação de CPF NewDbase**](#integração-com-serviço-de-validação-de-cpf-newdbase)
