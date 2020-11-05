@@ -11,7 +11,7 @@ Menu destinado às funcionalidades e opções referente aos Prestadores.
 <img src="./.attachments/image-bc9b7805-da68-4ebc-ba3c-22e919f03a55.png" width="200">
 
 Acesse o menu: "Prestadores", e escolha o submenu desejado.
-Verifique os tópicos referente a esse menu, no indice ao lado (esquerdo), conforme assunto desejado.
+Verifique os tópicos referente a esse menu, no indice ao lado, conforme assunto desejado.
 
 - **Consulta de Documentos:** veja tópico sobre [Consulta de Documentos](/Prestadores/Consulta-de-Documentos)
 - **Doc. em Aprovação:** veja tópico sobre [Documentos em Aprovação](/Prestadores/Documentos-em-Aprovação)
