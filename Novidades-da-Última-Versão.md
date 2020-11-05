@@ -42,7 +42,8 @@ Uma tela para geração de relatório de forma mais simples com foco na exporta�
 
 ### **Outras correções e melhorias**
 - Tela de Detalhe de Solicitações (Mobilidade) - Adicionado campo "fator dinâmica" na grid de informações de pagamento, que exibe o fator da tarifa dinâmica (quando aplicável)
-- Melhoria tela de VerMapa no acesso de empresa ao carregar serviços 
+- Melhoria tela de VerMapa no acesso de empresa ao carregar serviços
+- Permitindo que o login de cliente (APP/WEB) seja feito utilizando CPF/CNPJ ou email
 
 # **-Versão 4.2.***
 
