@@ -1,4 +1,4 @@
-[[_TOC_]]
+- [**Plataforma Web para Clientes**](#plataforma-web-para-clientes)
 
 ## **Plataforma Web para Clientes**
 
@@ -31,5 +31,4 @@ Após acessar a área do cliente, o sistema apresentará o menu lateral conforme
 
 6- **Sair**: Apenas para deslogar do sistema.
 
-.
 
