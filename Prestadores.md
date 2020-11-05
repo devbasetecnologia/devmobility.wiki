@@ -14,12 +14,12 @@ Acesse o menu: "Prestadores", e escolha o submenu desejado.
 Verifique os tópicos referente a esse menu, no indice ao lado, conforme assunto desejado.
 
 - **Consulta de Documentos:** veja tópico sobre [Consulta de Documentos](https://github.com/devbasetecnologia/devmobility/wiki/Consulta-de-Documentos)
-- **Doc. em Aprovação:** veja tópico sobre [Documentos em Aprovação](/Prestadores/Documentos-em-Aprovação)
-- **Veículos em Aprovação:** veja tópico sobre [Veículos em Aprovação](/Prestadores/Veículos-em-Aprovação)
-- **Grupos:** veja tópico sobre [Grupos](/Prestadores/Grupos)
-- **Financeiro Prestadores:** veja tópico sobre [Financeiro Prestadores](/Prestadores/Financeiro-Prestadores)
-- **Premiação:** veja tópico sobre [Premiação](/Prestadores/Premiação)
-- **Punição:** veja tópico sobre [Punição](/Prestadores/Punição)
+- **Doc. em Aprovação:** veja tópico sobre [Documentos em Aprovação](https://github.com/devbasetecnologia/devmobility/wiki/Documentos-em-Aprova%C3%A7%C3%A3o)
+- **Veículos em Aprovação:** veja tópico sobre [Veículos em Aprovação](https://github.com/devbasetecnologia/devmobility/wiki/Ve%C3%ADculos-em-Aprova%C3%A7%C3%A3o)
+- **Grupos:** veja tópico sobre [Grupos](https://github.com/devbasetecnologia/devmobility/wiki/Grupos)
+- **Financeiro Prestadores:** veja tópico sobre [Financeiro Prestadores](https://github.com/devbasetecnologia/devmobility/wiki/Financeiro-Prestadores)
+- **Premiação:** veja tópico sobre [Premiação](https://github.com/devbasetecnologia/devmobility/wiki/Premia%C3%A7%C3%A3o)
+- **Punição:** veja tópico sobre [Punição](https://github.com/devbasetecnologia/devmobility/wiki/Puni%C3%A7%C3%A3o)
 
 .
 .
