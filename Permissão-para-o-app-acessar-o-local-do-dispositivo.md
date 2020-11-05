@@ -1,4 +1,5 @@
-[[_TOC_]]
+- [**Permissão para o app acessar o local do dispositivo**](#permissão-para-o-app-acessar-o-local-do-dispositivo)
+  * [**Novas versões do app**](#novas-versões-do-app)
 
 # **Permissão para o app acessar o local do dispositivo**
 
@@ -50,6 +51,3 @@ Para facilitar, e agilizar essa situação, incluímos nas últimas versões do 
 - E finalmente marcar a opção correta **"PERMITIR O TEMPO TODO"**, conforme abaixo:
 
 <img src="./.attachments/image-eed0d3ec-b09c-4cf1-b189-405dbdde6c46.png" width="300">
-
-.
-..
