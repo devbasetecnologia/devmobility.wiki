@@ -33,7 +33,7 @@ Adicionada uma flag nas Configurações do Sistema,  "Utiliza Validação por Em
 Reenvio de SMS com código de verificação agora limitado a no máximo 3 (três) envios diários por cliente. E-mails de verificação também serão limitados a no máximo 3 (três) envios diários.
 
 ### **Tela geração de relatório em Excel dinâmico**
-Uma tela para geração de relatório de forma mais simples com foco na exportação de Excel.
+Uma tela para geração de relatório de forma mais simples com foco na exportação de Excel. Disponível no menu do painel admin em: **Relatórios > Geração Excel**.
 
 # **-Versão 4.2.***
 
