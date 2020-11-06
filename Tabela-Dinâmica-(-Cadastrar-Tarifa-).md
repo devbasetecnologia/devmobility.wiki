@@ -1,12 +1,21 @@
+- [**Tabela - Tarifa Dinâmica**](#tabela---tarifa-din-mica)
+- [**1. Introdução**](#1-introdu--o)
+- [**2. Configuração**](#2-configura--o)
+  * [1 - Região para qual a tabela dinâmica valerá:](#1-regi-o-para-qual-a-tabela-din-mica-valer)
+  * [2 - Raio de Verificação em quilômetros:](#2-raio-de-verifica--o-em-quil-metros)
+  * [3 - Tempo de Verificação em minutos:](#3-tempo-de-verifica--o-em-minutos)
+  * [4 - Raio em quilômetros onde o aplicativo do prestador irá pesquisar se há precificação dinâmica em vigor:](#4-raio-em-quil-metros-onde-o-aplicativo-do-prestador-ir--pesquisar-se-h--precifica--o-din-mica-em-vigor)
+  * [5 - Quantidade de solicitações base para a ativação da dinâmica:](#5-quantidade-de-solicita--es-base-para-a-ativa--o-da-din-mica)
+  * [6 - Demanda versus Oferta:](#6-demanda-versus-oferta-)
+  * [7 - Tabela de configuração de fatores:](#7-tabela-de-configuração-de-fatores)
+- [3. Ativar Tabela Dinâmica no Sistema](#3-ativar-tabela-dinâmica-no-sistema)
+- [4. Tabela Dinâmica no aplicativo do cliente/passageiro](#4-tabela-dinâmica-no-aplicativo-do-cliente-passageiro)
+- [5. Tabela Dinâmica no aplicativo do prestador/motorista](#5-tabela-dinâmica-no-aplicativo-do-prestador-motorista)
+- [6. Exemplo de uma configuração inicial na Tabela Dinâmica](#6-exemplo-de-uma-configuração-inicial-na-tabela-dinâmica)
+
 # **Tabela - Tarifa Dinâmica**
 
-[[_TOC_]]
-
 Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/LFx_PaMDtLY)
-
-::: video
-<iframe width="560" height="315" src="https://www.youtube.com/embed/LFx_PaMDtLY" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-:::
 
 
 # **1. Introdução**
@@ -154,6 +163,3 @@ A partir de 7 solicitações, o fator será "1,30". E assim por diante conforme 
 
 <img src="./.attachments/image-79f8e06a-75f1-471c-ad82-67b732ac5aa6.png" width="550">
 
-.
-
-© 2019 DevBase Tecnologia Todos os direitos reservados
