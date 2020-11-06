@@ -1,4 +1,6 @@
-[[_TOC_]]
+- [**Validação de Telefone de forma manual**](#validação-de-telefone-de-forma-manual)
+  * [**Cliente**](#cliente)
+  * [**Prestador**](#prestador)
 
 **Atenção: essas orientações são válidas apenas para plataformas que utilizam a verificação do telefone no momento do cadastro de usuário (cliente ou prestador) através das empresas terceiras como a Marktel e Optimatel.**
 Caso sua plataforma ainda não faça essa validação, e você deseja utiliza-la, verifique como adquirir [clicando aqui.](https://dev.azure.com/devbasetecnologia/cluber/_wiki/wikis/cluber.wiki/11/Entreg%C3%A1veis-Para-Customiza%C3%A7%C3%A3o?anchor=**voc%C3%AA-vai-querer-valida%C3%A7%C3%A3o-de-telefone-via-sms-(para-passageiros-e-motoristas)%3F**) 
@@ -52,5 +54,4 @@ Após isso, basta informar o prestador, para que continue o cadastro através do
 
 - **Atenção**: Lembrando, esse processo **NÃO** verifica se realmente é um telefone válido, ele apenas libera o telefone em questão para cadastro no sistema e utilização no app.
 
-.
-.
+
