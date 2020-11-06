@@ -1,6 +1,6 @@
 - [**Introdução**](#introdução)
     + [**Criar um serviço com a opção de Venda marcado:**](#criar-um-serviço-com-a-opção-de-venda-marcado)
-    + [**Configurar o preço do produto ou serviço na tela Serviços Por Região**](#configurar-o-preço-do-produto-ou-serviço-na-tela--serviços-por-região)
+    + [**Configurar o preço do produto ou serviço na tela Serviços Por Região**](#configurar-o-preço-do-produto-ou-serviço-na-tela-serviços-por-região)
     + [**Cadastrar a empresa parceira (distribuidora):**](#cadastrar-a-empresa-parceira--distribuidora)
     + [**Vincular a empresa parceira (distribuidora) ao serviço criado (Ex: Gás P13):**](#vincular-a-empresa-parceira--distribuidora--ao-serviço-criado--ex--gás-p13)
     + [**Criar um (no mínimo) ou vários prestadores (pelo app) para a empresa e aprovar para o serviço em questão.**](#criar-um--no-mínimo--ou-vários-prestadores--pelo-app--para-a-empresa-e-aprovar-para-o-serviço-em-questão)
