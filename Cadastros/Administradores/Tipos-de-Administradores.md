@@ -1,10 +1,7 @@
-[[_TOC_]]
+
 
 Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/xZnmJ7118N8)
 
-::: video
-<iframe width="560" height="315" src="https://www.youtube.com/embed/xZnmJ7118N8" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-:::
 
 
 #Tipos de administradores
