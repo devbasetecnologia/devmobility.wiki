@@ -4,7 +4,7 @@
   * [**Entrega**](#entrega)
   * [**Mercadorias**](#mercadorias)
   * [**Serviços Disponíveis**](#serviços-disponíveis)
-  * [**Forma de Pagamento** (somente após o Login)](#forma-de-pagamento---somente-após-o-login)
+  * [**Forma de Pagamento** (somente após o Login)](#forma-de-pagamento-somente-após-o-login)
   * [**Resumo do Pedido**](#resumo-do-pedido)
   * [**Pedido Finalizado**](#pedido-finalizado)
 
