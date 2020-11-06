@@ -1,10 +1,10 @@
-- [**Simulação de entregas sem Login**](##simulação-de-entregas-sem-login)
+- [**Simulação de entregas sem Login**](#simulação-de-entregas-sem-login)
 - [**Simulando uma entrega em até 24 hrs**](#simulando-uma-entrega-em-até-24-hrs)
   * [**Coleta**](#coleta)
   * [**Entrega**](#entrega)
   * [**Mercadorias**](#mercadorias)
-  * [**Serviços Disponíveis**](#servi-os-dispon-veis)
-  * [**Forma de Pagamento** (somente após o Login)](#forma-de-pagamento----somente-ap-s-o-login)
+  * [**Serviços Disponíveis**](#servi-os-disponíveis)
+  * [**Forma de Pagamento** (somente após o Login)](#forma-de-pagamento----somente-após-o-login)
   * [**Resumo do Pedido**](#resumo-do-pedido)
   * [**Pedido Finalizado**](#pedido-finalizado)
 
