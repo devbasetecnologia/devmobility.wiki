@@ -1,10 +1,6 @@
-[[_TOC_]]
+- [**Cadastro e configuração dos Tipos de veículos**](#cadastro-e-configuração-dos-tipos-de-veículos)
 
 Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/IAggBW01fq0)
-
-::: video
-<iframe width="560" height="315" src="https://www.youtube.com/embed/IAggBW01fq0" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-:::
 
 # **Cadastro e configuração dos Tipos de veículos**
 
@@ -69,6 +65,4 @@ Após acessar esse menu, será apresentada uma tela conforme imagem abaixo, com 
 16- **Editar**: Caso queira alterar as informações, bem como a imagem, de um tipo de veículo, clique nesse ícone que representa uma "pequena caneta", na linha do tipo de veículo desejado.
 
 17- **Excluir**: Caso queira excluir um tipo de veículo existente, clique nesse ícone que representa uma "lixeira", na linha do tipo desejado.
-
-.
 
