@@ -1,4 +1,12 @@
-[[_TOC_]]
+- [**Solicitar Nova Entrega**](#solicitar-nova-entrega)
+- [**Solicitando uma entrega em até 24 hrs**](#solicitando-uma-entrega-em-até-24-hrs)
+  * [**Coleta**](#coleta)
+  * [**Entrega**](#entrega)
+  * [**Mercadorias**](#mercadorias)
+  * [**Serviços Disponíveis**](#servi-os-disponíveis)
+  * [**Forma de Pagamento**](#forma-de-pagamento)
+  * [**Resumo do Pedido**](#resumo-do-pedido)
+  * [**Pedido Finalizado**](#pedido-finalizado)
 
 ## **Solicitar Nova Entrega**
 
@@ -110,4 +118,4 @@ O sistema apresentará a tela do "Pedido Finalizado", onde é possível ver o "N
 
 <img src="./.attachments/image-510b2177-d748-4d13-99ee-de0a0357a8f4.png">
 
-.
+
