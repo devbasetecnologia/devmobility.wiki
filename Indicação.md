@@ -2,7 +2,7 @@
 
 # Indicação
 
-Funcionalidade para possibilitar a indicação de novos usuários para os aplicativos, permitindo oferecer incentivos em forma de benefícios/prêmios para os envolvidos, tanto para quem indicou, quanto para quem foi indicado.
+Trata-se da funcionalidade para possibilitar a indicação de novos usuários para os aplicativos, permitindo oferecer incentivos em forma de benefícios/prêmios para os envolvidos, tanto para quem indicou, quanto para quem foi indicado.
 
 
 ## **Menu Indicação**
@@ -21,7 +21,7 @@ Após acessar esse menu, será apresentado a seguinte tela, para criação de um
 
 2- **Data/Hora Cadastro:** Data e hora que o cadastro da campanha foi realizado. Preenchido de forma automática pelo sistema após finalizar (gravar) a campanha.
 
-3- **Filial:** Selecione a filial que vai utilizar a campanha em questão.
+3- **Filial:** Selecione a filial que vai utilizar a campanha em questão. Campo não obrigatório, se não for preenchido, a campanha será aplicada em todas as Filiais da plataforma, ou seja, na plataforma toda.
 
 4- **Região:** Selecione a Região que vai utilizar a campanha em questão. Trata-se da região que pertence à filial selecionada. Campo não obrigatório, se não for preenchido, a campanha será aplicada em todas as regiões da Filial escolhida.
 
@@ -43,12 +43,12 @@ Os campos foram feitos para tentar facilitar o entendimento. Conforme vai sendo 
 
 ### Exemplo de Indicação (DE)
 
-Ao indicar outro usuário o cliente poderá ter um crédito no valor de R$ 5,00 adicionado ao seu saldo no aplicativo.
+- Ao indicar outro usuário o cliente poderá ter um crédito no valor de R$ 5,00 adicionado ao seu saldo no aplicativo.
 
 ![image](https://user-images.githubusercontent.com/73498763/98412045-ffbfc900-2055-11eb-9881-c023406e1f9a.png)  
 
 ### Exemplo de Indicação (PARA)
 
-Ao ser indicado o prestador poderá ter um crédito no valor de R$ 10,00 adicionado ao seu saldo no aplicativo.
+- Ao ser indicado o prestador poderá ter um crédito no valor de R$ 10,00 adicionado ao seu saldo no aplicativo.
 
 ![image](https://user-images.githubusercontent.com/73498763/98414149-9d68c780-2059-11eb-813e-efc174179018.png)
