@@ -1,5 +1,5 @@
 - [**Introdução - Mapa**](#introdução---mapa)
-  * [**Menu "Ver mapa"**](#menu--ver-mapa)
+  * [**Menu "Ver mapa"**](#menu-ver-mapa)
 
 Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/m7Qo3mnjCP8)
 
