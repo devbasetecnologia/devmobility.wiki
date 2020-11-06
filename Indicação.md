@@ -1,7 +1,8 @@
 
 
 # Indicação
-Funcionalidade para possibilitar a indicação de novos usuários para os aplicativos, permitindo oferecer incentivos em forma de benefícios/prêmios para os envolvidos (quem indicou, e indicado).
+
+Funcionalidade para possibilitar a indicação de novos usuários para os aplicativos, permitindo oferecer incentivos em forma de benefícios/prêmios para os envolvidos, tanto para quem indicou, quanto para quem foi indicado.
 
 
 ## **Menu Indicação**
@@ -36,10 +37,18 @@ Após acessar esse menu, será apresentado a seguinte tela, para criação de um
 
 9- **Gravar:** Após realizar as configurações/alterações necessárias, clique nesse botão para "salvar" as informações.
 
-## Exemplo de Indicação (DE)
+## Exemplos 
+
+Os campos foram feitos para tentar facilitar o entendimento. Conforme vai sendo preenchido os campos, o sistema vai apresentando abaixo o que será considerado para cada campanha. Veja alguns exemplos abaixo:
+
+### Exemplo de Indicação (DE)
+
+Ao indicar outro usuário o cliente poderá ter um crédito no valor de R$ 5,00 adicionado ao seu saldo no aplicativo.
 
 ![image](https://user-images.githubusercontent.com/73498763/98412045-ffbfc900-2055-11eb-9881-c023406e1f9a.png)  
 
-## Exemplo de Indicação (PARA)
+### Exemplo de Indicação (PARA)
+
+Ao ser indicado o prestador poderá ter um crédito no valor de R$ 10,00 adicionado ao seu saldo no aplicativo.
 
 ![image](https://user-images.githubusercontent.com/73498763/98414149-9d68c780-2059-11eb-813e-efc174179018.png)
