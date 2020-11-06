@@ -1,4 +1,6 @@
-[[_TOC_]]
+- [**Tela Serviços**](#tela-servi-os)
+- [**Opçôes dos tipos de serviços**](#op--es-dos-tipos-de-servi-os)
+- [**Serviços Cadastrados**](#servi-os-cadastrados)
 
 ## **Tela Serviços**
 
@@ -78,5 +80,4 @@ Quando o usuário clicar em cima do nome do serviço (X, nesse exemplo), será a
 *Recomendamos evitar a exclusão de um serviço caso não tenha certeza. Sugerimos primeiramente "Inativar" o serviço, para evitar exclusões desnecessárias. Lembre-se, ao inativar um serviço, ele não será apresentado para o solicitante.*
 
 
-.
 
