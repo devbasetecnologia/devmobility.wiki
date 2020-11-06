@@ -1,10 +1,7 @@
-[[_TOC_]]
+- [**Vincular Serviço por Região**](#vincular-serviço-por-região)
 
 Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/LzXCdNP_uZE)
 
-::: video
-<iframe width="560" height="315" src="https://www.youtube.com/embed/LzXCdNP_uZE" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-:::
 - **Atenção: Menu - "Empresas > Vincular Serviço por Região"**
 
 # **Vincular Serviço por Região**
@@ -41,5 +38,4 @@ Atenção: os serviços desse campos devem ser do tipo "Conveniado" ou "Venda". 
 9- **Excluir**: Caso queira excluir um Vínculo existente, clique nesse ícone que representa uma "lixeira", na linha do Vínculo correspondente.
 **Atenção: se o vínculo em questão já tiver sido utilizado no sistema, ou criado solicitações com ele, por segurança o sistema NÃO permitirá a sua exclusão.**
 
-.
 
