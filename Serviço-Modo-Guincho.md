@@ -39,11 +39,15 @@ Veja exemplo abaixo:
 
 - **Atenção:** O sistema irá enviar a solicitação para o prestador aprovado mais próximo, que poderá aceitar ou rejeitar a solicitação. Caso o prestador perca a opção de aceitar no momento oportuno, adicional a isso o sistema criará um agendamento dessa solicitação e enviará uma notificação de alerta para o prestador, que poderá verificar e atender a solicitação através da opção no Menu > Agendamentos >**  
 
-<img src="./.attachments/image-076c6f2f-e172-4687-8248-0aa359816774.png" width="250">   
-<img src="./.attachments/image-8a5fcafd-02d1-467d-a754-ee54e0039c5f.png" width="250">  
-<img src="./.attachments/image-b3d97913-3227-42db-8f63-603d092ea242.png" width="250">   
-<img src="./.attachments/image-f8bdf1c1-6781-4db0-b30e-b22e329d191c.png" width="250">  
-<img src="./.attachments/image-d76fad4e-fa09-4443-9416-a09fe39a5c7f.png" width="250">
+<img src="./.attachments/image-076c6f2f-e172-4687-8248-0aa359816774.png" width="250">  .  
+ 
+<img src="./.attachments/image-8a5fcafd-02d1-467d-a754-ee54e0039c5f.png" width="250">  .  
+
+<img src="./.attachments/image-b3d97913-3227-42db-8f63-603d092ea242.png" width="250">   .  
+
+<img src="./.attachments/image-f8bdf1c1-6781-4db0-b30e-b22e329d191c.png" width="250">  .  
+
+<img src="./.attachments/image-d76fad4e-fa09-4443-9416-a09fe39a5c7f.png" width="250"> 
 
 
 
