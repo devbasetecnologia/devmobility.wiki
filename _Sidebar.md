@@ -1,6 +1,6 @@
 - [Utilitários]  
---[Perguntas Frequentes](https://github.com/devbasetecnologia/devmobility/wiki/1.-Perguntas-Frequentes)  
---[Entregáveis Para Customização](https://github.com/devbasetecnologia/devmobility/wiki/2.-Entreg%C3%A1veis-Para-Customiza%C3%A7%C3%A3o)  
+*[Perguntas Frequentes](https://github.com/devbasetecnologia/devmobility/wiki/1.-Perguntas-Frequentes)  
+*[Entregáveis Para Customização](https://github.com/devbasetecnologia/devmobility/wiki/2.-Entreg%C3%A1veis-Para-Customiza%C3%A7%C3%A3o)  
 [Perguntas Frequentes - Plataforma](https://github.com/devbasetecnologia/devmobility/wiki/Perguntas-Frequentes-(-Plataforma-))  
 [Perguntas Frequentes - Prestadores](https://github.com/devbasetecnologia/devmobility/wiki/Perguntas-Frequentes-(-Prestadores-)) 
 [Suporte - DevBaseDesk](https://github.com/devbasetecnologia/devmobility/wiki/Suporte-DevBaseDesk)  
