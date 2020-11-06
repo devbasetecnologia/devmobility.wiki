@@ -3,7 +3,7 @@
   * [**Prestador**](#prestador)
 
 **Atenção: essas orientações são válidas apenas para plataformas que utilizam a verificação do telefone no momento do cadastro de usuário (cliente ou prestador) através das empresas terceiras como a Marktel e Optimatel.**
-Caso sua plataforma ainda não faça essa validação, e você deseja utiliza-la, verifique como adquirir [clicando aqui.](https://dev.azure.com/devbasetecnologia/cluber/_wiki/wikis/cluber.wiki/11/Entreg%C3%A1veis-Para-Customiza%C3%A7%C3%A3o?anchor=**voc%C3%AA-vai-querer-valida%C3%A7%C3%A3o-de-telefone-via-sms-(para-passageiros-e-motoristas)%3F**) 
+Caso sua plataforma ainda não faça essa validação, e você deseja utiliza-la, verifique como adquirir [clicando aqui.](https://github.com/devbasetecnologia/devmobility/wiki/2.-Entreg%C3%A1veis-Para-Customiza%C3%A7%C3%A3o#valida%C3%A7%C3%A3o-de-telefone-via-sms) 
 
 # **Validação de Telefone de forma manual**
 
