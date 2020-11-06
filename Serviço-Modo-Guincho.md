@@ -1,4 +1,9 @@
-[[_TOC_]]
+- [**Serviço: Modo Guincho**](#--servi-o--modo-guincho--)
+    + [**Criar um serviço com a opção de Guincho marcada:**](#--criar-um-servi-o-com-a-op--o-de-guincho-marcada---)
+    + [**Configurar o preço do produto ou serviço na tela [Serviços Por Região](/SERVIÇOS/Serviços-Por-Região)**](#--configurar-o-pre-o-do-produto-ou-servi-o-na-tela--servi-os-por-regi-o---servi-os-servi-os-por-regi-o---)
+    + [**Vincular um (no mínimo) ou vários prestadores (pelo app) e aprovar para o serviço em questão.**](#--vincular-um--no-m-nimo--ou-v-rios-prestadores--pelo-app--e-aprovar-para-o-servi-o-em-quest-o--)
+    + [**Regras de Funcionamento**](#--regras-de-funcionamento--)
+    + [**O sistema irá enviar a solicitação para o prestador aprovado mais próximo, que poderá aceitar ou rejeitar a solicitação. Caso o prestador perca a opção de aceitar no momento oportuno, adicional a isso o sistema criará um agendamento dessa solicitação e enviará uma notificação de alerta para o prestador, que poderá verificar e atender a solicitação através da opção no Menu > Agendamentos >**](#--o-sistema-ir--enviar-a-solicita--o-para-o-prestador-aprovado-mais-pr-ximo--que-poder--aceitar-ou-rejeitar-a-solicita--o-caso-o-prestador-perca-a-op--o-de-aceitar-no-momento-oportuno--adicional-a-isso-o-sistema-criar--um-agendamento-dessa-solicita--o-e-enviar--uma-notifica--o-de-alerta-para-o-prestador--que-poder--verificar-e-atender-a-solicita--o-atrav-s-da-op--o-no-menu---agendamentos----)
 
 # **Serviço: Modo Guincho**
 
