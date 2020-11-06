@@ -9,8 +9,8 @@
   * [6 - Demanda versus Oferta:](#6-demanda-versus-oferta)
   * [7 - Tabela de configuração de fatores:](#7-tabela-de-configuração-de-fatores)
 - [Ativar Tabela Dinâmica no Sistema](#3-ativar-tabela-dinâmica-no-sistema)
-- [Tabela Dinâmica no aplicativo do cliente/passageiro](#4-tabela-dinâmica-no-aplicativo-do-cliente-passageiro)
-- [Tabela Dinâmica no aplicativo do prestador/motorista](#5-tabela-dinâmica-no-aplicativo-do-prestador-motorista)
+- [Tabela Dinâmica no aplicativo do cliente/passageiro](#4-tabela-dinâmica-no-aplicativo-do-clientepassageiro)
+- [Tabela Dinâmica no aplicativo do prestador/motorista](#5-tabela-dinâmica-no-aplicativo-do-prestadormotorista)
 - [Exemplo de uma configuração inicial na Tabela Dinâmica](#6-exemplo-de-uma-configuração-inicial-na-tabela-dinâmica)
 
 # **Tabela - Tarifa Dinâmica**
