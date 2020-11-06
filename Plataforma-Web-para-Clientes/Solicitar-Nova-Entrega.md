@@ -3,7 +3,7 @@
   * [**Coleta**](#coleta)
   * [**Entrega**](#entrega)
   * [**Mercadorias**](#mercadorias)
-  * [**Serviços Disponíveis**](#servi-os-disponíveis)
+  * [**Serviços Disponíveis**](#serviços-disponíveis)
   * [**Forma de Pagamento**](#forma-de-pagamento)
   * [**Resumo do Pedido**](#resumo-do-pedido)
   * [**Pedido Finalizado**](#pedido-finalizado)
