@@ -1,4 +1,12 @@
-[[_TOC_]]
+- [**Simulação de entregas sem Login**](#simula--o-de-entregas-sem-login)
+- [**Simulando uma entrega em até 24 hrs**](#simulando-uma-entrega-em-at--24-hrs)
+  * [**Coleta**](#coleta)
+  * [**Entrega**](#entrega)
+  * [**Mercadorias**](#mercadorias)
+  * [**Serviços Disponíveis**](#servi-os-dispon-veis)
+  * [**Forma de Pagamento** (somente após o Login)](#forma-de-pagamento----somente-ap-s-o-login)
+  * [**Resumo do Pedido**](#resumo-do-pedido)
+  * [**Pedido Finalizado**](#pedido-finalizado)
 
 ## **Simulação de entregas sem Login**
 
@@ -111,4 +119,3 @@ O sistema apresentará a tela do "Pedido Finalizado", onde é possível ver o "N
 
 <img src="./.attachments/image-510b2177-d748-4d13-99ee-de0a0357a8f4.png">
 
-.
