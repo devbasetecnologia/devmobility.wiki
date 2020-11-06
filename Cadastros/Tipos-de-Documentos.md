@@ -1,10 +1,7 @@
-[[_TOC_]]
+- [**Tipos de Documentos**](#tipos-de-documentos)
 
 Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/d9gL8PMCmtQ)
 
-::: video
-<iframe width="560" height="315" src="https://www.youtube.com/embed/d9gL8PMCmtQ" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-:::
 - **Atenção: Menu - "Cadastros - Tipos de Documentos"**
 
 # **Tipos de Documentos**
@@ -29,5 +26,3 @@ Por padrão, o sistema já contém uma lista de documentos mais importantes que 
 7- **Excluir:** Caso queira excluir um tipo de documento já cadastrado, clique nesse ícone que representa uma "lixeira", na linha do documento desejado.
 
 
-.
-.
