@@ -26,14 +26,18 @@ Após acessar esse menu, será apresentado a seguinte tela, para criação de um
 
 5- **Cidade:** Selecione a Cidade que vai utilizar a campanha em questão. Trata-se da Cidade que pertence à região selecionada (caso tenha definido uma). Esse campo também não é obrigatório, e se não for preenchido, a campanha será aplicada em todas as cidades da região que foi selecionada.
 
-6- **Indicação(DE):** Trata-se dos campos relacionados a quem fará a indicação. Primeiramente escolha entre "Cliente" ou "Prestador". Após selecionar, será apresentado um campo ao lado com as opções do "Beneficio da Indicação (DE)", que são: "Desconto" ou "Crédito". 
-Ou seja, esse campo é usado para definir quando um "Cliente ou Prestador" indicar algum outro usuário, ele poderá ter um "desconto" ou um "crédito", conforme definido.     
+6- **Indicação(DE):** Trata-se dos campos relacionados a quem enviará a indicação. Primeiramente escolha entre "Cliente" ou "Prestador". Após selecionar, será apresentado um campo ao lado com as opções do "Beneficio da Indicação (DE)", que são: "Desconto" ou "Crédito". 
+Ou seja, esse campo é usado para definir quando um "Cliente ou Prestador" faça uma indicação para algum outro usuário, esse cliente ou prestador, poderá ter um "desconto" ou um "crédito", conforme definido. Veja exemplos mais abaixo:    
 
-7- **Indicação(PARA):** Trata-se dos campos relacionados a quem foi indicado. Primeiramente escolha entre "Cliente" ou "Prestador". Após selecionar, será apresentado um campo ao lado com as opções do "Beneficio da Indicação (DE)", que são: "Desconto" ou "Crédito". 
-Ou seja, esse campo é usado para definir quando um "Cliente ou Prestador" indicar algum outro usuário, ele poderá ter um "desconto" ou um "crédito", conforme definido.
+7- **Indicação(PARA):** Trata-se dos campos relacionados a quem receberá a indicação. Primeiramente escolha entre "Cliente" ou "Prestador". Após selecionar, será apresentado um campo ao lado com as opções do "Beneficio da Indicação (PARA)", que são: "Isenção" ou "Crédito". 
+Ou seja, esse campo é usado para definir quando um "Cliente ou Prestador" receber uma indicação de algum outro usuário, e fazer o cadastro informando esse código de indicação, esse cliente ou prestador, poderá ter uma "isenção" ou um "crédito", conforme definido. Veja exemplos mais abaixo:   
 
-8- **Ativo:**
+8- **Ativo:** Marque esse campo para deixar a campanha "Ativa". Caso queira "desligar" a campanha, apenas desmarque esse campo.
 
-9- **Gravar:**
+9- **Gravar:** Após realizar as configurações/alterações necessárias, clique nesse botão para "salvar" as informações.
+
+## Exemplo de Indicação (DE)
+
+![image](https://user-images.githubusercontent.com/73498763/98412045-ffbfc900-2055-11eb-9881-c023406e1f9a.png)  
 
 
