@@ -1,9 +1,16 @@
-
+- [Serviços Conveniados](#serviços-conveniados)
+  * [1. Introdução](#1-introdução)
+  * [2. Cenários de Uso](#2-cenários-de-uso)
+  * [3. Configuração do Serviço Conveniado](#3-configuração-do-serviço-conveniado)
+  * [4. Autorização de Prestadores para o Atendimento do Serviço Conveniado](#4-autorização-de-prestadores-para-o-atendimento-do-serviço-conveniado)
+  * [5. Vínculo do Serviço Conveniado com Clientes](#5-vínculo-do-serviço-conveniado-com-clientes)
+  * [6. Cadastro de Empresas Conveniadas](#6-cadastro-de-empresas-conveniadas)
+  * [7. Vínculo do Serviço Conveniado com Empresas](#7-vínculo-do-serviço-conveniado-com-empresas)
+  * [8. Vínculo De Clientes com Empresas Conveniadas](#8-vínculo-de-clientes-com-empresas-conveniadas)
+  * [9. Centros de Custos](#9-centros-de-custos)
+  * [10. Acesso de Clientes Conveniados ao Painel Web](#10-acesso-de-clientes-conveniados-ao-painel-web)
 
 # Serviços Conveniados
-
-[[_TOC_]]
-
 
 ## 1. Introdução
 
@@ -214,9 +221,3 @@ A tela seguinte mostra a confirmação de criação da solicitação:
 <img src="./.attachments/image-a8710603-c705-40c6-ae2c-f469218f24d2.png">
 
 O número da solicitação exibido abaixo do rótulo "**Número do Pedido**" é um link, que ao ser clicado direciona o usuário para uma tela que mostra um detalhamento dos dados da solicitação.
-
-
-
-
-.
-© 2019 DevBase Tecnologia Todos os direitos reservados
