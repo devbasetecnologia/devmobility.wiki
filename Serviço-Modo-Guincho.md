@@ -3,7 +3,7 @@
     + [**Configurar o preço do produto ou serviço na tela [Serviços Por Região](/SERVIÇOS/Serviços-Por-Região)**](#--configurar-o-pre-o-do-produto-ou-servi-o-na-tela--servi-os-por-regi-o---servi-os-servi-os-por-regi-o---)
     + [**Vincular um (no mínimo) ou vários prestadores (pelo app) e aprovar para o serviço em questão.**](#--vincular-um--no-m-nimo--ou-v-rios-prestadores--pelo-app--e-aprovar-para-o-servi-o-em-quest-o--)
     + [**Regras de Funcionamento**](#--regras-de-funcionamento--)
-    + [**O sistema irá enviar a solicitação para o prestador aprovado mais próximo, que poderá aceitar ou rejeitar a solicitação. Caso o prestador perca a opção de aceitar no momento oportuno, adicional a isso o sistema criará um agendamento dessa solicitação e enviará uma notificação de alerta para o prestador, que poderá verificar e atender a solicitação através da opção no Menu > Agendamentos >**](#--o-sistema-ir--enviar-a-solicita--o-para-o-prestador-aprovado-mais-pr-ximo--que-poder--aceitar-ou-rejeitar-a-solicita--o-caso-o-prestador-perca-a-op--o-de-aceitar-no-momento-oportuno--adicional-a-isso-o-sistema-criar--um-agendamento-dessa-solicita--o-e-enviar--uma-notifica--o-de-alerta-para-o-prestador--que-poder--verificar-e-atender-a-solicita--o-atrav-s-da-op--o-no-menu---agendamentos----)
+
 
 # **Serviço: Modo Guincho**
 
@@ -33,10 +33,11 @@ Veja exemplo abaixo:
 <img src="./.attachments/image-02007c0a-e3da-405c-984f-36b8e8c17c6c.png" width="350">
 
 ### **Regras de Funcionamento**
-**No momento do pedido pelo app, o passageiro deverá informar o endereço de origem e destino e selecionar o serviço de guincho disponível, selecionar a forma de pagamento desejada e confirmar;**
-<img src="./.attachments/image-f4e6f2a6-283b-4a7d-8233-ee60dc4077ce.png" width="250">
+**No momento do pedido pelo app, o passageiro deverá informar o endereço de origem e destino e selecionar o serviço de guincho disponível, selecionar a forma de pagamento desejada e confirmar;**  
 
-### **O sistema irá enviar a solicitação para o prestador aprovado mais próximo, que poderá aceitar ou rejeitar a solicitação. Caso o prestador perca a opção de aceitar no momento oportuno, adicional a isso o sistema criará um agendamento dessa solicitação e enviará uma notificação de alerta para o prestador, que poderá verificar e atender a solicitação através da opção no Menu > Agendamentos >**
+<img src="./.attachments/image-f4e6f2a6-283b-4a7d-8233-ee60dc4077ce.png" width="250">  
+
+- **Atenção:** O sistema irá enviar a solicitação para o prestador aprovado mais próximo, que poderá aceitar ou rejeitar a solicitação. Caso o prestador perca a opção de aceitar no momento oportuno, adicional a isso o sistema criará um agendamento dessa solicitação e enviará uma notificação de alerta para o prestador, que poderá verificar e atender a solicitação através da opção no Menu > Agendamentos >**
 
 <img src="./.attachments/image-076c6f2f-e172-4687-8248-0aa359816774.png" width="250"> <img src="./.attachments/image-8a5fcafd-02d1-467d-a754-ee54e0039c5f.png" width="250"> <img src="./.attachments/image-b3d97913-3227-42db-8f63-603d092ea242.png" width="250"> <img src="./.attachments/image-f8bdf1c1-6781-4db0-b30e-b22e329d191c.png" width="250"> <img src="./.attachments/image-d76fad4e-fa09-4443-9416-a09fe39a5c7f.png" width="250">
 
