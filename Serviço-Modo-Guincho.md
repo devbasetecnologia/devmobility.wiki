@@ -1,8 +1,8 @@
-- [**Serviço: Modo Guincho**](#--servi-o--modo-guincho--)
-    + [**Criar um serviço com a opção de Guincho marcada:**](#--criar-um-servi-o-com-a-op--o-de-guincho-marcada---)
-    + [**Configurar o preço do produto ou serviço na tela [Serviços Por Região](/SERVIÇOS/Serviços-Por-Região)**](#--configurar-o-pre-o-do-produto-ou-servi-o-na-tela--servi-os-por-regi-o---servi-os-servi-os-por-regi-o---)
-    + [**Vincular um (no mínimo) ou vários prestadores (pelo app) e aprovar para o serviço em questão.**](#--vincular-um--no-m-nimo--ou-v-rios-prestadores--pelo-app--e-aprovar-para-o-servi-o-em-quest-o--)
-    + [**Regras de Funcionamento**](#--regras-de-funcionamento--)
+- [**Serviço: Modo Guincho**](#servi-o--modo-guincho)
+    + [**Criar um serviço com a opção de Guincho marcada:**](#criar-um-servi-o-com-a-op--o-de-guincho-marcada)
+    + [**Configurar o preço do produto ou serviço na tela [Serviços Por Região](/SERVIÇOS/Serviços-Por-Região)**](#configurar-o-pre-o-do-produto-ou-servi-o-na-tela--servi-os-por-regi-o---servi-os-servi-os-por-regi-o)
+    + [**Vincular um (no mínimo) ou vários prestadores (pelo app) e aprovar para o serviço em questão.**](#vincular-um--no-m-nimo--ou-v-rios-prestadores--pelo-app--e-aprovar-para-o-servi-o-em-quest-o)
+    + [**Regras de Funcionamento**](#regras-de-funcionamento)
 
 
 # **Serviço: Modo Guincho**
