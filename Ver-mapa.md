@@ -1,10 +1,7 @@
-[[_TOC_]]
+- [**Introdução - Mapa**](#introdução---mapa)
+  * [**Menu "Ver mapa"**](#menu--ver-mapa)
 
 Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/m7Qo3mnjCP8)
-
-::: video
-<iframe width="560" height="315" src="https://www.youtube.com/embed/m7Qo3mnjCP8" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-:::
 
 # **Introdução - Mapa**
 
@@ -46,4 +43,3 @@ Ao clicar sobre o marcardor, o sistema apresentará mais informações sobre o p
 
 <img src="./.attachments/image-c1009981-94ff-47e1-9e0f-393873cb55ab.png" width="550">
 
-.
