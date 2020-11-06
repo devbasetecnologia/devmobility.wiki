@@ -1,10 +1,9 @@
-[[_TOC_]]
+- [**Suspensões**](#suspensões)
+  * [**Consultar Suspensões Realizadas**](#consultar-suspensões-realizadas)
+- [**Mensagens de Suspensão no App do prestador**](#mensagens-de-suspensão-no-app-do-prestador)
 
 Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/5L62au74vDA)
 
-::: video
-<iframe width="560" height="315" src="https://www.youtube.com/embed/5L62au74vDA" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-:::
 
 # **Suspensões**
 
@@ -86,5 +85,4 @@ Além do aviso de suspensão, quando a suspensão for encerrada e ele for novame
 
 <img src="./.attachments/image-7963b03f-f80e-4ae1-bdbe-ed0d88b32a55.png" width="400">
 
-.
-.
+
