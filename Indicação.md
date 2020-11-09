@@ -50,11 +50,31 @@ Em cada um desses tipos, é possível definir "Benefícios" diferentes para cada
 
 Veja alguns exemplos abaixo:
 
-### Exemplo de Indicação (DE)
+### Exemplos de Indicação (DE)
 
-- Ao indicar outro usuário o cliente poderá ter um crédito no valor de R$ 5,00 adicionado ao seu saldo no aplicativo.
+- Indicação DE Clientes - Benefício "Crédito" adicionado ao saldo:
+
+**Ao indicar outro usuário o cliente poderá ter um crédito no valor de R$ 5,00 adicionado ao seu saldo no aplicativo.**
 
 ![image](https://user-images.githubusercontent.com/73498763/98412045-ffbfc900-2055-11eb-9881-c023406e1f9a.png)  
+
+- Indicação DE Clientes - Benefício "Desconto" na solicitação:
+
+**Ao indicar outro usuário o cliente poderá ter um desconto de R$ 5,00 validos por 10 dias e para tipo de pagamento dinheiro, limitado a 1 utilização por usuário e este valor não irá ignorar a tarifa mínima configurada.**
+
+![image](https://user-images.githubusercontent.com/73498763/98598363-1fa2f700-22b9-11eb-8b22-9ddc08172e41.png)
+
+- Indicação DE Prestador - Benefício "Isenção" no repasse:
+
+**Ao indicar outro usuário o prestador poderá ter isenção no repasse para plataforma de 3 solicitações.**
+
+![image](https://user-images.githubusercontent.com/73498763/98598754-b1aaff80-22b9-11eb-9bde-f6130f51afb5.png)
+
+- Indicação DE Prestador - Benefício "Crédito" adicionado ao saldo:
+
+**Ao indicar outro usuário o prestador poderá ter um crédito no valor de R$ 5,00 adicionado ao seu saldo no aplicativo.**
+
+![image](https://user-images.githubusercontent.com/73498763/98599240-6f35f280-22ba-11eb-9ce3-3b2cbf9b9b90.png)
 
 ### Exemplo de Indicação (PARA)
 
