@@ -4,7 +4,7 @@
 
 Trata-se da funcionalidade para possibilitar a indicação de novos usuários para os aplicativos, permitindo oferecer incentivos em forma de benefícios/prêmios para os envolvidos, tanto para quem indicou, quanto para quem foi indicado.
 
-Para ativar a função em sua plataforma, primeiramente é necessário acessar o menu "Configurações > Sistema", e marcar a opção "Utiliza Indicação" e depois clicar em "Gravar", conforme imagem abaixo:  
+**Para ativar a função em sua plataforma**, primeiramente é necessário acessar o menu **"Configurações > Sistema"**, e marcar a opção **"Utiliza Indicação"** e depois clicar em "Gravar", conforme imagem abaixo:  
 
 ![image](https://user-images.githubusercontent.com/73498763/98551551-337c3800-227c-11eb-8849-9c0a3cf760ca.png)
 
