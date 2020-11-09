@@ -100,6 +100,6 @@ Nesse exemplo, clicamos sobre o botão "Gerar Código" no campo de "Indique para
 Após compartilhar, a pessoa indicada receberá uma mensagem com o código gerado.
 Veja exemplo abaixo, de como o amigo indicado receberá a mensagem através do "whatsapp":
 
-![image](https://user-images.githubusercontent.com/73498763/98558147-d5ebe980-2283-11eb-82d6-c8318c89b2f1.png)
+![image](https://user-images.githubusercontent.com/73498763/98558147-d5ebe980-2283-11eb-82d6-c8318c89b2f1.png width="650")
 
 
