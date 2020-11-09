@@ -79,6 +79,22 @@ Veja exemplo abaixo, de como o amigo indicado receberá a mensagem através do "
 
 ## Indicação pelo app Prestador
 
+No Menu do app do prestador, na parte superior, encontra-se o botão "Indique um amigo". Basta clicar nesse botão para verificar as opções disponíveis e informações dos benefícios dessa indicação.  
 
+![image](https://user-images.githubusercontent.com/73498763/98577193-57e70d00-229a-11eb-8c3a-983cb4e628ec.png)
+
+Após clicar no botão, será apresentada as opções para indicação, conforme configurado em sua plataforma. 
+No exemplo abaixo, temos a indicação de um amigo (passageiro), ou a indicação de um professional (Prestador), bem como as informações referentes ao benefício que esse prestador receberá se a indicação for utilizada:
+
+![image](https://user-images.githubusercontent.com/73498763/98578401-135c7100-229c-11eb-9bb8-d579e03158fb.png)
+
+Nesse exemplo, clicamos sobre o botão "Gerar Código" no campo de "Indique para um profissional". Após clicar, o sistema irá gerar um Código, com a opção de compartilhar (conforme imagem abaixo). É possivel clicar no icone de compartilhamento, e depois selecionar a maneira que quer compartilhar esse código, por exemplo pelo "Whatsapp". 
+
+![image](https://user-images.githubusercontent.com/73498763/98578884-a7c6d380-229c-11eb-9d4d-434d18ab83dc.png)
+
+Após compartilhar, a pessoa indicada receberá uma mensagem com o código gerado.
+Veja exemplo abaixo, de como o amigo indicado receberá a mensagem através do "whatsapp":
+
+![image](https://user-images.githubusercontent.com/73498763/98558147-d5ebe980-2283-11eb-82d6-c8318c89b2f1.png)
 
 
