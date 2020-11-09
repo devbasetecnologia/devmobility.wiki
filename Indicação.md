@@ -95,7 +95,7 @@ No exemplo abaixo, temos a indicação de um amigo (passageiro), ou a indicaçã
 
 Nesse exemplo, clicamos sobre o botão "Gerar Código" no campo de "Indique para um profissional". Após clicar, o sistema irá gerar um Código, com a opção de compartilhar (conforme imagem abaixo). É possivel clicar no icone de compartilhamento, e depois selecionar a maneira que quer compartilhar esse código, por exemplo pelo "Whatsapp". 
 
-![image](https://user-images.githubusercontent.com/73498763/98578884-a7c6d380-229c-11eb-9d4d-434d18ab83dc.png width="350")
+![image](https://user-images.githubusercontent.com/73498763/98578884-a7c6d380-229c-11eb-9d4d-434d18ab83dc.png)
 
 Após compartilhar, a pessoa indicada receberá uma mensagem com o código gerado.
 Veja exemplo abaixo, de como o amigo indicado receberá a mensagem através do "whatsapp":
