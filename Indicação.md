@@ -43,8 +43,9 @@ Após acessar esse menu, será apresentado a seguinte tela, para criação de um
 
 ## Exemplos de Campanhas
 
-Os campos foram feitos para tentar facilitar o entendimento. Conforme vai sendo preenchido os campos, o sistema vai apresentando abaixo o que será considerado para cada campanha. 
-Conforme mostrados nos campos acima, é possível criar campanhas individuais para cada Filial, Região, e até Cidade. Além disso, o administrador pode criar 4 tipos diferentes de indicação: "DE Passageiro PARA Passageiro", "DE Passageiro PARA Prestador", "DE Prestador PARA Prestador" e "DE Prestador PARA Passageiro.
+Os campos foram feitos para tentar facilitar o entendimento. Conforme vai sendo preenchido os campos, o sistema vai apresentando abaixo o que será considerado para cada campanha em questão (veja print de exemplo mais abaixo).  
+Como foi explicado nos campos acima, é possível criar campanhas individuais para cada Filial, Região, e até Cidade.   
+Além disso, o administrador pode criar 4 tipos diferentes de indicação, são eles: "DE Passageiro PARA Passageiro", "DE Passageiro PARA Prestador", "DE Prestador PARA Prestador" e "DE Prestador PARA Passageiro.  
 Em cada um desses tipos, é possível definir "Benefícios" diferentes para cada uma das partes envolvidas (passageiro e/ou prestador), conforme a "indicação" for utilizada.
 
 Veja alguns exemplos abaixo:
