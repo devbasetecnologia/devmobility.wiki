@@ -63,9 +63,19 @@ No Menu do app do passageiro, na parte superior, encontra-se o botão "Indique u
 
 ![image](https://user-images.githubusercontent.com/73498763/98550011-4c83e980-227a-11eb-98c8-1c19d6925442.png)  
 
-Após clicar no botão, será apresentada as opções para indicação, conforme configurado em sua plataforma. No exemplo abaixo, temos a indicação de um amigo (passageiro), ou a indicação de um professional (Prestador), bem como as informações referentes ao beneficio que esse passageiro receberá se a indicação for utilizada:
+Após clicar no botão, será apresentada as opções para indicação, conforme configurado em sua plataforma. 
+No exemplo abaixo, temos a indicação de um amigo (passageiro), ou a indicação de um professional (Prestador), bem como as informações referentes ao benefício que esse passageiro receberá se a indicação for utilizada:
 
 ![image](https://user-images.githubusercontent.com/73498763/98550107-71785c80-227a-11eb-93cc-4fdcc92ac206.png)  
+
+Nesse exemplo, clicamos sobre o botão "Gerar Código" no campo de "Indique para um amigo". Após clicar, o sistema irá gerar um Código, com a opção de compartilhar (conforme imagem abaixo). É possivel clicar no icone de compartilhamento, e depois selecionar a maneira que quer compartilhar esse código, por exemplo pelo "Whatsapp".  
+
+![image](https://user-images.githubusercontent.com/73498763/98556837-40038f00-2282-11eb-963f-5370a3693829.png)
+
+Após compartilhar, a pessoa indicada receberá uma mensagem com o código gerado.
+Veja exemplo abaixo, de como o amigo indicado receberá a mensagem através do "whatsapp":
+
+![image](https://user-images.githubusercontent.com/73498763/98558147-d5ebe980-2283-11eb-82d6-c8318c89b2f1.png)
 
 ## Indicação pelo app Prestador
 
