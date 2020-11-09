@@ -10,11 +10,12 @@ Para ativar a função em sua plataforma, primeiramente é necessário acessar o
 
 ## **Menu Indicação**
 
+Após ativar a função na plataforma, é possível criar as campanhas com os benefícios para indicação.
 Para acessar essa tela, utilize o menu: **"Marketing > Indicação > Campanha"**
 
 ![image](https://user-images.githubusercontent.com/73498763/98387709-81046500-2030-11eb-8898-107e62faf90e.png)
 
-Criando uma Campanha de Indicação
+### Criando uma Campanha de Indicação
 
 Após acessar esse menu, será apresentado a seguinte tela, para criação de uma campanha de indicação:
 
