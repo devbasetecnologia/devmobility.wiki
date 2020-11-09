@@ -52,3 +52,19 @@ Os campos foram feitos para tentar facilitar o entendimento. Conforme vai sendo 
 - Ao ser indicado o prestador poderá ter um crédito no valor de R$ 10,00 adicionado ao seu saldo no aplicativo.
 
 ![image](https://user-images.githubusercontent.com/73498763/98414149-9d68c780-2059-11eb-813e-efc174179018.png)
+
+## Indicação pelo app Passageiro
+
+No Menu do app do passageiro, na parte superior, encontra-se o botão "Indique um amigo". Basta clicar nesse botão para verificar as opções disponíveis e informações dos benefícios dessa indicação.  
+
+![image](https://user-images.githubusercontent.com/73498763/98550011-4c83e980-227a-11eb-98c8-1c19d6925442.png)  
+
+Após clicar no botão, será apresentada as opções para indicação, conforme configurado em sua plataforma. No exemplo abaixo, temos a indicação de um amigo (passageiro), ou a indicação de um professional (Prestador), bem como as informações referentes ao beneficio que esse passageiro receberá se a indicação for utilizada:
+
+![image](https://user-images.githubusercontent.com/73498763/98550107-71785c80-227a-11eb-93cc-4fdcc92ac206.png)  
+
+## Indicação pelo app Prestador
+
+
+
+
