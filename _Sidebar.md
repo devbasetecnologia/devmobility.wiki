@@ -20,6 +20,6 @@
 [PLACES](https://github.com/devbasetecnologia/devmobility/wiki/PLACES)  
 [Tipos de Documentos](https://github.com/devbasetecnologia/devmobility/wiki/Tipos-de-Documentos)  
 [Veículos](https://github.com/devbasetecnologia/devmobility/wiki/Veículos)      
--[Tipos](https://github.com/devbasetecnologia/devmobility/wiki/Tipos-de-ve%C3%ADculos)  
--[Agrupamentos](https://github.com/devbasetecnologia/devmobility/wiki/Agrupamento-de-ve%C3%ADculos)  
+- [Tipos](https://github.com/devbasetecnologia/devmobility/wiki/Tipos-de-ve%C3%ADculos)  
+- [Agrupamentos](https://github.com/devbasetecnologia/devmobility/wiki/Agrupamento-de-ve%C3%ADculos)  
 [Entregas](https://github.com/devbasetecnologia/devmobility/wiki/Entregas)  
