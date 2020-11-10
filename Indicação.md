@@ -78,7 +78,27 @@ Veja alguns exemplos abaixo:
 
 ### Exemplo de Indicação (PARA)
 
-- Ao ser indicado o prestador poderá ter um crédito no valor de R$ 10,00 adicionado ao seu saldo no aplicativo.
+- Indicação PARA Cliente - Benefício "Desconto" na solicitação:  
+
+**Ao ser indicado o cliente poderá ter um desconto de R$ 5,00 validos por 10 dias e para tipo de pagamento 5, limitado a 1 utilização por usuário e este valor não irá ignorar a tarifa mínima configurada.
+
+![image](https://user-images.githubusercontent.com/73498763/98679569-fd53bc80-233e-11eb-89ca-4fcc5feb22e2.png)
+
+- Indicação PARA Cliente - Benefício "Crédito" adicionado ao saldo:  
+
+**Ao ser indicado o cliente poderá ter um crédito no valor de R$ 5,00 adicionado ao seu saldo no aplicatido.**
+
+![image](https://user-images.githubusercontent.com/73498763/98680003-92ef4c00-233f-11eb-8bf0-10505a5b1673.png)
+
+- Indicação PARA Prestador - Benefício "Isenção" no repasse:
+
+**Ao ser indicado o prestador poderá ter isenção no repasse para plataforma de 3 solicitações.**
+
+![image](https://user-images.githubusercontent.com/73498763/98680203-d8137e00-233f-11eb-9a0f-b7000e4fb59a.png)
+
+- Indicação PARA Prestador - Benefício "Crédito" adicionado ao saldo:
+
+**Ao ser indicado o prestador poderá ter um crédito no valor de R$ 10,00 adicionado ao seu saldo no aplicativo.**
 
 ![image](https://user-images.githubusercontent.com/73498763/98414149-9d68c780-2059-11eb-813e-efc174179018.png)
 
