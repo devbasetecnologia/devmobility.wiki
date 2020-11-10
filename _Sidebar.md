@@ -28,4 +28,4 @@
 --[Categoria Mercadoria](https://github.com/devbasetecnologia/devmobility/wiki/Categoria-Mercadoria)   
 --[Horários de Entrega](https://github.com/devbasetecnologia/devmobility/wiki/Hor%C3%A1rios-de-entrega)  
 --[Feriados](https://github.com/devbasetecnologia/devmobility/wiki/Feriados-(-Cadastro-e-configura%C3%A7%C3%A3o-))  
---[CEPs não Atendidos](https://github.)com/devbasetecnologia/devmobility/wiki/CEPs-N%C3%A3o-Atendidos-(-Cadastro-))  
+--[CEPs não Atendidos](https://github.com/devbasetecnologia/devmobility/wiki/CEPs-N%C3%A3o-Atendidos-(-Cadastro-))  
