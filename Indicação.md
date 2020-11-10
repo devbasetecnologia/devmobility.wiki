@@ -102,7 +102,7 @@ Veja alguns exemplos abaixo:
 
 ![image](https://user-images.githubusercontent.com/73498763/98414149-9d68c780-2059-11eb-813e-efc174179018.png)
 
-## Indicação pelo app Passageiro
+# Indicação pelo app Passageiro
 
 No Menu do app do passageiro, na parte superior, encontra-se o botão "Indique um amigo". Basta clicar nesse botão para verificar as opções disponíveis e informações dos benefícios dessa indicação.  
 
@@ -122,7 +122,7 @@ Veja exemplo abaixo, de como o amigo indicado receberá a mensagem através do "
 
 ![image](https://user-images.githubusercontent.com/73498763/98558147-d5ebe980-2283-11eb-82d6-c8318c89b2f1.png)
 
-## Indicação pelo app Prestador
+# Indicação pelo app Prestador
 
 No Menu do app do prestador, na parte superior, encontra-se o botão "Indique um amigo". Basta clicar nesse botão para verificar as opções disponíveis e informações dos benefícios dessa indicação.  
 
