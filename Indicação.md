@@ -41,7 +41,7 @@ Após acessar esse menu, será apresentado a seguinte tela, para criação de um
 
 9- **Gravar:** Após realizar as configurações/alterações necessárias, clique nesse botão para "salvar" as informações.
 
-## Exemplos de Campanhas
+# Exemplos de Campanhas
 
 Os campos foram feitos para tentar facilitar o entendimento. Conforme vai sendo preenchido os campos, o sistema vai apresentando abaixo o que será considerado para cada campanha em questão (veja print de exemplo mais abaixo).  
 Como foi explicado nos campos acima, é possível criar campanhas individuais para cada Filial, Região, e até Cidade.   
@@ -50,7 +50,7 @@ Em cada um desses tipos, é possível definir "Benefícios" diferentes para cada
 
 Veja alguns exemplos abaixo:
 
-### Exemplos de Indicação (DE)
+## Exemplos de Indicação (DE)
 
 - Indicação DE Clientes - Benefício "Crédito" adicionado ao saldo:
 
@@ -76,7 +76,7 @@ Veja alguns exemplos abaixo:
 
 ![image](https://user-images.githubusercontent.com/73498763/98599240-6f35f280-22ba-11eb-9ce3-3b2cbf9b9b90.png)
 
-### Exemplo de Indicação (PARA)
+## Exemplo de Indicação (PARA)
 
 - Indicação PARA Cliente - Benefício "Desconto" na solicitação:  
 
