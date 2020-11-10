@@ -1,4 +1,19 @@
-
+- [Indicação](#indicação)
+  * [**Menu Indicação**](#menu-indicação)
+    + [Criando uma Campanha de Indicação](#criando-uma-campanha-de-indicação)
+- [Exemplos de Campanhas](#exemplos-de-campanhas)
+  * [Exemplos de Indicação (DE)](#exemplos-de-indicação--de-)
+    + [Indicação DE Clientes - Benefício "Crédito" adicionado ao saldo:](#indica--o-de-clientes---benef-cio--cr-dito--adicionado-ao-saldo-)
+    + [Indicação DE Clientes - Benefício "Desconto" na solicitação:](#indica--o-de-clientes---benef-cio--desconto--na-solicita--o-)
+    + [Indicação DE Prestador - Benefício "Isenção" no repasse:](#indica--o-de-prestador---benef-cio--isen--o--no-repasse-)
+    + [Indicação DE Prestador - Benefício "Crédito" adicionado ao saldo:](#indica--o-de-prestador---benef-cio--cr-dito--adicionado-ao-saldo-)
+  * [Exemplo de Indicação (PARA)](#exemplo-de-indica--o--para-)
+    + [Indicação PARA Cliente - Benefício "Desconto" na solicitação:](#indica--o-para-cliente---benef-cio--desconto--na-solicita--o-)
+    + [Indicação PARA Cliente - Benefício "Crédito" adicionado ao saldo:](#indica--o-para-cliente---benef-cio--cr-dito--adicionado-ao-saldo-)
+    + [Indicação PARA Prestador - Benefício "Isenção" no repasse:](#indica--o-para-prestador---benef-cio--isen--o--no-repasse-)
+    + [Indicação PARA Prestador - Benefício "Crédito" adicionado ao saldo:](#indicação-para-prestador---benefício--crédito--adicionado-ao-saldo-)
+- [Indicação pelo app Passageiro](#indicação-pelo-app-passageiro)
+- [Indicação pelo app Prestador](#indicação-pelo-app-prestador)
 
 # Indicação
 
@@ -80,7 +95,7 @@ Veja alguns exemplos abaixo:
 
 ### Indicação PARA Cliente - Benefício "Desconto" na solicitação:  
 
-- **Ao ser indicado o cliente poderá ter um desconto de R$ 5,00 validos por 10 dias e para tipo de pagamento 5, limitado a 1 utilização por usuário e este valor não irá ignorar a tarifa mínima configurada.
+- **Ao ser indicado o cliente poderá ter um desconto de R$ 5,00 validos por 10 dias e para tipo de pagamento 5, limitado a 1 utilização por usuário e este valor não irá ignorar a tarifa mínima configurada.**
 
 ![image](https://user-images.githubusercontent.com/73498763/98679569-fd53bc80-233e-11eb-89ca-4fcc5feb22e2.png)
 
