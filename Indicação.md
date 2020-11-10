@@ -78,9 +78,9 @@ Veja alguns exemplos abaixo:
 
 ## Exemplo de Indicação (PARA)
 
-###- Indicação PARA Cliente - Benefício "Desconto" na solicitação:  
+### Indicação PARA Cliente - Benefício "Desconto" na solicitação:  
 
-**Ao ser indicado o cliente poderá ter um desconto de R$ 5,00 validos por 10 dias e para tipo de pagamento 5, limitado a 1 utilização por usuário e este valor não irá ignorar a tarifa mínima configurada.
+- **Ao ser indicado o cliente poderá ter um desconto de R$ 5,00 validos por 10 dias e para tipo de pagamento 5, limitado a 1 utilização por usuário e este valor não irá ignorar a tarifa mínima configurada.
 
 ![image](https://user-images.githubusercontent.com/73498763/98679569-fd53bc80-233e-11eb-89ca-4fcc5feb22e2.png)
 
