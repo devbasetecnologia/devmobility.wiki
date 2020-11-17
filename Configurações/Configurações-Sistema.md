@@ -8,10 +8,6 @@
 
 Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/UGdwUs8b5W8)
 
-::: video
-<iframe width="560" height="315" src="https://www.youtube.com/embed/UGdwUs8b5W8" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-:::
-
 # **Configurações do Sistema**
 
 O sistema possui uma tela para configurar inúmeras funcionalidades e parâmetros que tem impacto a nível de sistema (**Menu > Configurações > Sistema**). São configurações diversas, para diferentes situações, finalidades e funcionalidades.
