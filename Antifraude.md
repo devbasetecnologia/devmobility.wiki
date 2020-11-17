@@ -12,7 +12,8 @@ O valor é R$ 0,17 centavos por consulta.
 O valor também é R$ 0,17 centavos por consulta.
 E vc pode escolher entre uma validação "média" ou "Severa".
 
-A diferença entre o "médio" e o "Severo" é apenas em como funcionam, pois o valor é o mesmo pela NewDbase.
+A diferença entre a validação "média" e a "severa", é apenas no funcionamento, pois o valor é o mesmo pela NewDbase.
+E é possível alterar o tipo validação sempre que desejar, pela tela de "Configurações > Sistema".
 
 - A **"Validação Média"**, permite que uma pessoa utilize o cartão de outra, desde que ela tenha todos os dados necessários do cartão do dono, (dados do cartão, data nascimento, nome da mãe)
 
