@@ -5,7 +5,7 @@ O sistema "Antifraude" trata-se de uma verificação mais severa.
 Nesse tipo de validação antifraude, é consultada mais informações que a validação por CPF faz no momento do cadastro. Essas informações são consultadas no momento em que um cliente realiza o cadastro do cartão de crédito, e são consultados os: dados do cartão, data de aniversário, nome da mãe.
 
 Lembrando que trata-se de uma função opcional.
-- Para realizar essa verificação é necessário contratar o pacote "C" na empresa CPF.CNPJ. 
+- Para realizar essa verificação é necessário contratar o pacote "C" na empresa CPF.CNPJ.   
 O valor é R$ 0,17 centavos por consulta.
 
 - Ou se preferir, pode fazer uma contratação diretamente com a DevBase. Nesse caso, utilizamos os serviços da empresa "NewDbase". 
