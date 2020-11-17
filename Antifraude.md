@@ -13,7 +13,7 @@ E vc pode escolher entre uma validação "média" ou "Severa".
 
 A diferença entre o "médio" e o "Severo" é apenas em como funcionam, pois o valor é o mesmo pela NewDbase.
 
-- A **Validação Média**, permite que uma pessoa utilize o cartão de outra, desde que ela tenha todos os dados necessários do cartão do dono, (dados do cartão, data nascimento, nome da mãe)
+- A **"Validação Média"**, permite que uma pessoa utilize o cartão de outra, desde que ela tenha todos os dados necessários do cartão do dono, (dados do cartão, data nascimento, nome da mãe)
 
-- A **Validação Severa**, somente o dono do cartão conseguirá utilizar o cartão. Ou seja, os dados do cadastro, precisam ser exatamente conforme os dados que forem validados com a consulta realizada no Antifraude.
+- A **"Validação Severa"**, somente o dono do cartão conseguirá utilizar o cartão. Ou seja, os dados do cadastro, precisam ser exatamente conforme os dados que forem validados com a consulta realizada no Antifraude.
  
