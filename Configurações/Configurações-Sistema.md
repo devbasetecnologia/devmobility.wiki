@@ -38,7 +38,7 @@ Obs: Para um envio de e-mails massivo indicamos a contratação da plataforma tr
 
 6- **Timeout aceite solicitação:** Tempo (em segundos) em que a solicitação aguarda uma resposta (se aceita ou rejeita) do prestador. Depois deste período, a solicitação é enviada para outro. **OBS: NUNCA DEIXE ESTE CAMPO COM VALOR ABAIXO DE 15 SEGUNDOS**;
 
-7- **Intervalo Refresh Mapa:** Tempo (em segundos) em que o mapa refaz a consulta para reposicionar os veículos no mapa (**Menu > Ver Mapa**)
+7- **Intervalo Refresh Mapa:** Tempo (em segundos) em que o mapa refaz a consulta para reposicionar os veículos no mapa (**Menu > Ver Mapa**). **OBS: NUNCA DEIXE ESTE CAMPO COM VALOR ABAIXO DE 15 SEGUNDOS**, isso pode ocasionar excesso na utilização de memória do servidor e com isso uma possivel lentidão no sistema, ou mesmo travamento na tela; 
 
 8- **Email SAC:** Email para contato com a plataforma, utilizado pelo sistema para informar qual conta deve receber os e-mail de ocorrências e atendimento (Fale Conosco);
 
@@ -46,7 +46,7 @@ Obs: Para um envio de e-mails massivo indicamos a contratação da plataforma tr
 
 10- **Tempo Serviço GPS:** Tempo (em segundos) em que o aplicativo do prestador envia o posicionamento para o servidor. **OBS: NUNCA DEIXE ESTE CAMPO COM VALOR ABAIXO DE 5 SEGUNDOS**
 
-11- **Tempo Serviço WebJob:** Tempo (em segundos) em que o servidor verifica as solicitações existentes e as envia para os prestadores. **OBS: NUNCA DEIXE ESTE CAMPO COM VALOR ABAIXO DE 15 SEGUNDOS**; 
+11- **Tempo Serviço WebJob:** Tempo (em segundos) em que o servidor verifica as solicitações existentes e as envia para os prestadores. **OBS: NUNCA DEIXE ESTE CAMPO COM VALOR ABAIXO DE 12 SEGUNDOS**; 
 
 12- **Aceitar solicitação em viagem KM:** Distância (em KM) do fim da solicitação atual em que o prestador poderá receber novas solicitações. Exemplo, com o valor "1" nesse campo, quando faltar 1 km (ou menos) de distancia para finalizar a corrida em andamento, o prestador estará apto a atender outras solicitações. Acima do KM informado, o sistema não enviará outras solicitações. Recomendamos deixar o valor desse campo sempre baixo;
 
