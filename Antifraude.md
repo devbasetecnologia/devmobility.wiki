@@ -8,7 +8,7 @@ Lembrando que trata-se de uma função opcional.
 - Para realizar essa verificação é necessário contratar o pacote "C" na empresa CPF.CNPJ.   
 O valor é R$ 0,17 centavos por consulta.
 
-- Ou se preferir, pode fazer uma contratação diretamente com a DevBase. Nesse caso, utilizamos os serviços da empresa "NewDbase". 
+- Ou se preferir, pode fazer uma contratação diretamente com a DevBase. Nesse caso, utilizamos os serviços da empresa "NewDbase".   
 O valor também é R$ 0,17 centavos por consulta.
 E vc pode escolher entre uma validação "média" ou "Severa".
 
