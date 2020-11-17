@@ -63,6 +63,10 @@ Como foi explicado nos campos acima, é possível criar campanhas individuais pa
 Além disso, o administrador pode criar 4 tipos diferentes de indicação, são eles: "DE Passageiro PARA Passageiro", "DE Passageiro PARA Prestador", "DE Prestador PARA Prestador" e "DE Prestador PARA Passageiro.  
 Em cada um desses tipos, é possível definir "Benefícios" diferentes para cada uma das partes envolvidas (passageiro e/ou prestador), conforme a "indicação" for utilizada.
 
+- **Atenção:** O código de indicação que o sistema cria, **somente dará os benefícios para "quem indicou (DE)"**, se a pessoa que foi indicada **utilizar o código recebido e realizar uma solicitação**, de maneira que ela seja "finalizada". 
+- Já a pessoa **"que foi indicada (PARA)"**, ganhará o benefício logo **quando realizar o cadastro**.
+- Essa regra vale para todos os tipos de campanha: cliente, prestador e prêmios.
+
 Veja alguns exemplos abaixo:
 
 ## Exemplos de Indicação (DE)
