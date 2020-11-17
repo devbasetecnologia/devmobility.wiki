@@ -5,18 +5,18 @@ O sistema "Antifraude" trata-se de uma verificação mais severa. É um conjunto
 Nesse tipo de validação antifraude, é consultada mais informações que a validação por CPF faz no momento do cadastro. 
 Essas informações são consultadas no momento em que um cliente realiza o cadastro do cartão de crédito, e são consultados os: dados do cartão, data de aniversário, nome da mãe.
 
-Obs.: Para ativar o sistema antifraude, é necessário a contratação e configuração de um serviço de validação de CPF ("NewDbase" ou "CPF.CNPJ - Pacote C").
+Atenção: O Antifraude trata-se de uma função opcional. Para ativar, é necessário a contratação e configuração de um serviço de validação de CPF. Veja abaixo as duas opções disponíveis.
 
-Lembrando que trata-se de uma função opcional.
-- Para realizar essa verificação é necessário contratar o pacote "C" na empresa CPF.CNPJ.   
+- Contratar o **pacote "C"** na empresa CPF.CNPJ. Através desse link: https://www.cpfcnpj.com.br/pacotes.html#cpf   
 O valor é R$ 0,17 centavos por consulta.
 
-- Ou se preferir, pode fazer uma contratação diretamente com a DevBase. Nesse caso, utilizamos os serviços da empresa "NewDbase".   
+- Ou se preferir, pode fazer uma contratação diretamente com a DevBase. Nesse caso, utilizamos os serviços da empresa **"NewDbase"**.   
 O valor também é R$ 0,17 centavos por consulta.
-E você pode escolher entre uma validação "média" ou "Severa".
 
-A diferença entre a validação "média" e a "severa", é apenas no funcionamento, pois o valor é o mesmo pela NewDbase.
-E é possível alterar o tipo validação sempre que desejar, pela tela de "Configurações > Sistema".
+Após contratado o serviço e configurado na plataforma, será possivel escolher entre uma validação "livre", "média" ou "Severa" 
+
+A diferença entre os tipos de validações, é apenas no funcionamento, pois o valor por consulta não é alterado.
+Se necessário, é possível alterar o tipo validação sempre que desejar, pela tela de "Configurações > Sistema".
 
 - O **"Modo Livre:"** utiliza a validação padrão para pagamentos via cartão de crédito, ou seja, faz a verificação dos dados do cartão com o gateway de pagamento no momento da criação/finalização da corrida.
 
