@@ -30,12 +30,12 @@
 --[Feriados](https://github.com/devbasetecnologia/devmobility/wiki/Feriados-(-Cadastro-e-configura%C3%A7%C3%A3o-))  
 --[CEPs não Atendidos](https://github.com/devbasetecnologia/devmobility/wiki/CEPs-N%C3%A3o-Atendidos-(-Cadastro-))  
 
-- [Entregas](https://github.com/devbasetecnologia/devmobility/wiki/Entregas)
-[Categoria Mercadoria](https://github.com/devbasetecnologia/devmobility/wiki/Categoria-Mercadoria)
-[Horários Entrega](https://github.com/devbasetecnologia/devmobility/wiki/Hor%C3%A1rios-de-entrega)
-[Feriados](https://github.com/devbasetecnologia/devmobility/wiki/Feriados-(-Cadastro-e-configura%C3%A7%C3%A3o-))
-[CEPs Não atendidos](https://github.com/devbasetecnologia/devmobility/wiki/CEPs-N%C3%A3o-Atendidos-(-Cadastro-))
-[Simulação de Entregas](https://github.com/devbasetecnologia/devmobility/wiki/Simula%C3%A7%C3%A3o-de-entregas-sem-login)
+- [Entregas](https://github.com/devbasetecnologia/devmobility/wiki/Entregas)  
+[Categoria Mercadoria](https://github.com/devbasetecnologia/devmobility/wiki/Categoria-Mercadoria)  
+[Horários Entrega](https://github.com/devbasetecnologia/devmobility/wiki/Hor%C3%A1rios-de-entrega)  
+[Feriados](https://github.com/devbasetecnologia/devmobility/wiki/Feriados-(-Cadastro-e-configura%C3%A7%C3%A3o-))  
+[CEPs Não atendidos](https://github.com/devbasetecnologia/devmobility/wiki/CEPs-N%C3%A3o-Atendidos-(-Cadastro-))  
+[Simulação de Entregas](https://github.com/devbasetecnologia/devmobility/wiki/Simula%C3%A7%C3%A3o-de-entregas-sem-login)  
 
 
 
