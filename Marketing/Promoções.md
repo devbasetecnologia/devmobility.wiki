@@ -14,7 +14,7 @@ Tela destinada a criação de promoções (cupons de descontos) para clientes.
 
 Para acessar a tela de cadastro de promoção, menu "Marketing > Promoções.  
 
-<img src="https://user-images.githubusercontent.com/73498763/99675955-a17fe680-2a56-11eb-9b76-883e6ab097a6.png">
+<img src="https://user-images.githubusercontent.com/73498763/99675955-a17fe680-2a56-11eb-9b76-883e6ab097a6.png" =250x>
 
 ![image](https://user-images.githubusercontent.com/73498763/99675955-a17fe680-2a56-11eb-9b76-883e6ab097a6.png)
 
