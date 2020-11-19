@@ -67,7 +67,7 @@ Para acessar a tela de cadastro de promoção, menu "Marketing > Promoções.
 6- **Campanha**: Campo para informar em forma de texto uma descrição para uma campanha, campo informativo e só é necessário informar na geração em lote exemplificado abaixo nesta documentação.  
 
 
-7- **"Listar Cupom No APP"** Marque esse campo, para que quando alguem for tentar utilizar um cupom, ele aparecerá na tela de cupom do app como disponivel para utilização. Bastando apenas clicar no cupom (sem precisar digitar). Isso desde que o cupom esteja apto para o cliente (região, horario, etc).  
+7- **"Listar Cupom No APP"**: Marque esse campo, para que quando alguem for tentar utilizar um cupom, ele aparecerá na tela de cupom do app como disponivel para utilização. Bastando apenas clicar no cupom (sem precisar digitar). Isso desde que o cupom esteja apto para o cliente (região, horario, etc).  
 
 Veja exemplo:  
   
@@ -79,12 +79,18 @@ Veja exemplo:
 ## **<center>Detalhamento dos Filtros</center>**
 <img src="./.attachments/image-c670825d-2a65-4e12-bc89-2048a18c93c1.png">
 
-1. Campo para definir o filtro de filial para aplicação do cupom. **Se campo for selecionado o cupom só será aplicado para clientes nesta filial**;
-2. Campo para definir o filtro de região para aplicação do cupom, **caso selecionado o cupom só será aplicado para clientes nesta região**. Para selecionar região necessário que campo de filial tenha sido selecionado anteriormente;
-3. Campo para definir o filtro de cidade para aplicação do cupom, **caso selecionado o cupom só será aplicado para clientes nesta cidade**. Para selecionar uma cidade necessário que campo de região tenha sido selecionado anteriormente;
-4. Campo para definir um tipo de pagamento para aplicação do cupom. Ex: Se selecionado dinheiro o cupom só será aplicado se ao iniciar uma solicitação o cliente escolher a forma de pagamento dinheiro, caso contrário ira dar mensagem informando cliente que não poderá usar o cupom para aquele tipo de pagamento no aplicativo.
-5. Campo para filtrar um cliente pelo CPF/CNPJ, ao preencher esta campo ele irá filtrar o campo de selecionar cliente mostrando somente os clientes que possuírem aquele documento. Caso não saiba o documento poderá ser selecionado diretamente o campo de cliente. **Obs: Campo somente para filtrar o cliente ele não afeta o uso do cupom.**
-6. Campo para definir um cliente especifico para uso do cupom criado. **Caso informado um cliente o cupom só será aplicado aquele cliente respeitando demais regras de uso.**
+1- **Filial**: Campo para definir o filtro de filial para aplicação do cupom. **Se campo for selecionado o cupom só será aplicado para clientes nesta filial**;  
+
+2- **Região**: Campo para definir o filtro de região para aplicação do cupom, **caso selecionado o cupom só será aplicado para clientes nesta região**. Para selecionar região necessário que campo de filial tenha sido selecionado anteriormente;  
+
+3- **Cidade**: Campo para definir o filtro de cidade para aplicação do cupom, **caso selecionado o cupom só será aplicado para clientes nesta cidade**. Para selecionar uma cidade necessário que campo de região tenha sido selecionado anteriormente;  
+
+4- **Tipo de pagamento**: Campo para definir um tipo de pagamento para aplicação do cupom. Ex: Se selecionado dinheiro o cupom só será aplicado se ao iniciar uma solicitação o cliente escolher a forma de pagamento dinheiro, caso contrário ira dar mensagem informando cliente que não poderá usar o cupom para aquele tipo de pagamento no aplicativo.  
+
+5- **CPF/CNPJ**: Campo para filtrar um cliente pelo CPF/CNPJ, ao preencher esta campo ele irá filtrar o campo de selecionar cliente mostrando somente os clientes que possuírem aquele documento. Caso não saiba o documento poderá ser selecionado diretamente o campo de cliente. **Obs: Campo somente para filtrar o cliente ele não afeta o uso do cupom.**  
+
+6- **Cliente**: Campo para definir um cliente especifico para uso do cupom criado. **Caso informado um cliente o cupom só será aplicado aquele cliente respeitando demais regras de uso.**  
+
 
 Exemplo Uso do filtro de cliente:
 
