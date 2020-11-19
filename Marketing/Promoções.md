@@ -57,6 +57,12 @@ Para acessar a tela de cadastro de promoção, menu "Marketing > Promoções.
 
 6. Campo para informar em forma de texto uma descrição para uma campanha, campo informativo e só é necessário informar na geração em lote exemplificado abaixo nesta documentação.
 
+
+7- **"Listar Cupom No APP"** Marque esse campo, para que quando alguem for tentar utilizar um cupom, ele aparecerá na tela de cupom do app como disponivel para utilização. Bastando apenas clicar no cupom (sem precisar digitar). Isso desde que o cupom esteja apto para o cliente (região, horario, etc).
+Veja exemplo:  
+![image](https://user-images.githubusercontent.com/73498763/99678300-6c28c800-2a59-11eb-9fab-7d8c84781e05.png)
+
+
 <br></br>
 
 ## **<center>Detalhamento dos Filtros</center>**
