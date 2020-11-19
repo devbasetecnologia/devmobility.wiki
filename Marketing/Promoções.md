@@ -68,8 +68,10 @@ Para acessar a tela de cadastro de promoção, menu "Marketing > Promoções.
 
 
 7- **"Listar Cupom No APP"** Marque esse campo, para que quando alguem for tentar utilizar um cupom, ele aparecerá na tela de cupom do app como disponivel para utilização. Bastando apenas clicar no cupom (sem precisar digitar). Isso desde que o cupom esteja apto para o cliente (região, horario, etc).  
-Veja exemplo:    
-<img src="https://user-images.githubusercontent.com/73498763/99678300-6c28c800-2a59-11eb-9fab-7d8c84781e05.png" width="250">
+
+Veja exemplo:  
+  
+<img src="https://user-images.githubusercontent.com/73498763/99678300-6c28c800-2a59-11eb-9fab-7d8c84781e05.png" width="350">
   
 
 <br></br>
