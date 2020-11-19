@@ -12,9 +12,9 @@ Tela destinada a criação de promoções (cupons de descontos) para clientes.
 <br></br>
 ## **<center>Acesso: Menu - Promoção</center>**
 
-Abaixo como acessar a tela de cadastro de promoção.
+Para acessar a tela de cadastro de promoção, menu "Marketing > Promoções.  
 
-<img src="./.attachments/image-ff27d9cf-b695-49c5-8043-a69801697ba8.png">
+![image](https://user-images.githubusercontent.com/73498763/99675955-a17fe680-2a56-11eb-9b76-883e6ab097a6.png)
 
 **Detalhamento dos Campos**
 
