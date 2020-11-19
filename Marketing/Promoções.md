@@ -20,24 +20,25 @@ Para acessar a tela de cadastro de promoção, menu "Marketing > Promoções.
 
 <img src="./.attachments/image-8f1b1ef5-7cb7-41a1-8970-e1b66c62f92f.png">
 
-1- **ID**: Código do Registro preenchido pelo sistema;
-2- **Data/Hora**: Data/Hora de criação do registro, gerado pelo sistema;
-3- **Cupom**: Texto do cupom que será utilizado, **caso não preenchido será gerado pelo sistema ou o usuário poderá criar seu cupom.**
-4- **Tipo Desconto**: **(obrigatório)** Campo para selecionar o tipo de desconto, se fixo (será dado um desconto no valor fixo informado no campo "Desconto"), percentual (será calculado o percentual de desconto conforme percentual informado no campo de desconto)
-5- **Desconto**: **(obrigatório)** Valor do desconto a ser aplicado, se selecionado o tipo fixo este valor é o valor do desconto, se selecionado tipo percentual neste campo deverá ser informado o percentual de desconto.
-6- **Data Início**: **(obrigatório)** Data de início do uso do cupom, somente a partir desta data que poderá ser aplicado o cupom.
-7- **Hora do Início**: Horário de inicio que poderá ser utilizado o cupom, somente a partir da data e desta hora que será aplicado o cupom.
-8- **Data Validade**: **(obrigatório)** Data de validade do uso do cupom, após esta data não poderá mais ser aplicado o cupom.
-9- **Hora do Fim**: Horário de validade de uso do cupom, após a data e este horário não poderá mais ser aplicado o cupom.
+1- **ID**: Código do Registro preenchido pelo sistema;  
+2- **Data/Hora**: Data/Hora de criação do registro, gerado pelo sistema;  
+3- **Cupom**: Texto do cupom que será utilizado, **caso não preenchido será gerado pelo sistema ou o usuário poderá criar seu cupom.**  
+4- **Tipo Desconto**: **(obrigatório)** Campo para selecionar o tipo de desconto, se fixo (será dado um desconto no valor fixo informado no campo "Desconto"), percentual (será calculado o percentual de desconto conforme percentual informado no campo de desconto)  
+5- **Desconto**: **(obrigatório)** Valor do desconto a ser aplicado, se selecionado o tipo fixo este valor é o valor do desconto, se selecionado tipo percentual neste campo deverá ser informado o percentual de desconto.  
+6- **Data Início**: **(obrigatório)** Data de início do uso do cupom, somente a partir desta data que poderá ser aplicado o cupom.  
+7- **Hora do Início**: Horário de inicio que poderá ser utilizado o cupom, somente a partir da data e desta hora que será aplicado o cupom.  
+8- **Data Validade**: **(obrigatório)** Data de validade do uso do cupom, após esta data não poderá mais ser aplicado o cupom.  
+9- **Hora do Fim**: Horário de validade de uso do cupom, após a data e este horário não poderá mais ser aplicado o cupom.  
 
 <img src="./.attachments/image-6f8dc2f5-36c5-4860-b67d-ce39946f16b3.png">
 
-1- **Quantidade de Uso**: Campo para definir quantidade de vezes que o cupom gerado poderá ser utilizado. Caso este campo seja informado o mesmo cupom poderá ser utilizado a quantidade de vezes informado neste campo.
-2- **Hora Inicio Vigência**: Horário de inicio da vigência do uso do cupom. Este horário define a partir de que hora do "dia" que aquele cupom poderá ser aplicado.
+1- **Quantidade de Uso**: Campo para definir quantidade de vezes que o cupom gerado poderá ser utilizado. Caso este campo seja informado o mesmo cupom poderá ser utilizado a quantidade de vezes informado neste campo.  
+2- **Hora Inicio Vigência**: Horário de inicio da vigência do uso do cupom. Este horário define a partir de que hora do "dia" que aquele cupom poderá ser aplicado.  
 3- **Hora Fim Vigência**: Horário do fim da vigência do uso do cupom. Este horário define até que hora do "dia" que aquele cupom poderá ser aplicado.
-**Obs: OS campos de vigência definem o intervalo de tempo de inicio e fim durante aquela dia ao qual poderá ser aplicado o cupom. Ex: No cupom cadastrado na imagem se fosse utilizar o cupom hoje ele só seria valido se eu o utiliza-se após as 4 da manha até as 22 da noite fora este horário o cupom não seria mais valido. (Esta vergência somente é valida dentro das datas e horários de validade do cupom.)**
-4- **Permitir que o cupom seja reutilizado pelo mesmo cliente**: Se marcado este campo e ter uma quantidade de uso preenchido o cupom poderá ser utilizado novamente pelo mesmo cliente respeitando a quantidade de uso.
-5- **Ignorar tarifa mínima ao aplicar desconto na solicitação**: Se o campo for marcado na criação do cupom, ao calcular o desconto sobre o valor da solicitação e este valor for menor que o definido na **"Tarifa Mínima"** na tela de configuração de [Serviços Por Região](https://dev.azure.com/devbasetecnologia/cluber/_wiki/wikis/cluber.wiki/3/Servi%C3%A7os-Por-Regi%C3%A3o) o sistema ira ignorar a tarifa minima configurada e cobrará o valor que foi calculado com desconto. Se não for marcado ele cobrará a tarifa minima definida.
+**Obs: OS campos de vigência definem o intervalo de tempo de inicio e fim durante aquela dia ao qual poderá ser aplicado o cupom. Ex: No cupom cadastrado na imagem se fosse utilizar o cupom hoje ele só seria valido se eu o utiliza-se após as 4 da manha até as 22 da noite fora este horário o cupom não seria mais valido. (Esta vergência somente é valida dentro das datas e horários de validade do cupom.)**  
+4- **Permitir que o cupom seja reutilizado pelo mesmo cliente**: Se marcado este campo e ter uma quantidade de uso preenchido o cupom poderá ser utilizado novamente pelo mesmo cliente respeitando a quantidade de uso.  
+5- **Ignorar tarifa mínima ao aplicar desconto na solicitação**: Se o campo for marcado na criação do cupom, ao calcular o desconto sobre o valor da solicitação e este valor for menor que o definido na **"Tarifa Mínima"** na tela de configuração de [Serviços Por Região] 
+ (https://dev.azure.com/devbasetecnologia/cluber/_wiki/wikis/cluber.wiki/3/Servi%C3%A7os-Por-Regi%C3%A3o) o sistema ira ignorar a tarifa minima configurada e cobrará o valor que foi calculado com desconto. Se não for marcado ele cobrará a tarifa minima definida.  
 **Exemplo**
 
 - **Tarifa Minima: 5** 
@@ -55,13 +56,13 @@ Para acessar a tela de cadastro de promoção, menu "Marketing > Promoções.
 
 **Seria cobrado R$ 5,00 do cliente e no detalhe iria mostrar um desconto aplicado de R$ 1,50;**
 
-6- **Campanha**: Campo para informar em forma de texto uma descrição para uma campanha, campo informativo e só é necessário informar na geração em lote exemplificado abaixo nesta documentação.
+6- **Campanha**: Campo para informar em forma de texto uma descrição para uma campanha, campo informativo e só é necessário informar na geração em lote exemplificado abaixo nesta documentação.  
 
 
-7- **"Listar Cupom No APP"** Marque esse campo, para que quando alguem for tentar utilizar um cupom, ele aparecerá na tela de cupom do app como disponivel para utilização. Bastando apenas clicar no cupom (sem precisar digitar). Isso desde que o cupom esteja apto para o cliente (região, horario, etc).
-Veja exemplo:  
+7- **"Listar Cupom No APP"** Marque esse campo, para que quando alguem for tentar utilizar um cupom, ele aparecerá na tela de cupom do app como disponivel para utilização. Bastando apenas clicar no cupom (sem precisar digitar). Isso desde que o cupom esteja apto para o cliente (região, horario, etc).  
+Veja exemplo:    
 ![image](https://user-images.githubusercontent.com/73498763/99678300-6c28c800-2a59-11eb-9fab-7d8c84781e05.png)
-
+  
 
 <br></br>
 
