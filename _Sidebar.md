@@ -37,7 +37,7 @@
 [CEPs Não atendidos](https://github.com/devbasetecnologia/devmobility/wiki/CEPs-N%C3%A3o-Atendidos-(-Cadastro-))  
 [Simulação de Entregas](https://github.com/devbasetecnologia/devmobility/wiki/Simula%C3%A7%C3%A3o-de-entregas-sem-login)  
 
-- [Prestadores](https://github.com/devbasetecnologia/devmobility/wiki/Prestadores)    
+- [**Prestadores**](https://github.com/devbasetecnologia/devmobility/wiki/Prestadores)    
 [Consulta de Documentos](https://github.com/devbasetecnologia/devmobility/wiki/Consulta-de-Documentos)  
 [Documentos em aprovação](https://github.com/devbasetecnologia/devmobility/wiki/Documentos-em-Aprova%C3%A7%C3%A3o)  
 [Veículos em aprovação](https://github.com/devbasetecnologia/devmobility/wiki/Ve%C3%ADculos-em-Aprova%C3%A7%C3%A3o)  
