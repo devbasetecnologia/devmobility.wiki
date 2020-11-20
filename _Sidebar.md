@@ -39,7 +39,7 @@
 [Financeiro Prestadores](https://github.com/devbasetecnologia/devmobility/wiki/Financeiro-Prestadores)  
 [Premiação](https://github.com/devbasetecnologia/devmobility/wiki/Premia%C3%A7%C3%A3o)  
 [Punição](https://github.com/devbasetecnologia/devmobility/wiki/Puni%C3%A7%C3%A3o)  
-- [Configuração Pontuação](https://github.com/devbasetecnologia/devmobility/wiki/Configura%C3%A7%C3%A3o-Pontua%C3%A7%C3%A3o)    
+ - [Configuração Pontuação](https://github.com/devbasetecnologia/devmobility/wiki/Configura%C3%A7%C3%A3o-Pontua%C3%A7%C3%A3o)    
 --[Configuração Suspensões](https://github.com/devbasetecnologia/devmobility/wiki/Configura%C3%A7%C3%A3o-Suspens%C3%B5es)  
 --[Suspensões](https://github.com/devbasetecnologia/devmobility/wiki/Suspens%C3%B5es)  
 --[Histórico Pontuação](https://github.com/devbasetecnologia/devmobility/wiki/Hist%C3%B3rico-Pontua%C3%A7%C3%A3o)  
