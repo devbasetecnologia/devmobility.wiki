@@ -9,13 +9,13 @@
 [GPS - Calibrar](https://github.com/devbasetecnologia/devmobility/wiki/GPS-_-Melhorar-Sinal-e-Calibrar-B%C3%BAssola)  
 [Permissão para o app acessar o local do dispositivo](https://github.com/devbasetecnologia/devmobility/wiki/Permiss%C3%A3o-para-o-app-acessar-o-local-do-dispositivo)  
 
-- [Menu Emergência](https://github.com/devbasetecnologia/devmobility/wiki/Menu-Emerg%C3%AAncia)  
+- [**Menu Emergência**](https://github.com/devbasetecnologia/devmobility/wiki/Menu-Emerg%C3%AAncia)  
 
-- [Ver Mapa](https://github.com/devbasetecnologia/devmobility/wiki/Ver-mapa)
+- [**Ver Mapa**](https://github.com/devbasetecnologia/devmobility/wiki/Ver-mapa)
 
-- [DashBoards](https://github.com/devbasetecnologia/devmobility/wiki/Dashboards)  
+- [**DashBoards**](https://github.com/devbasetecnologia/devmobility/wiki/Dashboards)  
 
-- [Cadastros](https://github.com/devbasetecnologia/devmobility/wiki/Cadastros)  
+- [**Cadastros**](https://github.com/devbasetecnologia/devmobility/wiki/Cadastros)  
 [Meus Dados](https://github.com/devbasetecnologia/devmobility/wiki/Meus-Dados)  
 [Administradores](https://github.com/devbasetecnologia/devmobility/wiki/Administradores)  
 [Filiais e Regiões](https://github.com/devbasetecnologia/devmobility/wiki/Filiais-e-Regiões)  
@@ -24,18 +24,12 @@
 [Veículos](https://github.com/devbasetecnologia/devmobility/wiki/Veículos)      
 --[Tipos](https://github.com/devbasetecnologia/devmobility/wiki/Tipos-de-ve%C3%ADculos)  
 --[Agrupamentos](https://github.com/devbasetecnologia/devmobility/wiki/Agrupamento-de-ve%C3%ADculos)  
-[Entregas](https://github.com/devbasetecnologia/devmobility/wiki/Entregas)  
---[Categoria Mercadoria](https://github.com/devbasetecnologia/devmobility/wiki/Categoria-Mercadoria)   
---[Horários de Entrega](https://github.com/devbasetecnologia/devmobility/wiki/Hor%C3%A1rios-de-entrega)  
+[**Entregas**](https://github.com/devbasetecnologia/devmobility/wiki/Entregas)  
+--[Categoria Mercadoria](https://github.com/devbasetecnologia/devmobility/wiki/Categoria-Mercadoria)  
+--[Horários Entrega](https://github.com/devbasetecnologia/devmobility/wiki/Hor%C3%A1rios-de-entrega)  
 --[Feriados](https://github.com/devbasetecnologia/devmobility/wiki/Feriados-(-Cadastro-e-configura%C3%A7%C3%A3o-))  
---[CEPs não Atendidos](https://github.com/devbasetecnologia/devmobility/wiki/CEPs-N%C3%A3o-Atendidos-(-Cadastro-))  
-
-- [Entregas](https://github.com/devbasetecnologia/devmobility/wiki/Entregas)  
-[Categoria Mercadoria](https://github.com/devbasetecnologia/devmobility/wiki/Categoria-Mercadoria)  
-[Horários Entrega](https://github.com/devbasetecnologia/devmobility/wiki/Hor%C3%A1rios-de-entrega)  
-[Feriados](https://github.com/devbasetecnologia/devmobility/wiki/Feriados-(-Cadastro-e-configura%C3%A7%C3%A3o-))  
-[CEPs Não atendidos](https://github.com/devbasetecnologia/devmobility/wiki/CEPs-N%C3%A3o-Atendidos-(-Cadastro-))  
-[Simulação de Entregas](https://github.com/devbasetecnologia/devmobility/wiki/Simula%C3%A7%C3%A3o-de-entregas-sem-login)  
+--[CEPs Não atendidos](https://github.com/devbasetecnologia/devmobility/wiki/CEPs-N%C3%A3o-Atendidos-(-Cadastro-))  
+--[Simulação de Entregas](https://github.com/devbasetecnologia/devmobility/wiki/Simula%C3%A7%C3%A3o-de-entregas-sem-login)  
 
 - [**Prestadores**](https://github.com/devbasetecnologia/devmobility/wiki/Prestadores)    
 [Consulta de Documentos](https://github.com/devbasetecnologia/devmobility/wiki/Consulta-de-Documentos)  
