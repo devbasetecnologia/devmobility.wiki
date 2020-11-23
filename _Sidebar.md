@@ -44,8 +44,10 @@
 --[Suspensões](https://github.com/devbasetecnologia/devmobility/wiki/Suspens%C3%B5es)  
 --[Histórico Pontuação](https://github.com/devbasetecnologia/devmobility/wiki/Hist%C3%B3rico-Pontua%C3%A7%C3%A3o)  
 
--[**Clientes**](https://github.com/devbasetecnologia/devmobility/wiki/Clientes)
-[Vincular Serviço Cliente](https://github.com/devbasetecnologia/devmobility/wiki/Vincular-Servi%C3%A7o-X-Cliente)
+- [**Clientes**](https://github.com/devbasetecnologia/devmobility/wiki/Clientes)  
+[Vincular Serviço Cliente](https://github.com/devbasetecnologia/devmobility/wiki/Vincular-Servi%C3%A7o-X-Cliente)  
+
+
 
 
 
