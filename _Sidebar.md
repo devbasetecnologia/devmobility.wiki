@@ -60,12 +60,16 @@
 [SAC](https://github.com/devbasetecnologia/devmobility/wiki/SAC)  
 
 
-- [**Parcerias**]
+- [**Parcerias**](https://github.com/devbasetecnologia/devmobility/wiki/Parcerias)
 
-- [**Parcerias**]
+- [**Marketing**](https://github.com/devbasetecnologia/devmobility/wiki/Marketing)     
+[Alerta de Notificações](https://github.com/devbasetecnologia/devmobility/wiki/Alerta-de-Notifica%C3%A7%C3%B5es)    
+[Banner Notificação](https://github.com/devbasetecnologia/devmobility/wiki/Banner-Notifica%C3%A7%C3%A3o)  
+[Notificação](https://github.com/devbasetecnologia/devmobility/wiki/Notifica%C3%A7%C3%A3o)  
+[Publicidade](https://github.com/devbasetecnologia/devmobility/wiki/Publicidade)
+[Promoções](https://github.com/devbasetecnologia/devmobility/wiki/Promo%C3%A7%C3%B5es)  
 
-[]
-[]
+
 
 
 
