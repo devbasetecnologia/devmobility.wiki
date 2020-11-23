@@ -53,7 +53,13 @@
 [Vincular Clientes na Empresa](https://github.com/devbasetecnologia/devmobility/wiki/Vincular-Clientes-na-Empresa)  
 [Vincular Serviço por Região na Empresa](https://github.com/devbasetecnologia/devmobility/wiki/Vincular-Servi%C3%A7o-por-Regi%C3%A3o)  
 
--[** **]
+-[**Gestão de Relacionamento**](https://github.com/devbasetecnologia/devmobility/wiki/Gest%C3%A3o-de-Relacionamentos)  
+[Ocorrências](https://github.com/devbasetecnologia/devmobility/wiki/Ocorr%C3%AAncias)  
+[Avaliações](https://github.com/devbasetecnologia/devmobility/wiki/Avalia%C3%A7%C3%B5es)  
+[Blacklist](https://github.com/devbasetecnologia/devmobility/wiki/Blacklist)  
+[SAC](https://github.com/devbasetecnologia/devmobility/wiki/SAC)  
+
+
 
 
 
