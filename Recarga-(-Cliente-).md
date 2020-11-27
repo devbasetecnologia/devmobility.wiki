@@ -20,7 +20,7 @@ Para que a opção **"Adicionar Saldo"** esteja presente no app do passageiro (c
 
 - **Atenção: os valores que são apresentados na tela de "adicionar saldo", são definidos na plataforma, dentro do menu "Financeiro > Valores Recarga".** Nessa tela, além de definir os valores para recarga, é possivel definir também os descontos em cada valor, se desejar.
 
-<img src="./.attachments/image-77f5d30f-7abc-4e0b-bce8-6c8c5413713b.png" width="240">   <img src="./.attachments/image-2850a781-6f2b-484e-96ff-3e1477169d3a.png" width="240">  <img src="./.attachments/image-879a4563-2c3d-4466-8cf7-4dfc4f69394b.png  =240x)
+<img src="./.attachments/image-77f5d30f-7abc-4e0b-bce8-6c8c5413713b.png" width="240">   <img src="./.attachments/image-2850a781-6f2b-484e-96ff-3e1477169d3a.png" width="240">  <img src="./.attachments/image-879a4563-2c3d-4466-8cf7-4dfc4f69394b.png  width="240")
 
 # Painel do Administrador
 ---
