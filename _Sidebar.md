@@ -79,6 +79,24 @@
 [Acerto Prestador](https://github.com/devbasetecnologia/devmobility/wiki/Acerto-Prestador)  
 [Edições de Saldo e de Pagamento](https://github.com/devbasetecnologia/devmobility/wiki/Edi%C3%A7%C3%B5es-de-saldo-e-de-pagamento)  
 
+- [**Configurações**](https://github.com/devbasetecnologia/devmobility/wiki/Configura%C3%A7%C3%B5es)  
+[Configurações Sistema](https://github.com/devbasetecnologia/devmobility/wiki/Configura%C3%A7%C3%B5es-Sistema)  
+[**Menu Config. APIs - Integrações**](https://github.com/devbasetecnologia/devmobility/wiki/Menu-Config.-de-APIs-e-Integra%C3%A7%C3%B5es)  
+--[Configuração dos Mapas](https://github.com/devbasetecnologia/devmobility/wiki/Configura%C3%A7%C3%A3o-dos-Mapas)  
+--[Configuração de Pagamento](https://github.com/devbasetecnologia/devmobility/wiki/Configura%C3%A7%C3%A3o-de-Pagamento)  
+--[Nova Tela Configuração Maps](https://github.com/devbasetecnologia/devmobility/wiki/Nova-Tela-_-Configura%C3%A7%C3%A3o-Mapas)  
+[Tabela Dinamica - Cadastrar Tarifa](https://github.com/devbasetecnologia/devmobility/wiki/Tabela-Din%C3%A2mica-(-Cadastrar-Tarifa-))  
+[Tabela Dinamica - CALCULOS](https://github.com/devbasetecnologia/devmobility/wiki/Tabela-Din%C3%A2mica-(-C%C3%81LCULOS-))  
+[Agenda Tarifa 2](https://github.com/devbasetecnologia/devmobility/wiki/Agenda-Tarifa-2)  
+
+- [**SERVIÇOS**]
+[Serviço por Região]
+[Serviço de Entregas]
+[Serviços Conveniados]
+[Serviço Feminino]
+[Serviços: Modo Guincho]
+[Serviços de Venda: (Água e Gás)]
+[Passos para excluir uma Região e Serviço por Região]
 
 
 
