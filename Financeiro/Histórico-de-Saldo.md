@@ -22,27 +22,35 @@ Neste documento serão detalhadas as formas de consultar este histórico e tamb�
 # Visualização do Saldo
 ---
 ## App do Cliente
-O cliente pode visualizar seu sado através do menu, escolhendo opção **Forma de Pagamento** e tocando sobre o valor de seu saldo atual. 
+O cliente pode visualizar seu sado através do menu, escolhendo opção **Forma de Pagamento** e tocando sobre o valor de seu saldo atual.  
+ 
 <img src="./.attachments/image-6eedc64b-5513-425a-9290-24b2e141c41e.png" width="240">   <img src="./.attachments/image-0c1aee46-3fea-46d1-9876-493312a58ada.png" width="240">  <img src="./.attachments/image-dabd87f9-0a66-41bd-afab-1af787fcf6e1.png" width="240">
 
 
 ## App do Prestador
-O prestador pode visualizar seu sado através do menu, escolhendo opção **Financeiro** e tocando sobre o valor de seu saldo atual. 
+O prestador pode visualizar seu sado através do menu, escolhendo opção **Financeiro** e tocando sobre o valor de seu saldo atual.  
+ 
 <img src="./.attachments/image-e89c705c-c5bd-4560-a579-7d4a54d14d28.png" width="240">   <img src="./.attachments/image-f445b2cd-e927-4c80-9665-096cb61ccd8c.png" width="240">  <img src="./.attachments/image-d7c9d5e5-b6c8-4536-953f-da61fbfff6ad.png" width="240">
 
 ## Painel do Administrador
-O administrador pode visualizar os históricos do saldo do cliente, do prestador, da plataforma e o saldo pendente (Para mais detalhes [clique aqui](https://dev.azure.com/devbasetecnologia/cluber/_wiki/wikis/cluber.wiki?wikiVersion=GBwikiMaster&pagePath=%2FFinanceiro%2FHist%C3%B3rico%20de%20Saldo&pageId=36&_a=edit&anchor=**pendente**)). Para visualizar estes históricos bastar acessar o menu **Financeiro** e escolher uma das opções destacadas na imagem abaixo
-<img src="./.attachments/image-7db8aa3c-ec1e-4b6a-8764-1a45ee07f373.png">
+O administrador pode visualizar os históricos do saldo do cliente, do prestador, da plataforma e o saldo pendente (Para mais detalhes [clique aqui](https://dev.azure.com/devbasetecnologia/cluber/_wiki/wikis/cluber.wiki?wikiVersion=GBwikiMaster&pagePath=%2FFinanceiro%2FHist%C3%B3rico%20de%20Saldo&pageId=36&_a=edit&anchor=**pendente**)). Para visualizar estes históricos bastar acessar o menu **Financeiro** e escolher uma das opções destacadas na imagem abaixo  
+
+<img src="./.attachments/image-7db8aa3c-ec1e-4b6a-8764-1a45ee07f373.png">  
+
 Cada uma das telas tem uma lista do histórico de saldo da entidade escolhida onde é possível se filtrar a data desejada, os participantes da movimentação qual o pedido ou pagamento que gerou este registro etc. 
 No vídeo a baixo há uma breve demonstração das funcionalidades da tela.
-![FkFgQpbPKq.gif](/.attachments/FkFgQpbPKq-cdd68286-e5d7-43ac-8494-67cb0cd94331.gif)
+![FkFgQpbPKq.gif](/.attachments/FkFgQpbPKq-cdd68286-e5d7-43ac-8494-67cb0cd94331.gif)  
+
+
 ### Marcar movimentações do prestador como confirmadas
 
 Quando é feito um acerto por período, as movimentações que foram pagas naquele período são marcadas como **Confirmado**. Caso seja necessário marcar alguma solicitação que não foi realizada o acerto, ou que o acerto foi realizado de outra forma e ela precisa ser marcada como confirmada, é possível fazer issto pela tela **Financeiro > Hist. Saldo Motorista**.
-Para isso basta clicar no botão **Marcar Confirmado** ou **Desmarcar Confirmado**, e isso fará com que **todas as movimentações filtradas** sejam marcadas/desmarcadas como confirmado.
+Para isso basta clicar no botão **Marcar Confirmado** ou **Desmarcar Confirmado**, e isso fará com que **todas as movimentações filtradas** sejam marcadas/desmarcadas como confirmado.  
+
 <img src="./.attachments/image-9e243b36-8791-4a9b-9f19-02e5742c0753.png">
 
-Ou, para realizar esta operação em uma única movimentação, clicar em **Ações** e **Marcar Confirmado** ou **Desmarcar Confirmado**, como pode ser observado na imagem abaixo.
+Ou, para realizar esta operação em uma única movimentação, clicar em **Ações** e **Marcar Confirmado** ou **Desmarcar Confirmado**, como pode ser observado na imagem abaixo.  
+
 <img src="./.attachments/image-b61d90d5-daa6-429f-9fce-3c05a6b7c123.png"> <img src="./.attachments/image-32d22ff4-c3c1-4da8-ad3e-f4176c65e772.png">
 
 As alterações marcadas como confirmadas não aparecem no relatório financeiro para os acertos.
