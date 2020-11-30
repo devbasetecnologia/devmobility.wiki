@@ -33,7 +33,7 @@ O prestador pode visualizar seu sado através do menu, escolhendo opção **Fina
 <img src="./.attachments/image-e89c705c-c5bd-4560-a579-7d4a54d14d28.png" width="240">   <img src="./.attachments/image-f445b2cd-e927-4c80-9665-096cb61ccd8c.png" width="240">  <img src="./.attachments/image-d7c9d5e5-b6c8-4536-953f-da61fbfff6ad.png" width="240">
 
 ## Painel do Administrador
-O administrador pode visualizar os históricos do saldo do cliente, do prestador, da plataforma e o saldo pendente (Para mais detalhes [clique aqui](https://dev.azure.com/devbasetecnologia/cluber/_wiki/wikis/cluber.wiki?wikiVersion=GBwikiMaster&pagePath=%2FFinanceiro%2FHist%C3%B3rico%20de%20Saldo&pageId=36&_a=edit&anchor=**pendente**)). Para visualizar estes históricos bastar acessar o menu **Financeiro** e escolher uma das opções destacadas na imagem abaixo  
+O administrador pode visualizar os históricos do saldo do cliente, do prestador, da plataforma e o saldo pendente. Para visualizar estes históricos bastar acessar o menu **Financeiro** e escolher uma das opções destacadas na imagem abaixo  
 
 <img src="./.attachments/image-7db8aa3c-ec1e-4b6a-8764-1a45ee07f373.png">  
 
