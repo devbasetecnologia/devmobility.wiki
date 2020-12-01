@@ -98,9 +98,9 @@
 [Serviços de Venda: (Água e Gás)](https://github.com/devbasetecnologia/devmobility/wiki/Servi%C3%A7os-de-venda-(Exemplo-%C3%81gua-e-G%C3%A1s))  
 [Passos para excluir uma Região e Serviço por Região](https://github.com/devbasetecnologia/devmobility/wiki/Passos-para-excluir-uma-Regi%C3%A3o-e-Servi%C3%A7o-por-Regi%C3%A3o)  
 
-- [**Plataforma WEB para Clientes**]
-[Solicitar Nova Entrega]
-[Acompanhar Solicitações de Entrega - Cliente Web]
+- [**Plataforma WEB para Clientes**](https://github.com/devbasetecnologia/devmobility/wiki/Plataforma-Web-para-Clientes)  
+[Solicitar Nova Entrega](https://github.com/devbasetecnologia/devmobility/wiki/Solicitar-Nova-Entrega)  
+[Acompanhar Solicitações de Entrega - Cliente Web](https://github.com/devbasetecnologia/devmobility/wiki/Acompanhar-solicita%C3%A7%C3%B5es-de-entregas--(-Cliente-Web-))  
 [Histórico de Solicitações de Entrega - Cliente Web]
 [Meus Dados - Cliente Web]
 [Relatório Geral de Solicitações - Cliente Web]
