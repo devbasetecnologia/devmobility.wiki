@@ -67,6 +67,7 @@ Em cada um desses tipos, é possível definir "Benefícios" diferentes para cada
 - Já a pessoa **"que foi indicada (PARA)"**, ganhará o benefício logo **quando realizar o cadastro** se utilizar o código da indicação que recebeu.
 - Essa regra vale para todos os tipos de campanha: cliente, prestador e prêmios.
 - É necessário que a campanha esteja "ativa" para que os códigos funcionem.
+- Cada campanha gera um código diferente, ou seja, se o código foi gerado em uma campanha, e essa campanha for colocada como "Inativa" após isso, o código não funcionará, mesmo que crie outra campanha e deixe ela ativa.
 
 Veja alguns exemplos abaixo:
 
