@@ -64,8 +64,9 @@ Além disso, o administrador pode criar 4 tipos diferentes de indicação, são 
 Em cada um desses tipos, é possível definir "Benefícios" diferentes para cada uma das partes envolvidas (passageiro e/ou prestador), conforme a "indicação" for utilizada.
 
 - **Atenção:** O código de indicação que o sistema cria, **somente dará os benefícios para "quem indicou (DE)"**, se a pessoa que foi indicada **utilizar o código recebido ao fazer o cadastro no app e realizar uma solicitação**, de maneira que ela seja "finalizada". 
-- Já a pessoa **"que foi indicada (PARA)"**, ganhará o benefício logo **quando realizar o cadastro**.
+- Já a pessoa **"que foi indicada (PARA)"**, ganhará o benefício logo **quando realizar o cadastro** se utilizar o código da indicação que recebeu.
 - Essa regra vale para todos os tipos de campanha: cliente, prestador e prêmios.
+- É necessário que a campanha esteja "ativa" para que os códigos funcionem.
 
 Veja alguns exemplos abaixo:
 
