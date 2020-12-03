@@ -105,6 +105,22 @@
 [Meus Dados - Cliente Web](https://github.com/devbasetecnologia/devmobility/wiki/Meus-Dados-(-Cliente-Web-))  
 [Relatório Geral de Solicitações - Cliente Web](https://github.com/devbasetecnologia/devmobility/wiki/Relat%C3%B3rios-Geral-de-Solicita%C3%A7%C3%B5es-(-Clientes-Web-))  
 
+* **Diversos**  
+[Chat Web](https://github.com/devbasetecnologia/devmobility/wiki/Chat-Web)  
+[Aprovação Prestadores Resumido](https://github.com/devbasetecnologia/devmobility/wiki/Aprova%C3%A7%C3%A3o-Prestadores-Resumido)
+[Cadastro e Aprovação Prestadores]
+[Analisar Rotas]
+[Validação de Telefone Forma Manual]
+[Abrir Corrida - Maçaneta]
+[Recebimento via App com Cartão de Crédito]
+[Agendamentos]
+[Inclusão de Solicitações - Painel Adm]
+[Alterar Senhas de Cliente e Prestador]
+[Funcionamento das Chamadas]
+[Análise Canceladas]
+[Faturamento Plataforma]
+[API de Integração]
+[EM DESENVOLVIMENTO - SEM PREVISÃO]
 
 
 
