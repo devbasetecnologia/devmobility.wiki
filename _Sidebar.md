@@ -101,9 +101,11 @@
 - [**Plataforma WEB para Clientes**](https://github.com/devbasetecnologia/devmobility/wiki/Plataforma-Web-para-Clientes)  
 [Solicitar Nova Entrega](https://github.com/devbasetecnologia/devmobility/wiki/Solicitar-Nova-Entrega)  
 [Acompanhar Solicitações de Entrega - Cliente Web](https://github.com/devbasetecnologia/devmobility/wiki/Acompanhar-solicita%C3%A7%C3%B5es-de-entregas--(-Cliente-Web-))  
-[Histórico de Solicitações de Entrega - Cliente Web]
-[Meus Dados - Cliente Web]
-[Relatório Geral de Solicitações - Cliente Web]
+[Histórico de Solicitações de Entrega - Cliente Web](https://github.com/devbasetecnologia/devmobility/wiki/Hist%C3%B3rico-solicita%C3%A7%C3%B5es-de-entregas-(-Clientes-Web-))  
+[Meus Dados - Cliente Web](https://github.com/devbasetecnologia/devmobility/wiki/Meus-Dados-(-Cliente-Web-))  
+[Relatório Geral de Solicitações - Cliente Web](https://github.com/devbasetecnologia/devmobility/wiki/Relat%C3%B3rios-Geral-de-Solicita%C3%A7%C3%B5es-(-Clientes-Web-))  
+
+
 
 
 
