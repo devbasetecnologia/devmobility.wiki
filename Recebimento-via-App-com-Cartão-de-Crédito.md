@@ -91,7 +91,7 @@ Com essa "Order ID" é possível ver/consultar essa transação dentro de sua co
 
 Caso a Cielo solicite alguma explicação, sobre como o sistema funciona, segue algumas orientações abaixo com um exemplo:
 
-Trata-se de um sistema de Mobilidade Urbana, portanto realiza muitas transações de autorização sem e com captura, e a maiorias das nossas transações são de valores monetários baixos e muitas vezes repetidos, por conta da tarifagem mínima, e quando o cliente solicita o cancelamento de um serviço, será realizado a devolução do valor para ele.
+- Trata-se de um sistema de Mobilidade Urbana, portanto realiza muitas transações de autorização sem e com captura, e a maiorias das nossas transações são de valores monetários baixos e muitas vezes repetidos, por conta da tarifagem mínima, e quando o cliente solicita o cancelamento de um serviço, será realizado a devolução do valor para ele.
 
 ### Segue uma explanação básica de como funciona o sistema de cobrança do aplicativo:
 
