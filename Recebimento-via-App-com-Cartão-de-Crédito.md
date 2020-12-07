@@ -4,7 +4,8 @@
   * [**Após criar a conta o que devo fazer?**](#após-criar-a-conta-o-que-devo-fazer)
   * [**Como faço para calcular o saldo do prestador levando em consideração recebimentos em cartão e dinheiro?**](#como-faço-para-calcular-o-saldo-do-prestador-levando-em-consideração-recebimentos-em-cartão-e-dinheiro)
   * [**Mensagem "Credenciais Inválidas" ao usar pagamento Cartão de Crédito**](#mensagem-credenciais-inválidas-ao-usar-pagamento-cartão-de-crédito)
-  * [**Caso a Cielo solicite algum "Comprovante de Transação" e/ou "Autorização de Pagamento"**](#caso-a-cielo-solicite-algum-comprovante-de-transação-eou-autorização-de-pagamento)
+  * [**Caso a Cielo solicite algum "Comprovante de Transação" e/ou "Autorização de Pagamento"**](#caso-a-cielo-solicite-algum-comprovante-de-transação-eou-autorização-de-pagamento)  
+ * [## **Orientação para a Cielo sobre o funcionamento do sistema.**](##orientação-para-a-Cielo-sobre-o-funcionamento-do-sistema)
 
 # **Introdução**
 
@@ -86,5 +87,15 @@ Com essa "Order ID" é possível ver/consultar essa transação dentro de sua co
 
 <img src="./.attachments/image-a10a3c35-c143-4339-8079-79ed0aa92d0a.png">
 
+## **Orientação para a Cielo sobre o funcionamento do sistema.**
 
+Caso a Cielo solicite alguma explicação, sobre como o sistema funciona, segue algumas orientações abaixo com um exemplo:
 
+Trata-se de um sistema de Mobilidade Urbana, portanto realiza muitas transações de autorização sem e com captura, e a maiorias das nossas transações são de valores monetários baixos e muitas vezes repetidos, por conta da tarifagem mínima, e quando o cliente solicita o cancelamento de um serviço, será realizado a devolução do valor para ele.
+
+### Segue uma explanação básica de como funciona o sistema de cobrança do aplicativo:
+
+- O usuário pede a corrida, informa o pagamento, o sistema faz a transação de autorização, aí se ocorre o cancelamento pelo lado do motorista ou do cliente, temos que cancelar a autorização, para sumir da fatura da pessoa. Essa pré-autorização é só para ver se o cartão tem fundos e liberar a corrida.
+
+-Se a corrida for finalizada, faz a captura (cobrança efetiva). Pode ocorrer também o cancelamento da autorização e a criação de outra, quando no final da corrida o valor for maior que o estimado.
+Por exemplo: fazemos uma autorização de R$ 10,00, mas no final da corrida o valor é de R$ 15,00. O sistema cancela a autorização de R$ 10,00 e faz uma nova de R$ 15,00.
