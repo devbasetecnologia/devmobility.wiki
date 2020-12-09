@@ -149,11 +149,11 @@ Se o passageiro marcar "Informar destino depois", não haverá destino informado
 
 - **Exibir Tipo Serviço Horizontal: Marcado**
 
-![Exibir Tipo Serviço Horizontal Marcado](/.attachments/image-6bd49ce5-3ce0-472a-8acc-0a11109c85de.png" width="250"> 
+<img src="./.attachments/image-6bd49ce5-3ce0-472a-8acc-0a11109c85de.png" width="250"> 
 
 - **Exibir Tipo Serviço Horizontal: Desmarcado**
 
-![Exibir Tipo Serviço Horizontal Desmarcado](/.attachments/image-e674a0dc-1449-40ae-bec4-47a7da2b54ce.png" width="250">
+<img src="./.attachments/image-e674a0dc-1449-40ae-bec4-47a7da2b54ce.png" width="250">
 
 
 10- **Utiliza Validação por SMS:** Validação de número de celular através do envio de um código de validação por SMS.
