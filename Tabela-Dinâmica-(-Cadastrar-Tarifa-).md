@@ -68,7 +68,8 @@ EX:  ((**15** * 100) / **3**) - 100 **=** 400
 
 Em caso de quantidade, nenhum cálculo é efetuado, o sistema apenas busca o primeiro registro de quantidade da tabela de configuração de fatores menor ou igual a quantidade de solicitações.
 
-Exemplo de tabela por quantidade:
+Exemplo de tabela por quantidade:  
+
 <img src="./.attachments/image-d10f3275-0194-4ac9-a308-0015018a8d32.png">
   
 Utilizando a mesma quantidade do exemplo anterior, de 15 solicitações, e com a tabela de configuração de fatores da imagem acima, o fator aplicado seria 1,70.
