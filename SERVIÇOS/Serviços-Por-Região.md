@@ -29,7 +29,6 @@ Ao acessar a função, será apresentada uma tela em modo de inclusão de novo r
 
 ![image](https://user-images.githubusercontent.com/73498763/101904835-39c04580-3b95-11eb-983a-ae50fb17418c.png)  
 
-<img src="./.attachments/image-05978a3c-95a7-477b-80cf-e1f6026fd917.png">
 
 - **Atenção:** Quando um novo serviço é criado, o sistema já **"replica"** esses serviços para cada região **automaticamente**, ou seja, o sistema cria os "Serviços por região", bastando apenas acessar essa tela e configurá-los conforme sua necessidade (através do icone de "editar"). 
 **Não é necessário "criar" o serviço por região**. O mesmo acontece quando é criado uma nova Região (os serviços cadastrados são replicados para a nova região).
@@ -72,7 +71,11 @@ Quando o parâmetro estiver marcado, o aplicativo do prestador apresentará um b
 
 <img src="./.attachments/image-210bd99c-fd96-41d7-b65f-71d3b9b30c79.png" width="300">
 
+14- **Utiliza Tabela Dinâmica**:  
 
+15- **Iniciar Coleta ao Aceitar**: (somente para o serviço do tipo "Entrega") Marque essa opção, se quiser que logo após o prestador aceitar a coleta, o app abra automaticamente a opção de para realizar a coleta. Dessa forma o motorista não precisará ir até o menu de "coletas" no app e iniciar a corrida.
+***Por padrão, caso essa opção não esteja marcada, quando o motorista recebe a solicitação de um serviço de entrega, ele precisa aceitar e depois acessar o menu Coletas no app para iniciar.***
+  
 
 No final da tela, existe uma Grid que lista os Serviços por Região já cadastrados. No canto direito estão os comandos 1) editar e 2) excluir.
 
