@@ -31,8 +31,8 @@ Ao acessar a função, será apresentada uma tela em modo de inclusão de novo r
 
 No final da tela, existe uma Grid que lista os Serviços por Região já cadastrados. É aqui que devemos altera as informações dos serviços por região que já foram criados automaticamente, como explicado acima.
 No canto direito estão os comandos (1) editar e (2) excluir. Recomendamos nunca excluir um serviço por região, pois ele pode ter criado vinculos em outras tabelas. Apenas edite esses serviços, e caso não queira mais utilizar algum deles, mude o status dele para "Inativo" (após clicar para "Editar").
-
-<img src="./.attachments/image-5cf9bcc5-cb2b-4771-86b3-d1cad984014c.png">
+  
+![image](https://user-images.githubusercontent.com/73498763/101907214-ff58a780-3b98-11eb-92a6-cdbdc8e769d1.png)
 
 ## **Gravar Serviço por Região**
 
