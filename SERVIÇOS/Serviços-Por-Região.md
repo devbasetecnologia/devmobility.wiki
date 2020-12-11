@@ -23,7 +23,16 @@ O caminho para acessar esse cadastro é: **Configurações > Serviços > Serviç
 
 Esse cadastro é importante, pois concentra muitas configurações que impactam diretamente no funcionamento da plataforma. Aqui são definidas a maioria das regras para o cálculo do valor da corrida, e outras configurações que mudam o comportamento do aplicativo para o usuário e para o prestador (raio de atendimento, regras para cobrança de cancelamento, cobrança de retirada em longas distâncias, etc)
 
-Ao acessar a função, será apresentada uma tela em modo de inclusão de novo registro, com todos os campos em branco (sem valor):
+Ao acessar a função, será apresentada uma tela em modo de inclusão de novo registro, com todos os campos em branco (sem valor), como mostrado mais abaixo.  
+
+- **Atenção:** Quando um novo serviço é criado, o sistema já **"replica"** esses serviços para cada região **automaticamente**, ou seja, o sistema cria os "Serviços por região", bastando apenas acessar essa tela e configurá-los conforme sua necessidade (através do icone de "editar"). 
+**Não é necessário "criar" o serviço por região**. O mesmo acontece quando é criado uma nova Região (os serviços cadastrados são replicados para a nova região).
+**Somente** devemos criar um novo "Serviço por Região", caso ele tenha sido "excluído" anteriormente, e seja necessário "recriá-lo".  
+
+No final da tela, existe uma Grid que lista os Serviços por Região já cadastrados. É aqui que devemos altera as informações dos serviços por região que já foram criados automaticamente, como explicado acima.
+No canto direito estão os comandos (1) editar e (2) excluir. Recomendamos nunca excluir um serviço por região, pois ele pode ter criado vinculos em outras tabelas. Apenas edite esses serviços, e caso não queira mais utilizar algum deles, mude o status dele para "Inativo" (após clicar para "Editar").
+
+<img src="./.attachments/image-5cf9bcc5-cb2b-4771-86b3-d1cad984014c.png">
 
 ## **Gravar Serviço por Região**
 
@@ -78,10 +87,6 @@ Quando o parâmetro estiver marcado, o aplicativo do prestador apresentará um b
 ***Por padrão, caso essa opção não esteja marcada, quando o motorista recebe a solicitação de um serviço de entrega, ele precisa aceitar e depois acessar o menu Coletas no app para iniciar.***
   
 
-No final da tela, existe uma Grid que lista os Serviços por Região já cadastrados. No canto direito estão os comandos 1) editar e 2) excluir.
-
-
-<img src="./.attachments/image-5cf9bcc5-cb2b-4771-86b3-d1cad984014c.png">
 
 ## **Detalhamento dos Parâmetros**
 
