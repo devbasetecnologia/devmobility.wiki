@@ -39,7 +39,7 @@ No canto direito estão os comandos (1) editar e (2) excluir. Recomendamos nunca
 ![image](https://user-images.githubusercontent.com/73498763/101904835-39c04580-3b95-11eb-983a-ae50fb17418c.png)  
 
 
-- **Atenção:** Quando um novo serviço é criado, o sistema já **"replica"** esses serviços para cada região **automaticamente**, ou seja, o sistema cria os "Serviços por região", bastando apenas acessar essa tela e configurá-los conforme sua necessidade (através do icone de "editar"). 
+- **Lembrando novamente:** Quando um novo serviço é criado, o sistema já **"replica"** esses serviços para cada região **automaticamente**, ou seja, o sistema cria os "Serviços por região", bastando apenas acessar essa tela e configurá-los conforme sua necessidade (através do icone de "editar"). 
 **Não é necessário "criar" o serviço por região**. O mesmo acontece quando é criado uma nova Região (os serviços cadastrados são replicados para a nova região).
 **Somente** devemos criar um novo "Serviço por Região", caso ele tenha sido "excluído" anteriormente, e seja necessário "recriá-lo".
 
