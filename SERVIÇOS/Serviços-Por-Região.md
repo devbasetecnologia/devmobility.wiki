@@ -71,7 +71,8 @@ Quando o parâmetro estiver marcado, o aplicativo do prestador apresentará um b
 
 <img src="./.attachments/image-210bd99c-fd96-41d7-b65f-71d3b9b30c79.png" width="300">
 
-14- **Utiliza Tabela Dinâmica**:  
+14- **Utiliza Tabela Dinâmica**: Marque essa opção, caso tenha configurado uma Tarifa dinâmica para essa região, e queira ativá-la nesse serviço por região. Trata-se das regras de precificação que podem ser cadastradas. Para mais informações, consulte as orientações sobre [Tabela Dinâmica, ou clique aqui.](https://github.com/devbasetecnologia/devmobility/wiki/Tabela-Din%C3%A2mica-(-Cadastrar-Tarifa-))  
+
 
 15- **Iniciar Coleta ao Aceitar**: (somente para o serviço do tipo "Entrega") Marque essa opção, se quiser que logo após o prestador aceitar a coleta, o app abra automaticamente a opção de para realizar a coleta. Dessa forma o motorista não precisará ir até o menu de "coletas" no app e iniciar a corrida.
 ***Por padrão, caso essa opção não esteja marcada, quando o motorista recebe a solicitação de um serviço de entrega, ele precisa aceitar e depois acessar o menu Coletas no app para iniciar.***
