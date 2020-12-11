@@ -27,6 +27,8 @@ Ao acessar a função, será apresentada uma tela em modo de inclusão de novo r
 
 ## **Gravar Serviço por Região**
 
+![image](https://user-images.githubusercontent.com/73498763/101904835-39c04580-3b95-11eb-983a-ae50fb17418c.png)  
+
 <img src="./.attachments/image-05978a3c-95a7-477b-80cf-e1f6026fd917.png">
 
 - **Atenção:** Quando um novo serviço é criado, o sistema já **"replica"** esses serviços para cada região **automaticamente**, ou seja, o sistema cria os "Serviços por região", bastando apenas acessar essa tela e configurá-los conforme sua necessidade (através do icone de "editar"). 
