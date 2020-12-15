@@ -26,6 +26,11 @@ Caminho: **Menu > Fat. Plataforma >**
 ### **Memória de Cálculo, quantidade média utilizada para o cálculo e valor**
 <img src="./.attachments/image-a1cd0f10-9a0c-493e-8044-2c3a206f7f80.png">
 
+- O calculo feito para cobrança de valor cobrado por motoristas, e realizado baseado na quantidade média de motoristas aprovados no período, Isso conta novas aprovações e as já existentes.
+Nesse calculo é considerado o tempo que o prestador esteve aprovado no período (caso ele não esteja mais aprovado no momento do cálculo e fechamento).
+- Para saber qual a média que foi cobrada, no ultimo boleto, você pode alterar o combo de mês, para o mês anterior na tela de Faturamento.
+Com isso terá a média (Menos o prestador@devbase.com.br)
+
 ### **Tabela com os registros de faturamento dos meses**
 <img src="./.attachments/image-363e3173-9a1f-4528-879d-e949f7eeab32.png">
 
