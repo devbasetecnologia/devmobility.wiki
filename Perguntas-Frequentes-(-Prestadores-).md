@@ -19,6 +19,8 @@ R: Ao abrir o aplicativo do prestador, pode ser que apareça um banner azul no a
 
 "Precisamos adicionar o aplicativo na lista de não monitorados para otimização de energia. Toque aqui para configurar"
 
+Essa ação é muito importante, para evitar que o aparelho de celular venha impedir o envio de informações para o sistema. Isso depende muito de cada aparelho, mas alguns modelos verificam se o app esta um certo tempo "oscioso" e acabam deixando o aplicativo em "stand by", dessa forma cortando a comunicação com o sistema.
+
 Para remover essa mensagem, primeiro deve ser dado um toque na própria mensagem, conforme a própria mensagem já orienta.
 
 <img src="./.attachments/image-73e0f16f-4c9d-42d0-b2ce-2b19fb99410a.png" width="350">
