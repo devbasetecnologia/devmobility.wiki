@@ -28,8 +28,10 @@ Uma nova tela será aberta onde ele poderá escolher o valor e a forma de pagame
 
 Através do painel do administrador, no menu **Prestador> Listar** utilize os filtros para encontrar o prestador desejado, e clicando no botão **Ações** escolha a opção **Realizar Acerto**.
 Escolha o Tipo de pagamento desejado (não é possível realizar um pagamento por cartão de crédito no painel do administrador), o valor e a operação. Para **ADICIONAR** um saldo a prestador, escolha a operação **Adicionar ao Saldo**.
-Após gravar o prestador terá este valor adicionado ao seu saldo. O vídeo abaixo demonstra o uso desta funcionalidade.
-![QAImH88oUD.gif](/.attachments/QAImH88oUD-2cd2e7f1-8958-4bc9-b38c-88f8e84b0391.gif)
+Após gravar o prestador terá este valor adicionado ao seu saldo.   
+
+![QAImH88oUD.gif](/.attachments/QAImH88oUD-2cd2e7f1-8958-4bc9-b38c-88f8e84b0391.gif)  
+
 Caso o saldo esteja negativo anteriormente, a tela irá trazer automaticamente a operação preenchida como **Adicionar ao Saldo** e o valor suficiente para **zerar** o saldo, podendo ser alterado para o valor que o administrador desejar
 
 ## **Prestador Solicitar Retirada de saldo através do app**
