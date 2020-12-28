@@ -10,14 +10,16 @@ Abaixo encontra-se um passo a passo de como se adicionar um valor ao saldo do pr
 
 ## **Recarga através do app do Prestador**
 
-No menu do prestador, é necessário tocar na opção **Financeiro** como demonstra a imagem abaixo
+No menu do prestador, é necessário tocar na opção **Financeiro** como demonstra a imagem abaixo  
+
 <img src="./.attachments/image-3d7d9100-58c9-4363-b0dd-094fe90ecc94.png" width="240">
 
 Na tela que irá abrir, o prestador dever clicar em **Adcionar Saldo**  
 
 <img src="./.attachments/image-f445b2cd-e927-4c80-9665-096cb61ccd8c.png" width="240">  
 
-Uma nova tela será aberta onde ele poderá escolher o valor e a forma de pagamento (cartão) que ele usará para pagar pelo saldo que será creditado a ele.
+Uma nova tela será aberta onde ele poderá escolher o valor e a forma de pagamento (cartão) que ele usará para pagar pelo saldo que será creditado a ele.  
+
 <img src="./.attachments/image-21cf73e6-392d-43be-ae99-ff31310f322f.png" width="240">   <img src="./.attachments/image-2850a781-6f2b-484e-96ff-3e1477169d3a.png" width="240">  <img src="./.attachments/image-e206a66d-4444-4cad-88f4-89950093ff5a.png" width="240">  
 
 - **Atenção: os valores que são apresentados na tela de "adicionar saldo", são definidos na plataforma, dentro do menu "Financeiro > Valores Recarga".** Nessa tela, além de definir os valores para recarga, é possivel definir também os descontos em cada valor, se desejar.
