@@ -41,7 +41,7 @@ Marcar os serviços que o prestador atenderá e clicar em **Gravar Serviços**
 Marcar formas de pagamento, caso tenha alguma que não esteja marcada (em cinza ex.: máquina de cartão) e clique em **Gravar Tipo Pagamento** 
 _Os registros que tem a caixa de seleção desabilitados, não tem dependência com o prestador (clique [**aqui**](https://dev.azure.com/devbasetecnologia/cluber/_wiki/wikis/cluber.wiki/56/Menu-Financeiro?anchor=tipo-pagamento) para mais detalhes) e estarão automaticamente disponíveis para todos._
 
-<img src="./.attachments/image-d5dff2c6-c00f-4c30-a6da-fd08150ff9bb.png  =500x)
+<img src="./.attachments/image-d5dff2c6-c00f-4c30-a6da-fd08150ff9bb.png")
 
 ## 6 - Escolhe tipo de Acerto
 Escolha o tipo de acerto do prestador: **Pós-Pago** ou **Pré-Pago**.
