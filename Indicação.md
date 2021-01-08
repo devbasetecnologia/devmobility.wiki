@@ -163,4 +163,17 @@ Veja exemplo abaixo, de como o amigo indicado receberá a mensagem através do "
 
 ![image](https://user-images.githubusercontent.com/73498763/98558147-d5ebe980-2283-11eb-82d6-c8318c89b2f1.png)
 
+# Histórico de Indicações  
 
+É possível verificar o histórico de indicações que ocorreram no sistema (caso tenha alguma campanha configurada).
+Através do menu: "Marketing > Indicação > Histórico".
+
+![image](https://user-images.githubusercontent.com/73498763/104032080-6a9f9480-51ac-11eb-9ab6-f02097cbb3cb.png)  
+
+Nessa tela é possível verificar as indicações que foram criadas, seus detalhes, e até se foi utilizada ou não o código da indicação.
+
+![image](https://user-images.githubusercontent.com/73498763/104032359-d4b83980-51ac-11eb-80b5-7fadc2f712b9.png)  
+
+Também é possivel verificar mais detalhes através da opção "Ações" que aparece no final da linha de cada indicação, conforme imagem abaixo:
+
+![image](https://user-images.githubusercontent.com/73498763/104032668-3bd5ee00-51ad-11eb-82f0-7d80bca40058.png)
