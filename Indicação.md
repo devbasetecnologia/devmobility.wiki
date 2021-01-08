@@ -14,6 +14,7 @@
     + [Indicação PARA Prestador - Benefício "Crédito" adicionado ao saldo:](#indicação-para-prestador---benefício--crédito--adicionado-ao-saldo-)
 - [Indicação pelo app Passageiro](#indicação-pelo-app-passageiro)
 - [Indicação pelo app Prestador](#indicação-pelo-app-prestador)
+- [Histórico de Indicações](#Histórico-de-Indicações)
 
 # Indicação
 
