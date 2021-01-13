@@ -1,3 +1,5 @@
+- [**-Versão 4.3.1***](#-versão-431)
+
 - [**-Versão 4.3.***](#-versão-43)
   * [Novidades nesta versão - App prestador, App cliente e Painel Admin:](#novidades-nesta-versão---app-prestador-app-cliente-e-painel-admin)
     + [**Funcionalidades Gerais (para Viagens e Entregas)**](#funcionalidades-gerais-para-viagens-e-entregas)
@@ -17,6 +19,16 @@
 - [**Versão 3.2.***](#versão-32)
 - [**Versão 3.1.***](#versão-31)
 - [**Versão 3.0***](#versão-30)
+
+
+# **-Versão 4.3.1***
+## Novidades nesta versão - App prestador, App cliente e Painel Admin:
+### **Funcionalidades Gerais (para Viagens e Entregas)**  
+**- Correções gerais;**  
+**- Melhorias de performance;**  
+**- Inclusão de tela para alteração de termos de uso e políticas de privacidade;**  
+
+
 
 # **-Versão 4.3.***
 ## Novidades nesta versão - App prestador, App cliente e Painel Admin:
