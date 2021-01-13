@@ -27,7 +27,7 @@
 **- Correções gerais;**  
 **- Melhorias de performance;**  
 **- Inclusão de tela para alteração de termos de uso e políticas de privacidade;**  
-
+**- Melhorias na tela de Dashboard Faturamento;**  
 
 
 # **-Versão 4.3.***
