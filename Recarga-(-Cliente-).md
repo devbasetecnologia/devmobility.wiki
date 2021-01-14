@@ -26,8 +26,8 @@ Para que a opção **"Adicionar Saldo"** esteja presente no app do passageiro (c
 ---
 Através do painel do administrador, no menu **Clientes > Listar** utilize os filtros para encontrar o cliente desejado, e clicando no botão **Ações** escolha a opção **Realizar Acerto**.
 Escolha o Tipo de pagamento desejado (não é possível realizar um pagamento por cartão de crédito no painel do administrador), o valor e a operação. Para **ADICIONAR** um saldo a cliente, escolha a operação **Adicionar ao Saldo**.
-Após gravar o cliente terá este valor adicionado ao seu saldo. O vídeo abaixo demonstra o uso desta funcionalidade.
-![pEfHjNu7VB.gif](/.attachments/pEfHjNu7VB-6950bd38-308b-49bd-a8cf-1a0f152952df.gif)
+Após gravar o cliente terá este valor adicionado ao seu saldo.
+
 Caso o saldo esteja negativo anteriormente, a tela irá trazer automaticamente a operação preenchida como **Adicionar ao Saldo** e o valor suficiente para **zerar** o saldo, podendo ser alterado para o valor que o administrador desejar
 
 Esta movimentação ira criar um registro na tabela de saldo do cliente com o Motivo Saldo: **2 - Recarga**, mais informações podem ser encontradas no link a seguir: [Histórico de Saldo](https://dev.azure.com/devbasetecnologia/cluber/_wiki/wikis/cluber.wiki/36/Hist%C3%B3rico-de-Saldo)
