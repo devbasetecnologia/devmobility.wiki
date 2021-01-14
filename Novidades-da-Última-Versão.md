@@ -28,7 +28,7 @@
 **- Melhorias de performance;**  
 **- Inclusão de tela para alteração de termos de uso e políticas de privacidade;**  
 **- Melhorias na tela de Dashboard Faturamento;**  
-
+**- Implementada a geração de log para alteração de solicitação e para funcionalidade de duplicar solicitação;**  
 
 # **-Versão 4.3.***
 ## Novidades nesta versão - App prestador, App cliente e Painel Admin:
