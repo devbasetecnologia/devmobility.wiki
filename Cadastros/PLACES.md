@@ -28,11 +28,11 @@ Uma opção para conseguir a Latitude e longitude, é pesquisar através do Goog
 
 Basta clicar com o botão direito do mouse sobre o lugar deseja no mapa do google, e selecionar a opção "O que há aqui?". Feito isso, abrirá uma "caixa" mais abaixo com as informações. (veja o print abaixo de exemplo)
 
-<img src="./.attachments/image-c94b5fab-f57b-4ca3-82b7-cf734f333134.png" width="400">
+<img src="./.attachments/image-c94b5fab-f57b-4ca3-82b7-cf734f333134.png">
 
 Com essas informações, acesse o menu "Cadastros > Places".
 
-<img src="./.attachments/image-7fa41194-6d59-49eb-9573-37f25f5fd091.png" width="250">
+<img src="./.attachments/image-7fa41194-6d59-49eb-9573-37f25f5fd091.png">
 
 Após acessar essa tela, pesquise/procure o endereço desejado, e clique no ícone para "Editar" o registro (endereço) em questão, conforme exemplo abaixo.
 
