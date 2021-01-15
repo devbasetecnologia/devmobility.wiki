@@ -82,36 +82,36 @@ Para evitar problemas de comunicação e ausência de recebimento de chamadas de
 
 1-	Acesse a tela “Configurar > Apps”
 
-(Atenção: dependo da versão do sistema ou do modelo do aparelho, alguns textos/palavras podem ser um pouco diferentes, por exemplo: “Configurações > Aplicativos”)
+(Atenção: dependo da versão do sistema ou do modelo do aparelho, alguns textos/palavras podem ser um pouco diferentes, por exemplo: “Configurações > Aplicativos”)  
 
 
- <img src="./.attachments/image-3a17d6c8-3a6d-425f-8977-b35ca916109f.png">
+ <img src="./.attachments/image-3a17d6c8-3a6d-425f-8977-b35ca916109f.png">  
 
 
  
-2-	Clique em “Gerenciar apps”
+2-	Clique em “Gerenciar apps”  
 
- <img src="./.attachments/image-d4c02308-18b6-4bf5-bd82-a8b671dd4139.png">
+ <img src="./.attachments/image-d4c02308-18b6-4bf5-bd82-a8b671dd4139.png">  
  
-3-	Após isso, pesquise pelo aplicativo do motorista (ou do cliente), e “clique” nele.
+3-	Após isso, pesquise pelo aplicativo do motorista (ou do cliente), e “clique” nele.  
 
- <img src="./.attachments/image-54c423bb-605f-48c2-bf4e-eecfbbbac56a.png">
+ <img src="./.attachments/image-54c423bb-605f-48c2-bf4e-eecfbbbac56a.png">  
  
-4-	Na próxima tela, clique em “Outras permissões”.
+4-	Na próxima tela, clique em “Outras permissões”.  
 
- <img src="./.attachments/image-00bc57b4-35b3-4989-a429-b82a914e66e2.png">
-
- 
-5-	Localizar as opções “Mostrar na Tela de bloqueio” e “Mostrar janelas pop-up enquanto executar em segundo plano”
-
- <img src="./.attachments/image-1b94b195-55f9-4591-9a60-57e7c399cf8e.png">
+ <img src="./.attachments/image-00bc57b4-35b3-4989-a429-b82a914e66e2.png">  
 
  
-6-	E marcar ambas opções “Mostrar na Tela de bloqueio” e “Mostrar janelas pop-up enquanto executar em segundo plano” (conforme imagem abaixo)
+5-	Localizar as opções “Mostrar na Tela de bloqueio” e “Mostrar janelas pop-up enquanto executar em segundo plano”  
 
- <img src="./.attachments/image-a6a730fd-f594-414c-b41c-e8732fe660d4.png">
+ <img src="./.attachments/image-1b94b195-55f9-4591-9a60-57e7c399cf8e.png">  
 
-## **Permissão para o app acessar o local do dispositivo**
+ 
+6-	E marcar ambas opções “Mostrar na Tela de bloqueio” e “Mostrar janelas pop-up enquanto executar em segundo plano” (conforme imagem abaixo)  
+
+ <img src="./.attachments/image-a6a730fd-f594-414c-b41c-e8732fe660d4.png">  
+
+## **Permissão para o app acessar o local do dispositivo**  
 
 ***Leia mais informações no tópico: [Permissão para o app acessar o local do dispositivo](/Permissão-para-o-app-acessar-o-local-do-dispositivo).***
 
