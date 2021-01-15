@@ -10,8 +10,8 @@ Atenção: O Antifraude trata-se de uma função opcional. Para ativar, é neces
 - Contratar o **pacote "C"** na empresa CPF.CNPJ. Através desse link: https://www.cpfcnpj.com.br/pacotes.html#cpf   
 O valor é R$ 0,17 centavos por consulta.
 
-- Ou se preferir, pode fazer uma contratação diretamente com a DevBase. Nesse caso, utilizamos os serviços da empresa **"NewDbase"**.   
-O valor também é R$ 0,17 centavos por consulta. Caso faça a contratação com a NewDbase, esse valor será adicionado na mensalidade da sua plataforma, conforme utilização.
+- Ou se preferir, pode fazer uma contratação diretamente com a DevBase. Nesse caso, utilizamos os serviços da empresa **"NewDbase"**. O valor também é R$ 0,17 centavos por consulta.  
+Caso faça a contratação com a NewDbase, esse valor será adicionado na mensalidade da sua plataforma, conforme quantidade de utilização (consultas).
 
 Após contratado o serviço e configurado na plataforma, será possivel escolher entre uma validação "livre", "média" ou "Severa" 
 
