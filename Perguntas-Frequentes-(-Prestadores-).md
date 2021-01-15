@@ -92,24 +92,33 @@ Para evitar problemas de comunicação e ausência de recebimento de chamadas de
 2-	Clique em “Gerenciar apps”  
 
  <img src="./.attachments/image-d4c02308-18b6-4bf5-bd82-a8b671dd4139.png">  
+
  
 3-	Após isso, pesquise pelo aplicativo do motorista (ou do cliente), e “clique” nele.  
 
+
  <img src="./.attachments/image-54c423bb-605f-48c2-bf4e-eecfbbbac56a.png">  
+
  
 4-	Na próxima tela, clique em “Outras permissões”.  
 
+
  <img src="./.attachments/image-00bc57b4-35b3-4989-a429-b82a914e66e2.png">  
+
 
  
 5-	Localizar as opções “Mostrar na Tela de bloqueio” e “Mostrar janelas pop-up enquanto executar em segundo plano”  
 
+
  <img src="./.attachments/image-1b94b195-55f9-4591-9a60-57e7c399cf8e.png">  
 
+
  
-6-	E marcar ambas opções “Mostrar na Tela de bloqueio” e “Mostrar janelas pop-up enquanto executar em segundo plano” (conforme imagem abaixo)  
+6-	E marcar ambas opções “Mostrar na Tela de bloqueio” e “Mostrar janelas pop-up enquanto executar em segundo plano” (conforme imagem abaixo) 
+ 
 
  <img src="./.attachments/image-a6a730fd-f594-414c-b41c-e8732fe660d4.png">  
+
 
 ## **Permissão para o app acessar o local do dispositivo**  
 
