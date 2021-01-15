@@ -24,7 +24,7 @@ Se necessário, é possível alterar o tipo validação sempre que desejar, pela
 
 - O **"Modo Severo"** (Validação Severa): Semelhante ao modo médio, porém exige que o cartão seja de titularidade do cliente (não permite cartões de terceiros), ou seja, somente o dono do cartão conseguirá utilizar o cartão, pois os dados do cadastro, precisam ser exatamente conforme os dados que forem validados com a consulta realizada no Antifraude.
  
-**Importante: Qualquer uma das contratações para modalidade Antifraude, fará a consulta apenas 1 vez por usuário. **
+**Importante: Qualquer uma das contratações para modalidade Antifraude, fará a consulta apenas 1 vez por usuário.**  
 Ou seja, após configurado na plataforma, a consulta será feita apenas na primeira vez que os novos usuários cadastrarem o cartão de crédito, ou para os casos de usuários "antigos", a consulta será na primeira vez que for utilizar o cartão após o antifraude estar configurado.
 Se o mesmo usuário cadastrar outros cartões após isso, a consulta não será realizada.  
 
