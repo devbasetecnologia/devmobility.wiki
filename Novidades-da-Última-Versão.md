@@ -1,5 +1,5 @@
+- [**-Versão 4.3.2***](#-versão-432)
 - [**-Versão 4.3.1***](#-versão-431)
-
 - [**-Versão 4.3.***](#-versão-43)
 - [**-Versão 4.2.***](#-versão-42)
 - [**-Versão 4.1.***](#-versão-41)
@@ -9,12 +9,19 @@
 - [**Versão 3.1.***](#versão-31)
 - [**Versão 3.0***](#versão-30)
 
+# **-Versão 4.3.2***  
+## Novidades nesta versão - App prestador, App cliente e Painel Admin:  
+**- Correções gerais;**  
+**- Melhorias de performance;**  
+**- Histórico de Destino;**  
+**- Inclusão da opção de chamar o motorista em viagem de acordo com a distância entre endereço de origem da corrida nova e com o endereço de destino da corrida em curso.  
+Quando o motorista é chamado durante uma corrida, é contado a distancia dele até o destino da corrida em curso, mais a distância deste destino até o endereço de origem da nova corrida;**  
 
 # **-Versão 4.3.1***
 ## Novidades nesta versão - App prestador, App cliente e Painel Admin:
 ### **Funcionalidades Gerais (para Viagens e Entregas)**  
 **- Correções gerais;**  
-**- Melhorias de performance;**  
+**- Melhorias de performance;** 
 **- Inclusão de tela para alteração de termos de uso e políticas de privacidade;**  
 **- Melhorias na tela de Dashboard Faturamento;**  
 **- Implementada a geração de log para alteração de solicitação e para funcionalidade de duplicar solicitação;**  
