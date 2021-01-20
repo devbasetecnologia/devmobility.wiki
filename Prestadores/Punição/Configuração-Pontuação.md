@@ -116,7 +116,7 @@ Nessa tela, além da relação de pontos recebidos por cada solicitação, é po
 # **Configuração da Suspensão**
 
 Para configurar como serão realizadas as suspensões baseadas nas pontuações que foram explicadas acima, é necessário acessar o menu **"Prestadores > Punição > Configuração Suspensões"**.
-Verifique as explicações sobre essa tela na nossa wiki especifica sobre [**Configuração Suspensões, ou clique aqui**](/Prestadores/Punição/Configuração-Suspensões).
+Verifique as explicações sobre essa tela na nossa wiki especifica sobre [**Configuração Suspensões, ou clique aqui**](https://github.com/devbasetecnologia/devmobility/wiki/Configura%C3%A7%C3%A3o-Suspens%C3%B5es).
 
 .
 .
