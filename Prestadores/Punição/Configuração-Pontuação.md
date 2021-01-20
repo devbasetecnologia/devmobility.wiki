@@ -8,7 +8,7 @@
 Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/pk2umLmv2Ng)
 
 
-- **Atenção:** *caso o menu **Punição** e seus "submenus" ainda não estejam disponíveis, o admin precisará acessar o menu "Configurações > Sistema", e marcar a opção **"Utiliza Suspensão"**. Verifique a wiki [**Punição**](/Prestadores/Punição).*
+- **Atenção:** *caso o menu **Punição** e seus "submenus" ainda não estejam disponíveis, o admin precisará acessar o menu "Configurações > Sistema", e marcar a opção **"Utiliza Suspensão"**. Verifique a wiki [**Punição**](https://github.com/devbasetecnologia/devmobility/wiki/Puni%C3%A7%C3%A3o).*
 
 # **Configuração Pontuação**
 
