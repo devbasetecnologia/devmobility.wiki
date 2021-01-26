@@ -7,9 +7,10 @@ O sistema permite que seja cadastrado vários Gatesways de Pagamento (se necess�
 Primeiramente é necessário ter um conta Cielo, caso ainda não possua, verifique [a documentação, clicando aqui](https://github.com/devbasetecnologia/devmobility/wiki/Recebimento-via-App-com-Cart%C3%A3o-de-Cr%C3%A9dito).
 Caso já tenha uma conta Cielo, você precisará das informações que constam no e-mail de "Boas Vindas". 
 
-Para configurar, acesse o menu: **"Configurações > API Pagamentos"**
+Para configurar, acesse o menu: **"Configurações > APIs/Integrações > API Pagamentos"**
 
-<img src="./.attachments/image-c9570601-7ddd-4482-bc1b-d8d5696e189a.png" width="200">  
+![image](https://user-images.githubusercontent.com/73498763/105883042-2520fb00-5fe5-11eb-99ea-0323f9fb6e74.png)  
+
 
 
 ## Gravar Configuração de Pagamento 
