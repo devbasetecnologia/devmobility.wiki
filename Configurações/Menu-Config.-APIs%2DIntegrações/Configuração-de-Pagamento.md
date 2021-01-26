@@ -9,9 +9,10 @@ Caso já tenha uma conta Cielo, você precisará das informações que constam n
 
 Para configurar, acesse o menu: **"Configurações > API Pagamentos"**
 
-<img src="./.attachments/image-c9570601-7ddd-4482-bc1b-d8d5696e189a.png" width="200">
+<img src="./.attachments/image-c9570601-7ddd-4482-bc1b-d8d5696e189a.png" width="200">  
 
-##Gravar Configuração de Pagamento 
+
+## Gravar Configuração de Pagamento 
 
  Tela para configuração das chaves do Gateway de Pagamento Cielo, inclusive com chaves diferentes para cada filial, se configuradas. 
 **Atenção: OS OUTROS GATEWAYS CADASTRADOS AINDA NÃO ESTÃO INTEGRADOS E NÃO FUNCIONAM NO SISTEMA, SOMENTE A OPÇÃO CIELO ESTÁ DISPONÍVEL PARA UTILIZAÇÃO**
