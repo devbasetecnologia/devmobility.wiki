@@ -1,4 +1,6 @@
 - [**API de Integração**](#api-de-integração)
+- [**Calcular Valores de Solicitação de Viagem**](#calcular-valores-de-solicitação-de-viagem)
+- [**Calcular Valores de Solicitação de Entrega**](#calcular-valores-de-solicitação-de-entrega)
 - [**Criação de Solicitação de Viagem**](#criação-de-solicitação-de-viagem)
 - [**Criação de Solicitação de Entrega**](#criação-de-solicitação-de-entrega)
 
