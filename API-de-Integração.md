@@ -60,14 +60,16 @@ JSON de requisição:
 
 Propriedade	|	Tipo	|	Tamanho	|	Obrigatório	|	Descrição	
 |-----------|:-----------|:-----------|:-----------|:-----------|									
-ServicoItemID	|	Inteiro	|		|	Sim	|	O código do serviço desejado.	
+ServicoItemID	|	Inteiro	|		|	Não	|	O código do serviço desejado (opcional, se não informado, serão listados todos os serviços disponíveis.	
 ClienteID	|	Inteiro	|		|	Sim *	|	Obrigatório para acessos de empresa (* Não é necessário informar esse campo se o cadastro de integração for de cliente) 	.
 Latitude	|	Texto	|	20	|	Não	|	Latitude do endereço. ¹	
 Longitude	|	Texto	|	20	|	Não	|	Longitude do endereço. ¹	
 EnderecoOrigem	|	Texto	|	300	|	Sim	|		
 ListaDestinoCidade	|	List<EnderecoDestino>	|		|	Sim	|	Lista de destinos. Obrigatória a informação de ao menos 1 destino.	
-									
-									
+
+
+¹ Se latitude/longitude não forem informadas, serão definidas automaticamente com base nas informações do endereço.									
+
 ## EnderecoDestino									
 Propriedade	|	Tipo	|	Tamanho	|	Obrigatório	|	Descrição	Propriedade
 |-----------|:-----------|:-----------|:-----------|:-----------|							
@@ -113,6 +115,108 @@ Ex. de retorno com erro:
 ```
 {
     "message": "Endereço de origem não econtrado. Por favor, informe um endereço de origem válido."
+}
+```
+
+# **Calcular Valores de Solicitação de Entrega**
+
+URL: [https://webapiexterna-{NOMEAPP}.azurewebsites.net/api/External/CalcularValoresEntrega](https://webapiexterna-NOMEAPP.azurewebsites.net/api/External/CalcularValoresEntrega)
+Méotodo: POST
+
+Ex. de consumo:
+
+Header: 
+```
+POST /api/External/CalcularValoresEntrega HTTP/1.1
+Host: webapiexterna-cluber2.azurewebsites.net
+Authorization: Basic aHDCQHNlVXNyVDV0OkcqT1U2czQwOCYldXNrMHMkIypnY2xqZg==
+Content-Type: application/json
+Cookie: ARRAffinity=0de3dfe0f956df48d150a3cc8506c1efae6a5e5a5e673891639f0556803020f3
+```
+JSON de requisição:
+```
+{
+    "ClienteID":"1",
+    "ServicoItemID":"201",
+    "EnderecoOrigem":"R. Tv. 1, 61 - Leblon, Catalão - GO, Brasil",
+    "AgrupamentoVeiculoID":"2",
+    "ListaDestinoCidade":[
+    {
+        "Endereco": "Rua João Boaventura, 217, São João, Catalão - GO, 75703-260, Brasil",
+        "Peso":"1",
+        "AlturaCM":"1",
+        "LarguraCM":"1",
+        "ComprimentoCM":"1"
+    }]
+}
+```
+
+## ParamCalculoValores
+
+Propriedade	|	Tipo	|	Tamanho	|	Obrigatório	|	Descrição	
+|-----------|:-----------|:-----------|:-----------|:-----------|									
+ClienteID	|	Inteiro	|		|	Sim *	|	Obrigatório para acessos de empresa (* Não é necessário informar esse campo se o cadastro de integração for de cliente).
+ServicoItemID	|	Inteiro	|		|	Não	|	O código do serviço desejado (opcional, se não informado, serão listados todos os serviços disponíveis).	
+AgrupamentoVeiculoID	|	Inteiro	|		|	Sim	|	O código do agrupamento de veículos.	
+Latitude	|	Texto	|	20	|	Não	|	Latitude do endereço. ¹	
+Longitude	|	Texto	|	20	|	Não	|	Longitude do endereço. ¹	
+EnderecoOrigem	|	Texto	|	300	|	Sim	|		
+ListaDestinoCidade	|	List<EnderecoDestino>	|		|	Sim	|	Lista de destinos. Obrigatória a informação de ao menos 1 destino.	
+
+
+¹ Se latitude/longitude não forem informadas, serão definidas automaticamente com base nas informações do endereço.									
+
+## EnderecoDestino									
+Propriedade	|	Tipo	|	Tamanho	|	Obrigatório	|	Descrição	Propriedade
+|-----------|:-----------|:-----------|:-----------|:-----------|							
+Endereco	|	Texto	|	300	|	Sim	|	Logradouro com número.
+Latitude	|	Texto	|	20	|	Não	|	Latitude do endereço. ¹	
+Longitude	|	Texto	|	20	|	Não	|	Longitude do endereço. ¹	
+Peso	|	Decimal	|	15,3	|	Sim	|	Peso da mercadoria	
+AlturaCM	|	Inteiro	|		|	Sim ¹		|	Altura da mercadoria	
+LarguraCM	|	Inteiro	|		|	Sim ¹		|	Largura da mercadoria	
+ComprimentoCM	|	Inteiro	|		|	Sim ¹		|	Comprimento da mercadoria	
+
+¹ Obrigatórios caso o serviço esteja parametrizado para exigir informação das medidas.
+
+
+¹ Se latitude/longitude não forem informadas, serão definidas automaticamente com base nas informações do endereço.
+
+Ex. de retorno bem sucedido:
+
+## Status: <font color="green">201</font> Created
+```
+{
+    "RetornoCalculoValores": {
+        "Latitude": "-18.1498",
+        "Longitude": "-47.93871",
+        "EnderecoOrigem": "Travessa Um, Residencial Leblon, Catalão - GO, 75703-490, Brasil",
+        "ListaDestinoCidade": [
+            {
+                "Endereco": "Rua João Boaventura, 217, São João, Catalão - GO, 75703-260, Brasil",
+                "Peso": 1.0,
+                "AlturaCM": null,
+                "LarguraCM": null,
+                "ComprimentoCM": null,
+                "Latitude": "-18.16483",
+                "Longitude": "-47.94152"
+            }
+        ],
+        "ListaServicoValor": [
+            {
+                "ServicoItemID": 201,
+                "Valor": 24.67
+            }
+        ]
+    }
+}
+```
+
+Ex. de retorno com erro:
+## Status: <font color="red">400</font> Bad Request
+```
+{
+    "message": "Veículos não compatíveis com a carga definida. Por favor verifique os volumes (tamanho/peso/quantidade) e tente novamente."
 }
 ```
 
