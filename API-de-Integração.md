@@ -28,6 +28,95 @@ Todo consumo da webapi deve ser realizado acompanhando do envio das credenciais 
 
 <IMG  src="https://i.stack.imgur.com/8B6Dh.png"/>
 
+# **Calcular Valores de Solicitação de Viagem**
+
+URL: [https://webapiexterna-{NOMEAPP}.azurewebsites.net/api/External/CalcularValoresViagem](https://webapiexterna-NOMEAPP.azurewebsites.net/api/External/CalcularValoresViagem)
+Méotodo: POST
+
+Ex. de consumo:
+
+Header: 
+```
+POST /api/External/CalcularValoresViagem HTTP/1.1
+Host: webapiexterna-cluber2.azurewebsites.net
+Authorization: Basic aHDCQHNlVXNyVDV0OkcqT1U2czQwOCYldXNrMHMkIypnY2xqZg==
+Content-Type: application/json
+Cookie: ARRAffinity=0de3dfe0f956df48d150a3cc8506c1efae6a5e5a5e673891639f0556803020f3
+```
+JSON de requisição:
+```
+{
+    "ClienteID":"1",
+    "EnderecoOrigem":"R. Tv. 1, 61 - Leblon, Catalão - GO, Brasil",
+    "ListaDestinoCidade":[
+    {
+                "Latitude": "-18.164714",
+                "Longitude": "-47.94141800000001"
+    }]
+}
+```
+
+## ParamCalculoValores
+
+Propriedade	|	Tipo	|	Tamanho	|	Obrigatório	|	Descrição	
+|-----------|:-----------|:-----------|:-----------|:-----------|									
+ServicoItemID	|	Inteiro	|		|	Sim	|	O código do serviço desejado.	
+ClienteID	|	Inteiro	|		|	Sim *	|	Obrigatório para acessos de empresa (* Não é necessário informar esse campo se o cadastro de integração for de cliente) 	.
+Latitude	|	Texto	|	20	|	Não	|	Latitude do endereço. ¹	
+Longitude	|	Texto	|	20	|	Não	|	Longitude do endereço. ¹	
+EnderecoOrigem	|	Texto	|	300	|	Sim	|		
+ListaDestinoCidade	|	List<EnderecoDestino>	|		|	Sim	|	Lista de destinos. Obrigatória a informação de ao menos 1 destino.	
+									
+									
+## EnderecoDestino									
+Propriedade	|	Tipo	|	Tamanho	|	Obrigatório	|	Descrição	Propriedade
+|-----------|:-----------|:-----------|:-----------|:-----------|							
+Endereco	|	Texto	|	300	|	Sim	|	Logradouro com número.
+Latitude	|	Texto	|	20	|	Não	|	Latitude do endereço. ¹	
+Longitude	|	Texto	|	20	|	Não	|	Longitude do endereço. ¹	
+
+
+¹ Se latitude/longitude não forem informadas, serão definidas automaticamente com base nas informações do endereço.
+
+Ex. de retorno bem sucedido:
+
+## Status: <font color="green">201</font> Created
+```
+{
+    "RetornoCalculoValores": {
+        "Latitude": "-18.1498",
+        "Longitude": "-47.93871",
+        "EnderecoOrigem": "Travessa Um, Residencial Leblon, Catalão - GO, 75703-490, Brasil",
+        "ListaDestinoCidade": [
+            {
+                "Endereco": "Rua João Boaventura, 217, São João, Catalão - GO, 75703-260, Brasil",
+                "Peso": null,
+                "AlturaCM": null,
+                "LarguraCM": null,
+                "ComprimentoCM": null,
+                "Latitude": "-18.16493",
+                "Longitude": "-47.9415"
+            }
+        ],
+        "ListaServicoValor": [
+            {
+                "ServicoItemID": 1,
+                "Valor": 7.99
+            }
+        ]
+    }
+}
+```
+
+Ex. de retorno com erro:
+## Status: <font color="red">400</font> Bad Request
+```
+{
+    "message": "Endereço de origem não econtrado. Por favor, informe um endereço de origem válido."
+}
+```
+
+
 # **Criação de Solicitação de Viagem**
 
 URL: [https://webapiexterna-{NOMEAPP}.azurewebsites.net/api/External/CriarSolicitacaoViagem](https://webapiexterna-NOMEAPP.azurewebsites.net/api/External/CriarSolicitacaoViagem)
@@ -35,7 +124,7 @@ Méotodo: POST
 
 Ex. de consumo:
 
-Header:
+Header: 
 ```
 POST /api/External/CriarSolicitacaoViagem HTTP/1.1
 Host: webapiexterna-cluber2.azurewebsites.net
