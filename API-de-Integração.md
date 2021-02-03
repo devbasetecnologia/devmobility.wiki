@@ -31,7 +31,7 @@ Todo consumo da webapi deve ser realizado acompanhando do envio das credenciais 
 # **Calcular Valores de Solicitação de Viagem**
 
 URL: [https://webapiexterna-{NOMEAPP}.azurewebsites.net/api/External/CalcularValoresViagem](https://webapiexterna-NOMEAPP.azurewebsites.net/api/External/CalcularValoresViagem)
-Méotodo: POST
+Método: POST
 
 Ex. de consumo:
 
@@ -65,7 +65,7 @@ ClienteID	|	Inteiro	|		|	Sim *	|	Obrigatório para acessos de empresa (* Não é
 Latitude	|	Texto	|	20	|	Não	|	Latitude do endereço. ¹	
 Longitude	|	Texto	|	20	|	Não	|	Longitude do endereço. ¹	
 EnderecoOrigem	|	Texto	|	300	|	Sim	|		
-ListaDestinoCidade	|	List<EnderecoDestino>	|		|	Sim	|	Lista de destinos. Obrigatória a informação de ao menos 1 destino.	
+ListaDestinoCidade	|	List\<EnderecoDestino\>	|		|	Sim	|	Lista de destinos. Obrigatória a informação de ao menos 1 destino.	
 
 
 ¹ Se latitude/longitude não forem informadas, serão definidas automaticamente com base nas informações do endereço.									
@@ -121,7 +121,7 @@ Ex. de retorno com erro:
 # **Calcular Valores de Solicitação de Entrega**
 
 URL: [https://webapiexterna-{NOMEAPP}.azurewebsites.net/api/External/CalcularValoresEntrega](https://webapiexterna-NOMEAPP.azurewebsites.net/api/External/CalcularValoresEntrega)
-Méotodo: POST
+Método: POST
 
 Ex. de consumo:
 
@@ -161,7 +161,7 @@ AgrupamentoVeiculoID	|	Inteiro	|		|	Sim	|	O código do agrupamento de veículos.
 Latitude	|	Texto	|	20	|	Não	|	Latitude do endereço. ¹	
 Longitude	|	Texto	|	20	|	Não	|	Longitude do endereço. ¹	
 EnderecoOrigem	|	Texto	|	300	|	Sim	|		
-ListaDestinoCidade	|	List<EnderecoDestino>	|		|	Sim	|	Lista de destinos. Obrigatória a informação de ao menos 1 destino.	
+ListaDestinoCidade	|	List\<EnderecoDestino\>	|		|	Sim	|	Lista de destinos. Obrigatória a informação de ao menos 1 destino.	
 
 
 ¹ Se latitude/longitude não forem informadas, serão definidas automaticamente com base nas informações do endereço.									
@@ -224,7 +224,7 @@ Ex. de retorno com erro:
 # **Criação de Solicitação de Viagem**
 
 URL: [https://webapiexterna-{NOMEAPP}.azurewebsites.net/api/External/CriarSolicitacaoViagem](https://webapiexterna-NOMEAPP.azurewebsites.net/api/External/CriarSolicitacaoViagem)
-Méotodo: POST
+Método: POST
 
 Ex. de consumo:
 
@@ -275,7 +275,7 @@ Propriedade	|	Tipo	|	Tamanho	|	Obrigatório	|	Descrição
 ServicoItemID	|	Inteiro	|		|	Sim	|	O código do serviço desejado.	
 ClienteID	|	Inteiro	|		|	Sim *	|	Obrigatório para acessos de empresa (* Não é necessário informar esse campo se o cadastro de integração for de cliente) 	.
 enderecoOrigem	|	EnderecoSolicitacao	|		|	Sim	|		
-lstDestino	|	List<EnderecoSolicitacao>	|		|	Sim	|	Lista de destinos. Obrigatória a informação de ao menos 1 destino.	
+lstDestino	|	List\<EnderecoSolicitacao\>	|		|	Sim	|	Lista de destinos. Obrigatória a informação de ao menos 1 destino.	
 DataHoraAgendamento	|	Datahora	|		|	Não	|	Data/hora para agendamento da solicitação. Opcional. Se não informado, a solicitação será executada imediatamente.	
 Valor	|	Decimal	|	15,2	|	Não	|	Se o campo "Valor" não for informado, será calculado automaticamente pelo sistema com base nos parâmetros de preço do serviço.	
 TipoPagamentoID	|	Inteiro	|		|	Sim	|	ID do tipo de pagamento.	
@@ -419,7 +419,7 @@ Propriedade	|	Tipo	|	Tamanho	|	Obrigatório	|	Descrição
 ServicoItemID	|	Inteiro	|		|	Sim	|	O código do serviço desejado.	
 ClienteID	|	Inteiro	|		|	Sim *	|	Obrigatório para acessos de empresa (* Não é necessário informar esse campo se o cadastro de integração for de cliente) 	.
 enderecoOrigem	|	EnderecoSolicitacao	|		|	Sim	|		
-lstDestino	|	List<EnderecoSolicitacao>	|		|	Sim	|	Lista de destinos. Obrigatória a informação de ao menos 1 destino.	
+lstDestino	|	List\<EnderecoSolicitacao\>	|		|	Sim	|	Lista de destinos. Obrigatória a informação de ao menos 1 destino.	
 DataHoraAgendamento	|	Datahora	|		|	Não	|	Data/hora para agendamento da solicitação. Opcional. Se não informado, a solicitação será executada imediatamente.	
 Valor	|	Decimal	|	15,2	|	Não	|	Se o campo "Valor" não for informado, será calculado automaticamente pelo sistema com base nos parâmetros de preço do serviço.	
 TipoPagamentoID	|	Inteiro	|		|	Sim		|	ID do tipo de pagamento.	
@@ -439,7 +439,7 @@ Observacao	|	Texto	|	300	|	Não	|
 NomeContato	|	Texto	|	150	|	Não	|		
 EmailContato	|	Texto	|	100	|	Não	|		
 CelularContato	|	Texto	|	20	|	Não	|		
-lstMercadoria	|	List<Mercadoria>	|		|	Sim *	|	Obrigatoriedade definida de acordo com a parametrização do Serviço. Se não obrigatório, será desconsiderado.	
+lstMercadoria	|	List\<Mercadoria\>	|		|	Sim *	|	Obrigatoriedade definida de acordo com a parametrização do Serviço. Se não obrigatório, será desconsiderado.	
 
 ¹ Se latitude/longitude não forem informadas, serão definidas automaticamente com base nas informações do endereço.
 									
