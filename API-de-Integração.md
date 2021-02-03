@@ -175,14 +175,16 @@ Endereco	|	Texto	|	300	|	Sim	|	Logradouro com número.
 Latitude	|	Texto	|	20	|	Não	|	Latitude do endereço. ¹	
 Longitude	|	Texto	|	20	|	Não	|	Longitude do endereço. ¹	
 Peso	|	Decimal	|	15,3	|	Sim	|	Peso da mercadoria	
-AlturaCM	|	Inteiro	|		|	Sim ¹		|	Altura da mercadoria	
-LarguraCM	|	Inteiro	|		|	Sim ¹		|	Largura da mercadoria	
-ComprimentoCM	|	Inteiro	|		|	Sim ¹		|	Comprimento da mercadoria	
-
-¹ Obrigatórios caso o serviço esteja parametrizado para exigir informação das medidas.
-
+AlturaCM	|	Inteiro	|		|	Sim ²		|	Altura da mercadoria	
+LarguraCM	|	Inteiro	|		|	Sim ²		|	Largura da mercadoria	
+ComprimentoCM	|	Inteiro	|		|	Sim ²		|	Comprimento da mercadoria	
 
 ¹ Se latitude/longitude não forem informadas, serão definidas automaticamente com base nas informações do endereço.
+
+² Obrigatórios caso o serviço esteja parametrizado para exigir informação das medidas.
+
+
+
 
 Ex. de retorno bem sucedido:
 
