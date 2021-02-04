@@ -493,10 +493,22 @@ Ex. de retorno com erro:
 }
 ```
 						
+# **Métodos em desenvolvimento (serão disponibilizados futuramente)**						
 									
-									
+URL: [https://webapiexterna-{NOMEAPP}.azurewebsites.net/api/External/CancelarSolicitacao](https://webapiexterna-NOMEAPP.azurewebsites.net/api/External/CancelarSolicitacao)
+Método: GET
 
+URL: [https://webapiexterna-{NOMEAPP}.azurewebsites.net/api/External/AgrupamentoVeiculo](https://webapiexterna-NOMEAPP.azurewebsites.net/api/External/AgrupamentoVeiculo)
+Método: GET
 
+URL: [https://webapiexterna-{NOMEAPP}.azurewebsites.net/api/External/PagamentoPorServicoItem](https://webapiexterna-NOMEAPP.azurewebsites.net/api/External/PagamentoPorServicoItem)
+Método: GET
+
+URL: [https://webapiexterna-{NOMEAPP}.azurewebsites.net/api/External/PagamentoPorServicoERegiao](https://webapiexterna-NOMEAPP.azurewebsites.net/api/External/PagamentoPorServicoERegiao)
+Método: GET
+
+URL: [https://webapiexterna-{NOMEAPP}.azurewebsites.net/api/External/FormaPagamento](https://webapiexterna-NOMEAPP.azurewebsites.net/api/External/FormaPagamento)
+Método: GET
 
 # Códigos de Erros da API
 
