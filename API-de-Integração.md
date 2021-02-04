@@ -17,6 +17,12 @@ Neste documento o desenvolvedor/analista terá acesso a todos os passos e proces
 
 Sugerimos também que, periodicamente e sempre que for iniciar um desenvolvimento relacionado à criação de solicitações, utilize este portal para acompanhamento de mudanças e versionamento dos produtos de nossa plataforma.
 
+# Autenticação da WebApi
+
+Todo consumo da webapi deve ser realizado acompanhando do envio das credenciais de autenticação. O sistema de autenticação utilizado é o Basic Authentication (Basic Auth), e deve ser feito em uma requisição segura HTTPS (TLS 1.2).
+
+<IMG  src="https://i.stack.imgur.com/8B6Dh.png"/>
+
 # Obtenção de chaves de autenticação
 Suas credencias de autenticação para o ambiente de produção devem ser solicitadas diretamente para o administrador da plataforma.
 
@@ -25,11 +31,6 @@ Suas credencias de autenticação para o ambiente de produção devem ser solici
 - **"TipoPagamentoID"**: ID da forma de pagamento (solicitar ao administrador da plataforma);
 - **"CategoriaMercadoriaID"** (Somente para solicitação de entregas): ID da categoria de mercadoria (solicitar ao administrador da plataforma);
 
-# Autenticação da WebApi
-
-Todo consumo da webapi deve ser realizado acompanhando do envio das credenciais de autenticação. O sistema de autenticação utilizado é o Basic Authentication (Basic Auth), e deve ser feito em uma requisição segura HTTPS (TLS 1.2).
-
-<IMG  src="https://i.stack.imgur.com/8B6Dh.png"/>
 
 # **Calcular Valores de Solicitação de Viagem**
 
