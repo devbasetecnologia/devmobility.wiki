@@ -496,7 +496,7 @@ Ex. de retorno com erro:
 # **Métodos em desenvolvimento (serão disponibilizados futuramente)**						
 									
 URL: [https://webapiexterna-{NOMEAPP}.azurewebsites.net/api/External/CancelarSolicitacao](https://webapiexterna-NOMEAPP.azurewebsites.net/api/External/CancelarSolicitacao)
-Método: GET
+Método: POST
 
 URL: [https://webapiexterna-{NOMEAPP}.azurewebsites.net/api/External/AgrupamentoVeiculo](https://webapiexterna-NOMEAPP.azurewebsites.net/api/External/AgrupamentoVeiculo)
 Método: GET
