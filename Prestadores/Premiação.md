@@ -108,7 +108,8 @@ Veja abaixo um exemplo de alerta.
 
 Após o prestador ter atingido a meta da campanha e recebido o alerta, ele pode acessar o menu "financeiro" em seu app, e clicar sobre o "Saldo", para verificar o extrato e detalhes do saldo. Lá constará a "gratificação" que ele recebeu, conforme imagem abaixo:
 
-<img src="./.attachments/image-d11ac033-a318-4d3d-ab77-f43797082d50.png" width="350">
+<img src="./.attachments/image-d11ac033-a318-4d3d-ab77-f43797082d50.png" width="350">  
+
 
 **Atenção** Informações importantes:
 - A **premiação de cada campanha** é feita apenas **UMA vez por prestador**.  
