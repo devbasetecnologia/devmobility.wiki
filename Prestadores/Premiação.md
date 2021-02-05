@@ -111,7 +111,7 @@ Após o prestador ter atingido a meta da campanha e recebido o alerta, ele pode 
 <img src="./.attachments/image-d11ac033-a318-4d3d-ab77-f43797082d50.png" width="350">
 
 **Atenção** Informações importantes:
-- A **premiação de cada campanha** é feita apenas **UMA vez por prestador**. 
+- A **premiação de cada campanha** é feita apenas **UMA vez por prestador**.  
   **Caso ele seja premiado, ele não participará mais dessa campanha.**
 -  Solicitações realizada com a função **"Corrida Prestador"** (maçaneta), **NÃO são contabilizadas** nas campanhas de premiação.
 
