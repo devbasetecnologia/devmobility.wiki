@@ -3,6 +3,7 @@
 - [**Calcular Valores de Solicitação de Entrega**](#calcular-valores-de-solicitação-de-entrega)
 - [**Criação de Solicitação de Viagem**](#criação-de-solicitação-de-viagem)
 - [**Criação de Solicitação de Entrega**](#criação-de-solicitação-de-entrega)
+- [**Consultar Status da Solicitação**](#consultar-status-da-solicitação)
 - [**Códigos de Erros da API**](#códigos-de-erros-da-api)
 
 # **API de Integração**
@@ -107,6 +108,7 @@ Ex. de retorno bem sucedido:
         "ListaServicoValor": [
             {
                 "ServicoItemID": 1,
+                "ServicoNome": "X",
                 "Valor": 7.99
             }
         ]
@@ -211,6 +213,7 @@ Ex. de retorno bem sucedido:
         "ListaServicoValor": [
             {
                 "ServicoItemID": 201,
+                "ServicoNome": "Entrega Agora",
                 "Valor": 24.67
             }
         ]
@@ -492,6 +495,45 @@ Ex. de retorno com erro:
     }
 }
 ```
+
+# **Consultar Status da Solicitação**
+
+URL: [https://webapiexterna-{NOMEAPP}.azurewebsites.net/api/External/SolicitacaoStatus?solicitacaoID={id}](https://webapiexterna-NOMEAPP.azurewebsites.net/api/External/SolicitacaoStatus={id})
+Método: GET
+
+Ex. de consumo:
+
+Header: 
+```
+GET /api/External/SolicitacaoStatus?solicitacaoID=67563 HTTP/1.1
+Host: webapiexterna-cluber2.azurewebsites.net
+Authorization: Basic NCQhVnpMJnA0Wmo1OjVualBlJretc1QyYQ==
+```
+
+Ex. de retorno bem sucedido:
+
+## Status: <font color="green">201</font> Created
+```
+{
+    "SolicitacaoStatus": {
+        "SolicitacaoID": 10,
+        "TipoSolicitacaoID": 4,
+        "TipoSolicitacaoDesc": "Entrega",
+        "StatusSolicitacaoID": 4,
+        "StatusSolicitacaoDesc": "Solicitação Finalizada"
+    }
+}
+```
+
+Ex. de retorno com erro:
+## Status: <font color="red">400</font> Bad Request
+```
+{
+    "Message": "The request is invalid.",
+    "MessageDetail": "The parameters dictionary contains a null entry for parameter 'solicitacaoID' of non-nullable type 'System.Int64' for method 'System.Net.Http.HttpResponseMessage GetSolicitacaoStatus(Int64)' in 'WebApi.Controllers.ExternalController'. An optional parameter must be a reference type, a nullable type, or be declared as an optional parameter."
+}
+```
+
 						
 # **Métodos em desenvolvimento (serão disponibilizados futuramente)**						
 									
