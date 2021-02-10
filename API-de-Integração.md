@@ -87,7 +87,7 @@ Longitude	|	Texto	|	20	|	Não	|	Longitude do endereço. ¹
 
 Ex. de retorno bem sucedido:
 
-## Status: <font color="green">201</font> Created
+## Status: <font color="green">200</font> OK
 ```
 {
     "RetornoCalculoValores": {
@@ -192,7 +192,7 @@ ComprimentoCM	|	Inteiro	|		|	Sim ²		|	Comprimento da mercadoria
 
 Ex. de retorno bem sucedido:
 
-## Status: <font color="green">201</font> Created
+## Status: <font color="green">200</font> OK
 ```
 {
     "RetornoCalculoValores": {
@@ -512,7 +512,7 @@ Authorization: Basic NCQhVnpMJnA0Wmo1OjVualBlJretc1QyYQ==
 
 Ex. de retorno bem sucedido:
 
-## Status: <font color="green">201</font> Created
+## Status: <font color="green">200</font> OK
 ```
 {
     "SolicitacaoStatus": {
