@@ -1,17 +1,15 @@
-O sistema disponibiliza uma validação feita por CPF no momento do cadastro (contratado através de empresas tercerias). 
-Porém, além desse validação no cadastrado, também é possível utilizar o **"Antifraude"**.
+O sistema disponibiliza uma validação feita por CPF no momento do cadastro (contratado através de empresa terceria). 
+Porém, além dessa validação no cadastrado, também é possível utilizar o **"Antifraude"**.
 
 O sistema "Antifraude" trata-se de uma verificação mais severa. É um conjunto de recursos destinados a aumentar a segurança em pagamentos feitos via gateway de pagamentos (cartão de crédito).
 Nesse tipo de validação antifraude, é consultada mais informações que a validação por CPF faz no momento do cadastro. 
 Essas informações são consultadas no momento em que um cliente realiza o cadastro do cartão de crédito, e são consultados os: dados do cartão, data de aniversário, nome da mãe.
 
-Atenção: O Antifraude trata-se de uma função opcional. Para ativar, é necessário a contratação e configuração de um serviço de validação de CPF. Veja abaixo as duas opções disponíveis.
+Atenção: O Antifraude trata-se de uma função opcional. Para ativar, é necessário a contratação e configuração de um serviço de validação de CPF.
 
-- Contratar o **pacote "C"** na empresa CPF.CNPJ. Através desse link: https://www.cpfcnpj.com.br/pacotes.html#cpf   
-O valor é aproximadamente R$ 0,20 centavos por consulta (confirme no site deles antes de contratar).
-
-- Ou se preferir, pode fazer uma contratação diretamente com a DevBase. Nesse caso, utilizamos os serviços da empresa **"NewDbase"**. O valor é aproximadamente R$ 0,17 centavos por consulta.  
-Caso faça a contratação com a NewDbase, esse valor será adicionado na mensalidade da sua plataforma, conforme quantidade de utilização (consultas).
+- A contratação deve ser feita diretamente com a DevBase. Nesse caso, utilizamos os serviços da empresa **"NewDbase"**.   
+O valor é aproximadamente R$ 0,17 centavos por consulta.  
+Caso faça a contratação, esse valor será adicionado na mensalidade da sua plataforma, conforme quantidade de utilização (consultas).
 
 Após contratado o serviço e configurado na plataforma, será possivel escolher entre uma validação "livre", "média" ou "Severa" 
 
@@ -24,8 +22,7 @@ Se necessário, é possível alterar o tipo validação sempre que desejar, pela
 
 - O **"Modo Severo"** (Validação Severa): Semelhante ao modo médio, porém exige que o cartão seja de titularidade do cliente (não permite cartões de terceiros), ou seja, somente o dono do cartão conseguirá utilizar o cartão, pois os dados do cadastro, precisam ser exatamente conforme os dados que forem validados com a consulta realizada no Antifraude.
  
-**Importante: Qualquer uma das contratações para modalidade Antifraude, fará a consulta apenas 1 vez por usuário.**  
+**Importante: A modalidade Antifraude, fará a consulta apenas 1 vez por usuário.**  
 Ou seja, após configurado na plataforma, a consulta será feita apenas na primeira vez que os novos usuários cadastrarem o cartão de crédito, ou para os casos de usuários "antigos", a consulta será na primeira vez que for utilizar o cartão após o antifraude estar configurado.  
 Se o mesmo usuário cadastrar outros cartões após isso, a consulta não será realizada.  
 
-Lembrando: Modos médio e severo exigem contratação (e respectiva configuração no sistema) do serviço de consulta de documentos "Newdbase" ou do serviço www.cpfcnpj.com.br (pacote C).
