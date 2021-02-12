@@ -6,8 +6,8 @@
 - [**Consultar Status da Solicitação**](#consultar-status-da-solicitação)
 - [**Consultar Agrupamentos de Veículo**](#consultar-agrupamentos-de-veículo)
 - [**Consultar Formas de Pagamento**](#consultar-formas-de-pagamento)
-- [**Consultar Forma de Pagamento por ServicoItem**](#consultar-forma-pagamento-de-pagamento-por-servicoitem)
-- [**Consultar Forma de Pagamento por Serviço e Região**](#consultar-forma-pagamento-de-pagamento-por-serviço-e-região)
+- [**Consultar Forma de Pagamento por ServicoItem**](#consultar-forma-de-pagamento-por-servicoitem)
+- [**Consultar Forma de Pagamento por Serviço e Região**](#consultar-forma-de-pagamento-por-serviço-e-região)
 - [**Códigos de Erros da API**](#códigos-de-erros-da-api)
 
 # **API de Integração**
