@@ -903,7 +903,7 @@ Ex. de retorno com erro:
 
 # Referência
 
-##StatusSolicitacaoID (Viagem)
+## StatusSolicitacaoID (Viagem)
 
 |<font color="#25396C">**Código**</font>|<font color="#25396C">**Descrição**</font>
 |-----------|:-----------|
@@ -918,7 +918,7 @@ Ex. de retorno com erro:
 |<font color="#25396C">**9**</font>   |Cancelado pelo Administrador
 |<font color="#25396C">**10**</font>  |Cancelado pelo Sistema
 
-##StatusSolicitacaoID (Entregas)
+## StatusSolicitacaoID (Entregas)
 
 |<font color="#25396C">**Código**</font>|<font color="#25396C">**Descrição**</font>
 |-----------|:-----------|
