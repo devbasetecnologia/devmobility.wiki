@@ -4,6 +4,10 @@
 - [**Criação de Solicitação de Viagem**](#criação-de-solicitação-de-viagem)
 - [**Criação de Solicitação de Entrega**](#criação-de-solicitação-de-entrega)
 - [**Consultar Status da Solicitação**](#consultar-status-da-solicitação)
+- [**Consultar Agrupamentos de Veículo**](#consultar-agrupamentos-de-veículo)
+- [**Consultar Formas de Pagamento**](#consultar-formas-de-pagamento)
+- [**Consultar Forma de Pagamento por ServicoItem**](#consultar-forma-pagamento-de-pagamento-por-servicoitem)
+- [**Consultar Forma de Pagamento por Serviço e Região**](#consultar-forma-pagamento-de-pagamento-por-serviço-e-região)
 - [**Códigos de Erros da API**](#códigos-de-erros-da-api)
 
 # **API de Integração**
@@ -602,9 +606,9 @@ Método: GET
 
 Propriedade	|	Tipo	|	Tamanho	|	Obrigatório	|	Descrição	
 |-----------|:-----------|:-----------|:-----------|:-----------|									
-ClienteID	|	Inteiro	|		|	Sim 	|	
-servicoItemID	|	Inteiro	|		|	Não 	|	Se informado, lista as formas de pagamento disponíveis para o serviço específico. Se não informado, lsita todas as formas de pagamento de todos os serviços.
-Valor	|	Decimal	|	15,2	|	Não	|	Se informado, só lista a forma de pagamento Saldo em Carteira comportar o valor (i.e., se o valor do saldo for igual ou superior o valor informado).	
+clienteID	|	Inteiro	|		|	Sim 	|	
+servicoItemID	|	Inteiro	|		|	Não 	|	Se informado, lista as formas de pagamento disponíveis para o serviço específico. Se não informado, lista todas as formas de pagamento de todos os serviços.
+valor	|	Decimal	|	15,2	|	Não	|	Se informado, só lista a forma de pagamento Saldo em Carteira comportar o valor (i.e., se o valor do saldo for igual ou superior o valor informado).	
 
 Ex. de consumo:
 
@@ -740,20 +744,121 @@ Ex. de retorno com erro:
     }
 }
 ```
+
+# **Consultar Forma de Pagamento por ServicoItem**
+
+URL: [https://webapiexterna-{NOMEAPP}.azurewebsites.net/api/External/PagamentoPorServicoItem?tipoPagamentoID={id}&servicoItemID={id}&valor={decimal}](https://webapiexterna-NOMEAPP.azurewebsites.net/api/External/PagamentoPorServicoItem)
+Método: GET
+
+## Parâmetros
+
+Propriedade	|	Tipo	|	Tamanho	|	Obrigatório	|	Descrição	
+|-----------|:-----------|:-----------|:-----------|:-----------|									
+tipoPagamentoID	|	Inteiro	|		|	Sim 	|	
+servicoItemID	|	Inteiro	|		|	Não 	|	Se informado, só retorna os detalhes da forma de pagamento se ela estiver ativa para o servicoItem informado. Caso contrário, lista os detalhes se a forma de pagamento estiver aprovada para pelo menos um serviço.
+valor	        |	Decimal	|	15,2	|	Não	|	Se informado, só lista a forma de pagamento Saldo em Carteira comportar o valor (i.e., se o valor do saldo for igual ou superior o valor informado).	
+
+Ex. de consumo:
+
+Header: 
+```
+GET /api/External/PagamentoPorServicoItem?tipoPagamentoID=4&servicoItemID=213&valor=10.23 HTTP/1.1
+Host: webapiexterna-cluber2.azurewebsites.net
+Authorization: Basic NCQhVnpMJnA0Wmo1OjVualBlJretc1QyYQ==
+```
+
+Ex. de retorno bem sucedido:
+
+## Status: <font color="green">200</font> OK
+```
+{
+    "TipoPagamento": {
+        "RecargaAtiva": true,
+        "TipoPagamentoID": 4,
+        "TipoPagamentoDesc": "Maquina de Cartão",
+        "Ativo": true,
+        "DependePrestador": true,
+        "TaxaFixa": 0.00,
+        "TaxaPorcentagem": null,
+        "PossePagamento": null,
+        "Viagem": true,
+        "Entrega": true,
+        "ReceberColetaOuEntrega": "E",
+        "CalcularRetorno": false
+    }
+}
+```
+
+Ex. de retorno com erro:
+## Status: <font color="red">401</font> Unauthorized
+```
+{
+    "error": {
+        "code": 401,
+        "message": "Não Autorizado: Acesso negado devido a credenciais inválidas."
+    }
+}
+```
+
+# **Consultar Forma de Pagamento por Serviço e Região**
+
+URL: [https://webapiexterna-{NOMEAPP}.azurewebsites.net/api/External/PagamentoPorServicoERegiao?tipoPagamentoID={id}&servicoID={id}&regiaoID={id}&clienteID={id}](https://webapiexterna-NOMEAPP.azurewebsites.net/api/External/PagamentoPorServicoERegiao)
+Método: GET
+## Parâmetros
+
+Propriedade	|	Tipo	|	Tamanho	|	Obrigatório	|	Descrição	
+|-----------|:-----------|:-----------|:-----------|:-----------|									
+tipoPagamentoID	|	Inteiro	|		|	Sim 	|	
+servicoID   	|	Inteiro	|		|	Não 	|	Se informado, só retorna os detalhes da forma de pagamento se ela estiver ativa para o serviço informado. Caso contrário, lista os detalhes se a forma de pagamento estiver aprovada para pelo menos um serviço.
+regiaoID    	|	Inteiro	|		|	Não 	|	Se informado, só retorna os detalhes da forma de pagamento se ela estiver ativa para a região informada. Caso contrário, lista os detalhes se a forma de pagamento estiver aprovada em pelo menos uma região.
+clienteID    	|	Inteiro	|		|	Não 	|	Se informado, só retorna os detalhes da forma de pagamento se ela estiver disponível para o cliente informado. Caso contrário, lista os detalhes se a forma de pagamento estiver disponível para pelo menos um cliente.
+
+Ex. de consumo:
+
+Header: 
+```
+GET /api/External/PagamentoPorServicoERegiao?tipoPagamentoID=4&servicoID=1&regiaoID=1&clienteID=314 HTTP/1.1
+Host: webapiexterna-cluber2.azurewebsites.net
+Authorization: Basic NCQhVnpMJnA0Wmo1OjVualBlJretc1QyYQ==
+```
+
+Ex. de retorno bem sucedido:
+
+## Status: <font color="green">200</font> OK
+```
+{
+    "TipoPagamento": {
+        "RecargaAtiva": true,
+        "TipoPagamentoID": 4,
+        "TipoPagamentoDesc": "Maquina de Cartão",
+        "Ativo": true,
+        "DependePrestador": true,
+        "TaxaFixa": 0.00,
+        "TaxaPorcentagem": null,
+        "PossePagamento": null,
+        "Viagem": true,
+        "Entrega": true,
+        "ReceberColetaOuEntrega": "E",
+        "CalcularRetorno": false
+    }
+}
+```
+
+Ex. de retorno com erro:
+## Status: <font color="red">401</font> Unauthorized
+```
+{
+    "error": {
+        "code": 401,
+        "message": "Não Autorizado: Acesso negado devido a credenciais inválidas."
+    }
+}
+```
 						
 # **Métodos em desenvolvimento (serão disponibilizados futuramente)**						
 									
 URL: [https://webapiexterna-{NOMEAPP}.azurewebsites.net/api/External/CancelarSolicitacao](https://webapiexterna-NOMEAPP.azurewebsites.net/api/External/CancelarSolicitacao)
 Método: POST
-
-
-
-URL: [https://webapiexterna-{NOMEAPP}.azurewebsites.net/api/External/PagamentoPorServicoItem](https://webapiexterna-NOMEAPP.azurewebsites.net/api/External/PagamentoPorServicoItem)
-Método: GET
-
-URL: [https://webapiexterna-{NOMEAPP}.azurewebsites.net/api/External/PagamentoPorServicoERegiao](https://webapiexterna-NOMEAPP.azurewebsites.net/api/External/PagamentoPorServicoERegiao)
-Método: GET
-
 
 
 # Códigos de Erros da API
