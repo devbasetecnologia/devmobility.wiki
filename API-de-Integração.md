@@ -3,6 +3,7 @@
 - [**Calcular Valores de Solicitação de Entrega**](#calcular-valores-de-solicitação-de-entrega)
 - [**Criação de Solicitação de Viagem**](#criação-de-solicitação-de-viagem)
 - [**Criação de Solicitação de Entrega**](#criação-de-solicitação-de-entrega)
+- [**Cancelar Solicitação**](#cancelar-solicitação)
 - [**Consultar Status da Solicitação**](#consultar-status-da-solicitação)
 - [**Consultar Agrupamentos de Veículo**](#consultar-agrupamentos-de-veículo)
 - [**Consultar Formas de Pagamento**](#consultar-formas-de-pagamento)
@@ -500,6 +501,49 @@ Ex. de retorno com erro:
 }
 ```
 
+# **Cancelar Solicitação**
+
+URL: [https://webapiexterna-{NOMEAPP}.azurewebsites.net/api/External/CancelarSolicitacao?solicitacaoID={id}&tipo={string}&cancEngano={boolean}&cliNaoEncontrado={boolean}](https://webapiexterna-NOMEAPP.azurewebsites.net/api/External/CancelarSolicitacao)
+Método: POST
+
+## Parâmetros
+
+Propriedade	|	Tipo	|	Tamanho	|	Obrigatório	|	Descrição	
+|-----------|:-----------|:-----------|:-----------|:-----------|									
+solicitacaoID	|	Inteiro	|		|	Sim 	|	
+tipo	|	String	|	1	|	Sim 	|	Indica se o cancelamento foi por iniciativa do Cliente ("C") ou do prestador ("P"). Valores aceitos: "C" ou "P".
+cancEngano	|	Boolean	|		|	Não	|	Indica se o cancelamento foi feito devido ao aceite da solicitação por engano. Considerado apenas em cancelamentos por iniciativa do prestador. Default: false.
+cliNaoEncontrado	|	Boolean	|		|	Não	|	Indica se o cancelamento foi feito devido ao cliente não ter sido encontrado no endereço informado. Considerado apenas em cancelamentos por iniciativa do prestador.Default: false.
+
+
+Ex. de consumo:
+
+Header: 
+```
+POST /api/External/CancelarSolicitacao?solicitacaoID=4&tipo=P&cancEngano=false&cliNaoEncontrado=true HTTP/1.1
+Host: webapiexterna-cluber2.azurewebsites.net
+Authorization: Basic aHDCQHNlVXNyVDV0OkcqT1U2czQwOCYldXNrMHMkIypnY2xqZg==
+Content-Type: application/json
+Cookie: ARRAffinity=0de3dfe0f956df48d150a3cc8506c1efae6a5e5a5e673891639f0556803020f3
+```
+
+Ex. de retorno bem sucedido:
+
+## Status: <font color="green">200</font> OK
+```
+{
+    "message": "OK"
+}
+```
+
+Ex. de outros retornos:
+## Status: <font color="red">404</font> Not Found
+```
+{
+    "message": "Solicitação não encontrada"
+}
+```
+
 # **Consultar Status da Solicitação**
 
 URL: [https://webapiexterna-{NOMEAPP}.azurewebsites.net/api/External/SolicitacaoStatus?solicitacaoID={id}](https://webapiexterna-NOMEAPP.azurewebsites.net/api/External/SolicitacaoStatus={id})
@@ -855,11 +899,6 @@ Ex. de retorno com erro:
 }
 ```
 						
-# **Métodos em desenvolvimento (serão disponibilizados futuramente)**						
-									
-URL: [https://webapiexterna-{NOMEAPP}.azurewebsites.net/api/External/CancelarSolicitacao](https://webapiexterna-NOMEAPP.azurewebsites.net/api/External/CancelarSolicitacao)
-Método: POST
-
 
 # Códigos de Erros da API
 
