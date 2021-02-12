@@ -534,14 +534,219 @@ Ex. de retorno com erro:
 }
 ```
 
+# **Consultar Agrupamentos de Veículo**
+
+URL: [https://webapiexterna-{NOMEAPP}.azurewebsites.net/api/External/AgrupamentoVeiculo](https://webapiexterna-NOMEAPP.azurewebsites.net/api/External/AgrupamentoVeiculo)
+Método: GET
+
+Ex. de consumo:
+
+Header: 
+```
+GET /api/External/AgrupamentoVeiculo HTTP/1.1
+Host: webapiexterna-cluber2.azurewebsites.net
+Authorization: Basic NCQhVnpMJnA0Wmo1OjVualBlJretc1QyYQ==
+```
+
+Ex. de retorno bem sucedido:
+
+## Status: <font color="green">200</font> OK
+```
+{
+    "AgrupamentoVeiculo": [
+        {
+            "AgrupamentoVeiculoID": 1,
+            "AgrupamentoVeiculoDesc": "Moto",
+            "ImagemAgrupamento": "https://sacluber.blob.core.windows.net/imagens/moto-de-entrega-preto.png",
+            "Ativo": true,
+            "Mensagem": "Entrega Expressa (mesmo dia). Pequenos volumes de até 40 x 30 x 30 cm e 20 kg.",
+            "InformaMedidas": false,
+            "InformaPeso": false,
+            "FatorCubagem": 300,
+            "InformaProdutos": false,
+            "ProdutoUnico": false
+        },
+        {
+            "AgrupamentoVeiculoID": 2,
+            "AgrupamentoVeiculoDesc": "Cargas",
+            "ImagemAgrupamento": "https://sacluber.blob.core.windows.net/imagens/truck-preto.png",
+            "Ativo": true,
+            "Mensagem": "Entregas de cargas e pacotes de maior volume/dimensão. Serviços de entrega no mesmo dia, ou dia seguinte (consultar disponibilidade na cidade de origem).",
+            "InformaMedidas": true,
+            "InformaPeso": true,
+            "FatorCubagem": 300,
+            "InformaProdutos": true,
+            "ProdutoUnico": false
+        }
+    ]
+}
+```
+
+Ex. de retorno com erro:
+## Status: <font color="red">401</font> Unauthorized
+```
+{
+    "error": {
+        "code": 401,
+        "message": "Não Autorizado: Acesso negado devido a credenciais inválidas."
+    }
+}
+```
+
+# **Consultar Formas de Pagamento**
+
+URL: [https://webapiexterna-{NOMEAPP}.azurewebsites.net/api/External/FormaPagamento?clienteID={id}&servicoItemID={id}&valor={decimal}](https://webapiexterna-NOMEAPP.azurewebsites.net/api/External/FormaPagamento)
+Método: GET
+
+## Parâmetros
+
+Propriedade	|	Tipo	|	Tamanho	|	Obrigatório	|	Descrição	
+|-----------|:-----------|:-----------|:-----------|:-----------|									
+ClienteID	|	Inteiro	|		|	Sim 	|	
+servicoItemID	|	Inteiro	|		|	Não 	|	Se informado, lista as formas de pagamento disponíveis para o serviço específico. Se não informado, lsita todas as formas de pagamento de todos os serviços.
+Valor	|	Decimal	|	15,2	|	Não	|	Se informado, só lista a forma de pagamento Saldo em Carteira comportar o valor (i.e., se o valor do saldo for igual ou superior o valor informado).	
+
+Ex. de consumo:
+
+Header: 
+```
+GET /api/External/FormaPagamento?clienteID=314&servicoItemID=213&valor=10.23 HTTP/1.1
+Host: webapiexterna-cluber2.azurewebsites.net
+Authorization: Basic NCQhVnpMJnA0Wmo1OjVualBlJretc1QyYQ==
+```
+
+Ex. de retorno bem sucedido:
+
+## Status: <font color="green">200</font> OK
+```
+{
+    "FormaPagamento": [
+        {
+            "BandeiraCartaoImg": null,
+            "objCartaoCredito": null,
+            "TipoPagamentoID": 4,
+            "TipoPagamentoDesc": "Maquina de Cartão",
+            "Ativo": false,
+            "DependePrestador": false,
+            "TaxaFixa": null,
+            "TaxaPorcentagem": null,
+            "PossePagamento": 2,
+            "Viagem": false,
+            "Entrega": false,
+            "ReceberColetaOuEntrega": null,
+            "CalcularRetorno": false
+        },
+        {
+            "BandeiraCartaoImg": null,
+            "objCartaoCredito": null,
+            "TipoPagamentoID": 5,
+            "TipoPagamentoDesc": "Dinheiro",
+            "Ativo": false,
+            "DependePrestador": false,
+            "TaxaFixa": null,
+            "TaxaPorcentagem": null,
+            "PossePagamento": 2,
+            "Viagem": false,
+            "Entrega": false,
+            "ReceberColetaOuEntrega": null,
+            "CalcularRetorno": true
+        },
+        {
+            "BandeiraCartaoImg": null,
+            "objCartaoCredito": null,
+            "TipoPagamentoID": 25,
+            "TipoPagamentoDesc": "Boleto",
+            "Ativo": false,
+            "DependePrestador": false,
+            "TaxaFixa": null,
+            "TaxaPorcentagem": null,
+            "PossePagamento": 3,
+            "Viagem": false,
+            "Entrega": false,
+            "ReceberColetaOuEntrega": null,
+            "CalcularRetorno": false
+        },
+        {
+            "BandeiraCartaoImg": null,
+            "objCartaoCredito": null,
+            "TipoPagamentoID": 26,
+            "TipoPagamentoDesc": "Transferência",
+            "Ativo": false,
+            "DependePrestador": false,
+            "TaxaFixa": null,
+            "TaxaPorcentagem": null,
+            "PossePagamento": 3,
+            "Viagem": false,
+            "Entrega": false,
+            "ReceberColetaOuEntrega": null,
+            "CalcularRetorno": false
+        },
+        {
+            "BandeiraCartaoImg": null,
+            "objCartaoCredito": null,
+            "TipoPagamentoID": 27,
+            "TipoPagamentoDesc": "Maquina de Cartão (pagamento na coleta)",
+            "Ativo": false,
+            "DependePrestador": false,
+            "TaxaFixa": null,
+            "TaxaPorcentagem": null,
+            "PossePagamento": 2,
+            "Viagem": false,
+            "Entrega": false,
+            "ReceberColetaOuEntrega": null,
+            "CalcularRetorno": true
+        },
+        {
+            "BandeiraCartaoImg": null,
+            "objCartaoCredito": null,
+            "TipoPagamentoID": 29,
+            "TipoPagamentoDesc": "Faturado (sem retorno)",
+            "Ativo": false,
+            "DependePrestador": false,
+            "TaxaFixa": null,
+            "TaxaPorcentagem": null,
+            "PossePagamento": 3,
+            "Viagem": false,
+            "Entrega": false,
+            "ReceberColetaOuEntrega": null,
+            "CalcularRetorno": false
+        },
+        {
+            "BandeiraCartaoImg": null,
+            "objCartaoCredito": null,
+            "TipoPagamentoID": 30,
+            "TipoPagamentoDesc": "Faturado (com retorno)",
+            "Ativo": false,
+            "DependePrestador": false,
+            "TaxaFixa": null,
+            "TaxaPorcentagem": null,
+            "PossePagamento": 3,
+            "Viagem": false,
+            "Entrega": false,
+            "ReceberColetaOuEntrega": null,
+            "CalcularRetorno": true
+        }
+    ]
+}
+```
+
+Ex. de retorno com erro:
+## Status: <font color="red">401</font> Unauthorized
+```
+{
+    "error": {
+        "code": 401,
+        "message": "Não Autorizado: Acesso negado devido a credenciais inválidas."
+    }
+}
+```
 						
 # **Métodos em desenvolvimento (serão disponibilizados futuramente)**						
 									
 URL: [https://webapiexterna-{NOMEAPP}.azurewebsites.net/api/External/CancelarSolicitacao](https://webapiexterna-NOMEAPP.azurewebsites.net/api/External/CancelarSolicitacao)
 Método: POST
 
-URL: [https://webapiexterna-{NOMEAPP}.azurewebsites.net/api/External/AgrupamentoVeiculo](https://webapiexterna-NOMEAPP.azurewebsites.net/api/External/AgrupamentoVeiculo)
-Método: GET
+
 
 URL: [https://webapiexterna-{NOMEAPP}.azurewebsites.net/api/External/PagamentoPorServicoItem](https://webapiexterna-NOMEAPP.azurewebsites.net/api/External/PagamentoPorServicoItem)
 Método: GET
@@ -549,8 +754,7 @@ Método: GET
 URL: [https://webapiexterna-{NOMEAPP}.azurewebsites.net/api/External/PagamentoPorServicoERegiao](https://webapiexterna-NOMEAPP.azurewebsites.net/api/External/PagamentoPorServicoERegiao)
 Método: GET
 
-URL: [https://webapiexterna-{NOMEAPP}.azurewebsites.net/api/External/FormaPagamento](https://webapiexterna-NOMEAPP.azurewebsites.net/api/External/FormaPagamento)
-Método: GET
+
 
 # Códigos de Erros da API
 
