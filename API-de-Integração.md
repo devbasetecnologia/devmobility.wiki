@@ -9,6 +9,7 @@
 - [**Consultar Formas de Pagamento**](#consultar-formas-de-pagamento)
 - [**Consultar Forma de Pagamento por ServicoItem**](#consultar-forma-de-pagamento-por-servicoitem)
 - [**Consultar Forma de Pagamento por Serviço e Região**](#consultar-forma-de-pagamento-por-serviço-e-região)
+- [**Referência**](#referência)
 - [**Códigos de Erros da API**](#códigos-de-erros-da-api)
 
 # **API de Integração**
@@ -898,7 +899,45 @@ Ex. de retorno com erro:
     }
 }
 ```
-						
+	
+
+# Referência
+
+StatusSolicitacao (Viagem)
+
+|<font color="#25396C">**Código**</font>|<font color="#25396C">**Descrição**</font>
+|-----------|:-----------|
+|<font color="#25396C">**1**</font>   |Pedido criado
+|<font color="#25396C">**2**</font>   |Aguardando Motorista
+|<font color="#25396C">**3**</font>   |Em Viagem
+|<font color="#25396C">**4**</font>   |Viagem Finalizada
+|<font color="#25396C">**5**</font>   |Cancelado pelo Motorista
+|<font color="#25396C">**6**</font>   |Cancelado pelo Cliente
+|<font color="#25396C">**7**</font>   |Excedeu Tentativas
+|<font color="#25396C">**8**</font>   |Excedeu Raio de atendimento
+|<font color="#25396C">**9**</font>   |Cancelado pelo Administrador
+|<font color="#25396C">**10**</font>  |Cancelado pelo Sistema
+
+StatusSolicitacao (Entregas)
+
+|<font color="#25396C">**Código**</font>|<font color="#25396C">**Descrição**</font>
+|-----------|:-----------|
+|<font color="#25396C">**1**</font>   |Pedido Criado
+|<font color="#25396C">**2**</font>   |Aguardando Coleta
+|<font color="#25396C">**3**</font>   |Em Andamento
+|<font color="#25396C">**4**</font>   |Solicitação Finalizada
+|<font color="#25396C">**5**</font>   |Cancelado pelo Motorista
+|<font color="#25396C">**6**</font>   |Cancelado pelo Cliente
+|<font color="#25396C">**7**</font>   |Buscando Motorista
+|<font color="#25396C">**8**</font>   |Procurando Motorista
+|<font color="#25396C">**9**</font>   |Cancelado pelo Administrador
+|<font color="#25396C">**10**</font>  |Cancelado pelo Sistema
+|<font color="#25396C">**11**</font>  |Aguardando Confirmação
+|<font color="#25396C">**12**</font>  |Aguardando Pagamento
+|<font color="#25396C">**13**</font>  |Coleta Não Realizada
+|<font color="#25396C">**14**</font>  |Entrega Não Realizada
+|<font color="#25396C">**15**</font>  |Excluída
+
 
 # Códigos de Erros da API
 
