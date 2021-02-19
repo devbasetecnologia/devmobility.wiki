@@ -17,10 +17,6 @@ Antes de realizar o acerto, é importante escolher o **tipo** de pagamento que �
 
 No vídeo abaixo, encontra-se um exemplo da utilização desta tela:  
 
-[Video](https://i.imgur.com/uTcwm1m.gif)  
-
-![Vcy7q9V6FX.gif](/.attachments/Vcy7q9V6FX-89c6dbf7-e25e-4da1-b19d-a071e0e079f5.gif)   
- 
 <img src="./.attachments/Vcy7q9V6FX-89c6dbf7-e25e-4da1-b19d-a071e0e079f5.gif"> 
 
 Note que o período já foi preenchido ao carregar a tela. É possível alterar o período (e isso alterará o valor) ou apagar o período, permitindo que o valor seja editado.
