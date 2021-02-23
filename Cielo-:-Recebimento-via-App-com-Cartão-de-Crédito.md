@@ -9,7 +9,8 @@
 
 # **Introdução**
 
-O sistema está integrado apenas com o Gateway de Pagamento da Cielo. Para habilitar o recebimento via App com cartão de crédito é necessário ter uma conta na Cielo.
+Essas informações são apenas para clientes "antigos" que utilizam o Gateway de Pagamento da Cielo.
+Atualmente o sistema não opera mais com esse Gateway da Cielo, somente o Gateway da BF Pay (veja documentação sobre a BF Pay nessa wiki).
 
 Obs: a conta deve ser criada a partir de um CNPJ, **contas de pessoa física podem não funcionar corretamente no sistema**.
 
