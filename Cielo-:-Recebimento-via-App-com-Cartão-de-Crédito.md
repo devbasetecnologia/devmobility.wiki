@@ -23,10 +23,12 @@ Você pode verificar a taxa diretamente no site da Cielo **E** até mesmo tentar
 https://www.cielo.com.br/e-commerce/api/
 
 ## **Como faço para criar uma conta na Cielo?**
-R: Basta utilizar o link abaixo e clicar em **"Criar uma conta"**, ou **"Solicitar agora"** (mais abaixo na mesma tela):
+R: **Atenção: conforme orientado mais acima, essas informações são apenas para clientes "antigos" que utilizam o Gateway de Pagamento da Cielo.**
+Atualmente o sistema não opera mais com esse Gateway da Cielo, somente o Gateway da BF Pay (veja documentação sobre a BF Pay nessa wiki).
+
 https://www.cielo.com.br/e-commerce/api/
 
-- **Atenção:** Certifique-se de estar contratando o serviço **"API Cielo e-Commerce NEW COMMERCE"** (veja imagem mais abaixo).
+- **"API Cielo e-Commerce NEW COMMERCE"** (veja imagem mais abaixo).
 
 ## **Após criar a conta o que devo fazer?**
 R: A Cielo pode levar alguns dias para aprovar sua conta. Quando aprovada você receberá um e-mail de boas vindas, que deverá conter o seu número de estabelecimento, Merchant ID e Merchant Key, parecido com a imagem abaixo: 
