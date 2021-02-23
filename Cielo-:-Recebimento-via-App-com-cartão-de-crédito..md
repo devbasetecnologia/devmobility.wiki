@@ -1,3 +1,5 @@
+ **ATENÇÃO: Abaixo segue orientação para clientes que ainda utilizam a Cielo nos Recebimentos via App com cartão de crédito.**
+
 - [**Introdução**](#introdução)
   * [**Qual a taxa da Cielo?**](#qual-a-taxa-da-cielo)
   * [**Como faço para criar uma conta na Cielo?**](#como-faço-para-criar-uma-conta-na-cielo)
