@@ -1,15 +1,11 @@
 # **Introdução**
 
-O sistema está integrado apenas com o Gateway de Pagamento da BF Pay. Para habilitar o recebimento via App com cartão de crédito é necessário ter uma conta na BF Pay.
+Atualmente, o sistema está integrado apenas com o Gateway de Pagamento da BF Pay. Para habilitar o recebimento via App com cartão de crédito é necessário ter uma conta na BF Pay.
 
 Obs: uma conta bancária deve ser vinculada à conta da BF Pay, onde você irá receber o saldo das corridas que foram feitas no cartão de crédito.   
 
 ## **Qual a taxa da BF Pay?**
-R:
-
-as taxas de transação de cartão inicialmente será 3,80%
-
-e a taxa de geração do boleto é de R$ 2,90 por boleto pago
+R: As taxas de transação de cartão inicialmente são de 3,80%. E a taxa de geração do boleto é de R$ 2,90 por boleto pago.
 
 ## **Como faço para criar uma conta na BF Pay?**
 R: Caso tenha interesse, basta criar uma conta nesse link abaixo:
@@ -17,12 +13,14 @@ R: Caso tenha interesse, basta criar uma conta nesse link abaixo:
 https://devbase.bfpay.com.br/criar
 
 
-## Requisitos
+## **Requisitos para utilização do BF Pay**
 
--Utilizar o antifraude
+R: Para utilização do gateway da BF Pay, é necessário que o sistema "Antifraude" esteja cadastrado em sua plataforma.
+Para isso, é preciso ter uma conta com a empresa NewDbase, que é a responsável pelo sistema "Antifraude", pois é ela que faz a verificação de CPF junto a "Receita federal".
+Para saber mais sobre o "antifraude", verifique o topico sobre esse assunto clicando aqui.
 
 ## **Após criar a conta o que devo fazer?**
-R: apenas avisar a gente.
+R: Apenas avisar a gente.
 
 
 ## **Como faço para calcular o saldo do prestador levando em consideração recebimentos em cartão e dinheiro?**
