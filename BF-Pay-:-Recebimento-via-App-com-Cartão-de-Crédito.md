@@ -10,8 +10,9 @@ R: As taxas de transação de cartão inicialmente são de 3,80%. E a taxa de ge
 ## **Como faço para criar uma conta na BF Pay?**
 R: Caso tenha interesse, basta criar uma conta nesse link abaixo:
 
-https://devbase.bfpay.com.br/criar
+https://devbase.bfpay.com.br/criar  
 
+Após criar e se logar, entrar em meus dados e enviar os documentos para análise.
 
 ## **Requisitos para utilização do BF Pay**
 
