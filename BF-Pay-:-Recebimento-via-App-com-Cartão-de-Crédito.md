@@ -49,14 +49,14 @@ Para efetuar uma baixa do saldo, selecione o período que deseja acertar, o moto
 
 ## **Caso a BF Pay solicite algum "Comprovante de Transação" e/ou "Autorização de Pagamento"**
 
-Após algum tempo que a conta Cielo esteja cadastrada e sendo utilizada no sistema, a cielo pode solicitar um "comprovante de transação" ou uma "autorização de pagamento" do sistema, para verificação.
+Você pode em alguma momento precisar de um "comprovante de transação" ou uma "autorização de pagamento" do sistema, para verificação.
 Caso isso aconteça, sugerimos montar um documento word, com o print do "detalhe da solicitação", um print do conteúdo do "análisar rota realizada" dessa solicitação, e o print do "orderID" da mesma solicitação (dentro dos detalhes da solicitação, parte "Pagamento", veja mais abaixo o exemplo)
 
-Além disso, um print da "consulta desse OrderID" direto do painel da Cielo, também pode ser necessário e ajudar.
+Além disso, um print da "consulta desse OrderID" direto do painel da BF Pay, também pode ser necessário e ajudar.
 
 **Como pegar a "Order ID" de uma solicitação** 
 Dentro do detalhe da solicitação, no campo "Pagamento", tem uma coluna "Order ID" que registra essa informação para chamadas em cartão de crédito. 
-Com essa "Order ID" é possível ver/consultar essa transação dentro de sua conta Cielo.
+Com essa "Order ID" é possível ver/consultar essa transação dentro de sua conta BF Pay.
 
 <img src="./.attachments/image-a10a3c35-c143-4339-8079-79ed0aa92d0a.png">
 
