@@ -17,8 +17,9 @@ Após criar e se logar, entrar em meus dados e enviar os documentos para anális
 ## **Requisitos para utilização do BF Pay**
 
 R: Para utilização do gateway da BF Pay, é necessário que o sistema "Antifraude" esteja cadastrado em sua plataforma.
-Para isso, é preciso ter uma conta com a empresa NewDbase, que é a responsável pelo sistema "Antifraude", pois é ela que faz a verificação de CPF junto a "Receita federal".
-O custo é de aproximadamente R$ 0,17 centavos, e o Antifraude precisa estar ligado no modo "Severo".
+Para isso, é preciso ter uma conta com a empresa NewDbase, que é a responsável pelo sistema "Antifraude", pois é ela que faz a verificação de CPF junto a "Receita federal".  
+
+O custo é de aproximadamente R$ 0,17 centavos (por consulta), e o Antifraude precisa estar ligado no modo "Severo".
 Para saber mais sobre o "antifraude", [verifique o topico sobre esse assunto clicando aqui](https://github.com/devbasetecnologia/devmobility/wiki/Antifraude).
 
 ## **Após criar a conta o que devo fazer?**
