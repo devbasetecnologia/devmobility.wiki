@@ -52,7 +52,7 @@ Para efetuar uma baixa do saldo, selecione o período que deseja acertar, o moto
 
 ## **Caso a BF Pay solicite algum "Comprovante de Transação" e/ou "Autorização de Pagamento"**
 
-Você pode em alguma momento precisar de um "comprovante de transação" ou uma "autorização de pagamento" do sistema, para verificação.
+Você pode em algum momento precisar de um "comprovante de transação" ou uma "autorização de pagamento" do sistema, para verificação.
 Caso isso aconteça, sugerimos montar um documento word, com o print do "detalhe da solicitação", um print do conteúdo do "análisar rota realizada" dessa solicitação, e o print do "orderID" da mesma solicitação (dentro dos detalhes da solicitação, parte "Pagamento", veja mais abaixo o exemplo)
 
 Além disso, um print da "consulta desse OrderID" direto do painel da BF Pay, também pode ser necessário e ajudar.
