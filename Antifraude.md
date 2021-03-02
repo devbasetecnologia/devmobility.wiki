@@ -28,6 +28,6 @@ Se o mesmo usuário cadastrar outros cartões após isso, a consulta não será 
 
 **Atenção:** O sistema Antifraude, verifica apenas os cadastros dos Passageiros, não afeta os Prestadores.
 
-Caso o admin da plataforma, queira liberar o antifraude para algum determinado cliente, ela poderá acessar o cadastro desse cliente e marcar a opção ("flag") "Cliente Verificado". Dessa forma esse cliente, será considerado "já verificado" e vai poder adicionar cartões com titular de outras pessoas
+Caso o admin da plataforma, queira liberar o antifraude para algum determinado cliente, ele poderá acessar o cadastro desse cliente e marcar a opção ("flag") "Cliente Verificado". Dessa forma esse cliente, será considerado "já verificado" e vai poder adicionar cartões com titular de outras pessoas
 
 
