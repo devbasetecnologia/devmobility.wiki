@@ -64,8 +64,8 @@ Com essa "Order ID" é possível ver/consultar essa transação dentro de sua co
 <img src="./.attachments/image-a10a3c35-c143-4339-8079-79ed0aa92d0a.png">
 
 
-## **Caso a BF Pay solicite algum "Comprovante de Transação" e/ou "Autorização de Pagamento"**  
+## **Como realizar o saque do saldo da conta BF Pay**  
 
-Para solicitar o saque do saldo da sua conta BF Pay. Basta acessar o menu: "Banking > Transferências > Meios de recebimento cadastrados", conforme o print abaixo:
+Para solicitar o saque do saldo da sua conta BF Pay. Basta acessar o menu: "Banking > Transferências > Meios de recebimento cadastrados" dentro de sua conta (painel da BF Pay), conforme o print abaixo:
 
 ![image](https://user-images.githubusercontent.com/73498763/112692487-ca2d4800-8e5d-11eb-85cb-95a26f7f6002.png)
