@@ -117,20 +117,20 @@ A seguir, será apresentada uma descrição detalhada de cada um dos parâmetros
 
 - Em um exemplo de configuração, temos os seguintes parâmetros:
 
-Preço Mínimo: 12,00
-Preço Base: 4,00
-Preço por km: 1,05
-Preço por Minuto: 0,75
+Preço Mínimo: 12,00  
+Preço Base: 4,00  
+Preço por km: 1,05  
+Preço por Minuto: 0,75  
 
 - Com base nesses parâmetros, o valor da viagem seria:
 
-**Viagem 1: 4,5 km, 11 minutos**.
-Valor calculado pelo sistema: (4,00) + (4,5 * 1,05) + (11 * 0,75) = 16,975
+**Viagem 1: 4,5 km, 11 minutos**.  
+Valor calculado pelo sistema: (4,00) + (4,5 * 1,05) + (11 * 0,75) = 16,975  
 Valor final da corrida: 16,97
 
-**Viagem 2: 2,5 km, 5 minutos**.
-Valor calculado pelo sistema: (4,00) + (2,5 * 1,05) + (5 * 0,75) = 10,375
-Valor final da corrida: 12,00
+**Viagem 2: 2,5 km, 5 minutos**.  
+Valor calculado pelo sistema: (4,00) + (2,5 * 1,05) + (5 * 0,75) = 10,375  
+Valor final da corrida: 10,37
 
 
 9- **Tipo de Repasse**: Define a modalidade de repasse de valor para a plataforma: Porcentagem ou Valor Fixo.
