@@ -9,3 +9,4 @@
 ## **Serviços Profissionais**
 
 ## **Financeiro - Pagamento a prestadores via transferência bancária (TED)**
+**- Funcionalidade que permite fazer o pagamento dos acertos aos prestadores diretamente pelo painel do administrador, via TED. OBS.: Apenas para o gateway BFPAY.**  
