@@ -73,7 +73,7 @@ Para solicitar o saque do saldo da sua conta BF Pay. Basta acessar o menu: "Bank
 
 **A BF Pay não transfere automaticamente para as contas bancárias, é necessário entrar na plataforma da BF Pay e solicitar a transferêncida conforme passos acima.**
 
-## **Taxa para transferência de valores entre contas**
+## **Taxa para transferência de valores entre contas (Titular e Terceiros)**
 
 A BF Pay não cobra taxa para transferir valores para a conta bancária do Titular. Porém, para transferir para outras contas de terceiros (ex. direto para o prestador), será cobrado uma taxa de R$ 2,50 (custo do "TED"). 
 
