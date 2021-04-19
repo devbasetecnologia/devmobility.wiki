@@ -26,8 +26,9 @@ Para isso, é preciso ter uma conta com a empresa NewDbase, que é a responsáve
 O custo é de aproximadamente R$ 0,17 centavos (por consulta), e o Antifraude precisa estar ligado no modo "Severo".
 Para saber mais sobre o "antifraude", [verifique o topico sobre esse assunto clicando aqui](https://github.com/devbasetecnologia/devmobility/wiki/Antifraude).
 
-## **Após criar a conta o que devo fazer?**
-R: Apenas avisar a gente.
+## **Após criar a conta, e enviar os documentos solicitados, o que devo fazer?**
+R: Apenas avisar a gente, para podermos configurar sua plataforma com os dados, assim que a conta for aprovado.   
+Caso a conta não tenha sido aprovada, avisaremos o mais rapido possível, para que providencie a correção.
 
 
 ## **Como faço para calcular o saldo do prestador levando em consideração recebimentos em cartão e dinheiro?**
