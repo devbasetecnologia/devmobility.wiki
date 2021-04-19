@@ -8,7 +8,7 @@ Obs: uma conta bancária deve ser vinculada à conta da BF Pay, onde você irá 
 R: As taxas de transação de cartão inicialmente são de 3,80%. E a taxa de geração do boleto é de R$ 2,90 por boleto pago.
 
 ## **Qual é o prazo para transferência de valores? É possivel solicitar uma "antecipação"?**  
-R: O Prazo de transferência de valores, para sua conta bancária, é de 30 dias. 
+R: O Prazo de transferência de valores, para sua conta bancária, é de 30 dias.   
 Você poderá solicitar uma Antecipação de recebíveis, se desejar, somente após 3 meses de histórico de faturamento. Nesse caso, a BF Pay será responsável pela análise e possível liberação. 
 
 ## **Como faço para criar uma conta na BF Pay?**
