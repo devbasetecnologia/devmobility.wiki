@@ -135,7 +135,7 @@ Se o passageiro marcar "Informar destino depois", não haverá destino informado
 5- **Valida CPF na Receita:** Valida o CPF do cliente e do prestador na receita federal.
 
 - **Obs:** Antes de ativar essa validação, é necessário que seja contratado o serviço de Validação de CPF na receita. Não ative antes de efetivar a contratação.  
-A validação é feita por empresa terceira (NewDbase), mas a contratação é diretamente com nossa equipe DevBase. Veja o [tópico do itens entregáveis](https://github.com/devbasetecnologia/devmobility/wiki/2.-Entreg%C3%A1veis-Para-Customiza%C3%A7%C3%A3o#valida%C3%A7%C3%A3o-de-cpf-opcional). 
+A validação é feita por empresa terceira (NewDbase), mas a contratação é diretamente com nossa equipe DevBase. Veja o [tópico dos "itens entregáveis"](https://github.com/devbasetecnologia/devmobility/wiki/2.-Entreg%C3%A1veis-Para-Customiza%C3%A7%C3%A3o#valida%C3%A7%C3%A3o-de-cpf-opcional). 
 
 6- **Valor Prestador Visível:** Exibe o valor que o prestador terá direito ou irá ganhar na solicitação na tela de chamada (veja abaixo);
 
