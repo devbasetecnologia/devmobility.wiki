@@ -27,8 +27,8 @@ O custo é de aproximadamente R$ 0,17 centavos (por consulta), e o Antifraude pr
 Para saber mais sobre o "antifraude", [verifique o topico sobre esse assunto clicando aqui](https://github.com/devbasetecnologia/devmobility/wiki/Antifraude).
 
 ## **Após criar a conta, e enviar os documentos solicitados, o que devo fazer?**
-R: Apenas avisar a gente, para podermos configurar sua plataforma com os dados, assim que a conta for aprovado.   
-Caso a conta não tenha sido aprovada, avisaremos o mais rapido possível, para que providencie a correção.
+R: Apenas avisar a gente, para podermos configurar sua plataforma com os dados, assim que a conta for aprovada.   
+Caso a conta não tenha sido aprovada, avisaremos o mais rápido possível, para que providencie a correção.
 
 
 ## **Como faço para calcular o saldo do prestador levando em consideração recebimentos em cartão e dinheiro?**
