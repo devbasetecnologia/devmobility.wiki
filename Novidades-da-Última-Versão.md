@@ -1,3 +1,4 @@
+- [**-Versão 4.4.0***](#-versão-440)
 - [**-Versão 4.3.2***](#-versão-432)
 - [**-Versão 4.3.1***](#-versão-431)
 - [**-Versão 4.3.***](#-versão-43)
@@ -8,6 +9,20 @@
 - [**Versão 3.2.***](#versão-32)
 - [**Versão 3.1.***](#versão-31)
 - [**Versão 3.0***](#versão-30)
+
+
+# **-Versão 4.4.0***  
+## Novidades nesta versão - App prestador, App cliente e Painel Admin:  
+## Financeiro:  
+**- Retirada da data inicial da tela de acerto, foi colocado um check para considerar a data inicial se necessário;**  
+**- Novos campos para identificar o responsável pela confirmação do movimento de saldo no histórico de saldo do motorista;**  
+
+## **Financeiro - Pagamento a prestadores via transferência bancária (TED)**
+-  Localizado no menu **Prestadores > Financeiro Prestadores > Pagar Prestadores**, permite fazer o pagamento dos acertos aos prestadores diretamente pelo painel do administrador, via TED. **OBS.: Apenas para o gateway BFPAY.**  
+
+## Maps:  
+**- Implementado directions devbase, uma opção gratuita para calcular a rota, mas com menor precisão;**  
+**- É possível definir agora a ordem de contingência para directions e geocode;**  
 
 # **-Versão 4.3.2***  
 ## Novidades nesta versão - App prestador, App cliente e Painel Admin:  
