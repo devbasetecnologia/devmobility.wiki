@@ -7,6 +7,10 @@ Obs: uma conta bancária deve ser vinculada à conta da BF Pay, onde você irá 
 ## **Qual a taxa da BF Pay?**
 R: As taxas de transação de cartão inicialmente são de 3,80%. E a taxa de geração do boleto é de R$ 2,90 por boleto pago.
 
+## **Qual é o prazo para transferência de valores? É possivel solicitar uma "antecipação"?**  
+R: O Prazo de transferência de valores, para sua conta bancária, é de 30 dias.   
+Você poderá solicitar uma Antecipação de recebíveis, se desejar, somente após 3 meses de histórico de faturamento. Nesse caso, a BF Pay será responsável pela análise e possível liberação. 
+
 ## **Como faço para criar uma conta na BF Pay?**
 R: Caso tenha interesse, basta criar uma conta nesse link abaixo:
 
@@ -16,14 +20,15 @@ Após criar e se logar, entrar em meus dados e enviar os documentos para anális
 
 ## **Requisitos para utilização do BF Pay**
 
-R: Para utilização do gateway da BF Pay, é necessário que o sistema "Antifraude" esteja cadastrado em sua plataforma.
+R: Para utilização do gateway da BF Pay, é necessário que o sistema **"Antifraude" esteja cadastrado em sua plataforma**.
 Para isso, é preciso ter uma conta com a empresa NewDbase, que é a responsável pelo sistema "Antifraude", pois é ela que faz a verificação de CPF junto a "Receita federal".  
 
-O custo é de aproximadamente R$ 0,17 centavos (por consulta), e o Antifraude precisa estar ligado no modo "Severo".
+O custo é de aproximadamente R$ 0,17 centavos (por consulta), e o **Antifraude precisa estar ligado no modo "Severo"**.
 Para saber mais sobre o "antifraude", [verifique o topico sobre esse assunto clicando aqui](https://github.com/devbasetecnologia/devmobility/wiki/Antifraude).
 
-## **Após criar a conta o que devo fazer?**
-R: Apenas avisar a gente.
+## **Após criar a conta, e enviar os documentos solicitados, o que devo fazer?**
+R: Apenas avisar a gente, para podermos configurar sua plataforma com os dados, assim que a conta for aprovada.   
+Caso a conta não tenha sido aprovada, avisaremos o mais rápido possível, para que providencie a correção.
 
 
 ## **Como faço para calcular o saldo do prestador levando em consideração recebimentos em cartão e dinheiro?**
@@ -68,4 +73,12 @@ Com essa "Order ID" é possível ver/consultar essa transação dentro de sua co
 
 Para solicitar o saque do saldo da sua conta BF Pay. Basta acessar o menu: "Banking > Transferências > Meios de recebimento cadastrados" dentro de sua conta (painel da BF Pay), conforme o print abaixo:
 
-![image](https://user-images.githubusercontent.com/73498763/112692487-ca2d4800-8e5d-11eb-85cb-95a26f7f6002.png)
+
+![image](https://user-images.githubusercontent.com/73498763/114883793-9cdc1600-9ddb-11eb-875c-284ec0ed6812.png)
+
+**A BF Pay não transfere automaticamente para as contas bancárias, é necessário entrar na plataforma da BF Pay e solicitar a transferêncida conforme passos acima.**
+
+## **Taxa para transferência de valores entre contas (Titular e Terceiros)**
+
+A BF Pay não cobra taxa para transferir valores para a conta bancária do Titular. Porém, para transferir para outras contas de terceiros (ex. direto para o prestador), será cobrado uma taxa de R$ 2,50 (custo do "TED"). 
+
