@@ -12,9 +12,9 @@
 
 
 # **-Versão 4.4.0***  
-## Novidades nesta versão - App prestador, App cliente e Painel Admin:  
-- Correções gerais;
-- Melhorias de performance;
+### Novidades nesta versão - App prestador, App cliente e Painel Admin:  
+**- Correções gerais;**  
+**- Melhorias de performance;** 
 
 ### Financeiro:  
 **- Retirada da data inicial da tela de acerto, foi colocado um check para considerar a data inicial se necessário;**  
