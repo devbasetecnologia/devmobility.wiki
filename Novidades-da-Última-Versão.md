@@ -20,7 +20,7 @@
 **- Retirada da data inicial da tela de acerto, foi colocado um check para considerar a data inicial se necessário;**  
 **- Novos campos para identificar o responsável pela confirmação do movimento de saldo no histórico de saldo do motorista;**  
 
-### **Financeiro - Pagamento a prestadores via transferência bancária (TED)**
+### Financeiro - Pagamento a prestadores via transferência bancária (TED):
 **- Localizado no menu **Prestadores > Financeiro Prestadores > Pagar Prestadores**, permite fazer o pagamento dos acertos aos prestadores diretamente pelo painel do administrador, via TED. **OBS.: Apenas para o gateway BFPAY.**  
 
 ### Maps:  
