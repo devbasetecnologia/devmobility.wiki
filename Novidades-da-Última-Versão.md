@@ -30,6 +30,15 @@
 ### Configurações:  
 - Tela para execução de tarefas em lote;  
 
+###Melhorias Entregas
+- Novo campo de "Documento Fiscal" para informa NFs.
+- Somente Finaliza entrega se o motorista estiver próximo ao local de destino, configurável a distância permitida.
+- Obrigatório informar o número nos endereços.
+- Acesso adm Empresa/Cliente Conveniado alterar o entregador na coleta e na entrega.
+- Possibilitando duplicar a solicitação de Entrega.
+- Adicionado para admin poder fazer um novo pedido de entrega.
+- No mapa do adm da empresa/cliente conveniado, mostrar somente o serviço da empresa em questão. E mostrar somente os pedidos dessa empresa.
+ 
 # **-Versão 4.3.2***  
 ## Novidades nesta versão - App prestador, App cliente e Painel Admin:  
 **- Correções gerais;**  
@@ -37,16 +46,6 @@
 **- Histórico de Destino;**  
 **- Inclusão da opção de chamar o motorista em viagem de acordo com a distância entre endereço de origem da corrida nova e com o endereço de destino da corrida em curso.  
 Quando o motorista é chamado durante uma corrida, é contado a distancia dele até o destino da corrida em curso, mais a distância deste destino até o endereço de origem da nova corrida;** 
-
-**Melhorias Entregas**
-* Novo campo de "Documento Fiscal" para informa NFs.
-* Somente Finaliza entrega se o motorista estiver próximo ao local de destino, configurável a distância permitida.
-* Obrigatório informar o número nos endereços.
-* Acesso adm Empresa/Cliente Conveniado alterar o entregador na coleta e na entrega.
-* Possibilitando duplicar a solicitação de Entrega.
-* Adicionado para admin poder fazer um novo pedido de entrega.
-* No mapa do adm da empresa/cliente conveniado, mostrar somente o serviço da empresa em questão. E mostrar somente os pedidos dessa empresa.
- 
 
 # **-Versão 4.3.1***
 ## Novidades nesta versão - App prestador, App cliente e Painel Admin:
