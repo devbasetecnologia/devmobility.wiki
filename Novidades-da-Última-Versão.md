@@ -27,6 +27,9 @@
 **- Implementado directions devbase, uma opção gratuita para calcular a rota, mas com menor precisão;**  
 **- É possível definir agora a ordem de contingência para directions e geocode;**  
 
+### Configurações:
+**- Tela para execução de tarefas em lote;
+
 # **-Versão 4.3.2***  
 ## Novidades nesta versão - App prestador, App cliente e Painel Admin:  
 **- Correções gerais;**  
