@@ -30,7 +30,7 @@
 ### Configurações:  
 - Tela para execução de tarefas em lote;  
 
-###Melhorias Entregas
+### Melhorias Entregas
 - Novo campo de "Documento Fiscal" para informa NFs.
 - Somente Finaliza entrega se o motorista estiver próximo ao local de destino, configurável a distância permitida.
 - Obrigatório informar o número nos endereços.
