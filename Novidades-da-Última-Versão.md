@@ -38,7 +38,7 @@
 **- Inclusão da opção de chamar o motorista em viagem de acordo com a distância entre endereço de origem da corrida nova e com o endereço de destino da corrida em curso.  
 Quando o motorista é chamado durante uma corrida, é contado a distancia dele até o destino da corrida em curso, mais a distância deste destino até o endereço de origem da nova corrida;** 
 
-## **Melhorias Entregas**
+**Melhorias Entregas**
 * Novo campo de "Documento Fiscal" para informa NFs.
 * Somente Finaliza entrega se o motorista estiver próximo ao local de destino, configurável a distância permitida.
 * Obrigatório informar o número nos endereços.
