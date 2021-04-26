@@ -24,7 +24,7 @@
 ### Financeiro:  
 - Retirada da data inicial da tela de acerto, foi colocado um check para considerar a data inicial se necessário;  
 - Novos campos para identificar o responsável pela confirmação do movimento de saldo no histórico de saldo do motorista;  
-- Liberada a funcionalidade de cancelamento de operações de acertos/recargas. Na tela de detalhe do acerto, botão Ações > Cancelamento na grid de itens do acerto. Esse botão só aparece nas linhas cujo ítem do acerto esteja com status "Pago" . Caso a forma de pagamento seja cartão de crédito, uma instrução de cancelamento é também enviada automaticamente para o gateway de pagamentos.
+- Liberada a funcionalidade de cancelamento de operações de acertos/recargas. Na tela de detalhe do acerto, botão Ações > Cancelamento na grid de itens do acerto. Esse botão só aparece nas linhas cujo ítem do acerto esteja com status "Pago" . Caso a forma de pagamento seja cartão de crédito, uma instrução de cancelamento é também enviada automaticamente para o gateway de pagamentos;  
 
 - **Recargas/Acerto via boleto bancário**: Funcionalidade de emissão automática de boletos bancários para recargas/acerto de prestadores e recargas de clientes. OBS.: Apenas para o Gateway BFPAY;  
 
