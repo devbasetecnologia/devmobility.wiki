@@ -8,3 +8,5 @@ Atualmente nós utilizamos esse sistema como modelo, e customizamos para o clien
 Esta wiki contém detalhes sobre o sistema, manuais, funcionalidades em desenvolvimento e muito mais.
 
 Utilize os menus laterais, para verificar todas as informações referentes ao **"DevMobility"**.
+
+Para saber das novidades e recursos adicionados recentemente, acesse as [novidades da última versão](https://github.com/devbasetecnologia/devmobility/wiki/Novidades-da-%C3%9Altima-Vers%C3%A3o).
