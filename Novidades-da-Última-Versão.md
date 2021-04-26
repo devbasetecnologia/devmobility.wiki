@@ -15,20 +15,20 @@
 ### Novidades nesta versão - App prestador, App cliente e Painel Admin:  
 - Correções gerais;  
 - Melhorias de performance;  
-- Opção para acessar a função para cadastrar novo cliente diretamente pelo menu no painel admin
-- Nova tela para cadastrar os dados para acesso externo
-- Alteração no calculo do repasse, onde a taxa fixa sempre será adicionada integralmente ao repasse para a empresa
-- Ao finalizar a inclusão de uma nova solicitação de viagem, as solicitações agendadas não irão mais aparecer em "Pedidos em andamento" 
-- Nova função para criar solicitações de viagem importando uma planilha
+- Opção para acessar a função para cadastrar novo cliente diretamente pelo menu no painel admin;  
+- Nova tela para cadastrar os dados para acesso externo;  
+- Alteração no calculo do repasse, onde a taxa fixa sempre será adicionada integralmente ao repasse para a empresa;  
+- Ao finalizar a inclusão de uma nova solicitação de viagem, as solicitações agendadas não irão mais aparecer em "Pedidos em andamento";   
+- Nova função para criar solicitações de viagem importando uma planilha;  
 
 ### Financeiro:  
 - Retirada da data inicial da tela de acerto, foi colocado um check para considerar a data inicial se necessário;  
 - Novos campos para identificar o responsável pela confirmação do movimento de saldo no histórico de saldo do motorista;  
 - Liberada a funcionalidade de cancelamento de operações de acertos/recargas. Na tela de detalhe do acerto, botão Ações > Cancelamento na grid de itens do acerto. Esse botão só aparece nas linhas cujo ítem do acerto esteja com status "Pago" . Caso a forma de pagamento seja cartão de crédito, uma instrução de cancelamento é também enviada automaticamente para o gateway de pagamentos.
 
-- **Recargas/Acerto via boleto bancário**: Funcionalidade de emissão automática de boletos bancários para recargas/acerto de prestadores e recargas de clientes. OBS.: Apenas para o Gateway BFPAY.  
+- **Recargas/Acerto via boleto bancário**: Funcionalidade de emissão automática de boletos bancários para recargas/acerto de prestadores e recargas de clientes. OBS.: Apenas para o Gateway BFPAY;  
 
-- **Pagamento a prestadores via transferência bancária (TED)**: Localizado no menu Prestadores > Financeiro Prestadores > Pagar Prestadores, permite fazer o pagamento dos acertos aos prestadores diretamente pelo painel do administrador, via TED. OBS.: Apenas para o Gateway BFPAY.     
+- **Pagamento a prestadores via transferência bancária (TED)**: Localizado no menu Prestadores > Financeiro Prestadores > Pagar Prestadores, permite fazer o pagamento dos acertos aos prestadores diretamente pelo painel do administrador, via TED. OBS.: Apenas para o Gateway BFPAY;     
 
 ### Maps:  
 - Implementado Directions DevBase, uma opção gratuita para calcular a rota (servidor de rotas com boa precisão para distâncias entre um ponto e outro - tempo pode trazer diferenças razoáveis se comparada com as APIs pagas);
@@ -38,18 +38,18 @@
 - Tela para execução de tarefas em lote;  
 
 ### Melhorias Entregas
-- Novo campo de "Documento Fiscal" para informar NF.
-- Somente Finaliza entrega se o motorista estiver próximo ao local de destino, configurável a distância permitida.
-- Obrigatório informar o número nos endereços.
-- Opção no painel admin para Empresa/Cliente Conveniado alterar o entregador na coleta e na entrega.
-- Possibilitando duplicar a solicitação de Entrega.
-- Adicionado para admin poder fazer um novo pedido de entrega.
-- No mapa do admin da empresa/cliente conveniado, mostrar somente o serviço da empresa em questão. E mostrar somente os pedidos dessa empresa.
+- Novo campo de "Documento Fiscal" para informar NF;  
+- Somente Finaliza entrega se o motorista estiver próximo ao local de destino, configurável a distância permitida;  
+- Obrigatório informar o número nos endereços;  
+- Opção no painel admin para Empresa/Cliente Conveniado alterar o entregador na coleta e na entrega;  
+- Possibilitando duplicar a solicitação de Entrega;  
+- Adicionado para admin poder fazer um novo pedido de entrega;  
+- No mapa do admin da empresa/cliente conveniado, mostrar somente o serviço da empresa em questão. E mostrar somente os pedidos dessa empresa;  
 
-### Acesso de administradores com prefil empresa
-- Removido as solicitações agendadas na função de acompanhar solicitações. Essas solicitações foram incluídas em uma função específica 
-- Nova função para acompanhar as solicitações agendadas
-- Novo "DashBoard Empresa", com novas opções para visualizar os gastos totais (diário, semanal, mensal e do período selecionado)
+### Acesso de administradores com perfil empresa
+- Removido as solicitações agendadas na função de acompanhar solicitações. Essas solicitações foram incluídas em uma função específica;  
+- Nova função para acompanhar as solicitações agendadas;  
+- Novo "DashBoard Empresa", com novas opções para visualizar os gastos totais (diário, semanal, mensal e do período selecionado);  
 
 # **-Versão 4.3.2***  
 ## Novidades nesta versão - App prestador, App cliente e Painel Admin:  
