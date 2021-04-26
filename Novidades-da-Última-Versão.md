@@ -22,6 +22,8 @@
 - Nova função para criar solicitações de viagem importando uma planilha;  
 - Alteração nas regras para aplicar multas de cancelamento de viagens, considerando os novos campos de configuração para distância mínima que o prestador precisa se mover em direção ao cliente, distância máxima da origem da solicitação para exibir a opção "Cliente não encontrado" e tempo de espera ao chegar na origem;
 - Possibilidade do administrador estornar a multa de uma solicitação aplicada ao cliente.
+- Distancia e tempo estimado para o prestador chegar até o cliente na tela "Ver Mapa" do painel admin.
+- Administrador responsável pela criação da solicitação criada pelo painel admin fica gravado.
 
 ### Financeiro:  
 - Retirada da data inicial da tela de acerto, foi colocado um check para considerar a data inicial se necessário;  
