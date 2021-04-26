@@ -18,8 +18,6 @@
 - Opção para acessar a função para cadastrar novo cliente diretamente pelo menu no painel admin
 - Nova tela para cadastrar os dados para acesso externo
 - Alteração no calculo do repasse, onde a taxa fixa sempre será adicionada integralmente ao repasse para a empresa
-- No acesso de administradores com prefil empresa, incluído nova função para acompanhar as solicitações agendadas
-- Na função de acompanhar solicitações, acessada pelos administradores com prefil empresa, foi removido as solicitações agendadas
 - Ao finalizar a inclusão de uma nova solicitação de viagem, as solicitações agendadas não irão mais aparecer em "Pedidos em andamento" 
 - Nova função para criar solicitações de viagem importando uma planilha
 
@@ -47,7 +45,12 @@
 - Possibilitando duplicar a solicitação de Entrega.
 - Adicionado para admin poder fazer um novo pedido de entrega.
 - No mapa do admin da empresa/cliente conveniado, mostrar somente o serviço da empresa em questão. E mostrar somente os pedidos dessa empresa.
- 
+
+### Acesso de administradores com prefil empresa
+- Removido as solicitações agendadas na função de acompanhar solicitações. Essas solicitações foram incluídas em uma função específica 
+- Nova função para acompanhar as solicitações agendadas
+- Novo "DashBoard Empresa", com novas opções para visualizar os gastos totais (diário, semanal, mensal e do período selecionado)
+
 # **-Versão 4.3.2***  
 ## Novidades nesta versão - App prestador, App cliente e Painel Admin:  
 **- Correções gerais;**  
