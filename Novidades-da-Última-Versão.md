@@ -15,6 +15,13 @@
 ### Novidades nesta versão - App prestador, App cliente e Painel Admin:  
 - Correções gerais;  
 - Melhorias de performance;  
+- Opção para acessar a função para cadastrar novo cliente diretamente pelo menu no painel admin
+- Nova tela para cadastrar os dados para acesso externo
+- Alteração no calculo do repasse, onde a taxa fixa sempre será adicionada integralmente ao repasse para a empresa
+- No acesso de administradores com prefil empresa, incluído nova função para acompanhar as solicitações agendadas
+- Na função de acompanhar solicitações, acessada pelos administradores com prefil empresa, foi removido as solicitações agendadas
+- Ao finalizar a inclusão de uma nova solicitação de viagem, as solicitações agendadas não irão mais aparecer em "Pedidos em andamento" 
+- Nova função para criar solicitações de viagem importando uma planilha
 
 ### Financeiro:  
 - Retirada da data inicial da tela de acerto, foi colocado um check para considerar a data inicial se necessário;  
