@@ -21,11 +21,9 @@
 - Novos campos para identificar o responsável pela confirmação do movimento de saldo no histórico de saldo do motorista;  
 - Liberada a funcionalidade de cancelamento de operações de acertos/recargas. Na tela de detalhe do acerto, botão Ações > Cancelamento na grid de itens do acerto. Esse botão só aparece nas linhas cujo ítem do acerto esteja com status "Pago" . Caso a forma de pagamento seja cartão de crédito, uma instrução de cancelamento é também enviada automaticamente para o gateway de pagamentos.
 
-### Financeiro - Recargas/Acerto via boleto bancário (Apenas para o Gateway BFPAY):  
-- Funcionalidade de emissão automática de boletos bancários para recargas/acerto de prestadores e recargas de clientes. OBS.: Apenas para o Gateway BFPAY.  
+- **Recargas/Acerto via boleto bancário**: Funcionalidade de emissão automática de boletos bancários para recargas/acerto de prestadores e recargas de clientes. OBS.: Apenas para o Gateway BFPAY.  
 
-### Financeiro - Pagamento a prestadores via transferência bancária (TED) (Apenas para o Gateway BFPAY):  
-- Localizado no menu Prestadores > Financeiro Prestadores > Pagar Prestadores, permite fazer o pagamento dos acertos aos prestadores diretamente pelo painel do administrador, via TED. OBS.: Apenas para o Gateway BFPAY.  
+- **Pagamento a prestadores via transferência bancária (TED)**: Localizado no menu Prestadores > Financeiro Prestadores > Pagar Prestadores, permite fazer o pagamento dos acertos aos prestadores diretamente pelo painel do administrador, via TED. OBS.: Apenas para o Gateway BFPAY.     
 
 ### Maps:  
 - Implementado Directions DevBase, uma opção gratuita para calcular a rota (servidor de rotas com boa precisão para distâncias entre um ponto e outro - tempo pode trazer diferenças razoáveis se comparada com as APIs pagas);
