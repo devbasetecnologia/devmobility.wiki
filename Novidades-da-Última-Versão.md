@@ -21,23 +21,23 @@
 - Novos campos para identificar o responsável pela confirmação do movimento de saldo no histórico de saldo do motorista;  
 
 ### Financeiro - Pagamento a prestadores via transferência bancária (TED):  
-- Localizado no menu Prestadores > Financeiro Prestadores > Pagar Prestadores, permite fazer o pagamento dos acertos aos prestadores diretamente pelo painel do administrador, via TED. OBS.: Apenas para o gateway BFPAY.  
+- Localizado no menu Prestadores > Financeiro Prestadores > Pagar Prestadores, permite fazer o pagamento dos acertos aos prestadores diretamente pelo painel do administrador, via TED. OBS.: Apenas para o Gateway BFPAY.  
 
 ### Maps:  
-- Implementado directions devbase, uma opção gratuita para calcular a rota, mas com menor precisão;  
-- É possível definir agora a ordem de contingência para directions e geocode;  
+- Implementado Directions DevBase, uma opção gratuita para calcular a rota (servidor de rotas com boa precisão para distâncias entre um ponto e outro - tempo pode trazer diferenças razoáveis se comparada com as APIs pagas);
+- Opção para definir a ordem de contingência para as consultas de Directions e Geocode;  
 
 ### Configurações:  
 - Tela para execução de tarefas em lote;  
 
 ### Melhorias Entregas
-- Novo campo de "Documento Fiscal" para informa NFs.
+- Novo campo de "Documento Fiscal" para informar NF.
 - Somente Finaliza entrega se o motorista estiver próximo ao local de destino, configurável a distância permitida.
 - Obrigatório informar o número nos endereços.
-- Acesso adm Empresa/Cliente Conveniado alterar o entregador na coleta e na entrega.
+- Opção no painel admin para Empresa/Cliente Conveniado alterar o entregador na coleta e na entrega.
 - Possibilitando duplicar a solicitação de Entrega.
 - Adicionado para admin poder fazer um novo pedido de entrega.
-- No mapa do adm da empresa/cliente conveniado, mostrar somente o serviço da empresa em questão. E mostrar somente os pedidos dessa empresa.
+- No mapa do admin da empresa/cliente conveniado, mostrar somente o serviço da empresa em questão. E mostrar somente os pedidos dessa empresa.
  
 # **-Versão 4.3.2***  
 ## Novidades nesta versão - App prestador, App cliente e Painel Admin:  
