@@ -50,7 +50,7 @@ Isso pode ser utilizado, por exemplo, quando sabemos que em um determinado ender
 <img src="./.attachments/image-411000b5-f255-423a-81ff-ce145ae3abdc.png">
 
 No exemplo acima, escolhemos primeiramente:
-- a **tabela dinâmica** que será utilizada (lembrando que ela deve ser previamente cadastrada, conforme explicado no tópico [**Tabela   Tarifa Dinâmica**](/Configurações/Tabela-Dinâmica-%2D-Cadastrar-Tarifa).
+- a **tabela dinâmica** que será utilizada (lembrando que ela deve ser previamente cadastrada, conforme explicado no tópico [**Tabela   Tarifa Dinâmica**](https://github.com/devbasetecnologia/devmobility/wiki/Tabela-Din%C3%A2mica-(-Cadastrar-Tarifa-)).
 
 - A **Região** será preenchida automáticamente, conforme a região que a tabela escolhida pertence. Lembrando que o endereço que será escolhido, deve pertencer a essa região.
 
