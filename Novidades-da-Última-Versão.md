@@ -37,6 +37,7 @@
 ### Maps:  
 - Implementado Directions DevBase, uma opção gratuita para calcular a rota (servidor de rotas com boa precisão para distâncias entre um ponto e outro - tempo pode trazer diferenças razoáveis se comparada com as APIs pagas);
 - Opção para definir a ordem de contingência para as consultas de Directions e Geocode;  
+**Atenção**: Essa opção somente estará disponível após os APPs estarem atualizados nos clientes (Prestadores e Passageiros). Além do tempo de aprovação dos APPs pelas lojas, pode ocorrer tambem uma "demora" para que os clientes atualizem em seus aparelhos. Sugerimos que aguardem de uma a duas semanas pelo menos (após a aprovação das lojas), para tentar utilizar essa função.
 
 ### Configurações:  
 - Tela para execução de tarefas em lote;  
