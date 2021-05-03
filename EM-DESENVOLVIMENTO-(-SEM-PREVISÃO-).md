@@ -14,10 +14,10 @@
 ## **Alterações e melhorias**
 * Gravando administrador que criou solicitação web (Exibindo: Detalhe solicitação, relatório e criado relatório excel com a contagem das solicitações);
 * Exibindo Ver mapa mais informações:
-* * Veiculo;
-* * Distância  tempo até a origem do passageiro;
-* * Hora da Solicitação
-* * Endereço origem do passageiro;
+  * Veiculo;
+  * Distância  tempo até a origem do passageiro;
+  * Hora da Solicitação
+  * Endereço origem do passageiro;
 * Adicionado possibilidade de ir até detalhe do prestador pelo ver mapa ao clicar no nome;
 * Ao cancelar solicitação envio de alerta ao painel do administrador;
 * Relatório excel com as conversas do chat e possibilitando visualizar a conversa do chat pelo detalhe da solicitação;
