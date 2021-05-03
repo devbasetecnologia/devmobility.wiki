@@ -8,14 +8,17 @@
 
 ## **Serviços Profissionais**
 
-## **Melhorias Entregas**
-* Novo campo de "Documento Fiscal" para informa NFs.
-* Somente Finaliza entrega se o motorista estiver próximo ao local de destino, configurável a distância permitida.
-* Obrigatório informar o número nos endereços.
-* Acesso adm Empresa/Cliente Conveniado alterar o entregador na coleta e na entrega.
-* Possibilitando duplicar a solicitação de Entrega.
-* Adicionado para admin poder fazer um novo pedido de entrega.
-* No mapa do adm da empresa/cliente conveniado, mostrar somente o serviço da empresa em questão. E mostrar somente os pedidos dessa empresa.
-
 ## **Tela de Excução Função Em Lote**
 * Criado uma nova tela com algumas funções para facilitar algumas situações.
+
+## **Alterações e melhoris**
+* Gravando administrador que criou solicitação web (Exibindo: Detalhe solicitação, relatório e criado relatório excel com a contagem das solicitações);
+* Exibindo Ver mapa mais informações:
+* * Veiculo;
+* * Distância  tempo até a origem do passageiro;
+* * Hora da Solicitação
+* * Endereço origem do passageiro;
+* Adicionado possibilidade de ir até detalhe do prestador pelo ver mapa ao clicar no nome;
+* Ao cancelar solicitação envio de alerta ao painel do administrador;
+* Relatório excel com as conversas do chat e possibilitando visualizar a conversa do chat pelo detalhe da solicitação;
+* Exibir a origem da solicitação no app do motorista (Web, Externo, Android ou IOs);
