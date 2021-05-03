@@ -11,7 +11,7 @@
 ## **Tela de Excução Função Em Lote**
 * Criado uma nova tela com algumas funções para facilitar algumas situações.
 
-## **Alterações e melhoris**
+## **Alterações e melhorias**
 * Gravando administrador que criou solicitação web (Exibindo: Detalhe solicitação, relatório e criado relatório excel com a contagem das solicitações);
 * Exibindo Ver mapa mais informações:
 * * Veiculo;
