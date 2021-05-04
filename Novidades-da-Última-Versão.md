@@ -41,7 +41,7 @@
 - Tela para execução de tarefas em lote;  
 
 ### Melhorias Entregas
-- Novo campo de "Documento Fiscal" para informar NF;  
+- Novo campo de "Documento Fiscal" para informar NF (ativar opção dentro de "Cadastros > Veículos > Agrupamentos");  
 - Somente Finaliza entrega se o motorista estiver próximo ao local de destino, configurável a distância permitida;  
 - Obrigatório informar o número nos endereços;  
 - Opção no painel admin para Empresa/Cliente Conveniado alterar o entregador na coleta e na entrega;  
