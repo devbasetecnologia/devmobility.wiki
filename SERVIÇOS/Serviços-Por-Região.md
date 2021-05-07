@@ -191,14 +191,19 @@ Caso o prestador mais próximo não atender a solicitação e ela for enviada pa
  
 2 e 4- **Percentual de Taxa de Cancelamento (Cliente/Prestador)**: Funciona de acordo com o que for definido no parâmetro Tipo de Taxa de Cancelamento: se no campo Valor da Taxa de Cancelamento estiver definido o valor 5, e no campo Tipo de Taxa de Cancelamento estiver como Porcentagem, o Valor da Taxa de Cancelamento será 5% do valor da corrida. Se Tipo de Taxa de Cancelamento for Valor Fixo, o Valor da Taxa de Cancelamento será de 5 reais, independente do valor da corrida. Note que existe um campo para Cliente e um para Prestador. Configure conforme sua necessidade.
 
-5- **Tempo para Aplicar Taxa de Cancelamento**: Tempo de tolerância em minutos que deve ser ultrapassado para que seja cobrada a taxa de cancelamento do cliente. Esse tempo é considerado apenas para o **cliente (passageiro)**, não se aplica para o prestador.
+5- **Tempo para Aplicar Taxa de Cancelamento**: Tempo de tolerância em minutos que deve ser ultrapassado para que seja cobrada a taxa de cancelamento do cliente. Esse tempo é considerado apenas para o **cliente (passageiro)**, não se aplica para o prestador. 
+Para essa taxa ser aplicada (ou não), também deve ser considerado a distância que é informada no campo "Cancelamento Distância que o Prestador Deve Andar Até Passageiro" que fica na tela de "Configurações > Sistema". Caso esteja abaixo da distância informada, a taxa será aplicada no passageiro (cliente), caso o prestador esteja acima da distância informada, quando o passageiro cancelar (e acima desse tempo também), a taxa será aplicada ao cliente.
 
 
-6- **Tempo Tolerância Espera Retirada Passageiro**:
+6- **Tempo Tolerância Espera Retirada Passageiro**:  Informe nesse campo, o tempo (em minutos) de tolerância de espera que o prestador terá na retirada do passageiro. Caso o prestador cancele após esse tempo, não será cobrado a taxa de cancelamento do prestador e sim do cliente. Se o valor do campo for "0" (zero), essa configuração será "ignorada".
+Para essa taxa ser aplicada, também é necessário considerar o campo "Distância Máxima Prestador Até Passageiro Exibe Cliente Não Encontrado", que fica na tela de "Configurações > Sistema". Somente se o prestador estiver abaixo da distância informada nesse campo, em relação ao local de origem, que será apresentada a opção de "Cliente não encontrado" e assim permitindo que seja marcado, para que a Taxa seja aplicada no cliente.
 
 
 **Importante: além dos campos acima, existem mais dois campos que devem ser preenchidos dentro do menu "Configurações > Sistema"**.
 1- Cancelamento Distância que o Prestador Deve Andar Até Passageiro; 2-Distância Máxima Prestador Até Passageiro Exibe Cliente Não Encontrado.
+Veja a documentação sobre a tela "Configurações Sistema", sobre esses 2 campos.
+
+Abaixo segue algumas orientações:
 	
 - **Distância Máxima Prestador Até Passageiro Exibe Cliente Não Encontrado**: Distância em km do endereço de origem da solicitação para aplicar a taxa de cancelamento. Considerado apenas para o **Prestador**. 
 Se esse campo **não estiver preenchido**, **NÃO** será considerado a opção "Cliente não encontrado no endereço de origem", conforme explicado mais abaixo.
