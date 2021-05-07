@@ -107,6 +107,19 @@ Se o número de prestadores online nessa região e raio informado for menor do q
 <img src="./.attachments/image-1bb8b54f-78b5-4b8e-9302-87b427faabb2.png" width="350">
 
 
+## **Parâmetros para aplicar a Taxa de Cancelamento**
+
+![image](https://user-images.githubusercontent.com/73498763/117462679-474fe080-af25-11eb-8442-946a9c43e641.png)  
+
+- **Cancelamento Distância que o Prestador Deve Andar Até Passageiro:** Informe nesse campo a distância em KMs, que o prestador deve estar em relação ao passageiro, para que a Taxa de cancelamento, por parte do passageiro, seja aplicada. O prestador precisa estar na distância informada (ou menor), para que a taxa de cancelamento seja aplicada no passageiro, caso o passageiro cancele a solicitação.
+Caso o passageiro cancele, e o prestador esteja acima da distância informada, a taxa não será aplicada.
+Essa configuração visa minimizar os casos de taxa que são aplicadas, quando o motorista "não foi até o passageiro", ou mesmo esteja demorando para ir até ele.
+
+
+![image](https://user-images.githubusercontent.com/73498763/117462978-8ed66c80-af25-11eb-9a87-11d5b8381fec.png)  
+
+- **Distância Máxima Prestador Até Passageiro Exibe Cliente Não Encontrado:**
+
 ## **Checks diversos**
 
 <img src="./.attachments/image-a95973f6-7379-4e41-8bbd-c2cf4ccf1a97.png">
