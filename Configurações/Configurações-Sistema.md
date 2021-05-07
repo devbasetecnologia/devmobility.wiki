@@ -3,6 +3,7 @@
   * [**Campos diversos**](#campos-diversos)
   * [**Configurações Agendamento**](#configurações-agendamento)
   * [**Carros apresentados no Mapa do cliente**](#carros-apresentados-no-mapa-do-cliente)
+  * [**Parâmetros para aplicar a Taxa de Cancelamento**](#Parametros-para-aplicar-a-Taxa-de-Cancelamento)
   * [**Checks diversos**](#checks-diversos)
     + [**Fluxo de consulta na abertura dos aplicativos (Splash)**](#fluxo-de-consulta-na-abertura-dos-aplicativos-splash)
 
