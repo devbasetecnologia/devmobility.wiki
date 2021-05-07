@@ -5,7 +5,8 @@ Atualmente, o sistema está integrado apenas com o Gateway de Pagamento da BF Pa
 Obs: uma conta bancária deve ser vinculada à conta da BF Pay, onde você irá receber o saldo das corridas que foram feitas no cartão de crédito.   
 
 ## **Qual a taxa da BF Pay?**
-R: As taxas de transação de cartão inicialmente são de 3,80%. E a taxa de geração do boleto é de R$ 2,90 por boleto pago.
+R: As taxas de transação de cartão inicialmente são de 3,80%. A taxa de geração do boleto é de R$ 2,90 por boleto pago. 
+Quanto a trasnferências para contas de outra titularidade, será cobrado uma taxa de R$ 2,50 (custo do "TED").
 
 ## **Qual é o prazo para transferência de valores? É possivel solicitar uma "antecipação"?**  
 R: O Prazo de transferência de valores, para sua conta bancária, é de 30 dias.   
