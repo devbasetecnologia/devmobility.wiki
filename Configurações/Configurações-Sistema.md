@@ -119,7 +119,7 @@ Essa configuração visa minimizar os casos de taxa que são aplicadas, quando o
 
 ![image](https://user-images.githubusercontent.com/73498763/117462978-8ed66c80-af25-11eb-9a87-11d5b8381fec.png)  
 
-- **Distância Máxima Prestador Até Passageiro Exibe Cliente Não Encontrado:** Informe nesse campo a distância máxima em KMs, que o prestador precisa estar em relação a origem da solicitação (local de embarque do passageiro), para que seja exibido a opção "cliente não encontrado" ao prestador, quando ele cancelar a solicitação, evitando assim que ele receba a taxa por cancelamento.
+- **Distância Máxima Prestador Até Passageiro Exibe Cliente Não Encontrado:** Informe nesse campo a distância máxima em KMs, que o prestador precisa estar em relação a origem da solicitação (local de embarque do passageiro), para que seja exibido a opção "cliente não encontrado" ao prestador, quando ele cancelar a solicitação, evitando assim que ele (prestador) receba a taxa por cancelamento.
 
 ## **Checks diversos**
 
