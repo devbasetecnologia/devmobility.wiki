@@ -184,16 +184,21 @@ Caso o prestador mais próximo não atender a solicitação e ela for enviada pa
 ## **Cancelamento**
 
 
+![image](https://user-images.githubusercontent.com/73498763/117467512-2473fb00-af2a-11eb-88de-9e960cb1f90a.png)
 
-<img src="./.attachments/image-be4a5d18-d482-493b-99a1-e18ed20e23b0.png">
 
-20.	**Tipo de Taxa de Cancelamento (Cliente/Prestador)**: Escolher entre "Porcentagem" ou "Valor Fixo". Note que existe um campo para Cliente e um para Prestador. Porém, não são obrigatórios, escolha apenas no qual será cobrado multa de cancelamento de solicitação, seguindo os demais critérios dos outros campos (ver abaixo)
+1 e 3.	**Tipo de Taxa de Cancelamento (Cliente/Prestador)**: Escolher entre "Porcentagem" ou "Valor Fixo". Note que existe um campo para Cliente e um para Prestador. Porém, não são obrigatórios, escolha apenas no qual será cobrado multa de cancelamento de solicitação, seguindo os demais critérios dos outros campos (ver abaixo)
  
-21.	**Percentual de Taxa de Cancelamento (Cliente/Prestador)**: Funciona de acordo com o que for definido no parâmetro Tipo de Taxa de Cancelamento: se no campo Valor da Taxa de Cancelamento estiver definido o valor 5, e no campo Tipo de Taxa de Cancelamento estiver como Porcentagem, o Valor da Taxa de Cancelamento será 5% do valor da corrida. Se Tipo de Taxa de Cancelamento for Valor Fixo, o Valor da Taxa de Cancelamento será de 5 reais, independente do valor da corrida. Note que existe um campo para Cliente e um para Prestador. Configure conforme sua necessidade.
+2 e 4.	**Percentual de Taxa de Cancelamento (Cliente/Prestador)**: Funciona de acordo com o que for definido no parâmetro Tipo de Taxa de Cancelamento: se no campo Valor da Taxa de Cancelamento estiver definido o valor 5, e no campo Tipo de Taxa de Cancelamento estiver como Porcentagem, o Valor da Taxa de Cancelamento será 5% do valor da corrida. Se Tipo de Taxa de Cancelamento for Valor Fixo, o Valor da Taxa de Cancelamento será de 5 reais, independente do valor da corrida. Note que existe um campo para Cliente e um para Prestador. Configure conforme sua necessidade.
 
-22.	**Tempo para Aplicar Taxa de Cancelamento**: Tempo de tolerância em minutos que deve ser ultrapassado para que seja cobrada a taxa de cancelamento do cliente. Esse tempo é considerado apenas para o **cliente (passageiro)**, não se aplica para o prestador.
+5.	**Tempo para Aplicar Taxa de Cancelamento**: Tempo de tolerância em minutos que deve ser ultrapassado para que seja cobrada a taxa de cancelamento do cliente. Esse tempo é considerado apenas para o **cliente (passageiro)**, não se aplica para o prestador.
 
-23.	**Distância para Aplicar taxa de Cancelamento**: Distância em km do endereço de origem da solicitação para aplicar a taxa de cancelamento. Considerado apenas para o **Prestador**. 
+
+6. **Tempo Tolerância Espera Retirada Passageiro**:
+
+
+**Importante (campo definido dentro do menu "Configurações > Sistema"**.	
+- **Distância para Aplicar taxa de Cancelamento**: Distância em km do endereço de origem da solicitação para aplicar a taxa de cancelamento. Considerado apenas para o **Prestador**. 
 Se esse campo **não estiver preenchido**, **NÃO** será considerado a opção "Cliente não encontrado no endereço de origem", conforme explicado mais abaixo.
 Caso o prestador cancele uma solicitação, e ele esteja **acima da distância informada** nesse campo (ou seja, longe da origem), a taxa será aplicada para o prestador. 
 Caso o prestador cancele uma solicitação, e ele esteja **abaixo da distância informada** nesse campo (ou seja, próximo da origem), será apresentada uma opção "Cliente não encontrado no endereço de origem" (veja mais abaixo), e caso ele marque, a taxa será aplicada para o cliente. Se ele não marcar, NÃO será aplicado a multa para ambos.
