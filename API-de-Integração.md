@@ -12,6 +12,7 @@
 - [**Consultar Cliente**](#Consultar-Cliente)
 - [**Cadastrar Pré-Cliente**](#Cadastrar-Pré-Cliente)
 - [**Excluir Vínculo do Cliente Com a Empresa**](#Excluir-Vínculo-do-Cliente-Com-a-Empresa)
+- [**Status Localização**](Status-Localização)
 - [**Referência**](#referência)
 - [**Códigos de Erros da API**](#códigos-de-erros-da-api)
 
@@ -1045,6 +1046,56 @@ Ex. de retorno com erro:
         "resultado": {
             "codigo": 122,
             "mensagemErro": "ClienteID informado não está vinculado à empresa."
+        }
+    }
+}
+```
+	
+# **Status Localização**
+
+URL: [https://webapiexterna-{NOMEAPP}.azurewebsites.net/api/External/StatusLocalizacao?solicitacaoID={solicitacaoID}](https://webapiexterna-NOMEAPP.azurewebsites.net/api/External/StatusLocalizacao)
+Método: GET
+## Parâmetros
+
+Propriedade	|	Tipo	|	Tamanho	|	Obrigatório	|	Descrição	
+|-----------|:-----------|:-----------|:-----------|:-----------|									
+solicitacaoID   |	Integer |		|	Sim 	|		
+
+Ex. de consumo:
+
+Header: 
+```
+POST /api/External/StatusLocalizacao?solicitacaoID=4102 HTTP/1.1
+Host: webapiexterna-cluber2.azurewebsites.net
+Authorization: Basic NCQhVnpMJnA0Wmo1OjVualBlJretc1QyYQ==
+```
+
+Ex. de retorno bem sucedido:
+
+## Status: <font color="green">201</font> Created
+```
+{
+      "Resultado": {
+        "ok": true,
+        "descricao": "Última Localização",
+        "resultado": {
+            "Latitude": "-22.9948747",
+            "Longitude": "-47.505513"
+        }
+    }
+}
+```
+
+Ex. de retorno com erro:
+## Status: <font color="red">400</font> Bad Request
+```
+{
+     "Resultado": {
+        "ok": false,
+        "descricao": "Verifique a mensagem de erro.",
+        "resultado": {
+            "codigo": 161,
+            "mensagemErro": "SolicitacaoID informado não pertence à empresa."
         }
     }
 }
