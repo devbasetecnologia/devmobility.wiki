@@ -11,6 +11,7 @@
 - [**Consultar Forma de Pagamento por Serviço e Região**](#consultar-forma-de-pagamento-por-serviço-e-região)
 - [**Consultar Cliente**](#Consultar-Cliente)
 - [**Cadastrar Pré-Cliente**](#Cadastrar-Pré-Cliente)
+- [**Excluir Vínculo do Cliente Com a Empresa**](#Excluir-Vínculo-do-Cliente-Com-a-Empresa)
 - [**Referência**](#referência)
 - [**Códigos de Erros da API**](#códigos-de-erros-da-api)
 
@@ -932,7 +933,7 @@ Ex. de retorno bem sucedido:
         "descricao": "Cliente",
         "resultado": {
             "ClienteID": 311,
-            "ClienteNome": "Patric Tararam Ferreira",
+            "ClienteNome": "Cliente Teste 311",
             "Documento": "36677705889"
         }
     }
@@ -998,6 +999,53 @@ Ex. de retorno com erro:
         "ok": false,
         "descricao": "Ocorreu um problema para gravar.",
         "resultado": null
+    }
+}
+```
+	
+# **Excluir Vínculo do Cliente Com a Empresa**
+
+URL: [https://webapiexterna-{NOMEAPP}.azurewebsites.net/api/External/RemoverVinculoEmpresa?clienteID={clienteID}](https://webapiexterna-NOMEAPP.azurewebsites.net/api/External/RemoverVinculoEmpresa)
+Método: POST
+## Parâmetros
+
+Propriedade	|	Tipo	|	Tamanho	|	Obrigatório	|	Descrição	
+|-----------|:-----------|:-----------|:-----------|:-----------|									
+clienteID       |	Integer |		|	Sim 	|		
+
+Ex. de consumo:
+
+Header: 
+```
+POST /api/External/RemoverVinculoEmpresa?clienteID=392 HTTP/1.1
+Host: webapiexterna-cluber2.azurewebsites.net
+Authorization: Basic NCQhVnpMJnA0Wmo1OjVualBlJretc1QyYQ==
+```
+
+Ex. de retorno bem sucedido:
+
+## Status: <font color="green">201</font> Created
+```
+{
+     "Resultado": {
+        "ok": true,
+        "descricao": "Vinculo removido com sucesso!",
+        "resultado": null
+    }
+}
+```
+
+Ex. de retorno com erro:
+## Status: <font color="red">400</font> Bad Request
+```
+{
+     "Resultado": {
+        "ok": false,
+        "descricao": "Verifique a mensagem de erro.",
+        "resultado": {
+            "codigo": 122,
+            "mensagemErro": "ClienteID informado não está vinculado à empresa."
+        }
     }
 }
 ```
