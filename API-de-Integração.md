@@ -14,6 +14,7 @@
 - [**Excluir Vínculo do Cliente Com a Empresa**](#Excluir-Vínculo-do-Cliente-Com-a-Empresa)
 - [**Status Localização**](#Status-Localização)
 - [**Consultar Valor Final Solicitacão**](#Consultar-Valor-Final-Solicitacão)
+- [**Avaliar Motorista**](#Avaliar-Motorista)
 - [**Referência**](#referência)
 - [**Códigos de Erros da API**](#códigos-de-erros-da-api)
 
@@ -929,7 +930,7 @@ Ex. de retorno bem sucedido:
 ## Status: <font color="green">201</font> Created
 ```
 {
-     "Resultado": {
+    "Resultado": {
         "ok": true,
         "descricao": "Cliente",
         "resultado": {
@@ -980,7 +981,7 @@ Ex. de retorno bem sucedido:
 ## Status: <font color="green">201</font> Created
 ```
 {
-     "Resultado": {
+    "Resultado": {
         "ok": true,
         "descricao": "gravado com sucesso!",
         "resultado": {
@@ -1026,7 +1027,7 @@ Ex. de retorno bem sucedido:
 ## Status: <font color="green">201</font> Created
 ```
 {
-     "Resultado": {
+    "Resultado": {
         "ok": true,
         "descricao": "Vinculo removido com sucesso!",
         "resultado": null
@@ -1038,7 +1039,7 @@ Ex. de retorno com erro:
 ## Status: <font color="red">400</font> Bad Request
 ```
 {
-     "Resultado": {
+    "Resultado": {
         "ok": false,
         "descricao": "Verifique a mensagem de erro.",
         "resultado": {
@@ -1072,7 +1073,7 @@ Ex. de retorno bem sucedido:
 ## Status: <font color="green">201</font> Created
 ```
 {
-      "Resultado": {
+    "Resultado": {
         "ok": true,
         "descricao": "Última Localização",
         "resultado": {
@@ -1141,6 +1142,54 @@ Ex. de retorno com erro:
         "resultado": {
             "codigo": 161,
             "mensagemErro": "SolicitacaoID informado não pertence à empresa."
+        }
+    }
+}
+```
+
+# **Avaliar Motorista**
+
+URL: [https://webapiexterna-{NOMEAPP}.azurewebsites.net/api/External/Avaliacao?solicitacaoID={solicitacaoID}&nota={nota}&comentario={comentario}](https://webapiexterna-NOMEAPP.azurewebsites.net/api/External/Avaliacao)
+Método: POST
+## Parâmetros
+
+Propriedade	|	Tipo	|	Tamanho	|	Obrigatório	|	Descrição	
+|-----------|:-----------|:-----------|:-----------|:-----------|									
+solicitacaoID   |	Integer |		|	Sim 	|		
+nota            |	Integer |		|	Sim 	|
+comentario      |	String  |		|	Não 	| Caso a nota seja menor que 5 este campo se torna obrigatório.
+
+Ex. de consumo:
+
+Header: 
+```
+POST /api/External/Avaliacao?solicitacaoID=4102&nota=4&comentario=teste HTTP/1.1
+Host: webapiexterna-cluber2.azurewebsites.net
+Authorization: Basic NCQhVnpMJnA0Wmo1OjVualBlJretc1QyYQ==
+```
+
+Ex. de retorno bem sucedido:
+## Status: <font color="green">201</font> Created
+```
+{
+    "Resultado": {
+        "ok": true,
+        "descricao": "Avaliação Gravado com sucesso!",
+        "resultado": null
+    }
+}
+```
+
+Ex. de retorno com erro:
+## Status: <font color="red">400</font> Bad Request
+```
+{
+    "Resultado": {
+        "ok": false,
+        "descricao": "Verifique a mensagem de erro.",
+        "resultado": {
+            "codigo": 170,
+            "mensagemErro": "Avaliação não pertence ao cliente e prestador da SolicitacaoID informada."
         }
     }
 }
