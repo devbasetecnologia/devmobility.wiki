@@ -967,7 +967,7 @@ Códigos retornados em caso de erro, identificando o motivo do erro e suas respe
 |<font color="#25396C">**124**</font> |ServicoItemID informado é do tipo conveniado, e não está vinculado ao cliente / empresa.
 |<font color="#25396C">**125**</font> |ServicoItemID informado deve ser do tipo viagem.
 |<font color="#25396C">**126**</font> |ServicoItemID informado deve ser do tipo entrega.
-|<font color="#25396C">**127**</font> |Não foi encontrado cliente cadastrado com o dado informado.
+|<font color="#25396C">**127**</font> |Não foi encontrado cliente cadastrado com os dados informado.
 |<font color="#25396C">**130**</font> |lstMercadoria - ServicoItemID exige pelo menos uma mercadoria informada em cada endereço de destino.
 |<font color="#25396C">**131**</font> |lstMercadoria - ServicoItemID exige que sejam informadas as medidas (Altura, Largura e Comprimento) das mercadorias.
 |<font color="#25396C">**132**</font> |lstMercadoria - ServicoItemID exige que a Quantidade seja informada (não pode ser 0 (zero) ou nulo).
