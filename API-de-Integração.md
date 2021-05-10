@@ -900,6 +900,58 @@ Ex. de retorno com erro:
 }
 ```
 	
+# **Consultar Cliente**
+
+URL: [https://webapiexterna-{NOMEAPP}.azurewebsites.net/api/External/Cliente?documento={documento}&telefone={telefone}](https://webapiexterna-NOMEAPP.azurewebsites.net/api/External/Cliente)
+Método: GET
+## Parâmetros
+
+Propriedade	|	Tipo	|	Tamanho	|	Obrigatório	|	Descrição	
+|-----------|:-----------|:-----------|:-----------|:-----------|									
+documento	|	String  |		|	Não 	|	
+telefone        |	String	|		|	Não 	|	
+
+Ex. de consumo:
+
+Header: 
+```
+GET /api/External/Cliente?telefone=19997298312 HTTP/1.1
+Host: webapiexterna-cluber2.azurewebsites.net
+Authorization: Basic NCQhVnpMJnA0Wmo1OjVualBlJretc1QyYQ==
+```
+
+Ex. de retorno bem sucedido:
+
+## Status: <font color="green">201</font> Created
+```
+{
+     "Resultado": {
+        "ok": true,
+        "descricao": "Cliente",
+        "resultado": {
+            "ClienteID": 311,
+            "ClienteNome": "Patric Tararam Ferreira",
+            "Documento": "36677705889"
+        }
+    }
+}
+```
+
+Ex. de retorno com erro:
+## Status: <font color="red">400</font> Bad Request
+```
+{
+    "Resultado": {
+        "ok": false,
+        "descricao": "Verifique a mensagem de erro.",
+        "resultado": {
+            "codigo": 121,
+            "mensagemErro": "ClienteID informado não foi encontrado no cadastro."
+        }
+    }
+}
+```
+
 
 # Referência
 
