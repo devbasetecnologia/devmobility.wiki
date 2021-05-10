@@ -12,7 +12,8 @@
 - [**Consultar Cliente**](#Consultar-Cliente)
 - [**Cadastrar Pré-Cliente**](#Cadastrar-Pré-Cliente)
 - [**Excluir Vínculo do Cliente Com a Empresa**](#Excluir-Vínculo-do-Cliente-Com-a-Empresa)
-- [**Status Localização**](Status-Localização)
+- [**Status Localização**](#Status-Localização)
+- [**Consultar Valor Final Solicitacão**](#Consultar-Valor-Final-Solicitacão)
 - [**Referência**](#referência)
 - [**Códigos de Erros da API**](#códigos-de-erros-da-api)
 
@@ -925,7 +926,6 @@ Authorization: Basic NCQhVnpMJnA0Wmo1OjVualBlJretc1QyYQ==
 ```
 
 Ex. de retorno bem sucedido:
-
 ## Status: <font color="green">201</font> Created
 ```
 {
@@ -977,7 +977,6 @@ Authorization: Basic NCQhVnpMJnA0Wmo1OjVualBlJretc1QyYQ==
 ```
 
 Ex. de retorno bem sucedido:
-
 ## Status: <font color="green">201</font> Created
 ```
 {
@@ -1024,7 +1023,6 @@ Authorization: Basic NCQhVnpMJnA0Wmo1OjVualBlJretc1QyYQ==
 ```
 
 Ex. de retorno bem sucedido:
-
 ## Status: <font color="green">201</font> Created
 ```
 {
@@ -1065,13 +1063,12 @@ Ex. de consumo:
 
 Header: 
 ```
-POST /api/External/StatusLocalizacao?solicitacaoID=4102 HTTP/1.1
+GET /api/External/StatusLocalizacao?solicitacaoID=4102 HTTP/1.1
 Host: webapiexterna-cluber2.azurewebsites.net
 Authorization: Basic NCQhVnpMJnA0Wmo1OjVualBlJretc1QyYQ==
 ```
 
 Ex. de retorno bem sucedido:
-
 ## Status: <font color="green">201</font> Created
 ```
 {
@@ -1091,6 +1088,54 @@ Ex. de retorno com erro:
 ```
 {
      "Resultado": {
+        "ok": false,
+        "descricao": "Verifique a mensagem de erro.",
+        "resultado": {
+            "codigo": 161,
+            "mensagemErro": "SolicitacaoID informado não pertence à empresa."
+        }
+    }
+}
+```
+	
+# **Consultar Valor Final Solicitacão**
+
+URL: [https://webapiexterna-{NOMEAPP}.azurewebsites.net/api/External/ValorSolicitacao?solicitacaoID={solicitacaoID}](https://webapiexterna-NOMEAPP.azurewebsites.net/api/External/ValorSolicitacao)
+Método: GET
+## Parâmetros
+
+Propriedade	|	Tipo	|	Tamanho	|	Obrigatório	|	Descrição	
+|-----------|:-----------|:-----------|:-----------|:-----------|									
+solicitacaoID   |	Integer |		|	Sim 	|		
+
+Ex. de consumo:
+
+Header: 
+```
+GET /api/External/ValorSolicitacao?solicitacaoID=4103 HTTP/1.1
+Host: webapiexterna-cluber2.azurewebsites.net
+Authorization: Basic NCQhVnpMJnA0Wmo1OjVualBlJretc1QyYQ==
+```
+
+Ex. de retorno bem sucedido:
+## Status: <font color="green">201</font> Created
+```
+{
+    "Resultado": {
+        "ok": true,
+        "descricao": "Valor",
+        "resultado": {
+            "Valor": 8.03
+        }
+    }
+}
+```
+
+Ex. de retorno com erro:
+## Status: <font color="red">400</font> Bad Request
+```
+{
+    "Resultado": {
         "ok": false,
         "descricao": "Verifique a mensagem de erro.",
         "resultado": {
