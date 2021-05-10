@@ -967,6 +967,7 @@ Códigos retornados em caso de erro, identificando o motivo do erro e suas respe
 |<font color="#25396C">**124**</font> |ServicoItemID informado é do tipo conveniado, e não está vinculado ao cliente / empresa.
 |<font color="#25396C">**125**</font> |ServicoItemID informado deve ser do tipo viagem.
 |<font color="#25396C">**126**</font> |ServicoItemID informado deve ser do tipo entrega.
+|<font color="#25396C">**127**</font> |Não foi encontrado cliente cadastrado com o dado informado.
 |<font color="#25396C">**130**</font> |lstMercadoria - ServicoItemID exige pelo menos uma mercadoria informada em cada endereço de destino.
 |<font color="#25396C">**131**</font> |lstMercadoria - ServicoItemID exige que sejam informadas as medidas (Altura, Largura e Comprimento) das mercadorias.
 |<font color="#25396C">**132**</font> |lstMercadoria - ServicoItemID exige que a Quantidade seja informada (não pode ser 0 (zero) ou nulo).
@@ -976,5 +977,11 @@ Códigos retornados em caso de erro, identificando o motivo do erro e suas respe
 |<font color="#25396C">**136**</font> |lstMercadoria - Descricao deve ser informado e possuir 3 (três) ou mais caracteres.
 |<font color="#25396C">**137**</font> |lstMercadoria - ServicoItemID exige que o Peso seja informado (não pode ser 0 (zero) ou nulo).
 |<font color="#25396C">**140**</font> |Servico não disponível. Verifique se os parâmetros e as configurações atendem aos requisitos da solicitação.
+|<font color="#25396C">**150**</font> |Este usuário não possui uma empresa definida.
+|<font color="#25396C">**160**</font> |SolicitacaoID informado não foi encontrado na base de dados.
+|<font color="#25396C">**161**</font> |SolicitacaoID informado não pertence à empresa.
+|<font color="#25396C">**162**</font> |Não encontrado nenhum dado com esta SolicitacaoID.
+|<font color="#25396C">**163**</font> |SolicitacaoID informado não pode ser 0 (zero) ou nulo.
+|<font color="#25396C">**170**</font> |Avaliação não pertence ao cliente e prestador da SolicitacaoID informada.
 |<font color="#25396C">**199**</font> |Model ausente ou inválido. Verifique o layout do json de request, e se o Content-Length informado no header está correto.
 |<font color="#25396C">**200**</font> |Ocorreu um erro no processamento da requisição. ID do log: 
