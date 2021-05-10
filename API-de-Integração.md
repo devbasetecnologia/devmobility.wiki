@@ -9,6 +9,8 @@
 - [**Consultar Formas de Pagamento**](#consultar-formas-de-pagamento)
 - [**Consultar Forma de Pagamento por ServicoItem**](#consultar-forma-de-pagamento-por-servicoitem)
 - [**Consultar Forma de Pagamento por Serviço e Região**](#consultar-forma-de-pagamento-por-serviço-e-região)
+- [**Consultar Cliente**](#Consultar Cliente)
+- [**Cadastrar Pré-Cliente**](#Cadastrar Pré-Cliente)
 - [**Referência**](#referência)
 - [**Códigos de Erros da API**](#códigos-de-erros-da-api)
 
@@ -948,6 +950,54 @@ Ex. de retorno com erro:
             "codigo": 121,
             "mensagemErro": "ClienteID informado não foi encontrado no cadastro."
         }
+    }
+}
+```
+	
+# **Cadastrar Pré-Cliente**
+
+URL: [https://webapiexterna-{NOMEAPP}.azurewebsites.net/api/External/CadastrarPreCliente?clienteNome={clienteNome}&celular={celular}](https://webapiexterna-NOMEAPP.azurewebsites.net/api/External/CadastrarPreCliente)
+Método: POST
+## Parâmetros
+
+Propriedade	|	Tipo	|	Tamanho	|	Obrigatório	|	Descrição	
+|-----------|:-----------|:-----------|:-----------|:-----------|									
+clienteNome     |	String  |		|	Sim 	|	
+celular         |	String	|		|	Sim 	|	
+
+Ex. de consumo:
+
+Header: 
+```
+POST /api/External/CadastrarPreCliente?clienteNome=Cliente Teste&celular=19997298312 HTTP/1.1
+Host: webapiexterna-cluber2.azurewebsites.net
+Authorization: Basic NCQhVnpMJnA0Wmo1OjVualBlJretc1QyYQ==
+```
+
+Ex. de retorno bem sucedido:
+
+## Status: <font color="green">201</font> Created
+```
+{
+     "Resultado": {
+        "ok": true,
+        "descricao": "gravado com sucesso!",
+        "resultado": {
+            "ClienteID": 311,
+            "ClienteNome": "Cliente Teste"
+        }
+    }
+}
+```
+
+Ex. de retorno com erro:
+## Status: <font color="red">400</font> Bad Request
+```
+{
+    "Resultado": {
+        "ok": false,
+        "descricao": "Ocorreu um problema para gravar.",
+        "resultado": null
     }
 }
 ```
