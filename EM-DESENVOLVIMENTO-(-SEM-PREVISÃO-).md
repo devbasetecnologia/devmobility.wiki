@@ -37,4 +37,4 @@
 * Gravando valor retorno prestador conforme configurado, exibindo informação no grid de detalhe pagamento no detalhe da solicitação;
 
 ## **Correções**
-* Corrigido gravação motivo ocorrência;
+* Corrigido gravação motivo ocorrência (Não tinha na tela campo para informar venda ou Entrega);
