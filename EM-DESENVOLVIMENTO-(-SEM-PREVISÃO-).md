@@ -22,3 +22,11 @@
 * Ao cancelar solicitação envio de alerta ao painel do administrador;
 * Relatório excel com as conversas do chat e possibilitando visualizar a conversa do chat pelo detalhe da solicitação;
 * Exibir a origem da solicitação no app do motorista (Web, Externo, Android ou IOs);
+
+## **Novos Métodos API Externa**
+* Método para consultar cliente por documento ou telefone;
+* Possibilitar cadastro de pré-cliente;
+* Excluir vínculos do cliente com a empresa;
+* Método que consulte a localização atual do motorista que esta atendendo uma solicitação;
+* Método para consultar valor final de uma solicitação;
+* Método permitindo gravar avaliação de um cliente para um prestador;
