@@ -30,3 +30,8 @@
 * Método que consulte a localização atual do motorista que esta atendendo uma solicitação;
 * Método para consultar valor final de uma solicitação;
 * Método permitindo gravar avaliação de um cliente para um prestador;
+
+## **Melhorias Solicitação**
+* Gravando na simulação serviço simulado, exibindo informação no detalhe e no relatório de simulação;
+* Gravando serviço da solicitação na pagamento;
+* Gravando valor retorno prestador conforme configurado, exibindo informação no grid de detalhe pagamento no detalhe da solicitação;
