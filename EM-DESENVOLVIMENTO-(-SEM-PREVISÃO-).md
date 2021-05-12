@@ -35,3 +35,6 @@
 * Gravando na simulação serviço simulado, exibindo informação no detalhe e no relatório de simulação;
 * Gravando serviço da solicitação na pagamento;
 * Gravando valor retorno prestador conforme configurado, exibindo informação no grid de detalhe pagamento no detalhe da solicitação;
+
+## **Correções**
+* Corrigido gravação motivo ocorrência;
