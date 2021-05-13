@@ -31,6 +31,9 @@ Para saber mais sobre o "antifraude", [verifique o topico sobre esse assunto cli
 R: Apenas avisar a gente, para podermos configurar sua plataforma com os dados, assim que a conta for aprovada.   
 Caso a conta não tenha sido aprovada, avisaremos o mais rápido possível, para que providencie a correção.
 
+Após sua conta estar criada, você pode acessá-la sempre que necessário utilizando o link abaixo, com seu login e senha (cadastrados no momento da criação da conta), tanto para verificar se a conta foi aprovada, como também para consultar e acompanhar os lançamentos:  
+https://devbase.bfpay.com.br/
+
 
 ## **Como faço para calcular o saldo do prestador levando em consideração recebimentos em cartão e dinheiro?**
 R: Você não precisa calcular o saldo, o sistema faz este cálculo. O prestador poderá verificar o seu saldo no menu do aplicativo **Menu > Finaceiro > Saldo**: 
