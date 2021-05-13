@@ -43,11 +43,8 @@ R: A Cielo pode levar alguns dias para aprovar sua conta. Quando aprovada você 
 Ao receber o e-mail, a equipe da DevBase fará a configuração dessas chaves da conta Cielo no sistema, e ele passará a aceitar pagamento em cartão de crédito via App.
 
 ## **Como faço para calcular o saldo do prestador levando em consideração recebimentos em cartão e dinheiro?**
-R: Você não precisa calcular o saldo, o sistema faz este cálculo. O prestador poderá verificar o seu saldo no menu do aplicativo **Menu > Finaceiro > Saldo**: 
+R: Você não precisa calcular o saldo, o sistema faz este cálculo. O prestador poderá verificar o seu saldo no menu do aplicativo **Menu > Finaceiro > Saldo**. 
 
-<img src="./.attachments/image-de66a04c-6add-4ed9-a18a-c19b9eba54d3.png" width="225">
-
-Uma breve descrição sobre os valores do resumo apresentado na tela do app do prestador:
 **Saldo** = Diferença entre os valores para receber da plataforma e os valores para repassar para a plataforma
 
 O relatório financeiro do painel adm apresenta o saldo utilizando o mesmo conceito.
