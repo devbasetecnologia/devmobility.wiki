@@ -86,7 +86,7 @@ A BF Pay não cobra taxa para transferir valores para a conta bancária do Titul
 ## **Verificação de "Chargeback"**  
 
 Recomendamos sempre que possível, acessar seu painel da BF Pay, para consultar os "Chargebacks" das solicitações realizadas em cartão de crédito, em sua plataforma.
-Através do menu: "Vendas > Todos os Status > e Filtrar pela opção Chargeback" (veja imagem mais abaixo).
+Através do menu: "Vendas > Todos os Status > e Filtrar pela opção Chargeback" e clicar em "Consultar". Também é possível informar um período antes se precisar (veja imagem mais abaixo).
 
 - "Chargeback" trata-se de um status de quando o dono do cartão, informa que não reconhece aquela compra, ou seja, pode ser uma possivel tentativa de fraude.  
 
