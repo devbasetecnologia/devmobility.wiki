@@ -6,7 +6,7 @@ Obs: uma conta bancária deve ser vinculada à conta da BF Pay, onde você irá 
 
 ## **Qual a taxa da BF Pay?**
 R: As taxas de transação de cartão inicialmente são de 3,80%. A taxa de geração do boleto é de R$ 2,90 por boleto pago. 
-Quanto a trasnferências para contas de outra titularidade, será cobrado uma taxa de R$ 2,50 (custo do "TED").
+Quanto a transferências para contas de outra titularidade, será cobrado uma taxa de R$ 2,50 (custo do "TED").
 
 ## **Qual é o prazo para transferência de valores? É possivel solicitar uma "antecipação"?**  
 R: O Prazo de transferência de valores, para sua conta bancária, é de 30 dias.   
