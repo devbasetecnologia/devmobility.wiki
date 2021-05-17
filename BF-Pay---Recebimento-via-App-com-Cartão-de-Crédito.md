@@ -94,9 +94,24 @@ Com isso, você pode verificar qual foi esse cliente e consultar na sua platafor
 
 ![image](https://user-images.githubusercontent.com/73498763/118170170-2ba27980-b400-11eb-88d0-4f029f11786a.png)
 
-
 ​
-https://devbase.bfpay.com.br/
+https://devbase.bfpay.com.br/  
+
+## **Verificação de "Disputas"**
+
+No painel da BF pay, é possivel encontrar um menu referente as "disputas".
+Essas disputas servem para dar condições, para que os administradores das plataformas, enviarem a comprovação que o serviço foi prestado e etc...
+
+Sempre que forem responder a uma contestação, sugerimos que ​"coletem" o maximo de informações possíveis para comprovar o serviço que o app prestou, ou, em caso de fraude, que o app pediu todas as informações possíveis, mas mesmo assim o cliente pediu o chargeback.
+E com isso, tentar pelo menos garantir que a conta continue saudável, mesmo que perca a disputa.
+
+Não deixem as disputas sem resposta, pois podem bloquear a conta.
+
+Acesse a parte de disputas e clique na "setinha" e siga as orientações de cada disputa.
+
+Todos os emails podem ser enviados com os devidos documentos e explicações para:
+
+atendimento@bfpay.com.br
 
 
 
