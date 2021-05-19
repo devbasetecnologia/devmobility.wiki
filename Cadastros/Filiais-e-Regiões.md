@@ -44,6 +44,21 @@ Com esta opção marcada, quando houver uma solicitação em uma cidade da regi�
 
 **Exemplo:** O prestador "Fulano" aprovado para a região "Central de São Paulo", que contém apenas a cidade de São Paulo vai levar um cliente para Guarulhos, onde há a região "Central de Guarulhos" configurada, que está com a opção **Região atendida exclusivamente por prestadores locais** marcada. Enquanto o prestador fulano estiver em Guarulhos o sistema não irá enviar chamadas para ele, mesmo estando mais próximo dos endereços de origem das solicitações. Ele só será chamado caso seja o mais próximo do endereço de origem **E** o endereço de destino da solicitação seja para a "Central de São Paulo";
 
+# **Opções relacionadas a Coleta e Entrega**
+
+![image](https://user-images.githubusercontent.com/73498763/118811414-5cacff00-b883-11eb-9d57-44eddcf1f164.png)  
+
+1- **Coleta**: Marque essa opção se essa região atenderá serviços do tipo de Entrega. Essa opção define apenas que ela estará disponível para "Coletas". Caso queira que ela atenda também para "Entrega", o campo ao lado também deve ser marcado. Veja explicação abaixo.
+
+2- **Entrega**: Marque essa opção se essa região atenderá serviços do tipo de Entrega. Essa opção define apenas que ela estará disponível para "Entrega". Caso queira que ela atenda também para "Coleta", o campo ao lado também deve ser marcado, conforme orientado acima.
+
+-**"Atenção"**: caso queira que na região esteja disponibilizada ambos os serviços, marque os dois campos "Coleta e Entrega". 
+
+3- **Região entrega em qualquer endereço**: Se marcada, essa opção na região que **já esteja marcada com a opção "Coleta"**, tem o seguinte efeito:
+Caso habilitado, se uma solictação de entrega for feita nessa região de coleta, a entrega da solicitação poderá ser feita em qualquer endereço (sem validação da região de entrega).
+    Se a opção NÃO estiver marcada, só será possível fazer entregas para cidades que estejam associadas a essa região, desde que a opção "Entrega" esteja marcada.
+
+![image](https://user-images.githubusercontent.com/73498763/118812996-16589f80-b885-11eb-889b-61b79ad643ae.png)
 
 # **Replicação de Serviços**
 Quando uma região é criada, o sistema replica todos os serviços atuais para esta nova região, para facilitar o cadastro, bastando apenas a configuração dos valores e condições, sem necessidade de criar os registros "do zero".
