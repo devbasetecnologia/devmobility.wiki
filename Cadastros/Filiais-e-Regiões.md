@@ -29,9 +29,10 @@ Acesse o menu: "Cadastros > Regiões".
 
 Para criar uma região é necessário seguir os seguintes passos:
  - 1 - Informar um nome ou descrição para a região que deseja criar;
- - 2 - Selecionar uma filial para qual a região em questão deverá pertencer;
- - 3 - Escolher um Estado, depois uma Cidade desse Estado, e clicar em "Adicionar";
- - 4 - E finalmente clicar em "Gravar".
+ - 2 - Selecionar uma filial para qual a região em questão deverá pertencer;  
+ - 3 - Definir ser será uma região atendida apenas por prestadores locais, coleta e entrega (veja explicação mais abaixo);
+ - 4 - Escolher um Estado, depois uma Cidade desse Estado, e clicar em "Adicionar";
+ - 5 - E finalmente clicar em "Gravar".
 
 **Atenção: uma cidade não pode estar cadastradas em duas regiões.**
  Caso tente incluir uma cidade que já foi cadastrada em uma outra Região, por segurança, o sistema não apresentará essa cidade.
@@ -52,10 +53,10 @@ Com esta opção marcada, quando houver uma solicitação em uma cidade da regi�
 
 2- **Entrega**: Marque essa opção se essa região atenderá serviços do tipo de Entrega. Essa opção define apenas que ela estará disponível para "Entrega". Caso queira que ela atenda também para "Coleta", o campo ao lado também deve ser marcado, conforme orientado acima.
 
--**"Atenção"**: caso queira que na região esteja disponibilizada ambos os serviços, marque os dois campos "Coleta e Entrega". 
+- **"Atenção"**: caso queira que na região esteja disponibilizada ambos os serviços, marque os dois campos "Coleta e Entrega". 
 
 3- **Região entrega em qualquer endereço**: Se marcada, essa opção na região que **já esteja marcada com a opção "Coleta"**, tem o seguinte efeito:
-Caso habilitado, se uma solictação de entrega for feita nessa região de coleta, a entrega da solicitação poderá ser feita em qualquer endereço (sem validação da região de entrega).
+Caso habilitado, se uma solictação de entrega for feita nessa região de coleta, a entrega da solicitação poderá ser feita em qualquer endereço (sem validação da região de entrega).  
     Se a opção NÃO estiver marcada, só será possível fazer entregas para cidades que estejam associadas a essa região, desde que a opção "Entrega" esteja marcada.
 
 ![image](https://user-images.githubusercontent.com/73498763/118812996-16589f80-b885-11eb-889b-61b79ad643ae.png)
