@@ -65,11 +65,11 @@ Caso habilitado, se uma solictação de entrega for feita nessa região de colet
 Quando uma região é criada, o sistema replica todos os serviços atuais para esta nova região, para facilitar o cadastro, bastando apenas a configuração dos valores e condições, sem necessidade de criar os registros "do zero".
 Quando um serviço novo é criado, essa replicação também ocorre, porém é do serviço para todas as regiões existentes.
 
-Caso queira criar um novo serviço, verifique o tópico [SERVIÇOS (clique aqui)](/SERVIÇOS).
+Caso queira criar um novo serviço, verifique o tópico [SERVIÇOS (clique aqui)](https://github.com/devbasetecnologia/devmobility/wiki/SERVI%C3%87OS).
 
-A partir dai, basta apenas configurar os serviços por região, conforme explicado no tópido [Serviços Por Região (clique aqui)](/SERVIÇOS/Serviços-Por-Região).
+A partir dai, basta apenas configurar os serviços por região, conforme explicado no tópido [Serviços Por Região (clique aqui)](https://github.com/devbasetecnologia/devmobility/wiki/Servi%C3%A7os-Por-Regi%C3%A3o).
 
-Após a configuração dos [Serviços por Região](/SERVIÇOS/Serviços-Por-Região) seus valores e condições, é necessário aprovar os prestadores para atuarem nesta nova filial/região, através da tela **Menu > Prestadores > Listar > Aprovar >**, seguindo a ordem numérica conforme imagem abaixo ou seguindo a documentação específica de [Cadastro e Aprovação de Prestadores](/Cadastro-e-Aprovação-de-Prestadores):
+Após a configuração dos [Serviços por Região](https://github.com/devbasetecnologia/devmobility/wiki/Servi%C3%A7os-Por-Regi%C3%A3o) seus valores e condições, é necessário aprovar os prestadores para atuarem nesta nova filial/região, através da tela **Menu > Prestadores > Listar > Aprovar >**, seguindo a ordem numérica conforme imagem abaixo ou seguindo a documentação específica de [Cadastro e Aprovação de Prestadores](https://github.com/devbasetecnologia/devmobility/wiki/Cadastro-e-Aprova%C3%A7%C3%A3o-de-Prestadores):
 
 <img src="./.attachments/image-fe976a11-0ae3-4e06-9816-6e3f3435eccf.png">
 
