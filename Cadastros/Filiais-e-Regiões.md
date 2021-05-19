@@ -39,13 +39,13 @@ Para criar uma região é necessário seguir os seguintes passos:
 
 <img src="./.attachments/image-44a4089d-b63d-44a3-96b1-3f8cd8a484ba.png">
 
-- **Região atendida exclusivamente por prestadores locais**:
+## **Região atendida exclusivamente por prestadores locais**
 
 Com esta opção marcada, quando houver uma solicitação em uma cidade da região, somente os prestadores aprovados para esta região serão chamados. Caso tenha algum prestador aprovado em outra região nesta cidade, e no raio de atendimento das chamadas ele será ignorado pelo sistema, até que ele seja o prestador mais próximo do endereço de origem de uma solicitação cujo destino seja a cidade para a qual está aprovado.
 
 **Exemplo:** O prestador "Fulano" aprovado para a região "Central de São Paulo", que contém apenas a cidade de São Paulo vai levar um cliente para Guarulhos, onde há a região "Central de Guarulhos" configurada, que está com a opção **Região atendida exclusivamente por prestadores locais** marcada. Enquanto o prestador fulano estiver em Guarulhos o sistema não irá enviar chamadas para ele, mesmo estando mais próximo dos endereços de origem das solicitações. Ele só será chamado caso seja o mais próximo do endereço de origem **E** o endereço de destino da solicitação seja para a "Central de São Paulo";
 
-# **Opções relacionadas a Coleta e Entrega**
+## **Opções relacionadas a Coleta e Entrega**
 
 ![image](https://user-images.githubusercontent.com/73498763/118811414-5cacff00-b883-11eb-9d57-44eddcf1f164.png)  
 
