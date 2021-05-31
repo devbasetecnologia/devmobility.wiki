@@ -26,4 +26,4 @@ Caso sejam definidos, o sistema irá enviar o chamado da corridar respeitando a 
 
 # **Conclusão**
 
-São somente estes os dados necessários para um agendamento. O restante do processo é o mesmo descrito em [Inclusão de Solicitações - Painel Adm](/Inclusão-de-Solicitações-%2D-Painel-Adm).
+São somente estes os dados necessários para um agendamento. O restante do processo é o mesmo descrito em [Inclusão de Solicitações - Painel Adm](https://github.com/devbasetecnologia/devmobility/wiki/Inclus%C3%A3o-de-Solicita%C3%A7%C3%B5es-via-Painel-Adm).
