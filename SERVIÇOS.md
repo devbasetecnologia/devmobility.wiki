@@ -26,7 +26,8 @@ O caminho para acessar essa tela é: **Configurações > Serviços > Serviços**
 
 6- **Sequência**: Defina a sequência que ele será apresentado na tela do app do solicitante (em números). Trata-se da ordem que os ícones de serviço aparecem no momento que o passageiro vai selecionar, "da esquerda para a direita". Por exemplo, você pode definir a sequência do mais solicitado para os menos. 
 
-7- **Ícone**: Trata-se da imagem correspondente ao tipo de Serviço. Recomendamos sempre utilizar imagens pequenas, quadradas e "leves" para que não demore a ser apresentada na tela do cliente. Ex tamanho dos nossos ícones: 225x225. (pode tentar até 300x300 e depois testar).
+7- **Ícone**: Trata-se da imagem correspondente ao tipo de Serviço. Recomendamos sempre utilizar imagens pequenas, quadradas e "leves" para que não demore a ser apresentada na tela do cliente. 
+**Ex tamanho dos nossos ícones: 225x225. (pode tentar até 300x300 e depois testar).**
 
 8- **Mensagem**: Informe a mensagem referente ao serviço que deseja cadastrar. Pode ser uma explicação sobre o tipo de serviço (exemplo: "Carros completos" ou "Carros Básicos" ou "Serviço com menor custo", etc... ). Veja também "mensagem pop up" mais abaixo.
 
