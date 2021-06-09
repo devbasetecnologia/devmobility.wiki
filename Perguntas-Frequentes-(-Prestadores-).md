@@ -35,8 +35,6 @@ A seguir, exemplo da configuração sendo feita em um aparelho Xiaomi Redmi Note
 
 ![banner azul](https://user-images.githubusercontent.com/73498763/121418633-88327f00-c941-11eb-91d9-1a46375d789d.gif)  
 
-![ezgif-2-89285a0b70f7.gif](/.attachments/ezgif-2-89285a0b70f7-b976197a-594d-4f52-ade1-417e8792adea.gif =350x)
-
 
 ## **Posso cadastrar veículos de tipo diferente? (por ex., carro e moto)**
 
