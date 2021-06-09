@@ -31,7 +31,9 @@ Em seguida, será apresentada uma tela com orientações detalhadas do procedime
 
 <img src="./.attachments/image-865e8f4f-a8f0-4a45-a5ff-df122aeea19a.png" width="350">
 
-A seguir, exemplo da configuração sendo feita em um aparelho Xiaomi Redmi Note 7:
+A seguir, exemplo da configuração sendo feita em um aparelho Xiaomi Redmi Note 7:  
+
+![banner azul](https://user-images.githubusercontent.com/73498763/121418633-88327f00-c941-11eb-91d9-1a46375d789d.gif)  
 
 ![ezgif-2-89285a0b70f7.gif](/.attachments/ezgif-2-89285a0b70f7-b976197a-594d-4f52-ade1-417e8792adea.gif =350x)
 
