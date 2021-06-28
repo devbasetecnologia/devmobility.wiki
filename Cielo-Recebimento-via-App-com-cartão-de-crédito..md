@@ -26,7 +26,7 @@ https://www.cielo.com.br/e-commerce/api/
 
 ## **Como faço para criar uma conta na Cielo?**
 R: **Atenção: conforme orientado mais acima, essas informações são apenas para clientes "antigos" que utilizam o Gateway de Pagamento da Cielo.**
-Atualmente o sistema não opera mais com esse Gateway da Cielo, somente o Gateway da BF Pay (veja documentação sobre a BF Pay nessa wiki).
+
 
 https://www.cielo.com.br/e-commerce/api/
 
