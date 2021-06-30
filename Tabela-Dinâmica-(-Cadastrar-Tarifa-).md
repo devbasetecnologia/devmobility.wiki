@@ -51,7 +51,7 @@ Raio onde a verificação de demanda ou quantidade deverá pesquisar para aplica
 ## 3 - Tempo de Verificação em minutos: 
 Tempo em que a verificação de demanda ou quantidade deverá ser feita e refeita;
 
-## 4 - Raio em quilômetros onde o aplicativo do prestador irá pesquisar se há precificação dinâmica em vigor:
+## 4 - Raio de visão em quilômetros onde o aplicativo do prestador irá pesquisar se há precificação dinâmica em vigor:
 E exibirá um círculo com o fator de multiplicação, para que o prestador possa se deslocar até o local para receber solicitações com os valores multiplicados pelo fator exibido;
 
 ## 5 - Quantidade de solicitações base para a ativação da dinâmica:
