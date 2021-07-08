@@ -1,4 +1,4 @@
-### **Atenção: Dia 09/07/21 - Sexta-feira - Feriado em São Paulo. Voltaremos a atender na Segunda-feira 12/07/21**
+# **Atenção: Dia 09/07/21 - Sexta-feira - Feriado em São Paulo. Voltaremos a atender na Segunda-feira 12/07/21**
 
 ## Bem vindo à Wiki do DevMobility!
 
