@@ -1,3 +1,5 @@
+### **Atenção: Dia 09/07/21 - Sexta-feira - Feriado em São Paulo. Voltaremos a atender na Segunda-feira 12/07/21**
+
 ## Bem vindo à Wiki do DevMobility!
 
 O **DevMobility** é um sistema com aplicativos Android e iOS, que pode ser utilizado para transporte de passageiros e para entregas, por diferentes tipos de veículos (motos, carros), oferecer produtos e serviços através de parcerias com distribuidoras de gás e água, com plataforma de publicidade integrada e muito mais.  
