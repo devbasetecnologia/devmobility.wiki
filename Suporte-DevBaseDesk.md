@@ -6,7 +6,6 @@
 - [<center>**Dúvidas**</center>](#dúvidas)
 - [<center>**Boas Práticas**</center>](#boas-práticas)
 
-# **Atenção: Dia 09/07/21 - Sexta-feira - Feriado em São Paulo. Voltaremos a atender na Segunda-feira 12/07/21**
 
 ### **ATENÇÃO: O horário de atendimento do suporte é, de Segunda a Sexta-feira (exceto feriados), das 09:00 hrs às 18:00 hrs. (Horário de Brasília)**
 
