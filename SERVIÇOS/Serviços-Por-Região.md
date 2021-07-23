@@ -246,11 +246,12 @@ Caso o motorista cancele uma solicitação e esteja próximo do endereço de ori
 
 <img src="./.attachments/image-1cbb63d4-7288-4017-abf3-c62812f1a7a4.png">
 
-28.	**Recalcular para Valor Menor que o Estimado**: Se esse indicador for marcado, o sistema irá ignorar o Valor da corrida que foi estimado inicialmente na tela do app do passageiro, e recalculará "para baixo" caso a distancia e tempo "reais" da corrida, sejam menores do que foi estimado para o cliente. O valor da tarifa minima ainda será considerado, ou seja, o valor da corrida nunca será menor que o valor definido no campo "tarifa mínima".
+28.	**Recalcular para Valor Menor que o Estimado**: Se esse indicador for marcado, o sistema irá ignorar o Valor da corrida que foi estimado inicialmente na tela do app do passageiro, e recalculará "para baixo" caso a distancia e tempo "reais" da corrida, sejam menores do que foi estimado para o cliente.   
+**O valor da tarifa mínima ainda será considerado**, ou seja, o valor da corrida nunca será menor que o valor definido no campo "tarifa mínima".
 
 * Exemplo:   
-**Se o indicador estiver "Desmarcado"** - Caso seja estimado 10 Km e o passageiro percorrer apenas 5 Km, o sistema irá cobrar os 10 Km.  
-**Se o indicador for "Marcado"** -  Caso seja estimado 10 Km e o passageiro percorrer apenas 5 Km, o sistema irá ignorar o valor estimado, e recalculará com a Kilometragem que foi efetivamente percorrida (nesse caso apenas 5 Km). Lembrando que o valor da tarifa minima sempre será considerado, ou seja, se o valor real percorrido ficar com um valor "abaixo" da tarifa minima, o sistema irá considerar o valor da tarifa minima mesmo (e não o realizado).
+- **Se o indicador estiver "Desmarcado"** - Caso seja estimado 10 Km e o passageiro percorrer apenas 5 Km, o sistema irá cobrar os 10 Km.  
+- **Se o indicador for "Marcado"** -  Caso seja estimado 10 Km e o passageiro percorrer apenas 5 Km, o sistema irá ignorar o valor estimado, e recalculará com a Kilometragem que foi efetivamente percorrida (nesse caso apenas 5 Km). Lembrando que o valor da tarifa minima sempre será considerado, ou seja, se o valor real percorrido ficar com um valor "abaixo" da tarifa minima, o sistema irá considerar o valor da tarifa minima mesmo (e não o realizado).
 
 
 ## **Outros Dados**
