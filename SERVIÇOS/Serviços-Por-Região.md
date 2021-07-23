@@ -251,7 +251,7 @@ Caso o motorista cancele uma solicitação e esteja próximo do endereço de ori
 
 ### Exemplos:   
 - **Se o indicador estiver "Desmarcado"** - Caso seja estimado 10 Km e o passageiro percorrer apenas 5 Km, o sistema irá cobrar os 10 Km.  
-- **Se o indicador for "Marcado"** -  Caso seja estimado 10 Km e o passageiro percorrer apenas 5 Km, o sistema irá ignorar o valor estimado, e recalculará com a Kilometragem que foi efetivamente percorrida (nesse caso apenas 5 Km). Lembrando que o valor da tarifa minima sempre será considerado, ou seja, se o valor real percorrido ficar com um valor "abaixo" da tarifa minima, o sistema irá considerar o valor da tarifa minima mesmo (e não o realizado).
+- **Se o indicador for "Marcado"** -  Caso seja estimado 10 Km e o passageiro percorrer apenas 5 Km, o sistema irá ignorar o valor estimado, e recalculará com a Kilometragem que foi efetivamente percorrida (nesse caso apenas 5 Km). Lembrando que o valor da tarifa mínima sempre será considerado, ou seja, se o valor real percorrido ficar com um valor "abaixo" da tarifa minima, o sistema irá considerar o valor da tarifa mínima (e não o realizado).
 
 
 ## **Outros Dados**
