@@ -246,10 +246,10 @@ Caso o motorista cancele uma solicitação e esteja próximo do endereço de ori
 
 <img src="./.attachments/image-1cbb63d4-7288-4017-abf3-c62812f1a7a4.png">
 
-28.	**Recalcular para Valor Menor que o Estimado**: Se esse indicador for marcado, o sistema irá ignorar o Valor mínimo da corrida que foi estimado inicialmente na tela do app do passageiro.
+28.	**Recalcular para Valor Menor que o Estimado**: Se esse indicador for marcado, o sistema irá ignorar o Valor da corrida que foi estimado inicialmente na tela do app do passageiro.
 * Exemplo: 
-**Se o indicador estiver "Desmarcado"** - Caso seja estimado 10 Km e o passageiro percorrer apenas 1 Km, o sistema irá cobrar os 10 Km.
-**Se o indicador for "Marcado"** -  Caso seja estimado 10 Km e o passageiro percorrer apenas 1 Km, o sistema irá ignorar o valor estimado, e recalculará com a Kilometragem que foi efetivamente percorrida (nesse caso apenas 1 Km).
+**Se o indicador estiver "Desmarcado"** - Caso seja estimado 10 Km e o passageiro percorrer apenas 5 Km, o sistema irá cobrar os 10 Km.
+**Se o indicador for "Marcado"** -  Caso seja estimado 10 Km e o passageiro percorrer apenas 5 Km, o sistema irá ignorar o valor estimado, e recalculará com a Kilometragem que foi efetivamente percorrida (nesse caso apenas 5 Km).
 
 ## **Outros Dados**
 ***Atenção - Alguns Campos atualmente obsoletos.***
