@@ -5,10 +5,7 @@
 - [**-Versão 4.2.***](#-versão-42)
 - [**-Versão 4.1.***](#-versão-41)
 - [**-Versão 4.0.***](#-versão-40)
-- [**Versão 3.3***](#versão-33)
-- [**Versão 3.2.***](#versão-32)
-- [**Versão 3.1.***](#versão-31)
-- [**Versão 3.0***](#versão-30)
+
 
 
 # **-Versão 4.4.0***  
@@ -21,7 +18,9 @@
 - Ao finalizar a inclusão de uma nova solicitação de viagem, as solicitações agendadas não irão mais aparecer em "Pedidos em andamento";   
 - Nova função para criar solicitações de viagem importando uma planilha;  
 - Alteração nas regras para aplicar multas de cancelamento de viagens, considerando os novos campos de configuração para distância mínima que o prestador precisa se mover em direção ao cliente, distância máxima da origem da solicitação para exibir a opção "Cliente não encontrado" e tempo de espera ao chegar na origem;
-- Possibilidade do administrador estornar a multa de uma solicitação aplicada ao cliente.
+- Possibilidade do administrador estornar a multa de uma solicitação aplicada ao cliente;  
+- Distancia e tempo estimado para o prestador chegar até o cliente na tela "Ver Mapa" do painel admin;  
+- Administrador responsável pela criação da solicitação criada pelo painel admin fica gravado;  
 
 ### Financeiro:  
 - Retirada da data inicial da tela de acerto, foi colocado um check para considerar a data inicial se necessário;  
@@ -34,13 +33,15 @@
 
 ### Maps:  
 - Implementado Directions DevBase, uma opção gratuita para calcular a rota (servidor de rotas com boa precisão para distâncias entre um ponto e outro - tempo pode trazer diferenças razoáveis se comparada com as APIs pagas);
-- Opção para definir a ordem de contingência para as consultas de Directions e Geocode;  
+- Opção para definir a ordem de contingência para as consultas de Directions e Geocode;   
+ 
+**Atenção**: Essa opção somente estará disponível após os APPs estarem atualizados nos clientes (Prestadores e Passageiros). Além do tempo de aprovação dos APPs pelas lojas, pode ocorrer tambem uma "demora" para que os clientes atualizem em seus aparelhos. Sugerimos que aguardem de uma a duas semanas pelo menos (após a aprovação das lojas), para tentar utilizar essa função.
 
 ### Configurações:  
 - Tela para execução de tarefas em lote;  
 
 ### Melhorias Entregas
-- Novo campo de "Documento Fiscal" para informar NF;  
+- Novo campo de "Documento Fiscal" para informar NF (ativar opção dentro de "Cadastros > Veículos > Agrupamentos");  
 - Somente Finaliza entrega se o motorista estiver próximo ao local de destino, configurável a distância permitida;  
 - Obrigatório informar o número nos endereços;  
 - Opção no painel admin para Empresa/Cliente Conveniado alterar o entregador na coleta e na entrega;  

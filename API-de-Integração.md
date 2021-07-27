@@ -9,6 +9,12 @@
 - [**Consultar Formas de Pagamento**](#consultar-formas-de-pagamento)
 - [**Consultar Forma de Pagamento por ServicoItem**](#consultar-forma-de-pagamento-por-servicoitem)
 - [**Consultar Forma de Pagamento por Serviço e Região**](#consultar-forma-de-pagamento-por-serviço-e-região)
+- [**Consultar Cliente**](#Consultar-Cliente)
+- [**Cadastrar Pré-Cliente**](#Cadastrar-Pré-Cliente)
+- [**Excluir Vínculo do Cliente Com a Empresa**](#Excluir-Vínculo-do-Cliente-Com-a-Empresa)
+- [**Status Localização**](#Status-Localização)
+- [**Consultar Valor Final Solicitacão**](#Consultar-Valor-Final-Solicitacão)
+- [**Avaliar Motorista**](#Avaliar-Motorista)
 - [**Referência**](#referência)
 - [**Códigos de Erros da API**](#códigos-de-erros-da-api)
 
@@ -900,6 +906,295 @@ Ex. de retorno com erro:
 }
 ```
 	
+# **Consultar Cliente**
+
+URL: [https://webapiexterna-{NOMEAPP}.azurewebsites.net/api/External/Cliente?documento={documento}&telefone={telefone}](https://webapiexterna-NOMEAPP.azurewebsites.net/api/External/Cliente)
+Método: GET
+## Parâmetros
+
+Propriedade	|	Tipo	|	Tamanho	|	Obrigatório	|	Descrição	
+|-----------|:-----------|:-----------|:-----------|:-----------|									
+documento	|	String  |		|	Não 	|	
+telefone        |	String	|		|	Não 	|	
+
+Ex. de consumo:
+
+Header: 
+```
+GET /api/External/Cliente?telefone=19997298312 HTTP/1.1
+Host: webapiexterna-cluber2.azurewebsites.net
+Authorization: Basic NCQhVnpMJnA0Wmo1OjVualBlJretc1QyYQ==
+```
+
+Ex. de retorno bem sucedido:
+## Status: <font color="green">201</font> Created
+```
+{
+    "Resultado": {
+        "ok": true,
+        "descricao": "Cliente",
+        "resultado": {
+            "ClienteID": 311,
+            "ClienteNome": "Cliente Teste 311",
+            "Documento": "36677705889"
+        }
+    }
+}
+```
+
+Ex. de retorno com erro:
+## Status: <font color="red">400</font> Bad Request
+```
+{
+    "Resultado": {
+        "ok": false,
+        "descricao": "Verifique a mensagem de erro.",
+        "resultado": {
+            "codigo": 121,
+            "mensagemErro": "ClienteID informado não foi encontrado no cadastro."
+        }
+    }
+}
+```
+	
+# **Cadastrar Pré-Cliente**
+
+URL: [https://webapiexterna-{NOMEAPP}.azurewebsites.net/api/External/CadastrarPreCliente?clienteNome={clienteNome}&celular={celular}](https://webapiexterna-NOMEAPP.azurewebsites.net/api/External/CadastrarPreCliente)
+Método: POST
+## Parâmetros
+
+Propriedade	|	Tipo	|	Tamanho	|	Obrigatório	|	Descrição	
+|-----------|:-----------|:-----------|:-----------|:-----------|									
+clienteNome     |	String  |		|	Sim 	|	
+celular         |	String	|		|	Sim 	|	
+
+Ex. de consumo:
+
+Header: 
+```
+POST /api/External/CadastrarPreCliente?clienteNome=Cliente Teste&celular=19997298312 HTTP/1.1
+Host: webapiexterna-cluber2.azurewebsites.net
+Authorization: Basic NCQhVnpMJnA0Wmo1OjVualBlJretc1QyYQ==
+```
+
+Ex. de retorno bem sucedido:
+## Status: <font color="green">201</font> Created
+```
+{
+    "Resultado": {
+        "ok": true,
+        "descricao": "gravado com sucesso!",
+        "resultado": {
+            "ClienteID": 311,
+            "ClienteNome": "Cliente Teste"
+        }
+    }
+}
+```
+
+Ex. de retorno com erro:
+## Status: <font color="red">400</font> Bad Request
+```
+{
+    "Resultado": {
+        "ok": false,
+        "descricao": "Ocorreu um problema para gravar.",
+        "resultado": null
+    }
+}
+```
+	
+# **Excluir Vínculo do Cliente Com a Empresa**
+
+URL: [https://webapiexterna-{NOMEAPP}.azurewebsites.net/api/External/RemoverVinculoEmpresa?clienteID={clienteID}](https://webapiexterna-NOMEAPP.azurewebsites.net/api/External/RemoverVinculoEmpresa)
+Método: POST
+## Parâmetros
+
+Propriedade	|	Tipo	|	Tamanho	|	Obrigatório	|	Descrição	
+|-----------|:-----------|:-----------|:-----------|:-----------|									
+clienteID       |	Integer |		|	Sim 	|		
+
+Ex. de consumo:
+
+Header: 
+```
+POST /api/External/RemoverVinculoEmpresa?clienteID=392 HTTP/1.1
+Host: webapiexterna-cluber2.azurewebsites.net
+Authorization: Basic NCQhVnpMJnA0Wmo1OjVualBlJretc1QyYQ==
+```
+
+Ex. de retorno bem sucedido:
+## Status: <font color="green">201</font> Created
+```
+{
+    "Resultado": {
+        "ok": true,
+        "descricao": "Vinculo removido com sucesso!",
+        "resultado": null
+    }
+}
+```
+
+Ex. de retorno com erro:
+## Status: <font color="red">400</font> Bad Request
+```
+{
+    "Resultado": {
+        "ok": false,
+        "descricao": "Verifique a mensagem de erro.",
+        "resultado": {
+            "codigo": 122,
+            "mensagemErro": "ClienteID informado não está vinculado à empresa."
+        }
+    }
+}
+```
+	
+# **Status Localização**
+
+URL: [https://webapiexterna-{NOMEAPP}.azurewebsites.net/api/External/StatusLocalizacao?solicitacaoID={solicitacaoID}](https://webapiexterna-NOMEAPP.azurewebsites.net/api/External/StatusLocalizacao)
+Método: GET
+## Parâmetros
+
+Propriedade	|	Tipo	|	Tamanho	|	Obrigatório	|	Descrição	
+|-----------|:-----------|:-----------|:-----------|:-----------|									
+solicitacaoID   |	Integer |		|	Sim 	|		
+
+Ex. de consumo:
+
+Header: 
+```
+GET /api/External/StatusLocalizacao?solicitacaoID=4102 HTTP/1.1
+Host: webapiexterna-cluber2.azurewebsites.net
+Authorization: Basic NCQhVnpMJnA0Wmo1OjVualBlJretc1QyYQ==
+```
+
+Ex. de retorno bem sucedido:
+## Status: <font color="green">201</font> Created
+```
+{
+    "Resultado": {
+        "ok": true,
+        "descricao": "Última Localização",
+        "resultado": {
+            "Latitude": "-22.9948747",
+            "Longitude": "-47.505513"
+        }
+    }
+}
+```
+
+Ex. de retorno com erro:
+## Status: <font color="red">400</font> Bad Request
+```
+{
+     "Resultado": {
+        "ok": false,
+        "descricao": "Verifique a mensagem de erro.",
+        "resultado": {
+            "codigo": 161,
+            "mensagemErro": "SolicitacaoID informado não pertence à empresa."
+        }
+    }
+}
+```
+	
+# **Consultar Valor Final Solicitacão**
+
+URL: [https://webapiexterna-{NOMEAPP}.azurewebsites.net/api/External/ValorSolicitacao?solicitacaoID={solicitacaoID}](https://webapiexterna-NOMEAPP.azurewebsites.net/api/External/ValorSolicitacao)
+Método: GET
+## Parâmetros
+
+Propriedade	|	Tipo	|	Tamanho	|	Obrigatório	|	Descrição	
+|-----------|:-----------|:-----------|:-----------|:-----------|									
+solicitacaoID   |	Integer |		|	Sim 	|		
+
+Ex. de consumo:
+
+Header: 
+```
+GET /api/External/ValorSolicitacao?solicitacaoID=4103 HTTP/1.1
+Host: webapiexterna-cluber2.azurewebsites.net
+Authorization: Basic NCQhVnpMJnA0Wmo1OjVualBlJretc1QyYQ==
+```
+
+Ex. de retorno bem sucedido:
+## Status: <font color="green">201</font> Created
+```
+{
+    "Resultado": {
+        "ok": true,
+        "descricao": "Valor",
+        "resultado": {
+            "Valor": 8.03
+        }
+    }
+}
+```
+
+Ex. de retorno com erro:
+## Status: <font color="red">400</font> Bad Request
+```
+{
+    "Resultado": {
+        "ok": false,
+        "descricao": "Verifique a mensagem de erro.",
+        "resultado": {
+            "codigo": 161,
+            "mensagemErro": "SolicitacaoID informado não pertence à empresa."
+        }
+    }
+}
+```
+
+# **Avaliar Motorista**
+
+URL: [https://webapiexterna-{NOMEAPP}.azurewebsites.net/api/External/Avaliacao?solicitacaoID={solicitacaoID}&nota={nota}&comentario={comentario}](https://webapiexterna-NOMEAPP.azurewebsites.net/api/External/Avaliacao)
+Método: POST
+## Parâmetros
+
+Propriedade	|	Tipo	|	Tamanho	|	Obrigatório	|	Descrição	
+|-----------|:-----------|:-----------|:-----------|:-----------|									
+solicitacaoID   |	Integer |		|	Sim 	|		
+nota            |	Integer |		|	Sim 	|
+comentario      |	String  |		|	Não 	| Caso a nota seja menor que 5 este campo se torna obrigatório.
+
+Ex. de consumo:
+
+Header: 
+```
+POST /api/External/Avaliacao?solicitacaoID=4102&nota=4&comentario=teste HTTP/1.1
+Host: webapiexterna-cluber2.azurewebsites.net
+Authorization: Basic NCQhVnpMJnA0Wmo1OjVualBlJretc1QyYQ==
+```
+
+Ex. de retorno bem sucedido:
+## Status: <font color="green">201</font> Created
+```
+{
+    "Resultado": {
+        "ok": true,
+        "descricao": "Avaliação Gravado com sucesso!",
+        "resultado": null
+    }
+}
+```
+
+Ex. de retorno com erro:
+## Status: <font color="red">400</font> Bad Request
+```
+{
+    "Resultado": {
+        "ok": false,
+        "descricao": "Verifique a mensagem de erro.",
+        "resultado": {
+            "codigo": 170,
+            "mensagemErro": "Avaliação não pertence ao cliente e prestador da SolicitacaoID informada."
+        }
+    }
+}
+```
+
 
 # Referência
 
@@ -967,6 +1262,7 @@ Códigos retornados em caso de erro, identificando o motivo do erro e suas respe
 |<font color="#25396C">**124**</font> |ServicoItemID informado é do tipo conveniado, e não está vinculado ao cliente / empresa.
 |<font color="#25396C">**125**</font> |ServicoItemID informado deve ser do tipo viagem.
 |<font color="#25396C">**126**</font> |ServicoItemID informado deve ser do tipo entrega.
+|<font color="#25396C">**127**</font> |Não foi encontrado cliente cadastrado com os dados informado.
 |<font color="#25396C">**130**</font> |lstMercadoria - ServicoItemID exige pelo menos uma mercadoria informada em cada endereço de destino.
 |<font color="#25396C">**131**</font> |lstMercadoria - ServicoItemID exige que sejam informadas as medidas (Altura, Largura e Comprimento) das mercadorias.
 |<font color="#25396C">**132**</font> |lstMercadoria - ServicoItemID exige que a Quantidade seja informada (não pode ser 0 (zero) ou nulo).
@@ -976,5 +1272,11 @@ Códigos retornados em caso de erro, identificando o motivo do erro e suas respe
 |<font color="#25396C">**136**</font> |lstMercadoria - Descricao deve ser informado e possuir 3 (três) ou mais caracteres.
 |<font color="#25396C">**137**</font> |lstMercadoria - ServicoItemID exige que o Peso seja informado (não pode ser 0 (zero) ou nulo).
 |<font color="#25396C">**140**</font> |Servico não disponível. Verifique se os parâmetros e as configurações atendem aos requisitos da solicitação.
+|<font color="#25396C">**150**</font> |Este usuário não possui uma empresa definida.
+|<font color="#25396C">**160**</font> |SolicitacaoID informado não foi encontrado na base de dados.
+|<font color="#25396C">**161**</font> |SolicitacaoID informado não pertence à empresa.
+|<font color="#25396C">**162**</font> |Não encontrado nenhum dado com esta SolicitacaoID.
+|<font color="#25396C">**163**</font> |SolicitacaoID informado não pode ser 0 (zero) ou nulo.
+|<font color="#25396C">**170**</font> |Avaliação não pertence ao cliente e prestador da SolicitacaoID informada.
 |<font color="#25396C">**199**</font> |Model ausente ou inválido. Verifique o layout do json de request, e se o Content-Length informado no header está correto.
 |<font color="#25396C">**200**</font> |Ocorreu um erro no processamento da requisição. ID do log: 

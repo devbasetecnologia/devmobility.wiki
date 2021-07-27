@@ -37,7 +37,7 @@ Para auxiliar, abaixo criamos um exemplo de serviço de Entrega.
 
 10- **Mesmo Prestador**: Marcamos essa opção nesse exemplo, pois queremos que o sistema defina que a entrega, seja realizada pelo mesmo prestador que fez a coleta do item. 
 
-11- **Encontra Prest. Coleta Automat.**: Marcamos essa opção nesse exemplo, para que neste serviço, o sistema encontre automaticamente um prestador para realizar a coleta.
+11- **Chamar Automaticamente**: Marcamos essa opção nesse exemplo, para que neste serviço, o sistema encontre automaticamente um prestador para realizar a coleta.
 
 12- **Gravar**: Após informar todos os campos (ou alterar os desejados), clicamos no botão "Gravar" para salvar o Serviço de Entrega.
 

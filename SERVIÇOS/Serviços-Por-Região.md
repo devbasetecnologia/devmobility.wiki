@@ -184,16 +184,28 @@ Caso o prestador mais próximo não atender a solicitação e ela for enviada pa
 ## **Cancelamento**
 
 
+![image](https://user-images.githubusercontent.com/73498763/117467512-2473fb00-af2a-11eb-88de-9e960cb1f90a.png)
 
-<img src="./.attachments/image-be4a5d18-d482-493b-99a1-e18ed20e23b0.png">
 
-20.	**Tipo de Taxa de Cancelamento (Cliente/Prestador)**: Escolher entre "Porcentagem" ou "Valor Fixo". Note que existe um campo para Cliente e um para Prestador. Porém, não são obrigatórios, escolha apenas no qual será cobrado multa de cancelamento de solicitação, seguindo os demais critérios dos outros campos (ver abaixo)
+1 e 3- **Tipo de Taxa de Cancelamento (Cliente/Prestador)**: Escolher entre "Porcentagem" ou "Valor Fixo". Note que existe um campo para Cliente e um para Prestador. Porém, não são obrigatórios, escolha apenas no qual será cobrado multa de cancelamento de solicitação, seguindo os demais critérios dos outros campos (ver abaixo)
  
-21.	**Percentual de Taxa de Cancelamento (Cliente/Prestador)**: Funciona de acordo com o que for definido no parâmetro Tipo de Taxa de Cancelamento: se no campo Valor da Taxa de Cancelamento estiver definido o valor 5, e no campo Tipo de Taxa de Cancelamento estiver como Porcentagem, o Valor da Taxa de Cancelamento será 5% do valor da corrida. Se Tipo de Taxa de Cancelamento for Valor Fixo, o Valor da Taxa de Cancelamento será de 5 reais, independente do valor da corrida. Note que existe um campo para Cliente e um para Prestador. Configure conforme sua necessidade.
+2 e 4- **Percentual de Taxa de Cancelamento (Cliente/Prestador)**: Funciona de acordo com o que for definido no parâmetro Tipo de Taxa de Cancelamento: se no campo Valor da Taxa de Cancelamento estiver definido o valor 5, e no campo Tipo de Taxa de Cancelamento estiver como Porcentagem, o Valor da Taxa de Cancelamento será 5% do valor da corrida. Se Tipo de Taxa de Cancelamento for Valor Fixo, o Valor da Taxa de Cancelamento será de 5 reais, independente do valor da corrida. Note que existe um campo para Cliente e um para Prestador. Configure conforme sua necessidade.
 
-22.	**Tempo para Aplicar Taxa de Cancelamento**: Tempo de tolerância em minutos que deve ser ultrapassado para que seja cobrada a taxa de cancelamento do cliente. Esse tempo é considerado apenas para o **cliente (passageiro)**, não se aplica para o prestador.
+5- **Tempo para Aplicar Taxa de Cancelamento**: Tempo de tolerância em minutos que deve ser ultrapassado para que seja cobrada a taxa de cancelamento do cliente. Esse tempo é considerado apenas para o **cliente (passageiro)**, não se aplica para o prestador. 
+Para essa taxa ser aplicada (ou não), também deve ser considerado a distância que é informada no campo "Cancelamento Distância que o Prestador Deve Andar Até Passageiro" que fica na tela de "Configurações > Sistema". Caso esteja abaixo da distância informada, a taxa será aplicada no passageiro (cliente), caso o prestador esteja acima da distância informada, quando o passageiro cancelar (e acima desse tempo também), a taxa será aplicada ao cliente.
 
-23.	**Distância para Aplicar taxa de Cancelamento**: Distância em km do endereço de origem da solicitação para aplicar a taxa de cancelamento. Considerado apenas para o **Prestador**. 
+
+6- **Tempo Tolerância Espera Retirada Passageiro**:  Informe nesse campo, o tempo (em minutos) de tolerância de espera que o prestador terá na retirada do passageiro. Caso o prestador cancele após esse tempo, não será cobrado a taxa de cancelamento do prestador e sim do cliente. Se o valor do campo for "0" (zero), essa configuração será "ignorada".
+Para essa taxa ser aplicada, também é necessário considerar o campo "Distância Máxima Prestador Até Passageiro Exibe Cliente Não Encontrado", que fica na tela de "Configurações > Sistema". Somente se o prestador estiver abaixo da distância informada nesse campo, em relação ao local de origem, que será apresentada a opção de "Cliente não encontrado" e assim permitindo que seja marcado, para que a Taxa seja aplicada no cliente.
+
+
+**Importante: além dos campos acima, existem mais dois campos que devem ser preenchidos dentro do menu "Configurações > Sistema"**.
+1- Cancelamento Distância que o Prestador Deve Andar Até Passageiro; 2-Distância Máxima Prestador Até Passageiro Exibe Cliente Não Encontrado.
+Veja a documentação sobre a tela "Configurações Sistema", sobre esses 2 campos.
+
+Abaixo segue algumas orientações:
+	
+- **Distância Máxima Prestador Até Passageiro Exibe Cliente Não Encontrado**: Distância em km do endereço de origem da solicitação para aplicar a taxa de cancelamento. Considerado apenas para o **Prestador**. 
 Se esse campo **não estiver preenchido**, **NÃO** será considerado a opção "Cliente não encontrado no endereço de origem", conforme explicado mais abaixo.
 Caso o prestador cancele uma solicitação, e ele esteja **acima da distância informada** nesse campo (ou seja, longe da origem), a taxa será aplicada para o prestador. 
 Caso o prestador cancele uma solicitação, e ele esteja **abaixo da distância informada** nesse campo (ou seja, próximo da origem), será apresentada uma opção "Cliente não encontrado no endereço de origem" (veja mais abaixo), e caso ele marque, a taxa será aplicada para o cliente. Se ele não marcar, NÃO será aplicado a multa para ambos.
@@ -225,7 +237,7 @@ Caso o motorista cancele uma solicitação e esteja próximo do endereço de ori
 => Deixar como "NÃO pre-calculado" (Opção "Valor pré calculado" DESMARCADA), ou;
 => NÃO informar destino depois (Opção "Informar destino depois" DESMARCADO).
 
-- A opção **"Permite Informar destino depois"** fica em "Configurações > Sistema". Veja o tópico [Configurações Sistema](/Configurações/Configurações-Sistema).
+- A opção **"Permite Informar destino depois"** fica em "Configurações > Sistema". Veja o tópico [Configurações Sistema](https://github.com/devbasetecnologia/devmobility/wiki/Configura%C3%A7%C3%B5es-Sistema).
 - ***Exceção***: Caso o cliente queira **alterar o destino, ou acrescentar paradas** durante uma corrida, o sistema não cobrará mais o valor que foi estimado (se a opção estiver marcada), e a corrida será recalculada. O passageiro será informado no app (conforme imagem abaixo), que o preço da corrida pode ser alterado, e o prestador também receberá a mensagem dizendo que o trajeto foi alterado. 
 
 <img src="./.attachments/image-ca3260a2-c2c2-48f9-81bd-e8859c75bcef.png" width="350">
@@ -234,10 +246,13 @@ Caso o motorista cancele uma solicitação e esteja próximo do endereço de ori
 
 <img src="./.attachments/image-1cbb63d4-7288-4017-abf3-c62812f1a7a4.png">
 
-28.	**Recalcular para Valor Menor que o Estimado**: Se esse indicador for marcado, o sistema irá ignorar o Valor mínimo da corrida que foi estimado inicialmente na tela do app do passageiro.
-* Exemplo: 
-**Se o indicador estiver "Desmarcado"** - Caso seja estimado 10 Km e o passageiro percorrer apenas 1 Km, o sistema irá cobrar os 10 Km.
-**Se o indicador for "Marcado"** -  Caso seja estimado 10 Km e o passageiro percorrer apenas 1 Km, o sistema irá ignorar o valor estimado, e recalculará com a Kilometragem que foi efetivamente percorrida (nesse caso apenas 1 Km).
+28.	**Recalcular para Valor Menor que o Estimado**: Se esse indicador for marcado, o sistema irá ignorar o Valor da corrida que foi estimado inicialmente na tela do app do passageiro, e recalculará "para baixo" caso a distancia e tempo "reais" da corrida, sejam menores do que foi estimado para o cliente.   
+**O valor da tarifa mínima ainda será considerado**, ou seja, o valor da corrida nunca será menor que o valor definido no campo "tarifa mínima".
+
+### Exemplos:   
+- **Se o indicador estiver "Desmarcado"** - Caso seja estimado 10 Km e o passageiro percorrer apenas 5 Km, o sistema irá cobrar os 10 Km.  
+- **Se o indicador for "Marcado"** -  Caso seja estimado 10 Km e o passageiro percorrer apenas 5 Km, o sistema irá ignorar o valor estimado, e recalculará com a Kilometragem que foi efetivamente percorrida (nesse caso apenas 5 Km). Lembrando que o valor da tarifa mínima sempre será considerado, ou seja, se o valor real percorrido ficar com um valor "abaixo" da tarifa minima, o sistema irá considerar o valor da tarifa mínima (e não o realizado).
+
 
 ## **Outros Dados**
 ***Atenção - Alguns Campos atualmente obsoletos.***

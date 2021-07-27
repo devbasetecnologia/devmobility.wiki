@@ -5,7 +5,8 @@ Atualmente, o sistema está integrado apenas com o Gateway de Pagamento da BF Pa
 Obs: uma conta bancária deve ser vinculada à conta da BF Pay, onde você irá receber o saldo das corridas que foram feitas no cartão de crédito.   
 
 ## **Qual a taxa da BF Pay?**
-R: As taxas de transação de cartão inicialmente são de 3,80%. E a taxa de geração do boleto é de R$ 2,90 por boleto pago.
+R: As taxas de transação de cartão inicialmente são de 3,80%. A taxa de geração do boleto é de R$ 2,90 por boleto pago. 
+Quanto a transferências para contas de outra titularidade, será cobrado uma taxa de R$ 2,50 (custo do "TED").
 
 ## **Qual é o prazo para transferência de valores? É possivel solicitar uma "antecipação"?**  
 R: O Prazo de transferência de valores, para sua conta bancária, é de 30 dias.   
@@ -16,7 +17,8 @@ R: Caso tenha interesse, basta criar uma conta nesse link abaixo:
 
 https://devbase.bfpay.com.br/criar  
 
-Após criar e se logar, entrar em meus dados e enviar os documentos para análise.
+Após criar e se logar, entrar em meus dados e enviar os documentos para análise.  
+Não esqueça de avisar nossa equipe DevBase, após enviar os documentos, para agilizarmos a parte de aprovação e configuração.
 
 ## **Requisitos para utilização do BF Pay**
 
@@ -27,16 +29,16 @@ O custo é de aproximadamente R$ 0,17 centavos (por consulta), e o **Antifraude 
 Para saber mais sobre o "antifraude", [verifique o topico sobre esse assunto clicando aqui](https://github.com/devbasetecnologia/devmobility/wiki/Antifraude).
 
 ## **Após criar a conta, e enviar os documentos solicitados, o que devo fazer?**
-R: Apenas avisar a gente, para podermos configurar sua plataforma com os dados, assim que a conta for aprovada.   
+### R: **Apenas avisar a gente**, para podermos configurar sua plataforma com os dados, assim que a conta for aprovada.   
 Caso a conta não tenha sido aprovada, avisaremos o mais rápido possível, para que providencie a correção.
+
+Após sua conta estar criada, você pode acessá-la sempre que necessário utilizando o link abaixo, com seu login e senha (cadastrados no momento da criação da conta), tanto para verificar se a conta foi aprovada, como também para consultar e acompanhar os lançamentos:  
+https://devbase.bfpay.com.br/
 
 
 ## **Como faço para calcular o saldo do prestador levando em consideração recebimentos em cartão e dinheiro?**
-R: Você não precisa calcular o saldo, o sistema faz este cálculo. O prestador poderá verificar o seu saldo no menu do aplicativo **Menu > Finaceiro > Saldo**: 
+R: Você não precisa calcular o saldo, o sistema faz este cálculo. O prestador poderá verificar o seu saldo no menu do aplicativo **Menu > Finaceiro > Saldo**.
 
-<img src="./.attachments/image-de66a04c-6add-4ed9-a18a-c19b9eba54d3.png" width="225">
-
-Uma breve descrição sobre os valores do resumo apresentado na tela do app do prestador:
 **Saldo** = Diferença entre os valores para receber da plataforma e os valores para repassar para a plataforma
 
 O relatório financeiro do painel adm apresenta o saldo utilizando o mesmo conceito.
@@ -81,4 +83,37 @@ Para solicitar o saque do saldo da sua conta BF Pay. Basta acessar o menu: "Bank
 ## **Taxa para transferência de valores entre contas (Titular e Terceiros)**
 
 A BF Pay não cobra taxa para transferir valores para a conta bancária do Titular. Porém, para transferir para outras contas de terceiros (ex. direto para o prestador), será cobrado uma taxa de R$ 2,50 (custo do "TED"). 
+
+## **Verificação de "Chargeback"**  
+
+Recomendamos sempre que possível, acessar seu painel da BF Pay, para consultar os "Chargebacks" das solicitações realizadas em cartão de crédito, em sua plataforma.
+Através do menu: "Vendas > Todos os Status > e Filtrar pela opção Chargeback" e clicar em "Consultar". Também é possível informar um período antes se precisar (veja imagem mais abaixo).
+
+- "Chargeback" trata-se de um status de quando o dono do cartão, informa que não reconhece aquela compra, ou seja, pode ser uma possivel tentativa de fraude.  
+
+Com isso, você pode verificar qual foi esse cliente e consultar na sua plataforma, para verificar do que se trata, e se realmente deveria ter ocorrido essa situação. Caso contrário, pode suspendê-lo se for o caso, ou qualquer outra ação para evitar uma possivel fraude, se assim desejar.
+
+![image](https://user-images.githubusercontent.com/73498763/118170170-2ba27980-b400-11eb-88d0-4f029f11786a.png)
+
+​
+https://devbase.bfpay.com.br/  
+
+## **Verificação de "Disputas"**
+
+No painel da BF pay, é possivel encontrar um menu referente as "disputas".
+Essas disputas servem para dar condições, para que os administradores das plataformas, enviarem a comprovação que o serviço foi prestado e etc...
+
+Sempre que forem responder a uma contestação, sugerimos que ​"coletem" o maximo de informações possíveis para comprovar o serviço que o app prestou, ou, em caso de fraude, que o app pediu todas as informações possíveis, mas mesmo assim o cliente pediu o chargeback.
+E com isso, tentar pelo menos garantir que a conta continue saudável, mesmo que perca a disputa.
+
+Não deixem as disputas sem resposta, pois podem bloquear a conta.
+
+Acesse a parte de disputas e clique na "setinha" e siga as orientações de cada disputa.
+
+Todos os emails podem ser enviados com os devidos documentos e explicações para:
+
+atendimento@bfpay.com.br
+
+
+
 
