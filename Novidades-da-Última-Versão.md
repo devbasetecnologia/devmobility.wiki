@@ -59,12 +59,14 @@
 ### Alterações na configuração de Gateway:
 - O Gateway não é mais definido na tela de Configurações do Sistema. E sim, diretamente nas configurações de Api de Pagamentos (Configurações > Api Pagamentos);  
 - É possível definir um Gateway de pagamentos diferente para cada filial (por ex: Cielo na filial 1, Pagar.me na filial 2, etc);  
-- Existem 2 tipos de Gateway: Gateway de entrada (Gateway que vai ser usado para operações de entrada de receita. Pagamento de solicitações, recargas, etc.) e Gateway de saída (Gateway que será usado para retirada de dinheiro. Por ex., o pagamento de prestadores via TED);  
+- Existem 2 tipos de Gateway: Gateway de entrada (Gateway que vai ser usado para operações de entrada de receita. Pagamento de solicitações, recargas etc.) e Gateway de saída (Gateway que será usado para retirada de dinheiro. Por exemplo, o pagamento de prestadores via TED);  
 - Anteriormente, quando o Gateway de pagamentos era alterado, por ex.: supondo que o Gateway Cielo estivesse sendo utilizado, e a configuração de Gateway fosse alterado para o Gateway Pagar.me, os cartões de crédito cadastrados pelos clientes e prestadores de clientes e prestadores seriam inativados/não seriam mais listados no app, que tinham sido cadastrados no Gateway antigo.  
 Ou seja: no app dos usuários sumiria todos os cartões. Teria que cadastrar novamente.  
 Nessa nova versão, não é assim mais.  
-Ao trocar o Gateway, os cartões continuam lá listados. Porém, ao utilizar o cartão pra efetuar um pagamento:  
-Se o usuário tiver com o app na VERSÃO 5.0, o app vai abrir uma opção pedindo para inserir novamente/confirmar o número do cartão e CVV. Ao fazer isso, continua a corrida (ou recarga, etc) normalmente. E no próximo uso, já funciona normal, sem precisar informar mais nada. Ou seja: o sistema só pede esses 2 dados e faz uma espécie de recadastro automático. Se o usuário tiver com o app na versão ANTERIOR, ao tentar utilizar o cartão após a troca de Gateway, o app vai exibir uma mensagem dizendo que os dados do cartão expiraram, e orientando a atualizar o app, ou excluir o cartão e cadastrar novamente.  
+Ao trocar o Gateway, os cartões continuam lá listados. Porém, ao utilizar o cartão para efetuar um pagamento:  
+Se o usuário tiver com o app na VERSÃO 5.0, o app vai abrir uma opção pedindo para inserir novamente/confirmar o número do cartão e CVV. Ao fazer isso, continua a corrida (ou recarga, etc) normalmente e no próximo uso, já funciona normal, sem precisar informar mais nada.  
+Ou seja: o sistema só pede esses 2 dados e faz uma espécie de recadastro automático.  
+Se o usuário tiver com o app na versão ANTERIOR, ao tentar utilizar o cartão após a troca de Gateway, o app vai exibir uma mensagem dizendo que os dados do cartão expiraram, e orientando a atualizar o app, ou excluir o cartão e cadastrar novamente.  
 
 
 ### Inclusão de novos relatórios em Menu > Relatórios > Geração Excel
