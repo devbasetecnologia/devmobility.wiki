@@ -9,7 +9,7 @@
 
 
 # **-Versão 5.0.0***  
-### Novidades nesta versão - App prestador, App cliente e Painel Admin:  
+### **Novidades nesta versão - App prestador, App cliente e Painel Admin:**  
 - Correções gerais;  
 - Melhorias de performance;  
 - Atualização dos SDKs Google, Firebase e Facebook;  
@@ -43,8 +43,15 @@
 - Som de dinheiro (moedas caindo) ao finalizar viagem com pagamento plataforma;  
 - Mensagens nas telas de documento e veículo informando que o motorista e veículos serão aprovados somente após inserir os documentos solicitados;  
 - Alerta quando o valor recebido tem saldo pendente do cliente ao final da corrida;  
+- Gravando administrador que criou solicitação web (Exibindo: Detalhe solicitação, relatório e criado relatório Excel com a contagem das solicitações);  
+- Exibindo Ver mapa mais informações:
+  * Veiculo;
+  * Distância  tempo até a origem do passageiro;
+  * Hora da Solicitação
+  * Endereço origem do passageiro;
+- Adicionado possibilidade de ir até detalhe do prestador pelo ver mapa ao clicar no nome;
 
-### Adicionado ao sistema suporte ao Gateway de pagamentos Pagar.me:
+### **Adicionado ao sistema suporte ao Gateway de pagamentos Pagar.me:**
 - Transações feitas através do Gateway Pagar.me fazem SPLIT dos valores para cada parte.  
   Exemplo: considerando uma corrida de R$ 10,00 onde o repasse para a plataforma seja de 10%, em uma transação via cartão pelo Pagar.me, o sistema fará o SPLIT enviando os 10% da plataforma para a conta da filial configurada, e os 90% restantes para o prestador em questão;  
 - Possibilidade de configurar para qual parte do SPLIT (plataforma ou prestador) a taxa de transação será cobrada. A taxa pode ficar toda para o prestador, toda para plataforma, ou para ambos;  
@@ -56,7 +63,7 @@
 - Detecção automática de Charge Back pelo Gateway de pagamento. Quando ocorrer um Charge Back o sistema é avisado e suspende o cartão de crédito que gerou o Charge Back e o cliente dono do cartão;  
 
 
-### Alterações na configuração de Gateway:
+### **Alterações na configuração de Gateway:**
 - O Gateway não é mais definido na tela de Configurações do Sistema. E sim, diretamente nas configurações de Api de Pagamentos (Configurações > Api Pagamentos);  
 - É possível definir um Gateway de pagamentos diferente para cada filial (por ex: Cielo na filial 1, Pagar.me na filial 2, etc);  
 - Existem 2 tipos de Gateway: Gateway de entrada (Gateway que vai ser usado para operações de entrada de receita. Pagamento de solicitações, recargas etc.) e Gateway de saída (Gateway que será usado para retirada de dinheiro. Por exemplo, o pagamento de prestadores via TED);  
@@ -69,7 +76,7 @@ Ou seja: o sistema só pede esses 2 dados e faz uma espécie de recadastro autom
 Se o usuário tiver com o app na versão ANTERIOR, ao tentar utilizar o cartão após a troca de Gateway, o app vai exibir uma mensagem dizendo que os dados do cartão expiraram, e orientando a atualizar o app, ou excluir o cartão e cadastrar novamente.  
 
 
-### Inclusão de novos relatórios em Menu > Relatórios > Geração Excel
+### **Inclusão de novos relatórios em Menu > Relatórios > Geração Excel**
 - Relatório apresentando o desempenho dos Serviços;  
 - Relatório informando a Quantidade de Cadastros de Clientes;  
 - Relatório de cadastro de clientes qualitativo;  
@@ -89,6 +96,18 @@ Se o usuário tiver com o app na versão ANTERIOR, ao tentar utilizar o cartão 
 - Relatório apresentando o saldo dos clientes e dados diversos de cada um;  
 
 
+## **Novos Métodos API Externa:**  
+- Método para consultar cliente por documento ou telefone;  
+- Possibilitar cadastro de pré-cliente;  
+- Excluir vínculos do cliente com a empresa;  
+- Método que consulte a localização atual do motorista que esta atendendo uma solicitação;  
+- Método para consultar valor final de uma solicitação;  
+- Método permitindo gravar avaliação de um cliente para um prestador;  
+
+## **Melhorias Solicitação:**
+- Gravando na simulação serviço simulado, exibindo informação no detalhe e no relatório de simulação;
+- Gravando serviço da solicitação na pagamento;
+- Gravando valor retorno prestador conforme configurado, exibindo informação no grid de detalhe pagamento no detalhe da solicitação;
 
 
 # **-Versão 4.4.0***  
