@@ -21,7 +21,7 @@
 - Alteração na exigência de versão mínima do Android: versão mínima exigida agora é 5.0 (api 21);  
 - Exibe Ao Prestador Dispositivo de Origem da Solicitação (Web ou App);  
 - Aprovação de Cartões de Crédito (Somente para clientes): função do painel admin localizada em Clientes > Cartões em Aprovação, que permite a aprovação/reprovação do cadastro de cartões de crédito com dados suspeitos;  
-- Possibilidade de finalização offline (sem internet) pelo aplicativo de motorista (somente para viagem);  
+- Possibilidade de finalização OFFLINE (sem internet) pelo aplicativo de motorista (somente para viagem);  
 - Mensagens prontas no chat (Apps de cliente e prestador). Algumas mensagens padrão para ajudar na hora das respostas e possibilidade de clientes e prestadores de incluir suas mensagens customizadas;  
 - Possibilidade de visualização do histórico de mensagens de chat trocadas entre clientes e prestadores. (botão disponível na tela Menu > Solicitações > Detalhe);  
 - Exige Selfie no cadastro;
