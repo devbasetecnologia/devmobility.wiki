@@ -64,7 +64,7 @@
 Ou seja: no app dos usuários sumiria todos os cartões. Teria que cadastrar novamente.  
 Nessa nova versão, não é assim mais.  
 Ao trocar o Gateway, os cartões continuam lá listados. Porém, ao utilizar o cartão para efetuar um pagamento:  
-Se o usuário tiver com o app na VERSÃO 5.0, o app vai abrir uma opção pedindo para inserir novamente/confirmar o número do cartão e CVV. Ao fazer isso, continua a corrida (ou recarga, etc) normalmente e no próximo uso, já funciona normal, sem precisar informar mais nada.  
+Se o usuário tiver com o app na VERSÃO 5.0, o app vai abrir uma opção pedindo para inserir novamente/confirmar o número do cartão e CVV. Ao fazer isso, continua a corrida (ou recarga, etc) e no próximo uso, já funciona normalmente, sem precisar informar mais nada.  
 Ou seja: o sistema só pede esses 2 dados e faz uma espécie de recadastro automático.  
 Se o usuário tiver com o app na versão ANTERIOR, ao tentar utilizar o cartão após a troca de Gateway, o app vai exibir uma mensagem dizendo que os dados do cartão expiraram, e orientando a atualizar o app, ou excluir o cartão e cadastrar novamente.  
 
@@ -108,7 +108,7 @@ Se o usuário tiver com o app na versão ANTERIOR, ao tentar utilizar o cartão 
 ### Financeiro:  
 - Retirada da data inicial da tela de acerto, foi colocado um check para considerar a data inicial se necessário;  
 - Novos campos para identificar o responsável pela confirmação do movimento de saldo no histórico de saldo do motorista;  
-- Liberada a funcionalidade de cancelamento de operações de acertos/recargas. Na tela de detalhe do acerto, botão Ações > Cancelamento na grid de itens do acerto. Esse botão só aparece nas linhas cujo ítem do acerto esteja com status "Pago" . Caso a forma de pagamento seja cartão de crédito, uma instrução de cancelamento é também enviada automaticamente para o gateway de pagamentos;  
+- Liberada a funcionalidade de cancelamento de operações de acertos/recargas. Na tela de detalhe do acerto, botão Ações > Cancelamento na grid de itens do acerto. Esse botão só aparece nas linhas cujo item do acerto esteja com status "Pago" . Caso a forma de pagamento seja cartão de crédito, uma instrução de cancelamento é também enviada automaticamente para o Gateway de pagamentos;  
 
 - **Recargas/Acerto via boleto bancário**: Funcionalidade de emissão automática de boletos bancários para recargas/acerto de prestadores e recargas de clientes. OBS.: Apenas para o Gateway BFPAY;  
 
