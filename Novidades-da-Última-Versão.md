@@ -27,7 +27,8 @@
 - Exige Selfie no cadastro;
 - Configuração de APIs de Mapas: separação das consultas de Directions, possibilitando escolher APIs diferentes, para cálculos importantes e estimativas menos importantes;  
 - Ao finalizar a viagem, motorista pode abrir ocorrência informando que não recebeu ou recebeu parcialmente o pagamento da solicitação.  
-  Nesses casos, ao verificar a ocorrência o administrador pode alterar as informações de pagamento, fazendo com que o sistema altere as movimentações financeiras e inclua o valor faltante como saldo negativo para o cliente - função disponibilizada através do botão "Cliente Não Pagou Corretamente" na tela de detalhe da solicitação;  
+  Nesses casos, ao verificar a ocorrência o administrador pode alterar as informações de pagamento, fazendo com que o sistema altere as movimentações financeiras e inclua o valor faltante como saldo negativo para o cliente - função disponibilizada através do botão "Cliente Não Pagou Corretamente" na tela de detalhe da solicitação.
+  Esta opção somente é exibido quando o tipo de pagamento da solicitação for de Posse do Prestador (ex: dinheiro, máquina de cartão);  
 - Possibilidade do prestador escolher quais formas de pagamento prefere (a depender da liberação desta função pelo administrador);  
 - Inclusão do botão de estornar a transação no Gateway de pagamento dentro do detalhe da solicitação (sem a necessidade de cancelar a corrida);  
 - Modo noturno na tela do mapa entre 18h e 6h. De acordo com a configuração que o motorista escolher (Auto, Dia, Noite);  
@@ -56,7 +57,6 @@
 - Detecção automática de Charge Back pelo Gateway de pagamento. Quando ocorrer um Charge Back o sistema é avisado e suspende o cartão de crédito que gerou o Charge Back e o cliente dono do cartão;  
 
 
-
 ### Alterações na configuração de Gateway:
 - O Gateway não é mais definido na tela de Configurações do Sistema. E sim, diretamente nas configurações de Api de Pagamentos (Configurações > Api Pagamentos);  
 - É possível definir um Gateway de pagamentos diferente para cada filial (por ex: Cielo na filial 1, Pagar.me na filial 2, etc);  
@@ -66,6 +66,7 @@ Ou seja: no app dos usuários sumiria todos os cartões. Teria que cadastrar nov
 Nessa nova versão, não é assim mais.  
 Ao trocar o Gateway, os cartões continuam lá listados. Porém, ao utilizar o cartão pra efetuar um pagamento:  
 Se o usuário tiver com o app na VERSÃO 5.0, o app vai abrir uma opção pedindo para inserir novamente/confirmar o número do cartão e CVV. Ao fazer isso, continua a corrida (ou recarga, etc) normalmente. E no próximo uso, já funciona normal, sem precisar informar mais nada. Ou seja: o sistema só pede esses 2 dados e faz uma espécie de recadastro automático. Se o usuário tiver com o app na versão ANTERIOR, ao tentar utilizar o cartão após a troca de Gateway, o app vai exibir uma mensagem dizendo que os dados do cartão expiraram, e orientando a atualizar o app, ou excluir o cartão e cadastrar novamente.  
+
 
 ### Inclusão de novos relatórios em Menu > Relatórios > Geração Excel
 - Relatório apresentando o desempenho dos Serviços;  
@@ -87,11 +88,6 @@ Se o usuário tiver com o app na VERSÃO 5.0, o app vai abrir uma opção pedind
 - Relatório apresentando o saldo dos clientes e dados diversos de cada um;  
 
 
-
-
-
-
- 
 
 
 # **-Versão 4.4.0***  
