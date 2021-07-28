@@ -12,6 +12,7 @@
 ### Novidades nesta versão - App prestador, App cliente e Painel Admin:  
 - Correções gerais;  
 - Melhorias de performance; 
+- Alteração na exigência de versão mínima do Android: versão mínima exigida agora é 5.0 (api 21);  
 - Exibe Ao Prestador Dispositivo de Origem da Solicitação (se Web ou celular);  
 - Aprovação de Cartões de Crédito (Somente para clientes): função do painel admin localizada em Clientes > Cartões em Aprovação, que permite a aprovação/reprovação do cadastro de cartões de crédito com dados suspeitos;  
 - Possibilidade de finalização offline (sem internet) pelo aplicativo de motorista (somente para viagem);  
