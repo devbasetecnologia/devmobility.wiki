@@ -1,3 +1,4 @@
+- [**-Versão 5.0.0***](#-versão-500)
 - [**-Versão 4.4.0***](#-versão-440)
 - [**-Versão 4.3.2***](#-versão-432)
 - [**-Versão 4.3.1***](#-versão-431)
@@ -6,6 +7,56 @@
 - [**-Versão 4.1.***](#-versão-41)
 - [**-Versão 4.0.***](#-versão-40)
 
+
+# **-Versão 5.0.0***  
+### Novidades nesta versão - App prestador, App cliente e Painel Admin:  
+- Correções gerais;  
+- Melhorias de performance; 
+- Exibe Ao Prestador Dispositivo de Origem da Solicitação (se Web ou celular);  
+- Aprovação de Cartões de Crédito (Somente para clientes): função do painel admin localizada em Clientes > Cartões em Aprovação, que permite a aprovação/reprovação do cadastro de cartões de crédito com dados suspeitos;  
+- Possibilidade de finalização offline (sem internet) pelo aplicativo de motorista (somente para viagem);
+
+### Adicionado ao sistema suporte ao Gateway de pagamentos Pagar.me:
+- Transações feitas através do Gateway Pagar.me fazem SPLIT dos valores para cada parte.  
+  Exemplo: considerando uma corrida de R$ 10,00 onde o repasse para a plataforma seja de 10%, em uma transação via cartão pelo Pagar.me, o sistema fará o SPLIT enviando os 10% da plataforma para a conta da filial configurada, e os 90% restantes para o prestador em questão;  
+- Possibilidade de configurar para qual parte do SPLIT (plataforma ou prestador) a taxa de transação será cobrada. A taxa pode ficar toda para o prestador, toda para plataforma, ou para ambos;  
+- Nas solicitações que ocorreram SPLIT no Gateway de pagamentos, não é creditado no saldo motorista o valor da corrida, pois o valor já estará segregado na conta do prestador, para futura liberação. (corridas via cartão pelo Pagar.me não geram movimentação financeira no saldo do motorista);  
+- O valor do saldo disponível e a liberar de transações via cartão pelo Gateway Pagar.me poderá ser consultado pelos prestadores no menu financeiro do aplicativo e pelo administrador através da tela de detalhe do prestador;  
+- É possível utilizar uma única conta de Gateway de pagamentos para todas as filiais, pois as transações de pagamentos pelo Gateway fazem o SPLIT entre o prestador e a filial responsável por este. (Verificar com o suporte para ajudar nas configurações de cada filial);  
+
+### Alterações na configuração de Gateway:
+- O Gateway não é mais definido na tela de Configurações do Sistema. E sim, diretamente nas configurações de Api de Pagamentos (Configurações > Api Pagamentos);  
+- É possível definir um Gateway de pagamentos diferente para cada filial (por ex: Cielo na filial 1, Pagar.me na filial 2, etc);  
+- Existem 2 tipos de Gateway: Gateway de entrada (Gateway que vai ser usado para operações de entrada de receita. Pagamento de solicitações, recargas, etc.) e Gateway de saída (Gateway que será usado para retirada de dinheiro. Por ex., o pagamento de prestadores via TED);  
+- Anteriormente, quando o Gateway de pagamentos era alterado, por ex.: supondo que o Gateway Cielo estivesse sendo utilizado, e a configuração de Gateway fosse alterado para o Gateway Pagar.me, os cartões de crédito cadastrados pelos clientes e prestadores de clientes e prestadores seriam inativados/não seriam mais listados no app, que tinham sido cadastrados no Gateway antigo.  
+Ou seja: no app dos usuários sumiria todos os cartões. Teria que cadastrar novamente.  
+Nessa nova versão, não é assim mais.  
+Ao trocar o Gateway, os cartões continuam lá listados. Porém, ao utilizar o cartão pra efetuar um pagamento:  
+Se o usuário tiver com o app na VERSÃO 5.0, o app vai abrir uma opção pedindo para inserir novamente/confirmar o número do cartão e CVV. Ao fazer isso, continua a corrida (ou recarga, etc) normalmente. E no próximo uso, já funciona normal, sem precisar informar mais nada. Ou seja: o sistema só pede esses 2 dados e faz uma espécie de recadastro automático. Se o usuário tiver com o app na versão ANTERIOR, ao tentar utilizar o cartão após a troca de Gateway, o app vai exibir uma mensagem dizendo que os dados do cartão expiraram, e orientando a atualizar o app, ou excluir o cartão e cadastrar novamente.  
+
+### Inclusão de novos relatórios em Menu > Relatórios > Geração Excel
+- Relatório apresentando o desempenho dos Serviços;  
+- Relatório informando a Quantidade de Cadastros de Clientes;  
+- Relatório de cadastro de clientes qualitativo;  
+- Relatório de ranking por cidade;  
+- Relatório de ranking por cidade sintetizado;  
+- Relatório de novos clientes cadastrados no último mês;  
+- Relatório informando os dados bancários dos prestadores;  
+- Relatório informando os dados dos documentos de cada prestador;  
+- Relatório informando dados estatísticos sobre os Prestadores;  
+- Relatório informando as mensagens enviada por email;  
+- Relatório apresentando relações de preços e datas das solicitações;  
+- Relatório apresentando a quantidade cadastros por gênero e data;  
+- Relatório de quantidade de viagens e cadastro de clientes por período;  
+- Relatório informando a quantidade de motorista por intervalo de saldo;  
+- Relatório informando a quantidade de viagens por dia, hora e local;  
+- Relatório apresentando a quantidade de viagens por semana no ano;  
+- Relatório apresentando o saldo dos clientes e dados diversos de cada um;  
+
+
+
+
+ 
 
 
 # **-Versão 4.4.0***  
