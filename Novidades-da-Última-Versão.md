@@ -11,26 +11,37 @@
 # **-Versão 5.0.0***  
 ### Novidades nesta versão - App prestador, App cliente e Painel Admin:  
 - Correções gerais;  
-- Melhorias de performance; 
+- Melhorias de performance;  
+- Atualização dos SDKs Google, Firebase e Facebook;  
+- Inclusão da funcionalidade Parcerias no app iOS;  
+- Janela de confirmação no botão voltar da tela quando está localizando motorista avisando que a solicitação será cancelada;  
+- Correção para obrigar foto no cadastro (alguns cadastros conseguiam burlar);  
+- Campo de NF na mercadoria da solicitação de entrega;  
+- Melhorias ao localizar motorista, evitando ficar travado na tela de busca mesmo após o motorista aceitar a viagem;  
 - Alteração na exigência de versão mínima do Android: versão mínima exigida agora é 5.0 (api 21);  
-- Exibe Ao Prestador Dispositivo de Origem da Solicitação (se Web ou celular);  
+- Exibe Ao Prestador Dispositivo de Origem da Solicitação (Web ou App);  
 - Aprovação de Cartões de Crédito (Somente para clientes): função do painel admin localizada em Clientes > Cartões em Aprovação, que permite a aprovação/reprovação do cadastro de cartões de crédito com dados suspeitos;  
 - Possibilidade de finalização offline (sem internet) pelo aplicativo de motorista (somente para viagem);  
 - Mensagens prontas no chat (Apps de cliente e prestador). Algumas mensagens padrão para ajudar na hora das respostas e possibilidade de clientes e prestadores de incluir suas mensagens customizadas;  
 - Possibilidade de visualização do histórico de mensagens de chat trocadas entre clientes e prestadores. (botão disponível na tela Menu > Solicitações > Detalhe);  
 - Exige Selfie no cadastro;
 - Configuração de APIs de Mapas: separação das consultas de Directions, possibilitando escolher APIs diferentes, para cálculos importantes e estimativas menos importantes;  
-- Opção para o motorista informar que o valor não foi pago, ou pago parcialmente pelo cliente ao término da corrida;  
+- Ao finalizar a viagem, motorista pode abrir ocorrência informando que não recebeu ou recebeu parcialmente o pagamento da solicitação.  
+  Nesses casos, ao verificar a ocorrência o administrador pode alterar as informações de pagamento, fazendo com que o sistema altere as movimentações financeiras e inclua o valor faltante como saldo negativo para o cliente - função disponibilizada através do botão "Cliente Não Pagou Corretamente" na tela de detalhe da solicitação;  
 - Possibilidade do prestador escolher quais formas de pagamento prefere (a depender da liberação desta função pelo administrador);  
 - Inclusão do botão de estornar a transação no Gateway de pagamento dentro do detalhe da solicitação (sem a necessidade de cancelar a corrida);  
-- Cores no mapa do prestador: AUTO, DIA, NOITE;  
-- Animação ON-LINE: possibilidade de escolher uma animação para o botão ON-LINE do aplicativo do prestador;  
+- Modo noturno na tela do mapa entre 18h e 6h. De acordo com a configuração que o motorista escolher (Auto, Dia, Noite);  
+- Botão online com efeito procurando viagens. Animação ON-LINE: possibilidade de escolher uma animação para o botão ON-LINE do aplicativo do prestador;  
 - Opção de inclusão ou alteração da imagem/ícone do Tipo de Pagamento pelo Menu > Financeiro > Tipo Pagamento;  
 - Opção de inclusão ou alteração da imagem/ícone do Tipo de Pagamento de Acerto pelo Menu > Financeiro > Tipo Pagamento Acerto;  
 - Opção de exportação para Excel e novas formas de filtro em Menu > Prestadores > Punição > Suspensões;  
 - Opção de exportação para Excel em Menu > Configurações > Serviços > Serviços por Região;  
 - Opção para configuração da exibição do valor da solicitação/prestador ao final da corrida;  
-- 
+- Melhoria de performance na tela Ver Mapa;  
+- Forma de pagamento visível para o prestador após iniciar a viagem (na tela de detalhe em andamento);  
+- Som de dinheiro (moedas caindo) ao finalizar viagem com pagamento plataforma;  
+- Mensagens nas telas de documento e veículo informando que o motorista e veículos serão aprovados somente após inserir os documentos solicitados;  
+- Alerta quando o valor recebido tem saldo pendente do cliente ao final da corrida;  
 
 ### Adicionado ao sistema suporte ao Gateway de pagamentos Pagar.me:
 - Transações feitas através do Gateway Pagar.me fazem SPLIT dos valores para cada parte.  
