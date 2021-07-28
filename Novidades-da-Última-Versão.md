@@ -43,6 +43,7 @@
 - Mensagens nas telas de documento e veículo informando que o motorista e veículos serão aprovados somente após inserir os documentos solicitados;  
 - Alerta quando o valor recebido tem saldo pendente do cliente ao final da corrida;  
 
+
 ### Adicionado ao sistema suporte ao Gateway de pagamentos Pagar.me:
 - Transações feitas através do Gateway Pagar.me fazem SPLIT dos valores para cada parte.  
   Exemplo: considerando uma corrida de R$ 10,00 onde o repasse para a plataforma seja de 10%, em uma transação via cartão pelo Pagar.me, o sistema fará o SPLIT enviando os 10% da plataforma para a conta da filial configurada, e os 90% restantes para o prestador em questão;  
@@ -76,7 +77,7 @@ Se o usuário tiver com o app na VERSÃO 5.0, o app vai abrir uma opção pedind
 - Relatório informando os dados bancários dos prestadores;  
 - Relatório informando os dados dos documentos de cada prestador;  
 - Relatório informando dados estatísticos sobre os Prestadores;  
-- Relatório informando as mensagens enviada por email;  
+- Relatório informando as mensagens enviada por e-mail;  
 - Relatório apresentando relações de preços e datas das solicitações;  
 - Relatório apresentando a quantidade cadastros por gênero e data;  
 - Relatório de quantidade de viagens e cadastro de clientes por período;  
