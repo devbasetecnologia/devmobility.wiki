@@ -14,7 +14,20 @@
 - Melhorias de performance; 
 - Exibe Ao Prestador Dispositivo de Origem da Solicitação (se Web ou celular);  
 - Aprovação de Cartões de Crédito (Somente para clientes): função do painel admin localizada em Clientes > Cartões em Aprovação, que permite a aprovação/reprovação do cadastro de cartões de crédito com dados suspeitos;  
-- Possibilidade de finalização offline (sem internet) pelo aplicativo de motorista (somente para viagem);
+- Possibilidade de finalização offline (sem internet) pelo aplicativo de motorista (somente para viagem);  
+- Mensagens prontas no chat (Apps de cliente e prestador). Algumas mensagens padrão para ajudar na hora das respostas e possibilidade de clientes e prestadores de incluir suas mensagens customizadas;  
+- Possibilidade de visualização do histórico de mensagens de chat trocadas entre clientes e prestadores. (botão disponível na tela Menu > Solicitações > Detalhe);  
+- Exige Selfie no cadastro;
+- Configuração de APIs de Mapas: separação das consultas de Directions, possibilitando escolher APIs diferentes, para cálculos importantes e estimativas menos importantes;  
+- Opção para o motorista informar que o valor não foi pago, ou pago parcialmente pelo cliente ao término da corrida;  
+- Possibilidade do prestador escolher quais formas de pagamento prefere (a depender da liberação desta função pelo administrador);  
+- Inclusão do botão de estornar a transação no Gateway de pagamento dentro do detalhe da solicitação (sem a necessidade de cancelar a corrida);  
+- Cores no mapa do prestador: AUTO, DIA, NOITE;  
+- Animação ON-LINE: possibilidade de escolher uma animação para o botão ON-LINE do aplicativo do prestador;  
+- Opção de inclusão ou alteração da imagem/ícone do Tipo de Pagamento pelo Menu > Financeiro > Tipo Pagamento;  
+- Opção de inclusão ou alteração da imagem/ícone do Tipo de Pagamento de Acerto pelo Menu > Financeiro > Tipo Pagamento Acerto;  
+- Opção de exportação para Excel e novas formas de filtro em Menu > Prestadores > Punição > Suspensões;  
+
 
 ### Adicionado ao sistema suporte ao Gateway de pagamentos Pagar.me:
 - Transações feitas através do Gateway Pagar.me fazem SPLIT dos valores para cada parte.  
@@ -23,6 +36,11 @@
 - Nas solicitações que ocorreram SPLIT no Gateway de pagamentos, não é creditado no saldo motorista o valor da corrida, pois o valor já estará segregado na conta do prestador, para futura liberação. (corridas via cartão pelo Pagar.me não geram movimentação financeira no saldo do motorista);  
 - O valor do saldo disponível e a liberar de transações via cartão pelo Gateway Pagar.me poderá ser consultado pelos prestadores no menu financeiro do aplicativo e pelo administrador através da tela de detalhe do prestador;  
 - É possível utilizar uma única conta de Gateway de pagamentos para todas as filiais, pois as transações de pagamentos pelo Gateway fazem o SPLIT entre o prestador e a filial responsável por este. (Verificar com o suporte para ajudar nas configurações de cada filial);  
+- Opção de pagamento de recargas via PIX direto pelo aplicativo, com geração de chave copia e cola e verificação e baixa automática após de pagamento;  
+- Tela para liberação do saldo das corridas de cartão para os prestadores via Pagar.me;  
+- Detecção automática de Charge Back pelo Gateway de pagamento. Quando ocorrer um Charge Back o sistema é avisado e suspende o cartão de crédito que gerou o Charge Back e o cliente dono do cartão;  
+
+
 
 ### Alterações na configuração de Gateway:
 - O Gateway não é mais definido na tela de Configurações do Sistema. E sim, diretamente nas configurações de Api de Pagamentos (Configurações > Api Pagamentos);  
@@ -52,6 +70,8 @@ Se o usuário tiver com o app na VERSÃO 5.0, o app vai abrir uma opção pedind
 - Relatório informando a quantidade de viagens por dia, hora e local;  
 - Relatório apresentando a quantidade de viagens por semana no ano;  
 - Relatório apresentando o saldo dos clientes e dados diversos de cada um;  
+
+
 
 
 
