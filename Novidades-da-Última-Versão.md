@@ -27,7 +27,7 @@
 - Opção de inclusão ou alteração da imagem/ícone do Tipo de Pagamento pelo Menu > Financeiro > Tipo Pagamento;  
 - Opção de inclusão ou alteração da imagem/ícone do Tipo de Pagamento de Acerto pelo Menu > Financeiro > Tipo Pagamento Acerto;  
 - Opção de exportação para Excel e novas formas de filtro em Menu > Prestadores > Punição > Suspensões;  
-
+- Opção de exportação para Excel em Menu > Configurações > Serviços > Serviços por Região;  
 
 ### Adicionado ao sistema suporte ao Gateway de pagamentos Pagar.me:
 - Transações feitas através do Gateway Pagar.me fazem SPLIT dos valores para cada parte.  
