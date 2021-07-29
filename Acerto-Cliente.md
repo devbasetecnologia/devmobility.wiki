@@ -19,5 +19,5 @@ No vídeo abaixo, encontra-se um exemplo da utilização desta tela:
   
 ![acerto cliente](https://user-images.githubusercontent.com/73498763/127558741-88f181a2-481d-4b8a-97d5-9c7bcb38d2d6.gif)  
 
-![pEfHjNu7VB.gif](/.attachments/pEfHjNu7VB-6950bd38-308b-49bd-a8cf-1a0f152952df.gif)
+
 
