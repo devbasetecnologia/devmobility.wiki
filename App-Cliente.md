@@ -1,6 +1,8 @@
 
+Quando o App do cliente esta localizando seu motorista para uma solicitação o cliente precisa aguardar o motorista aceitar a solicitação pois se o mesmo clicar no Botão de Voltar do Celular o App irá apresentar a mensagem abaixo.
 
-Janela de confirmação no botão voltar da tela quando está localizando motorista avisando que a solicitação será cancelada;
+
+****Janela de confirmação no botão voltar da tela quando está localizando motorista avisando que a solicitação será cancelada;
 
 
 
