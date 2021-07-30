@@ -33,7 +33,7 @@
 - Inclusão do botão de estornar a transação no Gateway de pagamento dentro do detalhe da solicitação (sem a necessidade de cancelar a corrida);  
 - Modo noturno na tela do mapa entre 18h e 6h. De acordo com a configuração que o motorista escolher (Auto, Dia, Noite);  
 - Botão online com efeito procurando viagens. Animação ON-LINE: possibilidade de escolher uma animação para o botão ON-LINE do aplicativo do prestador;  
-- Opção de inclusão ou alteração da imagem/ícone do Tipo de Pagamento pelo Menu > Financeiro > Tipo Pagamento;  
+- Opção de inclusão ou alteração da imagem/ícone do Tipo de Pagamento pelo Menu > Financeiro > Tipo Pagamento ([Ver wiki "Tipo de pagamentos"](https://github.com/devbasetecnologia/devmobility/wiki/Menu-Financeiro#tipo-pagamento));  
 - Opção de inclusão ou alteração da imagem/ícone do Tipo de Pagamento de Acerto pelo Menu > Financeiro > Tipo Pagamento Acerto;  
 - Opção de exportação para Excel e novas formas de filtro em Menu > Prestadores > Punição > Suspensões;  
 - Opção de exportação para Excel em Menu > Configurações > Serviços > Serviços por Região;  
