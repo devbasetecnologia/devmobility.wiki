@@ -24,7 +24,7 @@
 - Possibilidade de finalização OFFLINE (sem internet) pelo aplicativo de motorista (somente para viagem);  
 - Mensagens prontas no chat (Apps de cliente e prestador). Algumas mensagens padrão para ajudar na hora das respostas e possibilidade de clientes e prestadores de incluir suas mensagens customizadas;  
 - Possibilidade de visualização do histórico de mensagens de chat trocadas entre clientes e prestadores. (botão disponível na tela Menu > Solicitações > Detalhe);  
-- Exige Selfie no cadastro;
+- Exige Selfie no cadastro, para ativar marcar opção dentro do menu "Configurações > Sistema" ([Ver wiki "Configurações Sistema"](https://github.com/devbasetecnologia/devmobility/wiki/Configura%C3%A7%C3%B5es-Sistema#checks-diversos));
 - Configuração de APIs de Mapas: separação das consultas de Directions, possibilitando escolher APIs diferentes, para cálculos importantes e estimativas menos importantes;  
 - Ao finalizar a viagem, motorista pode abrir ocorrência informando que não recebeu ou recebeu parcialmente o pagamento da solicitação.  
   Nesses casos, ao verificar a ocorrência o administrador pode alterar as informações de pagamento, fazendo com que o sistema altere as movimentações financeiras e inclua o valor faltante como saldo negativo para o cliente - função disponibilizada através do botão "Cliente Não Pagou Corretamente" na tela de detalhe da solicitação.
