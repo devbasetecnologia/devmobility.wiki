@@ -22,7 +22,7 @@
 - Exibe Ao Prestador Dispositivo de Origem da Solicitação (Web ou App);  
 - Aprovação de Cartões de Crédito (Somente para clientes): função do painel admin localizada em Clientes > Cartões em Aprovação, que permite a aprovação/reprovação do cadastro de cartões de crédito com dados suspeitos;  
 - Possibilidade de finalização OFFLINE (sem internet) pelo aplicativo de motorista (somente para viagem) ([Ver wiki "Finalizar em modo Off-line"](https://github.com/devbasetecnologia/devmobility/wiki/Finalizar-corridas-em-modo-off-line));  
-- Mensagens prontas no chat (Apps de cliente e prestador). Algumas mensagens padrão para ajudar na hora das respostas e possibilidade de clientes e prestadores de incluir suas mensagens customizadas;  
+- Mensagens prontas no chat (Apps de cliente e prestador). Algumas mensagens padrão para ajudar na hora das respostas e possibilidade de clientes e prestadores de incluir suas mensagens customizadas; ([Ver Wiki "Entregas"](https://github.com/devbasetecnologia/devmobility/wiki/Mensagens-Prontas-do-Chat))
 - Possibilidade de visualização do histórico de mensagens de chat trocadas entre clientes e prestadores. (botão disponível na tela Menu > Solicitações > Detalhe);  
 - Exige Selfie no cadastro, para ativar marcar opção dentro do menu "Configurações > Sistema" ([Ver wiki "Configurações Sistema"](https://github.com/devbasetecnologia/devmobility/wiki/Configura%C3%A7%C3%B5es-Sistema#checks-diversos));
 - Configuração de APIs de Mapas: separação das consultas de Directions, possibilitando escolher APIs diferentes, para cálculos importantes e estimativas menos importantes ([Ver wiki "Configuração Mapas"](https://github.com/devbasetecnologia/devmobility/wiki/Configura%C3%A7%C3%A3o-Mapas));  
