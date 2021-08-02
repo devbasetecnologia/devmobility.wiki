@@ -61,7 +61,6 @@ Após clicar na opção "Entregas em até 24hrs, será apresentado a tela confor
 
 ### **Mercadorias**
 
-<img src="./.attachments/image-6934c4a3-80e9-49ad-a2fd-156cc58ea59c.png">  
 
 ![image](https://user-images.githubusercontent.com/73498763/127903383-5dcc0374-a991-4425-85ed-704fb13a6fdc.png)
 
@@ -75,7 +74,9 @@ Após clicar na opção "Entregas em até 24hrs, será apresentado a tela confor
 
 5- **Peso**: Informe aqui o peso referente ao produto informado.
 
-6- **Incluir Mercadoria**: Após preencher todos os campos acima, clique em "Incluir mercadoria". Caso queira informar outros tipos de mercadorias que deverão ser coletados e entregues, basta preencher novamente os campos e clicar novamente em "Incluir mercadoria, caso contrário, basta clicar em "Avançar" no rodapé da tela, para seguir para o final da simulação.
+6- **Documento Fiscal**: Informe aqui o número do Documento Fiscal do Produto a ser transportado.
+
+7- **Incluir Mercadoria**: Após preencher todos os campos acima, clique em "Incluir mercadoria". Caso queira informar outros tipos de mercadorias que deverão ser coletados e entregues, basta preencher novamente os campos e clicar novamente em "Incluir mercadoria, caso contrário, basta clicar em "Avançar" no rodapé da tela, para seguir para o final da simulação.
 
 ### **Serviços Disponíveis**
 
