@@ -8,4 +8,4 @@ Ao Clicar no Ícone que a Seta irá habilitar esta caixa de texto abaixo com as 
 
 2 - Caso não queira utilizar as mensagens já criadas automaticamente clique na ultima opção "Criar mensagem rápida" com isso irá abrir um box para Criar a sua própria mensagem rápida.
 
-![image](https://user-images.githubusercontent.com/73498763/127924417-b7699a4a-852b-4b10-99d4-bec69c89911e.png)
+![image](https://user-images.githubusercontent.com/73498763/127924464-970b8b54-ab67-45db-97f9-d97b74c56b56.png)
