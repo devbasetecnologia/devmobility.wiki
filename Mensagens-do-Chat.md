@@ -2,3 +2,8 @@
 
 ![image](https://user-images.githubusercontent.com/73498763/127922628-2cc673c8-b02a-481a-8302-38c8d5548738.png)  
 
+Ao Clicar no Ícone que a Seta irá habilitar esta caixa de texto abaixo com as seguintes opções:
+
+1 - Mensagens prontas para o Prestador | Cliente assim facilitando o envio de mensagens rápidas.
+
+2 - Caso não queira utilizar as mensagens já criadas automaticamente clique na ultima opção "Criar mensagem rápida" com isso irá abrir um box para Criar a sua própria mensagem rápida.
