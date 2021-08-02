@@ -61,7 +61,10 @@ Após clicar na opção "Entregas em até 24hrs, será apresentado a tela confor
 
 ### **Mercadorias**
 
-<img src="./.attachments/image-6934c4a3-80e9-49ad-a2fd-156cc58ea59c.png">
+<img src="./.attachments/image-6934c4a3-80e9-49ad-a2fd-156cc58ea59c.png">  
+
+![image](https://user-images.githubusercontent.com/73498763/127903139-3c398c66-7479-4110-8bdb-637a6ae9cb5e.png)
+
 
 1- **Descrição do Produto**: Campo para digitar a descrição do produto que será coletado e entregue.
 
