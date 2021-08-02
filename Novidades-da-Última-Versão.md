@@ -14,7 +14,7 @@
 - Melhorias de performance;  
 - Atualização dos SDKs Google, Firebase e Facebook;  
 - Inclusão da funcionalidade Parcerias no app iOS ([Ver wiki "Parcerias"](https://github.com/devbasetecnologia/devmobility/wiki/Parcerias));  
-- Janela de confirmação no botão voltar da tela quando está localizando motorista avisando que a solicitação será cancelada;  
+- Janela de confirmação no botão voltar da tela quando está localizando motorista avisando que a solicitação será cancelada;  ([Ver wiki "App"](https://github.com/devbasetecnologia/devmobility/wiki/App-Cliente)); 
 - Correção para obrigar foto no cadastro (alguns cadastros conseguiam burlar);  
 - Campo de NF na mercadoria da solicitação de entrega;  
 - Melhorias ao localizar motorista, evitando ficar travado na tela de busca mesmo após o motorista aceitar a viagem;  
