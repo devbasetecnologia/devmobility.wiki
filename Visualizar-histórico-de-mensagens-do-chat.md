@@ -5,3 +5,5 @@ Após entrar em **Ações > Detalhe**, aparecerá a opção "Visualizar Mensagen
 Ao clicar no ícone que está indicado com a seta irá aparecer as mensagens trocadas entre o prestador e o passageiro, como mostra o print abaixo.
 
 ![image](https://user-images.githubusercontent.com/73498763/127922740-3ee6dbee-70fc-4d13-b533-716c20f1446f.png)
+ 
+OBS: essa opção "Visualizar Mensagens do Chat" só aparecerá se tiver troca de mensagens entre o prestador e o passageiro, caso contrário não aparecerá essa opção.
