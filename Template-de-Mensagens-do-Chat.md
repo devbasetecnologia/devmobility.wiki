@@ -25,13 +25,13 @@ Após acessar o menu, teremos disponível a seguinte tela, com a opções para c
 
 6- **Prestador:** Após usar o campo "Filtrar Prestadores", nesse campo será apresentado os prestadores que coincidem com o filtro utilizado no campo de filtro. Basta selecionar o Prestador desejado, para criar a mensagem específica para ele.
 
-7- **DE:**
+7- **DE:** Escolha aqui se essa mensagem será enviada **"DE" um "prestador ou cliente"** (quem enviará a mensagem).
 
-8- **PARA:**
+8- **PARA:** Escolha aqui se essa mensagem será enviada **"PARA" um "prestador ou cliente"** (quem receberá a mensagem).
 
-9- **Mensagem:**
+9- **Mensagem:** Campo para ser informado a mensagem que será utilizada.
 
-10- **Gravar:**
+10- **Gravar:** Clique em "gravar" para salvar as alterações.
 
 
 
