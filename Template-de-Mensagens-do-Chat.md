@@ -13,17 +13,17 @@ Após acessar o menu, teremos disponível a seguinte tela, com a opções para c
 
 ![image](https://user-images.githubusercontent.com/73498763/127891262-6d8e7c9e-4e4d-4c1b-a123-309cd511bd4f.png)  
 
-1- **ID:**
+1- **ID:** Identificação gerada automaticamente pelo sistema.
 
-2- **Administrador:**
+2- **Administrador:** Registra o administrador que criou a mensagem. Automático pelo sistema.
 
-3- **Filtrar Clientes:**
+3- **Filtrar Clientes:** Utilize esse campo para filtrar o cliente, caso queira criar uma mensagem específica para um cliente. O filtro é aplicado no campo ao lado "cliente".
 
-4- **Cliente:**
+4- **Cliente:** Após usar o campo "Filtrar Clientes", nesse campo será apresentado os clientes que coincidem com o filtro utilizado no campo de filtro. Basta selecionar o Cliente desejado, para criar a mensagem específica para ele.
 
-5- **Filtrar Prestadores:**
+5- **Filtrar Prestadores:** Utilize esse campo para filtrar o prestador, caso queira criar uma mensagem específica para um Prestador. O filtro é aplicado no campo ao lado "Prestador".
 
-6- **Prestador:**
+6- **Prestador:** Após usar o campo "Filtrar Prestadores", nesse campo será apresentado os prestadores que coincidem com o filtro utilizado no campo de filtro. Basta selecionar o Prestador desejado, para criar a mensagem específica para ele.
 
 7- **DE:**
 
