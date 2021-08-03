@@ -1,7 +1,7 @@
 ## Template de Mensagens do Chat
 
 
-O sistema permite que seja criados "mensagens automáticas" para facilitar os prestadores na hora de responder o chat (entre cliente e prestador, através do app).
+O sistema permite que seja criado "mensagens automáticas" para facilitar os prestadores na hora de responder o chat (entre cliente e prestador, através do app).
 Nessa tela, o sistema já disponibiliza algumas mensagem "prontas", mas que também podem ser customizadas.
 Além disso, cada prestador, pode "criar" as suas próprias mensagens prontas, para que ele consiga responder de forma mais rápida os seus passageiros no hora do "chat".
 
