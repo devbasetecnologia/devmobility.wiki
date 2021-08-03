@@ -10,4 +10,4 @@ Nesses casos, ao verificar a ocorrência o administrador pode alterar as informa
 
 ![image](https://user-images.githubusercontent.com/73498763/128027527-4b2b24a9-60bc-4b70-adf9-278af90f3e97.png)   
 
-![image](https://user-images.githubusercontent.com/73498763/128031378-c7807c38-ab88-4173-884f-7cb1ebfe5003.png)
+![image](https://user-images.githubusercontent.com/73498763/128031504-0805bb50-6939-407c-a39f-2c91da20ab6a.png)  
