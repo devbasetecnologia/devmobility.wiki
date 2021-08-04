@@ -10,7 +10,7 @@ Esta opção possibilita o prestador escolher quais formas de pagamento prefere 
 **2-** Forma de pagamento que o prestador pode ativar e inativar pelo app.  
 Ex: Prestador trabalha anoite e o mesmo não quer receber Dinheiro anoite por conta de assaltos, o mesmo pelo app consegue inativar a opção dinheiro e as outras formas de pagamento que o prestador tem posse.
 
-**Atenção:** Para esta função funcionar no Menu Financeiro> Tipo de Pagamento> a opção "permite Prestador Desabilitar" precisa estar ativa nos meios de pagamento que o administrador quer liberar para o prestador inativar.
+**Atenção:** Para esta função funcionar no Menu Financeiro> Tipo de Pagamento> a opção "Permite Prestador Desabilitar" precisa estar ativa nos meios de pagamento que o administrador quer liberar para o prestador inativar.
 
 ![image](https://user-images.githubusercontent.com/73498763/128245229-32908992-3e70-48a9-81d6-c257c1f31023.png)  
 
