@@ -112,4 +112,6 @@ R: Não, para um tratamento mais impessoal e profissional, utilizaremos somente 
 
 **4 - Tente sempre enviar detalhes como Print de tela, ID da Solicitação, Nome ou ID do Prestador ou Cliente em questão, para facilitar no atendimento.**
 
-**5 - E por favor, seja sempre cordial com a equipe de suporte. Afinal de contas, ela existe somente para te ajudar com dúvidas e problemas que possa ter. Antes de discordar de uma explicação sobre o funcionamento do sistema, lembre-se que se trata de uma pessoa treinada e capacitada para esclarecer sobre o funcionamento do sistema que você está utilizando, e que a forma como o sistema funciona não depende dela, nem de apenas um cliente, mesmo que o seu ponto de vista possa lhe parecer óbvio.**
+**5 - Se o atendimento demorar um pouco, por favor, aguarde pacientemente até ser atendido. Encher de ponto de interrogação não vai ajudar em nada.**
+
+**6 - E por favor, seja sempre cordial com a equipe de suporte. Afinal de contas, ela existe somente para te ajudar com dúvidas e problemas que possa ter. Antes de discordar de uma explicação sobre o funcionamento do sistema, lembre-se que se trata de uma pessoa treinada e capacitada para esclarecer sobre o funcionamento do sistema que você está utilizando, e que a forma como o sistema funciona não depende dela, nem de apenas um cliente, mesmo que o seu ponto de vista possa lhe parecer óbvio.**
