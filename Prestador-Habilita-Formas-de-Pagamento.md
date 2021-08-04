@@ -1,6 +1,6 @@
 
 
-Possibilidade do prestador escolher quais formas de pagamento prefere (sem depender da liberação desta função pelo administrador);
+Esta opção possibilita o prestador escolher quais formas de pagamento prefere (sem depender da liberação desta função pelo administrador);
 
 
 ![image](https://user-images.githubusercontent.com/73498763/128240314-fd71df1a-bc80-421f-9931-8ac1c5c0fc3e.png)  
