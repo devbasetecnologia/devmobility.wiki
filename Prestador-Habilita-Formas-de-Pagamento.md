@@ -10,6 +10,11 @@ Esta opção possibilita o prestador escolher quais formas de pagamento prefere 
 2 - Forma de pagamento que o prestador pode ativar e inativar pelo app.  
 Ex: Prestador trabalha anoite e o mesmo não quer receber Dinheiro anoite por conta de assaltos, o mesmo pelo app consegue inativar a opção dinheiro e as outras formas de pagamento que o prestador tem posse.
 
+App Prestador:  
+
+![image](https://user-images.githubusercontent.com/73498763/128243696-bb8b19ce-6e21-448a-876e-b171568ce15c.png)
+
+
 --------
 
 Essa coluna nova Habilitado Prestador, o prestador pode marcar ou desmarcar no App. E o admin pode marcar ai também.
