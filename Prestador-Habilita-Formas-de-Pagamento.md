@@ -7,7 +7,7 @@ Possibilidade do prestador escolher quais formas de pagamento prefere (a depende
 
 1- Forma de pagamento que o prestador aceita para o pagamento das Solicitações.
 
-2 - Forma de pagamento que o prestador pode ativar e inativar pelo app.
+2 - Forma de pagamento que o prestador pode ativar e inativar pelo app.  
 Ex: Prestador trabalha anoite e o mesmo não quer receber Dinheiro anoite por conta de assaltos, o mesmo pelo app consegue inativar a opção dinheiro e as outras formas de pagamento que o prestador tem posse.
 
 --------
