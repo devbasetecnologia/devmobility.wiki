@@ -14,3 +14,29 @@ Tente negociar com ele o máximo possível, para pelo menos manter as taxas que 
 
 Pedro - Pagar.me
 (11) 99188-0948
+
+
+# **Introdução**
+
+Atualmente, o sistema está integrado com o Gateway de Pagamento da Pagar.ME. Para habilitar o recebimento via App com cartão de crédito é necessário ter uma conta na Pagar.Me.
+
+Obs: uma conta bancária deve ser vinculada à conta da Pagar.Me, onde você irá receber o saldo das corridas que foram feitas no cartão de crédito.   
+
+## **Qual a taxa da Pagar.Me?**
+R: As taxas terão que ser negociadas direto com eles.  
+
+## **Como faço para criar uma conta na Pagar.Me?**
+R: Caso tenha interesse, basta criar uma conta nesse link abaixo:
+
+https://bit.ly/Indicacao_Pagarme_DevBase  
+
+
+
+
+## **Após criar a conta, e enviar os documentos solicitados, o que devo fazer?**
+### R: **Apenas avisar a gente**, para podermos configurar sua plataforma com os dados, assim que a conta for aprovada.   
+
+
+Após sua conta estar criada, você pode acessá-la sempre que necessário utilizando o link abaixo, com seu login e senha (cadastrados no momento da criação da conta), tanto para verificar se a conta foi aprovada, como também para consultar e acompanhar os lançamentos:  
+https://bit.ly/Indicacao_Pagarme_DevBase
+
