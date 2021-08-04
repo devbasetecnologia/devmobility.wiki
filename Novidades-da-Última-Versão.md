@@ -39,7 +39,7 @@
 - Opção de exportação para Excel em Menu > Configurações > Serviços > Serviços por Região;  
 - Opção para configuração da exibição do valor da solicitação/prestador ao final da corrida;  
 - Melhoria de performance na tela Ver Mapa;  
-- Forma de pagamento visível para o prestador após iniciar a viagem (na tela de detalhe em andamento);  
+- Forma de pagamento visível para o prestador após iniciar a viagem (na tela de detalhe em andamento)([Ver Wiki sobre "Forma de pagamento visível"](https://github.com/devbasetecnologia/devmobility/wiki/Forma-de-pagamento-vis%C3%ADvel-para-o-prestador));  
 - Som de dinheiro (moedas caindo) ao finalizar viagem com pagamento plataforma;  
 - Mensagens nas telas de documento e veículo informando que o motorista e veículos serão aprovados somente após inserir os documentos solicitados;  
 - Alerta quando o valor recebido tem saldo pendente do cliente ao final da corrida;  
