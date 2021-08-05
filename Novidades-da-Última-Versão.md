@@ -37,7 +37,7 @@
 - Opção de inclusão ou alteração da imagem/ícone do Tipo de Pagamento de Acerto pelo Menu > Financeiro > Tipo Pagamento Acerto;  
 - Opção de exportação para Excel e novas formas de filtro em Menu > Prestadores > Punição > Suspensões;  
 - Opção de exportação para Excel em Menu > Configurações > Serviços > Serviços por Região;  
-- Opção para configuração da exibição do valor da solicitação/prestador ao final da corrida;  
+- Opção para configuração da exibição do valor da solicitação/prestador ao final da corrida ([Ver wiki "Menu Financeiro > Tipo de Pagamento"](https://github.com/devbasetecnologia/devmobility/wiki/Menu-Financeiro#tipo-pagamento));  
 - Melhoria de performance na tela Ver Mapa;  
 - Forma de pagamento visível para o prestador após iniciar a viagem (na tela de detalhe em andamento)([Ver Wiki sobre "Forma de pagamento visível"](https://github.com/devbasetecnologia/devmobility/wiki/Forma-de-pagamento-vis%C3%ADvel-para-o-prestador));  
 - Som de dinheiro (moedas caindo) ao finalizar viagem com pagamento plataforma;  
