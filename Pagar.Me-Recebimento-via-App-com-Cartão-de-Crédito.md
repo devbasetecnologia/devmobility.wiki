@@ -12,8 +12,8 @@ As taxas terão que ser negociadas direto com eles.
 Segue o contato de uma pessoa do comercial da Pagar.me que está ciente da nossa operação, e que poderá te ajudar na negociação.
 Tente negociar com ele o máximo possível, para pelo menos manter as taxas que nos haviam passado, e principalmente os custos com processamento e antifraude, que farão grande diferença na sua utilização, por causa dos cancelamentos de transações do sistema.
 
-Pedro - Pagar.me
-(11) 99188-0948
+Central Pagar-me:
+4004-1330
 
 
 # **Introdução**
