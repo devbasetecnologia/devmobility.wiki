@@ -10,7 +10,7 @@ Pode fazer o cadastro nesse link, aí eles vão entrar em contato com você pra 
 
 As taxas terão que ser negociadas direto com eles.
 Segue o contato do comercial da Pagar.me que está ciente da nossa operação, e que poderá te ajudar na negociação.
-Tente negociar com ele o máximo possível, com as taxas, e principalmente os custos com processamento e antifraude, que farão grande diferença na sua utilização, por causa dos cancelamentos de transações do sistema.
+Tente negociar com eles o máximo possível, com as taxas, e principalmente os custos com processamento e antifraude, que farão grande diferença na sua utilização, por causa dos cancelamentos de transações do sistema.
 
 Central Pagar-me:
 4004-1330
