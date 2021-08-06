@@ -4,13 +4,36 @@ Ao finalizar a viagem, motorista pode abrir ocorrência informando que não rece
 Nesses casos, ao verificar a ocorrência o administrador pode alterar as informações de pagamento, fazendo com que o sistema altere as movimentações financeiras e inclua o valor faltante como saldo negativo para o cliente - função disponibilizada através do botão "Cliente Não Pagou Corretamente" na tela de detalhe da solicitação. Esta opção somente é exibido quando o tipo de pagamento da solicitação for de Posse do Prestador (ex: dinheiro, máquina de cartão);  
 
 
-![image](https://user-images.githubusercontent.com/73498763/128082883-a860b73c-37fc-4398-9e97-abfa5d073756.png)  
 
 
 
-![image](https://user-images.githubusercontent.com/73498763/128083488-87ff6499-5881-4feb-a71f-d43cdbde9a88.png)
+![image](https://user-images.githubusercontent.com/73498763/128550302-2be8dfc3-7de9-4c45-a748-2930c82f8499.png)
+
+
+![image](https://user-images.githubusercontent.com/73498763/128550501-e9ac2662-9dab-4327-995e-4bb2c6ce7af8.png)
 
 
 
-![image](https://user-images.githubusercontent.com/73498763/128083134-a431ddd3-26a5-4e5e-8077-433ff093b984.png)  
+![image](https://user-images.githubusercontent.com/73498763/128550557-a39d7458-b205-4ffb-afba-795a4f56a2dd.png)
+
+
+
+
+![image](https://user-images.githubusercontent.com/73498763/128550885-9904ca27-78a2-4066-816b-055e7514db1d.png)
+
+
+
+
+![image](https://user-images.githubusercontent.com/73498763/128550969-94c152c7-60b5-4a5d-87ef-37277236d1f8.png)
+
+
+
+
+![image](https://user-images.githubusercontent.com/73498763/128551190-f42292f4-e12c-40ed-98ac-41a1cd6466d6.png)
+
+
+
+
+
+![image](https://user-images.githubusercontent.com/73498763/128551238-d1175ff8-2ebf-4345-8d33-df8b2351c4c0.png)  
 
