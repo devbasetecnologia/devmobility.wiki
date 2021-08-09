@@ -21,6 +21,8 @@ O "Ativo" faz com que este prestador aceite esta forma de pagamento para receber
 
 ![image](https://user-images.githubusercontent.com/73498763/128771917-937f76d8-ace3-452e-b7d4-b8a5460f805b.png)  
 
+----------------------------------------------------------------------
+
 
  **3 - No App Prestador Menu Configurações> Forma de Pagamento>**
 
