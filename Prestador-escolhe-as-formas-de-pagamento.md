@@ -9,6 +9,9 @@ Neste procedimento vamos mostrar como damos possibilidade do prestador escolher 
 **1 - No Menu Financeiro> Tipo de Pagamento> A opção "Permite Prestador Desabilitar" precisa estar marcada.**  
 
 ![image](https://user-images.githubusercontent.com/73498763/128757946-339deea2-5948-40be-9131-9c42fb7fb9d3.png)  
+
+----------------------------------------------------------------------
+
   
 **2 - No Menu Prestadores> Listar> no Cadastro do Prestador você precisa selecionar o campo de "Ativo" e "Habilitado Prestador".**
 
