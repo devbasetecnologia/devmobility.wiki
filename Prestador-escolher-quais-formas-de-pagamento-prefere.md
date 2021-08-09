@@ -1,0 +1,17 @@
+
+
+Possibilidade do prestador escolher quais formas de pagamento prefere (a depender da liberação desta função pelo administrador);
+
+Neste procedimento vamos mostrar como damos possibilidade do prestador escolher as formas de pagamento que o mesmo quer receber e não receber.
+
+
+1º - No Menu Financeiro> Tipo de Pagamento> A opção "Permite Prestador Desabilitar" precisa estar marcada.  
+
+![image](https://user-images.githubusercontent.com/73498763/128757946-339deea2-5948-40be-9131-9c42fb7fb9d3.png)  
+  
+2º - No Menu Prestadores> Listar> no Cadastro do Prestador você precisa selecionar o campo de "Ativo" e "Habilitado Prestador"
+
+O "Ativo" faz com que este prestador aceite esta forma de pagamento para receber as solicitações e o "Habilitado Prestador" faz com que o administrador de permissão para este Prestador desabilitar o tipo de pagamento a ser aceito nas solicitações. 
+Ex: Prestador a partir das 18:00 não quer receber corridas em Dinheiro, o administrador realizando o passo 1 e 2 da permissão para o Prestador desabilitar o meio de pagamento diretamente no APP, sem ter a necessidade do administrador desabilitar do painel do prestador.
+
+ 
