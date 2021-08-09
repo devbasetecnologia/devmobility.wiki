@@ -25,7 +25,9 @@ O "Ativo" faz com que este prestador aceite esta forma de pagamento para receber
 
 
  **3 - No App Prestador Menu Configurações> Forma de Pagamento>**
+O prestador pode desabilitar as opções que estão disponíveis diretamente no App conforme o print abaixo.
+
+
 
 ![image](https://user-images.githubusercontent.com/73498763/128759738-3c1c56be-71b3-4dcb-a3e2-a74deebab212.png)  
 
-O prestador pode desabilitar as opções que estão disponíveis diretamente no app conforme o print acima.
