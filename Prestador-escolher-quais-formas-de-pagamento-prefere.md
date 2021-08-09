@@ -2,7 +2,9 @@
 
 
 Neste procedimento vamos mostrar como damos possibilidade do prestador escolher as formas de pagamento que o mesmo quer receber e não receber.
-Possibilidade do prestador escolher quais formas de pagamento prefere (a depender da liberação desta função pelo administrador);
+Possibilidade do prestador escolher quais formas de pagamento prefere (a depender da liberação desta função pelo administrador);  
+
+**Siga os 3 Passos Abaixo para validar esta Função.**
 
 
 **1 - No Menu Financeiro> Tipo de Pagamento> A opção "Permite Prestador Desabilitar" precisa estar marcada.**  
