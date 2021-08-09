@@ -1,8 +1,7 @@
 
 
 
-Neste procedimento vamos mostrar como damos possibilidade do prestador escolher as formas de pagamento que o mesmo quer receber e não receber.
-Possibilidade do prestador escolher quais formas de pagamento prefere (a depender da liberação desta função pelo administrador);  
+Neste procedimento vamos mostrar como damos possibilidade do prestador escolher as formas de pagamento que o mesmo deseja "receber" ou "não receber" dos Clientes.
 
 **Siga os 3 Passos Abaixo para validar esta Função.**
 
