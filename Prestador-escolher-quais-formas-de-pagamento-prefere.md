@@ -15,4 +15,7 @@ O "Ativo" faz com que este prestador aceite esta forma de pagamento para receber
 
 **Ex: Prestador a partir das 18:00 não quer receber corridas em Dinheiro, o administrador realizando o passo 1 e 2 da permissão para o Prestador desabilitar o meio de pagamento diretamente no APP, sem ter a necessidade do administrador desabilitar do painel do prestador.**
 
- 
+ **No App Prestador Menu Configurações> Forma de Pagamento>**
+
+![image](https://user-images.githubusercontent.com/73498763/128759738-3c1c56be-71b3-4dcb-a3e2-a74deebab212.png)  
+
