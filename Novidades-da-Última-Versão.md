@@ -29,7 +29,7 @@
 - Ao finalizar a viagem, motorista pode abrir ocorrência informando que não recebeu ou recebeu parcialmente o pagamento da solicitação.  
   Nesses casos, ao verificar a ocorrência o administrador pode alterar as informações de pagamento, fazendo com que o sistema altere as movimentações financeiras e inclua o valor faltante como saldo negativo para o cliente - função disponibilizada através do botão "Cliente Não Pagou Corretamente" na tela de detalhe da solicitação.
   Esta opção somente é exibido quando o tipo de pagamento da solicitação for de Posse do Prestador (ex: dinheiro, máquina de cartão);  
-- Possibilidade do prestador escolher quais formas de pagamento prefere (a depender da liberação desta função pelo administrador);  
+- Possibilidade do prestador escolher quais formas de pagamento prefere (a depender da liberação desta função pelo administrador) ([Ver wiki "Prestador escolher a forma de pagamento"](https://github.com/devbasetecnologia/devmobility/wiki/Prestador-escolher-as-formas-de-pagamento));  
 - Inclusão do botão de estornar a transação no Gateway de pagamento dentro do detalhe da solicitação (sem a necessidade de cancelar a corrida);  
 - Modo noturno na tela do mapa entre 18h e 6h. De acordo com a configuração que o motorista escolher (Auto, Dia, Noite);  
 - Botão online com efeito procurando viagens. Animação ON-LINE: possibilidade de escolher uma animação para o botão ON-LINE do aplicativo do prestador;  
