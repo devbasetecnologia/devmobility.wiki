@@ -11,7 +11,8 @@ Neste procedimento vamos mostrar como damos possibilidade do prestador escolher 
   
 2º - No Menu Prestadores> Listar> no Cadastro do Prestador você precisa selecionar o campo de "Ativo" e "Habilitado Prestador"
 
-O "Ativo" faz com que este prestador aceite esta forma de pagamento para receber as solicitações e o "Habilitado Prestador" faz com que o administrador de permissão para este Prestador desabilitar o tipo de pagamento a ser aceito nas solicitações. 
-Ex: Prestador a partir das 18:00 não quer receber corridas em Dinheiro, o administrador realizando o passo 1 e 2 da permissão para o Prestador desabilitar o meio de pagamento diretamente no APP, sem ter a necessidade do administrador desabilitar do painel do prestador.
+O "Ativo" faz com que este prestador aceite esta forma de pagamento para receber as solicitações e o "Habilitado Prestador" faz com que o administrador de permissão para este Prestador desabilitar o tipo de pagamento a ser aceito nas solicitações.  
+
+**Ex: Prestador a partir das 18:00 não quer receber corridas em Dinheiro, o administrador realizando o passo 1 e 2 da permissão para o Prestador desabilitar o meio de pagamento diretamente no APP, sem ter a necessidade do administrador desabilitar do painel do prestador.**
 
  
