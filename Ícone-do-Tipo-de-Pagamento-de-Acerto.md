@@ -8,6 +8,6 @@ Apenas escolha um ícone leve para não sobrecarregar a plataforma. Utilize a im
 
 ![image](https://user-images.githubusercontent.com/73498763/128876095-1bb0c193-4eb4-41e5-951e-8d98a895247e.png)  
 
-Veja como ficou os ícones abaixo alterados:
+Veja como ficou os ícones abaixo alterados no App do Prestador:
 
 ![image](https://user-images.githubusercontent.com/73498763/128886003-bfa09206-8f9d-4aca-b101-ad149e10c578.png)  
