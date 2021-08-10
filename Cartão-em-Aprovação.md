@@ -6,8 +6,8 @@ Esta opção se encontra em Menu Cliente> Cartão em Aprovação>
 
 Neste Menu é possível o Administrador realizar Aprovação de Cartões de Crédito (Somente para clientes) realizar 3 funções ao clicar no Botão "Ações":
 
-1 - Analisar: Análise do Cartão de Crédito do Cliente para verificar a possibilidade de Aprovação e Reprovação do mesmo.  
-2 - Aprovar: Após a análise do administrador da plataforma o mesmo pode Aprovar caso o cartão de crédito do Cliente.  
-3 - Rejeitar: Após a análise do administrador da plataforma o mesmo pode Rejeitar caso encontre dados suspeitos deste Cliente.  
+**1 - Analisar:** Análise do Cartão de Crédito do Cliente para verificar a possibilidade de Aprovação e Reprovação do mesmo.  
+**2 - Aprovar:** Após a análise do administrador da plataforma o mesmo pode Aprovar caso o cartão de crédito do Cliente.  
+**3 - Rejeitar:** Após a análise do administrador da plataforma o mesmo pode Rejeitar caso encontre dados suspeitos deste Cliente.  
 
 
