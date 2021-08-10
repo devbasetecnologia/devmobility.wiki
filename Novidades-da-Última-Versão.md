@@ -35,8 +35,8 @@
 - Botão online com efeito procurando viagens. Animação ON-LINE: possibilidade de escolher uma animação para o botão ON-LINE do aplicativo do prestador;  
 - Opção de inclusão ou alteração da imagem/ícone do Tipo de Pagamento pelo Menu > Financeiro > Tipo Pagamento ([Ver wiki "Tipo de pagamentos"](https://github.com/devbasetecnologia/devmobility/wiki/Menu-Financeiro#tipo-pagamento));  
 - Opção de inclusão ou alteração da imagem/ícone do Tipo de Pagamento de Acerto pelo Menu > Financeiro > Tipo Pagamento Acerto ([Ver Wiki "Ícone Tipo Pagamento Acerto"](https://github.com/devbasetecnologia/devmobility/wiki/%C3%8Dcone-do-Tipo-de-Pagamento-de-Acerto));  
-- Opção de exportação para Excel e novas formas de filtro em Menu > Prestadores > Punição > Suspensões;  
-- Opção de exportação para Excel em Menu > Configurações > Serviços > Serviços por Região;  
+- Opção de exportação para Excel e novas formas de filtro em Menu > Prestadores > Punição > Suspensões ([Ver Wiki "Suspensões Exportação para Excel"](https://github.com/devbasetecnologia/devmobility/wiki/Suspens%C3%B5es-Op%C3%A7%C3%A3o-de-exporta%C3%A7%C3%A3o-para-Excel));  
+- Opção de exportação para Excel em Menu > Configurações > Serviços > Serviços por Região ([Ver Wiki "Exportação excel serviço por região"](https://github.com/devbasetecnologia/devmobility/wiki/Op%C3%A7%C3%A3o-de-exporta%C3%A7%C3%A3o-para-Excel-no-Servi%C3%A7o-por-regi%C3%A3o));  
 - Opção para configuração da exibição do valor da solicitação/prestador ao final da corrida ([Ver wiki "Menu Financeiro > Tipo de Pagamento"](https://github.com/devbasetecnologia/devmobility/wiki/Menu-Financeiro#tipo-pagamento));  
 - Melhoria de performance na tela Ver Mapa;  
 - Forma de pagamento visível para o prestador após iniciar a viagem (na tela de detalhe em andamento)([Ver Wiki sobre "Forma de pagamento visível"](https://github.com/devbasetecnologia/devmobility/wiki/Forma-de-pagamento-vis%C3%ADvel-para-o-prestador));  
