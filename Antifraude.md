@@ -31,6 +31,8 @@ O antifraude consiste em conferir se a pessoa que está informando os dados do c
 
 ### **Atenção:** O sistema Antifraude, verifica apenas os cadastros dos Passageiros, não afeta os Prestadores.
 
+# Funcionamento da Opção "Cliente Verificado"  
+
 Caso o admin da plataforma, queira liberar o antifraude para algum determinado cliente, ele poderá acessar o cadastro desse cliente e marcar a opção ("flag") "Cliente Verificado". Dessa forma esse cliente, será considerado "já verificado" e vai poder adicionar cartões com titular de outras pessoas
 
 
