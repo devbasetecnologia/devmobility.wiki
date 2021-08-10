@@ -1,0 +1,10 @@
+
+
+
+Esta função nos da a opção de incluir ou alterar o ícone do tipo de pagamento acerto.
+
+**Para acessar utilize o Menu > Financeiro > Tipo Pagamento Acerto;**
+
+![image](https://user-images.githubusercontent.com/73498763/128876095-1bb0c193-4eb4-41e5-951e-8d98a895247e.png)  
+
+Apenas escolha um ícone leve para não sobrecarregar a plataforma.
