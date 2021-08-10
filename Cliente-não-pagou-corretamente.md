@@ -4,18 +4,21 @@ Ao finalizar a viagem, motorista pode abrir ocorrência informando que não rece
 Nesses casos, ao verificar a ocorrência o administrador pode alterar as informações de pagamento, fazendo com que o sistema altere as movimentações financeiras e inclua o valor faltante como saldo negativo para o cliente - função disponibilizada através do botão "Cliente Não Pagou Corretamente" na tela de detalhe da solicitação. Esta opção somente é exibido quando o tipo de pagamento da solicitação for de Posse do Prestador (ex: dinheiro, máquina de cartão);  
 
 
-
+Após finalizar a corrida o prestador terá que selecionar o campo de exemplo abaixo. 
 
 
 ![image](https://user-images.githubusercontent.com/73498763/128550302-2be8dfc3-7de9-4c45-a748-2930c82f8499.png)
 
+Relatar a ocorrência.
 
 ![image](https://user-images.githubusercontent.com/73498763/128550501-e9ac2662-9dab-4327-995e-4bb2c6ce7af8.png)
 
 
+Ao clicar em avançar a ocorrência será enviada para a plataforma.
 
 ![image](https://user-images.githubusercontent.com/73498763/128550557-a39d7458-b205-4ffb-afba-795a4f56a2dd.png)
 
+O administrador consegue fazer a cobrança do valor que faltou pela plataforma, conforme os exemplos a seguir.  
 
 
 
