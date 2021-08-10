@@ -1,5 +1,4 @@
-
-
+Agora foi incluído a opção de "Exportação para Excel", acessando **Menu > Prestadores > Punição > Suspensões** , você pode exportar o histórico das suspenções. 
 
 
 
