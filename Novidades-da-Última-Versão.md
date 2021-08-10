@@ -34,7 +34,7 @@
 - Modo noturno na tela do mapa entre 18h e 6h. De acordo com a configuração que o motorista escolher (Auto, Dia, Noite);  
 - Botão online com efeito procurando viagens. Animação ON-LINE: possibilidade de escolher uma animação para o botão ON-LINE do aplicativo do prestador;  
 - Opção de inclusão ou alteração da imagem/ícone do Tipo de Pagamento pelo Menu > Financeiro > Tipo Pagamento ([Ver wiki "Tipo de pagamentos"](https://github.com/devbasetecnologia/devmobility/wiki/Menu-Financeiro#tipo-pagamento));  
-- Opção de inclusão ou alteração da imagem/ícone do Tipo de Pagamento de Acerto pelo Menu > Financeiro > Tipo Pagamento Acerto;  
+- Opção de inclusão ou alteração da imagem/ícone do Tipo de Pagamento de Acerto pelo Menu > Financeiro > Tipo Pagamento Acerto ([Ver Wiki "Ícone Tipo Pagamento Acerto"](https://github.com/devbasetecnologia/devmobility/wiki/%C3%8Dcone-do-Tipo-de-Pagamento-de-Acerto));  
 - Opção de exportação para Excel e novas formas de filtro em Menu > Prestadores > Punição > Suspensões;  
 - Opção de exportação para Excel em Menu > Configurações > Serviços > Serviços por Região;  
 - Opção para configuração da exibição do valor da solicitação/prestador ao final da corrida ([Ver wiki "Menu Financeiro > Tipo de Pagamento"](https://github.com/devbasetecnologia/devmobility/wiki/Menu-Financeiro#tipo-pagamento));  
