@@ -19,7 +19,7 @@
 - Campo de NF na mercadoria da solicitação de entrega;  ([Ver Wiki "Entregas"](https://github.com/devbasetecnologia/devmobility/wiki/Solicitar-Nova-Entrega#mercadorias));  
 - Melhorias ao localizar motorista, evitando ficar travado na tela de busca mesmo após o motorista aceitar a viagem;  
 - Alteração na exigência de versão mínima do Android: versão mínima exigida agora é 5.0 (api 21);  
-- Exibe Ao Prestador Dispositivo de Origem da Solicitação (Web ou App);  
+- Exibe Ao Prestador Dispositivo de Origem da Solicitação (Web ou App) ([Ver Wiki "Dispositivo de origem da solicitação"](https://github.com/devbasetecnologia/devmobility/wiki/Dispositivo-de-Origem-da-Solicita%C3%A7%C3%A3o-no-App-Prestador));  
 - Aprovação de Cartões de Crédito (Somente para clientes): função do painel admin localizada em Clientes > Cartões em Aprovação, que permite a aprovação/reprovação do cadastro de cartões de crédito com dados suspeitos ([Ver Wiki "Cartão em aprovação"](https://github.com/devbasetecnologia/devmobility/wiki/Cart%C3%A3o-em-Aprova%C3%A7%C3%A3o));  
 - Possibilidade de finalização OFFLINE (sem internet) pelo aplicativo de motorista (somente para viagem) ([Ver wiki "Finalizar em modo Off-line"](https://github.com/devbasetecnologia/devmobility/wiki/Finalizar-corridas-em-modo-off-line));  
 - Mensagens prontas no chat (Apps de cliente e prestador). Algumas mensagens padrão para ajudar na hora das respostas e possibilidade de clientes e prestadores de incluir suas mensagens customizadas; ([Ver Wiki "Mensagens Prontas do Chat"](https://github.com/devbasetecnologia/devmobility/wiki/Mensagens-Prontas-do-Chat))
