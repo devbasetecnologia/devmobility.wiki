@@ -1,3 +1,5 @@
+Tela de aceite/recusa da solicitação.
+
 ![image](https://user-images.githubusercontent.com/73498763/129052361-da43d359-cb49-418f-8264-96ca878bb408.png)
 
 
