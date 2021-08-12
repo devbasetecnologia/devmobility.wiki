@@ -15,7 +15,7 @@
 - Atualização dos SDKs Google, Firebase e Facebook;  
 - Inclusão da funcionalidade Parcerias no app iOS ([Ver wiki "Parcerias"](https://github.com/devbasetecnologia/devmobility/wiki/Parcerias));  
 - Janela de confirmação no botão voltar da tela quando está localizando motorista avisando que a solicitação será cancelada;  ([Ver wiki "App Cliente"](https://github.com/devbasetecnologia/devmobility/wiki/App-Cliente)); 
-- Correção para obrigar foto no cadastro (alguns cadastros conseguiam burlar);  
+- Correção para obrigar foto no cadastro (alguns cadastros conseguiam burlar) ([Ver wiki "Obrigar foto no cadastro"](https://github.com/devbasetecnologia/devmobility/wiki/Obrigar-foto-no-cadastro));  
 - Campo de NF na mercadoria da solicitação de entrega;  ([Ver Wiki "Entregas"](https://github.com/devbasetecnologia/devmobility/wiki/Solicitar-Nova-Entrega#mercadorias));  
 - Melhorias ao localizar motorista, evitando ficar travado na tela de busca mesmo após o motorista aceitar a viagem;  
 - Alteração na exigência de versão mínima do Android: versão mínima exigida agora é 5.0 (api 21);  
