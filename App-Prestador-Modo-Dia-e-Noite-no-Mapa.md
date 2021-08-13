@@ -1,7 +1,8 @@
 
-No App do Prestador temos a opção de deixarmos o App no Modo (Automático, Dia e Noite).  
+No App do Prestador temos a opção de deixarmos o Mapa no Modo (Automático, Dia e Noite).  
 
-Para esta configuração é no Menu Configurações> Personalização> Cores do Mapa>.
+Para esta configuração é no Menu Configurações> Personalização> Cores do Mapa>.  
+
 Modo Noturno (Noite) na tela do mapa entre 18hs e 6hs. De acordo com a configuração que o motorista escolher (Auto, Dia, Noite);
 
 
