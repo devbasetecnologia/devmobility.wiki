@@ -31,7 +31,7 @@
   Esta opção somente é exibido quando o tipo de pagamento da solicitação for de Posse do Prestador (ex: dinheiro, máquina de cartão);  
 - Possibilidade do prestador escolher quais formas de pagamento prefere (a depender da liberação desta função pelo administrador) ([Ver wiki "Prestador escolher a forma de pagamento"](https://github.com/devbasetecnologia/devmobility/wiki/Prestador-escolher-as-formas-de-pagamento));  
 - Inclusão do botão de estornar a transação no Gateway de pagamento dentro do detalhe da solicitação (sem a necessidade de cancelar a corrida);  
-- Modo noturno na tela do mapa entre 18h e 6h. De acordo com a configuração que o motorista escolher (Auto, Dia, Noite);  
+- Modo noturno na tela do mapa entre 18h e 6h. De acordo com a configuração que o motorista escolher (Auto, Dia, Noite)([](https://github.com/devbasetecnologia/devmobility/wiki/App-Prestador-Modo-Dia-e-Noite-no-Mapa));  
 - Botão online com efeito procurando viagens. Animação ON-LINE: possibilidade de escolher uma animação para o botão ON-LINE do aplicativo do prestador;  
 - Opção de inclusão ou alteração da imagem/ícone do Tipo de Pagamento pelo Menu > Financeiro > Tipo Pagamento ([Ver wiki "Tipo de pagamentos"](https://github.com/devbasetecnologia/devmobility/wiki/Menu-Financeiro#tipo-pagamento));  
 - Opção de inclusão ou alteração da imagem/ícone do Tipo de Pagamento de Acerto pelo Menu > Financeiro > Tipo Pagamento Acerto ([Ver Wiki "Ícone Tipo Pagamento Acerto"](https://github.com/devbasetecnologia/devmobility/wiki/%C3%8Dcone-do-Tipo-de-Pagamento-de-Acerto));  
