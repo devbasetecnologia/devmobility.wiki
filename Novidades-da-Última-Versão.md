@@ -1,5 +1,5 @@
-- [**-Versão 5.0.0***](#-versão-500)
-- [**-Versão 4.4.0***](#-versão-440)
+- [**-Versão 5.0.***](#-versão-500)
+- [**-Versão 4.4.***](#-versão-440)
 - [**-Versão 4.3.2***](#-versão-432)
 - [**-Versão 4.3.1***](#-versão-431)
 - [**-Versão 4.3.***](#-versão-43)
@@ -8,7 +8,7 @@
 - [**-Versão 4.0.***](#-versão-40)
 
 
-# **-Versão 5.0.0***  
+# **-Versão 5.0.***  
 ### **Novidades nesta versão - App prestador, App cliente e Painel Admin:**  
 - Correções gerais;  
 - Melhorias de performance;  
