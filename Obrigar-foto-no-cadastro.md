@@ -15,4 +15,4 @@ Para exigir a foto obrigatória configure em **Menu > Configurações > Sistema*
 - **Exige selfie**: Essa opção exige que tenha uma foto do rosto para continuar o cadastro.
 
 
-Caso marque apenas a opção "foto do cliente obrigatória" o cliente poderá colocar qualquer foto aleatória, para exigir uma foto do rosto terá que marcar também a "opção exige selfie" assim só aceitará uma selfie. O sistema também aceitará uma foto tirada de outra foto.
+Caso marque apenas a opção "foto do cliente obrigatória" o cliente poderá colocar qualquer foto aleatória, para exigir uma foto do rosto terá que marcar também a "opção exige selfie" assim o sistema só aceitará uma foto de um rosto. O sistema também aceitará uma foto tirada de outra foto.
