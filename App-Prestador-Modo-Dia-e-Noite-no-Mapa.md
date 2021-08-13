@@ -1,6 +1,6 @@
 
-No App do Prestador temos a opção de deixarmos o App no Modo (Automático, Dia e Noite)
-Menu Configurações> Personalização> Cores do Mapa>
+No App do Prestador temos a opção de deixarmos o App no Modo (Automático, Dia e Noite).  
+Para esta configuração é no Menu Configurações> Personalização> Cores do Mapa>.
 
 ![image](https://user-images.githubusercontent.com/73498763/129398949-0c6e8855-1c3c-40aa-888f-f9ce6462bffc.png)  
 
