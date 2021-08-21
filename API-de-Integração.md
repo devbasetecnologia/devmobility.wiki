@@ -14,6 +14,7 @@
 - [**Excluir Vínculo do Cliente Com a Empresa**](#Excluir-Vínculo-do-Cliente-Com-a-Empresa)
 - [**Status Localização**](#Status-Localização)
 - [**Consultar Valor Final Solicitacão**](#Consultar-Valor-Final-Solicitacão)
+- [**Consultar Configurações**](#Consultar-Configurações)
 - [**Avaliar Motorista**](#Avaliar-Motorista)
 - [**Referência**](#referência)
 - [**Códigos de Erros da API**](#códigos-de-erros-da-api)
@@ -82,7 +83,7 @@ ClienteID	|	Inteiro	|		|	Sim *	|	Obrigatório para acessos de empresa (* Não é
 Latitude	|	Texto	|	20	|	Não	|	Latitude do endereço. ¹	
 Longitude	|	Texto	|	20	|	Não	|	Longitude do endereço. ¹	
 EnderecoOrigem	|	Texto	|	300	|	Sim	|		
-ListaDestinoCidade	|	List\<EnderecoDestino\>	|		|	Sim	|	Lista de destinos. Obrigatória a informação de ao menos 1 destino.	
+ListaDestinoCidade	|	List\<EnderecoDestino\>	|		|	Sim	|	Lista de destinos. Obrigatória a informação de ao menos 1 destino, exceto quando o sistema estiver com a funcionalidade **PermiteInformarDestinoDepois** habilitada; neste caso, a lista pode ser enviada vazia.	
 
 
 ¹ Se latitude/longitude não forem informadas, serão definidas automaticamente com base nas informações do endereço.									
@@ -296,7 +297,7 @@ Propriedade	|	Tipo	|	Tamanho	|	Obrigatório	|	Descrição
 ServicoItemID	|	Inteiro	|		|	Sim	|	O código do serviço desejado.	
 ClienteID	|	Inteiro	|		|	Sim *	|	Obrigatório para acessos de empresa (* Não é necessário informar esse campo se o cadastro de integração for de cliente) 	.
 enderecoOrigem	|	EnderecoSolicitacao	|		|	Sim	|		
-lstDestino	|	List\<EnderecoSolicitacao\>	|		|	Sim	|	Lista de destinos. Obrigatória a informação de ao menos 1 destino.	
+lstDestino	|	List\<EnderecoSolicitacao\>	|		|	Sim	|	Lista de destinos. Obrigatória a informação de ao menos 1 destino, exceto quando o sistema estiver com a funcionalidade **PermiteInformarDestinoDepois** habilitada; neste caso, a lista pode ser enviada vazia.	
 DataHoraAgendamento	|	Datahora	|		|	Não	|	Data/hora para agendamento da solicitação. Opcional. Se não informado, a solicitação será executada imediatamente.	
 Valor	|	Decimal	|	15,2	|	Não	|	Se o campo "Valor" não for informado, será calculado automaticamente pelo sistema com base nos parâmetros de preço do serviço.	
 TipoPagamentoID	|	Inteiro	|		|	Sim	|	ID do tipo de pagamento.	
@@ -1146,6 +1147,52 @@ Ex. de retorno com erro:
     }
 }
 ```
+
+- [**Consultar Configurações**](#Consultar-Configurações)
+http://webapiexterna-devmobility.azurewebsites.net//api/External/Configuracoes
+# **Consultar Valor Final Solicitacão**
+
+URL: [https://webapiexterna-{NOMEAPP}.azurewebsites.net/api/External/Configuracoes](https://webapiexterna-NOMEAPP.azurewebsites.net/api/External/Configuracoes)
+Método: GET
+
+Ex. de consumo:
+
+Header: 
+```
+GET /api/External/Configuracoes HTTP/1.1
+Host: webapiexterna-cluber2.azurewebsites.net
+Authorization: Basic NCQhVnpMJnA0Wmo1OjVualBlJretc1QyYQ==
+```
+
+Ex. de retorno bem sucedido:
+## Status: <font color="green">200</font> OK
+```
+{
+    "Resultado": {
+        "ok": true,
+        "descricao": "Configuracoes",
+        "resultado": {
+            "PermiteInformarDestinoDepois": true
+        }
+    }
+}
+```
+
+Ex. de retorno com erro:
+## Status: <font color="red">400</font> Bad Request
+```
+{
+    "Resultado": {
+        "ok": false,
+        "descricao": "Verifique a mensagem de erro.",
+        "resultado": {
+            "codigo": 200,
+            "mensagemErro": "Ocorreu um erro no processamento da requisição. ID do log: 12834"
+        }
+    }
+}
+```
+
 
 # **Avaliar Motorista**
 
