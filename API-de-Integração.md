@@ -1148,9 +1148,7 @@ Ex. de retorno com erro:
 }
 ```
 
-- [**Consultar Configurações**](#Consultar-Configurações)
-http://webapiexterna-devmobility.azurewebsites.net//api/External/Configuracoes
-# **Consultar Valor Final Solicitacão**
+# **Consultar Configurações**
 
 URL: [https://webapiexterna-{NOMEAPP}.azurewebsites.net/api/External/Configuracoes](https://webapiexterna-NOMEAPP.azurewebsites.net/api/External/Configuracoes)
 Método: GET
