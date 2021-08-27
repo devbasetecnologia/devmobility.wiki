@@ -5,7 +5,7 @@ Para utilizar o gateway de pagamento Pagar.me que será disponibilizado na próx
 https://bit.ly/Indicacao_Pagarme_DevBase
 
 
-Pode fazer o cadastro nesse link, aí eles vão entrar em contato com você pra negociar as taxas, porque não conseguimos fazer do jeito que estávamos pensando em passar tudo em uma conta de plataforma nossa pra podermos negociar melhor, eles não tem esse tipo de estrutura ainda. Mas disseram que assim que tiverem vão nos disponibilizar.
+Pode fazer o cadastro nesse link, aí eles vão entrar em contato com você pra negociar as taxas.
 
 
 As taxas terão que ser negociadas direto com eles.
