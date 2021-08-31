@@ -1,5 +1,5 @@
 
-Para utilizar o gateway de pagamento Pagar.me que será disponibilizado na próxima atualização será necessário criar um conta com eles pelo link abaixo:
+Para utilizar o gateway de pagamento Pagar.me será necessário criar um conta com eles pelo link abaixo:
 
 
 https://bit.ly/Indicacao_Pagarme_DevBase
