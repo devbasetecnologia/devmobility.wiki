@@ -6,9 +6,10 @@ Neste procedimento vamos mostrar como damos possibilidade do prestador escolher 
 **Siga os 3 Passos Abaixo para validar esta Função.**
 
 
-**1 - No Menu Financeiro> Tipo de Pagamento> A opção "Permite Prestador Desabilitar" precisa estar marcada.**  
+**1 - No Menu Financeiro> Tipo de Pagamento> A opção "Permite Prestador Desabilitar" e "Depende do Prestador" precisam estar selecionadas.**  
 
-![image](https://user-images.githubusercontent.com/73498763/128757946-339deea2-5948-40be-9131-9c42fb7fb9d3.png)  
+![image](https://user-images.githubusercontent.com/73498763/131900001-ef93f499-e621-4f56-91cf-ae882fc3d57b.png)
+
 
 ----------------------------------------------------------------------
 
