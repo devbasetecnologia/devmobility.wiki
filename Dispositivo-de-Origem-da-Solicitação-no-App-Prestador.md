@@ -1,3 +1,8 @@
+Para ativar essa opção, acesse o menu "Configurações > Sistema"
+-Opção: "Exibe Ao Prestador Dispositivo de Origem da Solicitação"
+
+![image](https://user-images.githubusercontent.com/73498763/131885078-58330713-e0b3-4c14-a2df-0dd5c7bab906.png)
+
 Tela de aceite/recusa da solicitação.
 
 Nessa tela é possível identificar se a solicitação está sendo via web ou app. 
