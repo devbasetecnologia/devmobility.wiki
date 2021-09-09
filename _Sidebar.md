@@ -123,10 +123,11 @@
 [API de Integração](https://github.com/devbasetecnologia/devmobility/wiki/API-de-Integra%C3%A7%C3%A3o)  
 [EM DESENVOLVIMENTO - SEM PREVISÃO](https://github.com/devbasetecnologia/devmobility/wiki/EM-DESENVOLVIMENTO-(-SEM-PREVIS%C3%83O-))  
 
-* **APP Cliente** 
+* **APP Cliente**   
 [Aguardando Prestador](https://github.com/devbasetecnologia/devmobility/wiki/Tela-Aguardando-Prestador-no-APP-Cliente)
 
-* **APP Cliente** 
+* **APP Prestador**   
+
 
 
 
