@@ -16,6 +16,6 @@ Menu Financeiro> Aprovação de Pag.Acerto>
 ![image](https://user-images.githubusercontent.com/73498763/132727271-b4313300-4e16-4e5f-b1ca-9b3e5b965f85.png)   
 
 
----Atenção---
-Boleto e Pix não tem como ter fraude, pois só entra o valor no saldo após já ter sido confirmada a operação de pagamento, e não tem Chargeback.
+---Atenção---  
+Boleto e Pix não tem como ter fraude, pois só entra o valor no saldo após já ter sido confirmada a operação de pagamento, e não tem Chargeback.  
 Essa Flag Exige Aprovação não é considerada se a forma de pagamento do acerto/recarga for boleto ou pix.
