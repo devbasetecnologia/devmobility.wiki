@@ -1,6 +1,8 @@
-Essa flag ai só é considerada para a forma de pagamento cartão. 
- 
-A intenção é prevenção de fraudes. Boleto, pix, etc...não tem como ter fraude, pois só entra o valor no saldo após já ter sido confirmada a operação de pagamento, e não tem Chargeback.
+
+Essa flag ai só é considerada para a forma de pagamento cartão. A intenção deste Flag é prevenção de fraudes. 
+
+
+Boleto, pix, etc...não tem como ter fraude, pois só entra o valor no saldo após já ter sido confirmada a operação de pagamento, e não tem Chargeback.
 ---
 Essa Flag Exige Aprovação não é considerada se a forma de pagamento do acerto/recarga for boleto ou pix.
  
