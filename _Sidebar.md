@@ -79,6 +79,8 @@
 [Recarga e retirada de Saldo - Prestador](https://github.com/devbasetecnologia/devmobility/wiki/Recarga-e-Retirada-de-Saldo-(-Prestador-))  
 [Acerto Prestador](https://github.com/devbasetecnologia/devmobility/wiki/Acerto-Prestador)  
 [Edições de Saldo e de Pagamento](https://github.com/devbasetecnologia/devmobility/wiki/Edi%C3%A7%C3%B5es-de-saldo-e-de-pagamento)  
+[Aprovação de Pagamento Acerto](https://github.com/devbasetecnologia/devmobility/wiki/Aprova%C3%A7%C3%A3o-de-Pag.-Acerto)
+
 
 - [**Configurações**](https://github.com/devbasetecnologia/devmobility/wiki/Configura%C3%A7%C3%B5es)  
 [Configurações Sistema](https://github.com/devbasetecnologia/devmobility/wiki/Configura%C3%A7%C3%B5es-Sistema)  
