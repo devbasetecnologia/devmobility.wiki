@@ -1127,7 +1127,8 @@ Ex. de retorno bem sucedido:
         "ok": true,
         "descricao": "Valor",
         "resultado": {
-            "Valor": 8.03
+            "Valor": 8.03,
+            "TipoPagamento" : "Dinheiro"
         }
     }
 }
