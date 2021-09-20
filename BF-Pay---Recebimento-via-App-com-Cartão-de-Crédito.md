@@ -1,8 +1,11 @@
-**Atenção: INFORMAÇÃO APENAS PARA CLIENTES QUE AINDA UTILIZAM A BF PAY COMO GATEWAY DE PAGAMENTO .... NÃO ESTAMOS MAIS CONFIGURANDO ESSE GATEWAY NAS PLATAFORMAS DEVIDO A QUANTIDADE DE PROBLEMAS APRESENTADOS POR PARTE DELES.**
+**Atenção:   
+INFORMAÇÃO APENAS PARA CLIENTES QUE AINDA UTILIZAM A BF PAY COMO GATEWAY DE PAGAMENTO ....   
+NÃO ESTAMOS CONFIGURANDO ESSE GATEWAY NAS PLATAFORMAS DEVIDO A QUANTIDADE DE PROBLEMAS APRESENTADOS POR PARTE DELES.**
 
 # **Introdução**
 
-Atualmente, recomendamos a utilização dos Gateways Cielo ou Pagar.me. Essa documentação é apenas para clientes que ainda estão utilizando a BF Pay como Gateway.
+Atualmente, recomendamos a utilização dos Gateways Cielo ou Pagar.me.   
+Essa documentação é apenas para clientes que ainda estão utilizando a BF Pay como Gateway. Sugerimos alterar o mais breve para os outros gateways.
 
 Obs: uma conta bancária deve ser vinculada à conta da BF Pay, onde você irá receber o saldo das corridas que foram feitas no cartão de crédito.   
 
