@@ -17,13 +17,10 @@ Quanto a transferências para contas de outra titularidade, será cobrado uma ta
 R: O Prazo de transferência de valores, para sua conta bancária, é de 30 dias.   
 Você poderá solicitar uma Antecipação de recebíveis, se desejar, somente após 3 meses de histórico de faturamento. Nesse caso, a BF Pay será responsável pela análise e possível liberação. 
 
-## **Como faço para criar uma conta na BF Pay?**
-R: Caso tenha interesse, basta criar uma conta nesse link abaixo:
+## **Como utilizo a conta na BF Pay?**
+R: Nesse link abaixo:
 
 https://devbase.bfpay.com.br/criar  
-
-Após criar e se logar, entrar em meus dados e enviar os documentos para análise.  
-Não esqueça de avisar nossa equipe DevBase, após enviar os documentos, para agilizarmos a parte de aprovação e configuração.
 
 ## **Requisitos para utilização do BF Pay**
 
