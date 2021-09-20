@@ -1,6 +1,8 @@
+**Atenção: INFORMAÇÃO APENAS PARA CLIENTES QUE AINDA UTILIZAM A BF PAY COMO GATEWAY DE PAGAMENTO .... NÃO ESTAMOS MAIS CONFIGURANDO ESSE GATEWAY NAS PLATAFORMAS DEVIDO A QUANTIDADE DE PROBLEMAS APRESENTADOS POR PARTE DELES.**
+
 # **Introdução**
 
-Atualmente, o sistema está integrado apenas com o Gateway de Pagamento da BF Pay. Para habilitar o recebimento via App com cartão de crédito é necessário ter uma conta na BF Pay.
+Atualmente, recomendamos a utilização dos Gateways Cielo ou Pagar.me. Essa documentação é apenas para clientes que ainda estão utilizando a BF Pay como Gateway.
 
 Obs: uma conta bancária deve ser vinculada à conta da BF Pay, onde você irá receber o saldo das corridas que foram feitas no cartão de crédito.   
 
