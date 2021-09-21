@@ -1,3 +1,8 @@
+Para ativar a opção de finalizar em modo "off-line", é necessário marcar a opção no menu "Configurações > Sistema", opção "Utilizar Método de Finalizar Offline"  
+
+![image](https://user-images.githubusercontent.com/73498763/134245649-e97fa3be-995c-41f0-9c93-3bd459077368.png)  
+
+
 A opção de Finalizar off-line, permite que o prestador finalize a corrida mesmo estando sem internet. 
 
 ![image](https://user-images.githubusercontent.com/73498763/127884637-7162c07f-9df0-4d77-9bde-c59f0aae1194.png)
