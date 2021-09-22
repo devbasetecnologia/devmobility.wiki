@@ -30,7 +30,8 @@ O administrador consegue fazer a cobrança do valor que faltou pela plataforma, 
 ![image](https://user-images.githubusercontent.com/73498763/128550969-94c152c7-60b5-4a5d-87ef-37277236d1f8.png)
 
 
-
+Administrador Coloque o valor que o Cliente pagou para o prestador;
+O Saldo que faltar será incluso na carteira do cliente na plataforma, e ele será cobrado da diferença na próxima solicitação que realizar na plataforma.
 
 ![image](https://user-images.githubusercontent.com/73498763/128551190-f42292f4-e12c-40ed-98ac-41a1cd6466d6.png)
 
