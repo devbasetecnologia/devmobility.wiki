@@ -275,9 +275,9 @@ Caso o motorista cancele uma solicitação e esteja próximo do endereço de ori
 31. **Faixas de Preço**: A faixa de preços por km serve para configurar valores para as corridas, só que ao invés de KM e minuto, permite colocar valores fixos para faixas de KM:
 
 * Exemplo:  
-de 0,01 a 2 KM = R$ 5,00  
-de 2,01 a 4 KM = R$ 10,00  
-de 4,01 a 6 KM = R$ 15,00  
+de 0,001 a 2,000 KM = R$ 5,00  
+de 2,001 a 4,000 KM = R$ 10,00  
+de 4,001 a 6,000 KM = R$ 15,00  
 
 **Obs:** a "tarifa mínima" ainda é considerada e o "preço base" também, então por exemplo, se a faixa estiver R$ 5,00 e o "preço base" R$ 2,50, o valor da corrida será R$ 7,50;  
 
