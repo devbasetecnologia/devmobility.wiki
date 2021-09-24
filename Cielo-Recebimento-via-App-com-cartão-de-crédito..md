@@ -1,4 +1,4 @@
- **ATENÇÃO: Abaixo segue orientação para clientes que ainda utilizam a Cielo nos Recebimentos via App com cartão de crédito.**
+ **ATENÇÃO: Abaixo segue orientação para clientes que utilizam a Cielo nos Recebimentos via App com cartão de crédito.**
 
 - [**Introdução**](#introdução)
   * [**Qual a taxa da Cielo?**](#qual-a-taxa-da-cielo)
@@ -11,8 +11,7 @@
 
 # **Introdução**
 
-**Essas informações são apenas para clientes "antigos" que utilizam o Gateway de Pagamento da Cielo.**
-Atualmente o sistema já esta funcionando com o Gateway da BF Pay (veja documentação sobre a BF Pay nessa wiki).
+**Essas informações são apenas para clientes que utilizam o Gateway de Pagamento da Cielo.**
 
 Obs: a conta deve ser criada a partir de um CNPJ, **contas de pessoa física podem não funcionar corretamente no sistema**.
 
