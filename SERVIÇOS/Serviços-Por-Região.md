@@ -281,7 +281,7 @@ de 4,01 a 6 KM = R$ 15,00
 
 **Obs:** a "tarifa mínima" ainda é considerada e o "preço base" também, então por exemplo, se a faixa estiver R$ 5,00 e o "preço base" R$ 2,50, o valor da corrida será R$ 7,50;  
 
-**Deixando zerada, conta o que já está configurado?**
+**Deixando zerada, conta o que já está configurado?**  
 R: Sim, se tiver faixa de preços configurada e a corrida cair numa faixa da tabela, o sistema cobrará pelo valor definido na faixa. 
 Se não tiver, ou se não cair em uma faixa, o cálculo será por km e minuto;
 
