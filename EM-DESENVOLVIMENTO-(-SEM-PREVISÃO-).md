@@ -1,4 +1,3 @@
-[[_TOC_]]
 
 ## **Atenção: Conteúdo meramente informativo.**
 - Os Itens abaixo estão em desenvolvimento. 
@@ -6,3 +5,7 @@
 - Serão disponibilizados somente quando a versão for atualizada.
 -  **SEM PREVISÃO DE LANÇAMENTO**.
 
+## Itens:
+
+-
+-
