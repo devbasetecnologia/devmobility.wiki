@@ -6,6 +6,7 @@
   * [**Após criar a conta o que devo fazer?**](#após-criar-a-conta-o-que-devo-fazer)
   * [**Como faço para calcular o saldo do prestador levando em consideração recebimentos em cartão e dinheiro?**](#como-faço-para-calcular-o-saldo-do-prestador-levando-em-consideração-recebimentos-em-cartão-e-dinheiro)
   * [**Mensagem "Credenciais Inválidas" ao usar pagamento Cartão de Crédito**](#mensagem-credenciais-inválidas-ao-usar-pagamento-cartão-de-crédito)
+  * [**Mensagem "Autorização Negada" ao usar pagamento Cartão de Crédito**](#mensagem-autoriza%C3%A7%C3%A3o-negada-ao-usar-pagamento-cart%C3%A3o-de-cr%C3%A9dito)
   * [**Caso a Cielo solicite algum "Comprovante de Transação" e/ou "Autorização de Pagamento"**](#caso-a-cielo-solicite-algum-comprovante-de-transação-eou-autorização-de-pagamento)  
   * [**Orientação para a Cielo sobre o funcionamento do sistema.**](#orientação-para-a-cielo-sobre-o-funcionamento-do-sistema)
 
