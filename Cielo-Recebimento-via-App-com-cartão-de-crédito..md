@@ -81,7 +81,7 @@ Tenha em mãos os dados do seu estabelecimento no momento do contato.
 Caso o app do passageiro, apresente a seguinte mensagem **"Autorização Negada"**, isso pode ser por vários motivos. Os principais são: "Cielo não autorizou a transação", Cliente com "saldo insuficiente", ou até a própria operadora do cartão do cliente que não autorizou a transação.
 Nesse caso, o ideal é entrar em contato com a Cielo, ou até com a operadora do cliente se precisar.  
 
-Tenha em mãos os dados do seu estabelecimento no momento do contato.
+Tenha em mãos os dados do seu estabelecimento no momento do contato.  
 **Canais para contato Cielo:**
 
 - 4002-5472 (Capitais e regiões metropolitanas)
