@@ -75,6 +75,18 @@ Tenha em mãos os dados do seu estabelecimento no momento do contato.
 <img src="./.attachments/image-55350eab-10e0-4eea-ba3d-5fe9b69bcdd0.png" width="250">
 .
 
+## **Mensagem "Autorização Negada" ao usar pagamento Cartão de Crédito**
+
+Caso o app do passageiro, apresente a seguinte mensagem **"Autorização Negada"**, isso pode ser por vários motivos. Os principais são: "Cielo não autorizou a transação", Cliente com "saldo insuficiente", ou até a própria operadora do cartão do cliente que não autorizou a transação.
+Nesse caso, o ideal é entrar em contato com a Cielo, ou até com a operadora do cliente se precisar.  
+
+Tenha em mãos os dados do seu estabelecimento no momento do contato.
+**Canais para contato Cielo:**
+
+- 4002-5472 (Capitais e regiões metropolitanas)
+
+- 0800 570 8472 (Demais regiões)
+ 
 ## **Caso a Cielo solicite algum "Comprovante de Transação" e/ou "Autorização de Pagamento"**
 
 Após algum tempo que a conta Cielo esteja cadastrada e sendo utilizada no sistema, a cielo pode solicitar um "comprovante de transação" ou uma "autorização de pagamento" do sistema, para verificação.
