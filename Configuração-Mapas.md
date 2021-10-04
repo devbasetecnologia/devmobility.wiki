@@ -30,12 +30,12 @@ Após acessar esse menu, será apresentada a tela de "Configuração do Sistema 
 **Novo**  
 Agora para a opção 2 Directions temos mais opções para poderem utilizar outras Apis de Mapas.  
 
-Padrão: ....não sei 
-Calcular Valores: Recomendamos utilizar o Google pois atualmente é a Api de Mapa que mais é atualizada.
-Aguardando: Api utilizada quando o Cliente esta aguardando o Prestador.
-Em Viagem: Api utilizada quando o cliente | prestador estão realizando a viagem.
-Aceitar: Api utilizada no momento do Aceite do prestador.
-Entrega em Andamento: Api utilizada no momento da realização da entrega.
+Padrão: ....não sei  
+Calcular Valores: Recomendamos utilizar o Google pois atualmente é a Api de Mapa que mais é atualizada.  
+Aguardando: Api utilizada quando o Cliente esta aguardando o Prestador.  
+Em Viagem: Api utilizada quando o cliente | prestador estão realizando a viagem.  
+Aceitar: Api utilizada no momento do Aceite do prestador.  
+Entrega em Andamento: Api utilizada no momento da realização da entrega.  
 
 
 3- **Geocode**: Função responsável por converter endereços (legível por humanos) em coordenadas geográficas (como latitude e longitude) ou vice-versa. Recomendamos utilizar nesse campo o "HERE". 
