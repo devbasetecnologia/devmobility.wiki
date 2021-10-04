@@ -28,14 +28,14 @@ Após acessar esse menu, será apresentada a tela de "Configuração do Sistema 
 ![image](https://user-images.githubusercontent.com/73498763/135912595-79960edf-731b-4c29-83fa-a4c07634fe98.png) 
 
 **Novo**  
-Agora para a opção 2 Directions temos mais opções para poderem utilizar outras Apis de Mapas.  
+Agora para o "Directions" temos mais opções para ajudar na otimização dessa API, permitindo especificar e utilizar outros mapas (se desejar) para cada uma das opções. De maneira geral, orientamos a utilizar o "HERE" nessas opções, para evitar custos maiores. 
 
-- Padrão: ....(...)  
-- Calcular Valores: Api utilizada no momento da realização dos cálculos dos valores da solicitação.   
-- Aguardando: Api utilizada quando o Cliente esta aguardando o Prestador.  
-- Em Viagem: Api utilizada quando o cliente | prestador estão realizando a viagem.  
-- Aceitar: Api utilizada no momento do Aceite do prestador.  
-- Entrega em Andamento: Api utilizada no momento da realização da entrega.  
+- Padrão: Responsável por montar a rota. Recomendamos o "HERE" aqui.  
+- Calcular Valores: Responsável pela realização dos cálculos dos valores da solicitação. Recomendamos usar o "Here", mas caso queira que o calculo de valores seja mais preciso, pode utilizar o "Google" aqui. 
+- Aguardando: Responsável pelo cálculo do tempo de quando o Cliente esta aguardando o Prestador.  
+- Em Viagem: Responsável pelo cálculo enquanto cliente/prestador estão realizando a viagem.  
+- Aceitar: Responsável pelo cálculo do Aceite do prestador.  
+- Entrega em Andamento: Responsável pelo cálculo da realização da entrega.  
 
 
 3- **Geocode**: Função responsável por converter endereços (legível por humanos) em coordenadas geográficas (como latitude e longitude) ou vice-versa. Recomendamos utilizar nesse campo o "HERE". 
