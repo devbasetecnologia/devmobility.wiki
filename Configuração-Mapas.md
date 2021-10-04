@@ -101,7 +101,7 @@ Ao clicar no ícone correspondente a linha da "api" HERE, será necessário info
 
 20- **Gravar**: No final da tela, terá outro botão "gravar" para Salvar as demais alterações dos campos que foram realizadas nessa tela.
 
-- **Atenção:** Conforme explicado mais acima, recomendamos utilizar o Google somente no campo "Places". 
+- **Atenção:** Conforme explicado mais acima, recomendamos utilizar o Google somente no campo "Places". No máximo utilizar também no "Cálcular Valores", caso acredito que os valores não estão tão precisos no Here.
 - A utilização do Google nos demais campos, pode gerar maiores gastos devido a quantidade de consultas que será realizada na conta. 
 
 
