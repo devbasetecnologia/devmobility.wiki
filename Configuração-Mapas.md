@@ -70,9 +70,12 @@ Ex: em uma corrida de 10 minutos, o sistema fará uma contagem regressiva, sem u
 
 16- **GeoCode Mapa Nativo Android**: Marque essa opção, para que o app utilize o mapa nativo do Android para utilização do GeoCode, caso o android em questão tenha um nativo.
 
-17- **GeoCode Mapa Nativo iOS**: Marque essa opção, para que o app utilize o mapa nativo do iOS (iphone) para utilização do GeoCode, caso o iphone em questão tenha um nativo.
+17- **GeoCode Mapa Nativo iOS**: Marque essa opção, para que o app utilize o mapa nativo do iOS (iphone) para utilização do GeoCode, caso o iphone em questão tenha um nativo.  
 
-18- **Tipos de WebservicesKey:** Aqui são apresentadas as 3 APIs que o sistema utiliza para mapas. São nesses campos que as chaves de cada "api" são informadas. Dependendo da "api" é necessário informar além da chave, também o AppID e o AppCode (como é o caso do HERE).
+![image](https://user-images.githubusercontent.com/73498763/135920738-eb3c4705-9785-48d4-a4cf-9488bbb810a2.png)   
+
+
+18- **Tipos de WebservicesKey:** Aqui são apresentadas as 3 APIs que o sistema utiliza para mapas (Here, Mapbox e Google), além da api gratuita de mapas "Devbase". São nesses campos que as chaves de cada "api" são informadas. Dependendo da "api" é necessário informar além da chave, também o AppID e o AppCode (como é o caso do HERE).
 
 19- **Alterar:** Clique nesse ícone, para informar/cadastrar as configurações necessárias de cada uma das "apis". Veja exemplos abaixo:
 
