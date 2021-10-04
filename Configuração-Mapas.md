@@ -27,7 +27,7 @@ Após acessar esse menu, será apresentada a tela de "Configuração do Sistema 
 **Configuração Recomendada**
 ![image](https://user-images.githubusercontent.com/73498763/135912595-79960edf-731b-4c29-83fa-a4c07634fe98.png) 
 
-**Novo**
+**Novo**  
 Agora para a opção 2 Directions temos mais opções para poderem utilizar outras Apis de Mapas  
 
 Padrão:  
