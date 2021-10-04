@@ -28,14 +28,14 @@ Após acessar esse menu, será apresentada a tela de "Configuração do Sistema 
 ![image](https://user-images.githubusercontent.com/73498763/135912595-79960edf-731b-4c29-83fa-a4c07634fe98.png) 
 
 **Novo**
-Agora para a opção 2 Directions temos mais opções para poderem utilizar outras Apis de Mapas
+Agora para a opção 2 Directions temos mais opções para poderem utilizar outras Apis de Mapas  
 
-Padrão:
-Calcular Valores:
-Aguardando:
-Em Viagem:
-Aceitar:
-Entrega em Andamento:
+Padrão:  
+Calcular Valores:  
+Aguardando:  
+Em Viagem:  
+Aceitar:  
+Entrega em Andamento:  
 
 
 3- **Geocode**: Função responsável por converter endereços (legível por humanos) em coordenadas geográficas (como latitude e longitude) ou vice-versa. Recomendamos utilizar nesse campo o "HERE". 
