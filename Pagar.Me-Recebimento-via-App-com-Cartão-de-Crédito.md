@@ -34,7 +34,7 @@ https://bit.ly/Indicacao_Pagarme_DevBase
 
 
 ## **Após criar a conta, e enviar os documentos solicitados, o que devo fazer?**
-### R: **Apenas avisar a gente**, para podermos configurar sua plataforma com os dados, assim que a conta for aprovada.   
+### R: **Apenas avisar a gente**, enviando um email com seu Login e senha para o suporte@devbase.com.br, para podermos configurar sua plataforma com os dados necessários.   
 
 
 Após sua conta estar criada, você pode acessá-la sempre que necessário utilizando o link abaixo, com seu login e senha (cadastrados no momento da criação da conta), tanto para verificar se a conta foi aprovada, como também para consultar e acompanhar os lançamentos:  
