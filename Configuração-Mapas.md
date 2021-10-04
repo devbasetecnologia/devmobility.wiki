@@ -24,6 +24,9 @@ Após acessar esse menu, será apresentada a tela de "Configuração do Sistema 
 
 2- **Directions**: Função responsável por fornecer as rotas. É o serviço que calcula o tempo, a distância e as direções entre as localizações. Recomendamos utilizar nesse campo o "HERE". 
 
+![image](https://user-images.githubusercontent.com/73498763/135912595-79960edf-731b-4c29-83fa-a4c07634fe98.png)  [imagem nova]
+
+
 3- **Geocode**: Função responsável por converter endereços (legível por humanos) em coordenadas geográficas (como latitude e longitude) ou vice-versa. Recomendamos utilizar nesse campo o "HERE". 
 
 4- **Places**: Função responsável por exibir as informações atualizadas sobre os locais. Essa é a função responsável por completar e sugerir os endereços conforme vão sendo digitados na hora de procurar um endereço no momento em que a solicitação está sendo feita. Os locais são definidos dentro desta API como estabelecimentos, localizações geográficas ou pontos de interesse. 
