@@ -85,9 +85,8 @@
 - [**Configurações**](https://github.com/devbasetecnologia/devmobility/wiki/Configura%C3%A7%C3%B5es)  
 [Configurações Sistema](https://github.com/devbasetecnologia/devmobility/wiki/Configura%C3%A7%C3%B5es-Sistema)  
 [**Menu Config. APIs - Integrações**](https://github.com/devbasetecnologia/devmobility/wiki/Menu-Config.-de-APIs-e-Integra%C3%A7%C3%B5es)  
---[Configuração dos Mapas](https://github.com/devbasetecnologia/devmobility/wiki/Configura%C3%A7%C3%A3o-dos-Mapas)  
+--[Configuração dos Mapas](https://github.com/devbasetecnologia/devmobility/wiki/Configura%C3%A7%C3%A3o-Mapas)  
 --[Configuração de Pagamento](https://github.com/devbasetecnologia/devmobility/wiki/Configura%C3%A7%C3%A3o-de-Pagamento)  
---[Nova Tela Configuração Maps](https://github.com/devbasetecnologia/devmobility/wiki/Nova-Tela-_-Configura%C3%A7%C3%A3o-Mapas)  
 [Tabela Dinamica - Cadastrar Tarifa](https://github.com/devbasetecnologia/devmobility/wiki/Tabela-Din%C3%A2mica-(-Cadastrar-Tarifa-))  
 [Tabela Dinamica - CALCULOS](https://github.com/devbasetecnologia/devmobility/wiki/Tabela-Din%C3%A2mica-(-C%C3%81LCULOS-))  
 [Agenda Tarifa 2](https://github.com/devbasetecnologia/devmobility/wiki/Agenda-Tarifa-2)  
@@ -123,6 +122,8 @@
 [Análise Canceladas](https://github.com/devbasetecnologia/devmobility/wiki/An%C3%A1lise-Canceladas)  
 [Faturamento Plataforma](https://github.com/devbasetecnologia/devmobility/wiki/Faturamento-Plataforma)  
 [API de Integração](https://github.com/devbasetecnologia/devmobility/wiki/API-de-Integra%C3%A7%C3%A3o)  
+[Nova Tela Configuração Maps](https://github.com/devbasetecnologia/devmobility/wiki/Nova-Tela-_-Configura%C3%A7%C3%A3o-Mapas)  
+
 [EM DESENVOLVIMENTO - SEM PREVISÃO](https://github.com/devbasetecnologia/devmobility/wiki/EM-DESENVOLVIMENTO-(-SEM-PREVIS%C3%83O-))  
 
 * **APP Cliente**   
