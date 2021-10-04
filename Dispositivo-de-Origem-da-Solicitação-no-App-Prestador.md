@@ -7,7 +7,7 @@ Tela de aceite/recusa da solicitação.
 
 Nessa tela é possível identificar se a solicitação está sendo via web ou app. 
 
-Esse é o exmeplo de uma solicitação feita via **web**
+Esse é o exemplo de uma solicitação feita via **web**
 
 ![image](https://user-images.githubusercontent.com/73498763/129204006-a92b35e3-4456-4d30-a210-a5e5f55c524d.png)
 
