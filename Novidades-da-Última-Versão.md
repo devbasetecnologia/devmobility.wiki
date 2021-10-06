@@ -11,13 +11,12 @@
 # **-Versão 5.1.*** 
 ### **Novidades nesta versão - App prestador, App cliente e Painel Admin:** 
 
-- Correções/melhorias no rateio do pagamento dos prestadores da entrega
-- Chamada a múltiplos prestadores - Em Configurações > Sistema, check "Habilita chamada a múltiplos prestadores".
-- Pix para viagem (Particularidades: cobrado ao criar a corrida; não existe recálculo algum para corridas com Pix, independetemente das outras configurações)
-- Possibilidade de configurar 3 taxas de repasse de acordo com o valor da solicitação
-- Central de Alerta (COnfiguraçoes -> Tipos de Alertas)
-- botão saques pagar.me no detalhe do prestador
-
+- Chamada a múltiplos prestadores. Menu: "Configurações > Sistema", foi criado um campo para ativar "Habilita chamada a múltiplos prestadores".
+- Pix para viagem (Particularidades: cobrado ao criar a corrida; não existe recálculo algum para corridas com Pix, independentemente das outras configurações)
+- Possibilidade de configurar 3 taxas de repasse de acordo com o valor da solicitação, dentro dos "Serviços por Região".
+- Central de Alertas (Configurações > Tipos de Alertas), é possível escolher os alertas que chegarão na "Central de alertas".
+- Botão "saques pagar.me" no detalhe do prestador.
+- Correções/melhorias no rateio do pagamento dos prestadores da entrega:
 
 
 # **-Versão 5.0.***  
