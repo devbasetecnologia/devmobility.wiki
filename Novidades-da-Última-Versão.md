@@ -17,6 +17,7 @@
 - Central de Alertas (Configurações > Tipos de Alertas), é possível escolher os alertas que chegarão na "Central de alertas".
 - Botão "saques pagar.me" no detalhe do prestador.
 - Correções/melhorias no rateio do pagamento dos prestadores da entrega:
+- Botão "Compartilhar Viagem" na tela de "Solicitação de Viagens" dentro do botão "Ações" e também na tela "Detalhe da Solicitação Viagem"
 
 
 # **-Versão 5.0.***  
