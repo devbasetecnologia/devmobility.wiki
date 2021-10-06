@@ -4,7 +4,7 @@ Dentro do menu "Configurações > Serviços > Serviços por Região", é possive
 
 ![image](https://user-images.githubusercontent.com/73498763/136280253-a8f1bf54-db96-4158-b02c-048d40c4497d.png)
 
-1-
+1- **"Tipo de repasse da Regra 1"**
 
 2-
 
