@@ -1,4 +1,4 @@
-##Chamada a múltiplos prestadores
+## Chamada a múltiplos prestadores
 
 Para ativar a Chamada a múltiplos prestadores, acesse o menu "Configurações > Sistema", e marque a opção "Habilita chamada a múltiplos prestadores", conforme imagem abaixo.
 
