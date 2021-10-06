@@ -4,15 +4,15 @@ Dentro do menu "Configurações > Serviços > Serviços por Região", é possive
 
 ![image](https://user-images.githubusercontent.com/73498763/136280253-a8f1bf54-db96-4158-b02c-048d40c4497d.png)
 
-1- **"Tipo de repasse da Regra 1"**
+1- **"Tipo de repasse da Regra 1"**: Defina aqui modalidade/tipo de repasse de valor para a plataforma: Porcentagem ou Valor Fixo.
 
-2- **"Valor do repasse da Regra 1"**
+2- **"Valor do repasse da Regra 1"**: Defina qual será o valor do repasse da "Regra 1", lembrando que esse campo funciona de acordo com o que foi definido no parâmetro Tipo de Repasse, com porcentagem ou com um valor fixo.
 
 3- **"Valor da Solicitação até Regra 1"**
 
-4- **"Tipo de repasse da Regra 2"**
+4- **"Tipo de repasse da Regra 2"**: Igual a regra 1, defina aqui modalidade/tipo de repasse de valor para a plataforma: Porcentagem ou Valor Fixo.
 
-5- **"Valor do repasse da Regra 2"**
+5- **"Valor do repasse da Regra 2"**: Igual a regra 1, defina qual será o valor do repasse da "Regra 2", lembrando que esse campo funciona de acordo com o que foi definido no parâmetro Tipo de Repasse, com porcentagem ou com um valor fixo.
 
 6- **"Valor da Solicitação até Regra 2"**
 
