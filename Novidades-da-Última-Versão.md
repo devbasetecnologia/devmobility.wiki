@@ -7,6 +7,17 @@
 - [**-Versão 4.1.***](#-versão-41)
 - [**-Versão 4.0.***](#-versão-40)
 
+# **-Versão 5.1.*** 
+### **Novidades nesta versão - App prestador, App cliente e Painel Admin:** 
+
+- Correções/melhorias no rateio do pagamento dos prestadores da entrega
+- Chamada a múltiplos prestadores - Em Configurações > Sistema, check "Habilita chamada a múltiplos prestadores".
+- Pix para viagem (Particularidades: cobrado ao criar a corrida; não existe recálculo algum para corridas com Pix, independetemente das outras configurações)
+- Possibilidade de configurar 3 taxas de repasse de acordo com o valor da solicitação
+- Central de Alerta (COnfiguraçoes -> Tipos de Alertas)
+- botão saques pagar.me no detalhe do prestador
+
+
 
 # **-Versão 5.0.***  
 ### **Novidades nesta versão - App prestador, App cliente e Painel Admin:**  
