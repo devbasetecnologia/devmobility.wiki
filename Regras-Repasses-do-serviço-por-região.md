@@ -6,19 +6,19 @@ Dentro do menu "Configurações > Serviços > Serviços por Região", é possive
 
 1- **"Tipo de repasse da Regra 1"**
 
-2-
+2- **"Valor do repasse da Regra 1"**
 
-3-
+3- **"Valor da Solicitação até Regra 1"**
 
-4-
+4- **"Tipo de repasse da Regra 2"**
 
-5-
+5- **"Valor do repasse da Regra 2"**
 
-6-
+6- **"Valor da Solicitação até Regra 2"**
 
-7-
+7- **"Tipo de Repasse"**: Aqui é definido tudo que estiver fora das regras acima, ou caso não tenha regras definidas, esse será utilizado. Defina aqui modalidade de repasse de valor para a plataforma: Porcentagem ou Valor Fixo.
 
-8-
+8- **"Valor do Repasse"**: Aqui é definido qual o valor do repasse, quando estiver fora das regras acima, ou caso não tenha regras definidas. Funciona de acordo com o que foi definido no parâmetro Tipo de Repasse: se no campo Valor do Repasse estiver definido o valor 10, e no campo Tipo de Repasse estiver como Porcentagem, o repasse será 10% do valor total da corrida. Se Tipo de Repasse for Valor Fixo, o repasse será de 10 reais, independente do valor da corrida.
 
 # Orientações 
 
