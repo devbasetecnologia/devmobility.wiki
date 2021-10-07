@@ -1,5 +1,6 @@
 
-Agora é possível escolher quais Tipos de Alerta apareceram no seu Painel Administrativo, para verificar as opções em Central de Alertas (Configurações > Tipos de Alertas), é possível escolher os alertas que irão aparecer na "Central de alertas", conforme imagem abaixo.
+Agora é possível escolher quais Tipos de Alerta que irão aparecer no seu Painel Administrativo.
+No menu: "Configurações > Tipos de Alertas", é possível escolher os alertas que irão aparecer na "Central de alertas", conforme imagem abaixo.
 
 
 
