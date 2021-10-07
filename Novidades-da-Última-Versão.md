@@ -17,7 +17,7 @@
 - Central de Alertas (Configurações > Tipos de Alertas), é possível escolher os alertas que chegarão na "Central de alertas". ([Ver Wiki "Configuração - Tipos de Alertas"](https://github.com/devbasetecnologia/devmobility/wiki/Configura%C3%A7%C3%B5es-Tipos-de-Alertas))
 - Botão "saques pagar.me" no detalhe do prestador.
 - Correções/melhorias no rateio do pagamento dos prestadores da entrega:
-- Botão "Compartilhar Viagem" na tela de "Solicitação de Viagens" dentro do botão "Ações" e também na tela "Detalhe da Solicitação Viagem"
+- Botão "Compartilhar Viagem" na tela de "Solicitação de Viagens" dentro do botão "Ações" e também na tela "Detalhe da Solicitação Viagem" ([Ver Wiki "Compartilhar Viagem"](https://github.com/devbasetecnologia/devmobility/wiki/Compartilhar-Viagem))
 
 
 # **-Versão 5.0.***  
