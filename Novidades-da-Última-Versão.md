@@ -14,7 +14,7 @@
 - Chamada a múltiplos prestadores. Menu: "Configurações > Sistema", foi criado um campo para ativar "Habilita chamada a múltiplos prestadores". ([Ver Wiki "Chamada Multipla"](https://github.com/devbasetecnologia/devmobility/wiki/Chamada-m%C3%BAltipla-Prestadores));
 - Pix para viagem (Particularidades: cobrado ao criar a corrida; não existe recálculo algum para corridas com Pix, independentemente das outras configurações);
 - Possibilidade de configurar 3 taxas de repasse de acordo com o valor da solicitação, dentro dos "Serviços por Região".([Ver Wiki "Regras de Repasse"](https://github.com/devbasetecnologia/devmobility/wiki/Regras-Repasses-do-servi%C3%A7o-por-regi%C3%A3o))
-- Central de Alertas (Configurações > Tipos de Alertas), é possível escolher os alertas que chegarão na "Central de alertas". ([Ver Wiki "Configuração Central de Alertas"](https://github.com/devbasetecnologia/devmobility/wiki/Configura%C3%A7%C3%B5es---Tipos-de-Alertas))
+- Central de Alertas (Configurações > Tipos de Alertas), é possível escolher os alertas que chegarão na "Central de alertas". ([Ver Wiki "Configuração - Central de Alertas"](https://github.com/devbasetecnologia/devmobility/wiki/Configura%C3%A7%C3%B5es---Tipos-de-Alertas))
 - Botão "saques pagar.me" no detalhe do prestador.
 - Correções/melhorias no rateio do pagamento dos prestadores da entrega:
 - Botão "Compartilhar Viagem" na tela de "Solicitação de Viagens" dentro do botão "Ações" e também na tela "Detalhe da Solicitação Viagem"
