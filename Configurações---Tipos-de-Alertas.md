@@ -6,4 +6,7 @@ Agora é possível escolher quais Tipos de Alerta apareceram no seu Painel Admin
 
 
 
-![image](https://user-images.githubusercontent.com/73498763/136440170-6ab75af2-a3bd-43af-9dae-0fb6108301b1.png)
+![image](https://user-images.githubusercontent.com/73498763/136440170-6ab75af2-a3bd-43af-9dae-0fb6108301b1.png)  
+
+
+![image](https://user-images.githubusercontent.com/73498763/136441176-d0140b2c-e80b-43d7-9efa-5e55b334cf48.png)  
