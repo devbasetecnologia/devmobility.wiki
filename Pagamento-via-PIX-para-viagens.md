@@ -12,7 +12,7 @@ Algumas particularidades:
 - Se houver multa, e o valor da multa for MAIOR que o valor da corrida. (Exemplo: valor da corrida for igual a R$ 5,00 (valor minimo). E a multa para o cliente for de R$ 6,00, nesse caso, não será estornado nada do PIX, e além disso, o sistema vai colocar uma pendência de "1 real" para o cliente no saldo dele.
 - Quando cria a corrida com pix, fica aguardando o pagamento lá, na tela de pagar pix, nessa hora, a corrida já é criada no sistema mesmo. Só que fica com status de aguardando pagamento
 - O pix expira depois de 15 minutos, se o cliente não realizar o pagamento, vai expirar sozinho lá no sistema
-- Se a corrida for criada com pagamento em "PIX", o sistema começar a procurar motorista, e por algum motivo não encontrar disponíveis (ex.: ninguém aceitar, ou exceder tentativas. NÃO será feito o estorno do valor do pix para o cliente automaticamente. O "admin" tem que acessar a plataforma, na lista de solicitações e cancelar ela para que o estorno seja realizado. Ou se preferir, esse estorno pode ser feito direto pela painel da "pagar.me".
+- Se a corrida for criada com pagamento em "PIX", o sistema começará a procurar motorista, se por algum motivo não encontrar prestadores disponíveis (ex.: ninguém aceitar, ou exceder tentativas, "NÃO" será feito o estorno do valor do PIX para o cliente automaticamente. Nesse caso, o "admin" tem que acessar a plataforma, ir na lista de solicitações e "cancelar" ela para que o estorno seja realizado. Ou se preferir, esse estorno pode ser feito direto pela painel da "pagar.me".
 
 
 
