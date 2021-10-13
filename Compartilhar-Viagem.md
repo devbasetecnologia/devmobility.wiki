@@ -27,6 +27,9 @@ Na plataforma você encontra a opção "Compartilhar viagem" em Menu > Solicita�
 
 
 
+![image](https://user-images.githubusercontent.com/73498763/137202965-f2f36aec-a5e4-4256-9271-c58d9b7f6965.png)
+![image](https://user-images.githubusercontent.com/73498763/137203025-710d55cf-e983-49db-b8ab-eefd8e879ca7.png)
+![image](https://user-images.githubusercontent.com/73498763/137203075-2d55ffba-381f-4332-81ec-c9b1245f7906.png)
 
 
 
