@@ -14,8 +14,11 @@ Com essa opção marcada, o sistema fará o envio das solicitações de forma um
 
 - Em todas as tentativas seguintes (a partir da terceira), o sistema somente chamará para até 5 prestadores, desde que haja essa quantidade disponível no raio e que atenda as informações da solicitação. Se tiver menos prestadores, o sistema enviará para a quantidade que estiver apto a receber.
 - O limite é de 5 prestadores no máximo. O sistema nunca enviará para mais prestadores, e isso não é possível alterar.
-- Caso a opção esteja "Desmarcada", o sistema fará o envio de solicitações como já funciona por padrão, ou seja, um prestador por vez, respeitando a distância em relação a origem da solicitação (sempre o mais próximo).
+- Caso a opção esteja "Desmarcada", o sistema fará o envio de solicitações como já funciona por padrão, ou seja, um prestador por vez, respeitando a distância em relação a origem da solicitação (sempre o mais próximo).  
 
+Esta é o Ícone que vai aparecer no aceite do Prestador quando estiver acontecendo uma Chamada para Múltiplos Prestadores:  
+
+![image](https://user-images.githubusercontent.com/73498763/137379365-7353274b-713d-46c3-b910-ece55c3d95a3.png)  
 
 
 
