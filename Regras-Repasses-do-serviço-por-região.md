@@ -8,13 +8,13 @@ Dentro do menu "Configurações > Serviços > Serviços por Região", é possive
 
 2- **"Valor do repasse da Regra 1"**: Defina qual será o valor do repasse da "Regra 1", lembrando que esse campo funciona de acordo com o que foi definido no parâmetro Tipo de Repasse, com porcentagem ou com um valor fixo.
 
-3- **"Valor da Solicitação até Regra 1"**
+3- **"Valor da Solicitação até Regra 1"**: Defina nesse o valor máximo que a solicitação deve ter, para que seja aplicado os valores de repasse conforme configurado nos campos anteriores (ao lado). Se a solicitação ficar nesse valor ou menos, será aplicada a regra definida.
 
 4- **"Tipo de repasse da Regra 2"**: Igual a regra 1, defina aqui modalidade/tipo de repasse de valor para a plataforma: Porcentagem ou Valor Fixo.
 
 5- **"Valor do repasse da Regra 2"**: Igual a regra 1, defina qual será o valor do repasse da "Regra 2", lembrando que esse campo funciona de acordo com o que foi definido no parâmetro Tipo de Repasse, com porcentagem ou com um valor fixo.
 
-6- **"Valor da Solicitação até Regra 2"**
+6- **"Valor da Solicitação até Regra 2"**: Igual ao valor da regra 1. Defina nesse o valor máximo que a solicitação deve ter, para que seja aplicado os valores de repasse conforme configurado nos campos anteriores (ao lado). Se a solicitação ficar nesse valor ou menos (porém acima da regra "1"), será aplicada a regra definida na regra 2.
 
 7- **"Tipo de Repasse"**: Aqui é definido tudo que estiver fora das regras acima, ou caso não tenha regras definidas, esse será utilizado. Defina aqui modalidade de repasse de valor para a plataforma: Porcentagem ou Valor Fixo.
 
