@@ -7,7 +7,7 @@ Quando um cliente que não tem cadastro tenta solicitar pelo whatsapp:
 
 ORATRIX DUVIDAS
 
-## - O cliente se cadastra tambem pelo whatsapp?... ou ele tem que ser cadastrado previamente através do app?
+#### - O cliente se cadastra tambem pelo whatsapp?... ou ele tem que ser cadastrado previamente através do app?
 
 R.: O sistema cria só um cadastro de pré-cliente, igual quando o prestador informa os dados do cliente na maçaneta.
 Se o cliente baixar o app, depois, ele vai ter que entrar no cadastro, e na hora que ele informar o telefone, o sistema vai preencher os dados que já tem, e pedir os demais "faltantes", exemplo: cpf.
