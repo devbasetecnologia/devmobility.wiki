@@ -31,6 +31,28 @@ R.: Sim, ele pode escolher o local no mapa se preferir, ao invés de digitar os 
 
 R.: Sim, se tiver taxa de cancelamento, deve ir para o cadastro desse cliente (ou pré cliente).
 
+#### - O BOT "pára" de responder quando a tela do celular escurece. Como resolver?
+
+R.: Quando o modo de economia de bateria está ativado, o WhatsApp pode ser afetado. Você pode permitir que o WhatsApp continue funcionando em segundo plano mesmo no modo de economia de bateria.  
+
+Essa ação é muito importante, para evitar que o aparelho de celular venha impedir o envio de informações para o sistema. Isso depende muito de cada aparelho, mas alguns modelos verificam se o app esta um certo tempo “oscioso” e acabam deixando o aplicativo em “stand by”, dessa forma cortando a comunicação com o sistema.  
+
+- Abra o app Configurações
+- Toque em Bateria
+- Toque em Uso da Bateria
+- Toque em Mais e depois em Otimizar o uso da bateria
+- Escolha a opção Todos os aplicativos e vá até o app WhatsApp
+- Clique para desativar a otimização da bateria (se a economia de bateria estiver desativada [não otimizado], você não precisará realizar nenhuma outra ação)
+
+Quando o modo de economia de dados está ativado e o Wi-Fi não está disponível, o WhatsApp pode ser afetado. Você pode permitir que o WhatsApp continue recebendo dados de segundo plano por meio de dados da rede celular no modo de economia de dados.
+
+- Abra o app Configurações do dispositivo.
+- Toque em Rede e Internet.
+- Toque em Uso de dados e Economia de dados (se a economia de dados estiver desativada, você não precisará realizar nenhuma outra ação).
+- Toque em Acesso irrestrito a dados.
+- Role a tela para baixo e toque no app WhatsApp.
+- Toque no app ou serviço que você quer ativar.
+
 
 #### - Porque o custo de 100 reais para Devbase?
 
