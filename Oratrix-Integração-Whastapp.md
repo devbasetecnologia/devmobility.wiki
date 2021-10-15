@@ -1,4 +1,11 @@
-**ORATRIX Orientações e Dúvidas com a integração Whatsapp**
+### **ORATRIX Orientações e Dúvidas com a integração Whatsapp**
+
+Mais detalhes sobre a integração e explicações, acesse o link: https://oratrix.com.br/devbase/
+
+Se desejar, veja no link abaixo, alguns vídeos sobre o funcionamento da integração na plataforma.
+
+https://www.youtube.com/channel/UCFRy86BvMqdDdk66uwjbW-Q
+
 
 #### - O cliente se cadastra tambem pelo whatsapp?... ou ele tem que ser cadastrado previamente através do app?
 
