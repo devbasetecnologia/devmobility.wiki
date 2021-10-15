@@ -7,7 +7,7 @@ Se desejar, veja no link abaixo, alguns vídeos sobre o funcionamento da integra
 https://www.youtube.com/channel/UCFRy86BvMqdDdk66uwjbW-Q
 
 
-#### - O cliente se cadastra tambem pelo whatsapp?... ou ele tem que ser cadastrado previamente através do app?
+### - O cliente se cadastra tambem pelo whatsapp?... ou ele tem que ser cadastrado previamente através do app?
 
 R.: O sistema cria só um cadastro de pré-cliente, igual quando o prestador informa os dados do cliente na maçaneta.
 Se o cliente baixar o app, depois, ele vai ter que entrar no cadastro, e na hora que ele informar o telefone, o sistema vai preencher os dados que já tem, e pedir os demais "faltantes", exemplo: cpf.
@@ -17,25 +17,25 @@ Quando um cliente que não tem cadastro tenta solicitar pelo whatsapp:
 
 ![image](https://user-images.githubusercontent.com/73498763/137383158-e5578f03-0f53-4929-9478-60a6ef0c356e.png)  
 
-#### - Tem como fazer pagamentos de posse da plataforma, como saldo, cartão de crédito direto no app? ...posso usar as ferramentas de pagamento do whatsapp/facebook pay?
+### - Tem como fazer pagamentos de posse da plataforma, como saldo, cartão de crédito direto no app? ...posso usar as ferramentas de pagamento do whatsapp/facebook pay?
 
 R.: Não, não é possivel fazer pagamentos de posse da plataforma. Somente de posse do prestador mesmo.
 
-#### - Como o motorista vai entrar em contato com o passageiro pelo chat?
+### - Como o motorista vai entrar em contato com o passageiro pelo chat?
 
 R.: O motorista poderá ligar para o passageiro, desde que o cadastro estiver com o número correto.
 Já o contrário não será possivel (cliente ligar para motorista)
 Não há como conversar por chat do sistema dessa forma.
 
-#### - É possível o cliente enviar a localização?
+### - É possível o cliente enviar a localização?
 
 R.: Sim, ele pode escolher o local no mapa se preferir, ao invés de digitar os endereços.
 
-#### - Taxa de cancelamento, vai apenas para o cadastro deste cliente?
+### - Taxa de cancelamento, vai apenas para o cadastro deste cliente?
 
 R.: Sim, se tiver taxa de cancelamento, deve ir para o cadastro desse cliente (ou pré cliente).
 
-#### - O BOT "pára" de responder quando a tela do celular escurece. Como resolver?
+### - O BOT "pára" de responder quando a tela do celular escurece. Como resolver?
 
 R.: Quando o modo de economia de bateria está ativado, o WhatsApp pode ser afetado. Você pode permitir que o WhatsApp continue funcionando em segundo plano mesmo no modo de economia de bateria.  
 
