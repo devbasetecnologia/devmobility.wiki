@@ -1,17 +1,14 @@
-
-
-Quando um cliente que não tem cadastro tenta solicitar pelo whatsapp:  
-
-![image](https://user-images.githubusercontent.com/73498763/137383158-e5578f03-0f53-4929-9478-60a6ef0c356e.png)  
-
-
-ORATRIX DUVIDAS
+ORATRIX Orientações e Dúvidas com a integração Whatsapp
 
 #### - O cliente se cadastra tambem pelo whatsapp?... ou ele tem que ser cadastrado previamente através do app?
 
 R.: O sistema cria só um cadastro de pré-cliente, igual quando o prestador informa os dados do cliente na maçaneta.
 Se o cliente baixar o app, depois, ele vai ter que entrar no cadastro, e na hora que ele informar o telefone, o sistema vai preencher os dados que já tem, e pedir os demais "faltantes", exemplo: cpf.
-Caso o cliente já tenha cadastro no sistema, a integração identificará pelo número do telefone que ele está usando (que precisa ser o mesmo do cadastro) e avisará que ele já possui cadastro, e com isso dará andamento na solicitação.
+Caso o cliente já tenha cadastro no sistema, a integração identificará pelo número do telefone que ele está usando (que precisa ser o mesmo do cadastro) e avisará que ele já possui cadastro, e com isso dará andamento na solicitação.  
+
+Quando um cliente que não tem cadastro tenta solicitar pelo whatsapp:  
+
+![image](https://user-images.githubusercontent.com/73498763/137383158-e5578f03-0f53-4929-9478-60a6ef0c356e.png)  
 
 #### - Tem como fazer pagamentos de posse da plataforma, como saldo, cartão de crédito direto no app? ...posso usar as ferramentas de pagamento do whatsapp/facebook pay?
 
