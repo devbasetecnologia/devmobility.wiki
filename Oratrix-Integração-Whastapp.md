@@ -1,4 +1,4 @@
-ORATRIX Orientações e Dúvidas com a integração Whatsapp
+**ORATRIX Orientações e Dúvidas com a integração Whatsapp**
 
 #### - O cliente se cadastra tambem pelo whatsapp?... ou ele tem que ser cadastrado previamente através do app?
 
