@@ -57,6 +57,19 @@ Quando o modo de economia de dados está ativado e o Wi-Fi não está disponíve
 - Role a tela para baixo e toque no app WhatsApp.
 - Toque no app ou serviço que você quer ativar.
 
+### - Ativei minha integração, mas só dá carros indisponíveis. O que fazer?  
+
+R.: Quando você ativa a integração e o sistema informa que não tem prestadores próximos, pode ser resultado das seguintes situações:
+
+- Os dados inseridos na integração estão incorretos;
+- Deixou espaço no início ou no fim dos dados da integração inseridos no sistema Oratrix;
+- A API da DevBase está desconectada;
+- Realmente não tem um prestador on-line próximo;
+- O endereço de origem inserido pelo usuário não foi reconhecido pelo sistema DevBase. Veja abaixo as possíveis soluções:
+- - insira o endereço com o máximo de detalhes, nome da rua completo, número e bairro, separando por virgula conforme o exemplo: Rua Das Margaridas, 10, Centro
+- - insira o nome da cidade e o estado corretamente, separando por virgula conforme o exemplo: Santos, SP
+- O cadastro do usuário pode estar suspenso na plataforma DevBase;
+
 
 #### - Porque o custo de 100 reais para Devbase?
 
