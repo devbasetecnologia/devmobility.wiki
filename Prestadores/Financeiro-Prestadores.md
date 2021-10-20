@@ -13,7 +13,7 @@ Para acessar esta tela basta ir em **Prestadores > Financeiro Prestadores> Finan
 
 # **Funcionalidades**
 
-<img src="./.attachments/image-92c1e360-7741-4553-af66-6ee6ee54d589.png">
+![image](https://user-images.githubusercontent.com/73498763/138121413-fd56c10b-28d7-4286-b108-dbb2199cef89.png)  
 
 1- **Exportar para Excel:** Esse botão permite que o relatório seja exportado para um arquivo do Excel, conforme o período e os filtros que estiverem definidos na tela.
 
