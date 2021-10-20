@@ -10,8 +10,6 @@ Para acessar esta tela basta ir em **Prestadores > Financeiro Prestadores> Finan
 ![image](https://user-images.githubusercontent.com/73498763/138118645-2e8145ec-fcba-45d6-a9d7-53fd5d4f6a6e.png)  
 
 
-<img src="./.attachments/image-83892275-d5f3-454d-a0be-0ca2f7e980d0.png" width="200">
-
 
 # **Funcionalidades**
 
