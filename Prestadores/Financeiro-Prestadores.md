@@ -17,18 +17,21 @@ Para acessar esta tela basta ir em **Prestadores > Financeiro Prestadores> Finan
 
 1- **Exportar para Excel:** Esse botão permite que o relatório seja exportado para um arquivo do Excel, conforme o período e os filtros que estiverem definidos na tela.
 
-2- **Período:** É possível utilizar o filtro de datas para filtrar quais são as movimentações que serão confirmadas como acertadas, 
+2- **Período:** É possível utilizar o filtro de datas para filtrar quais são as movimentações que serão confirmadas como acertadas. 
 
-3- **Selecionar Todos:** Ao marcar esse campo "Selecionar Todos", será selecionado (marcado) todos os prestadores, para que seja realizado o acerto deles, 
+3- **Selecionar Todos:** Ao marcar esse campo "Selecionar Todos", será selecionado (marcado) todos os prestadores, para que seja realizado o acerto deles. 
 
 4- **Menor que a tolerância negativa:** Ao marcar esse campo, será mostrado apenas os prestadores que estão abaixo da tolerância negativa no período.
 
 5- **Maior que tolerância positiva:** Ao marcar esse campo, será mostrado apenas os prestadores que estão com valor maior que a tolerância positiva no período. 
 - Ambos os campos são configurados na tela [Configurar Acertos](https://dev.azure.com/devbasetecnologia/cluber/_wiki/wikis/cluber.wiki/56/Menu-Financeiro?anchor=configurar-acertos).
 
-6- **Selecionar Individualmente:** Marque esse campo, caso queira selecionar individualmente cada prestador, que queria realizar o acerto, utilizando as opções no final da tela (explicado mais abaixo).
+6- **Utilizar Data Inicial:** É possível utilizar o filtro de data inicial (com isso irá aparecer um novo campo de data ao lado do campo 2. 
+![image](https://user-images.githubusercontent.com/73498763/138122259-7da82775-9725-4d23-a0fb-12b2dff087bd.png)  
 
-7- **Botão Ações:** Clicando no botão ações, como mostrado na imagem abaixo, será aberto um menu com as opções: 
+7- **Selecionar Individualmente:** Marque esse campo, caso queira selecionar individualmente cada prestador, que queria realizar o acerto, utilizando as opções no final da tela (explicado mais abaixo).
+
+8- **Botão Ações:** Clicando no botão ações, como mostrado na imagem abaixo, será aberto um menu com as opções: 
 
 <img src="./.attachments/image-99a47d3a-6551-41a2-88d7-ed2db14c5669.png">
 
