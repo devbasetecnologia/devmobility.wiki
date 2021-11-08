@@ -78,10 +78,14 @@ Para clarificar quais ações e quais status podem ser assumidos pelo sistema em
 
 ## **Mensagens apresentadas no app**: 
 
- - **Solicitação já foi aceita por outro Motorista**
-     Ocorre quando a solicitação foi enviada para o prestador, o aplicativo recebeu, informou o servidor sobre isso, alertou o prestador com o alarme sonoro e exibiu a tela com as informações necessárias para o prestador tomar a decisão de aceitar ou rejeitar, e após isso ocorrer uma lentidão ou oscilação na internet, "atrasando" o envio das informações para o sistema. 
-Isso faz com que a contagem de aceite ainda conste no app, mas no sistema essa contagem já acabou, e por isso o sistema enviou a solicitação para outro motorista, e ele já aceitou. 
-Essa situação é mais comum quando o motorista demora muito para aceitar a solicitação, por exemplo, tenta aceitar nos ultimos segundos.
+ - **Solicitação já foi aceita por outro Motorista**  
+
+     Ocorre quando a solicitação foi enviada para o prestador, o aplicativo recebeu, informou o servidor sobre isso, alertou o prestador com o alarme sonoro e exibiu a tela com as informações necessárias para o prestador tomar a decisão de aceitar ou rejeitar, e após isso ocorrer uma lentidão ou oscilação na internet, "atrasando" o envio das informações para o sistema.   
+
+Isso faz com que a contagem de aceite ainda conste no app, mas no sistema essa contagem já acabou, e por isso o sistema enviou a solicitação para outro motorista, e ele já aceitou.   
+
+Essa situação é mais comum quando o motorista demora muito para aceitar a solicitação, por exemplo, tenta aceitar nos ultimos segundos.  
+
 Ocorre também quando a plataforma estiver utilizando a "Chamada Múltipla", em que o sistema envia as solicitações para "mais de um prestador", caso o prestador tente atender uma solicitação que já foi aceita por outro.
 
 
