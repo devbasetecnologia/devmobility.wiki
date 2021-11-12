@@ -1,3 +1,4 @@
+- [**-Versão 5.2.***](#-versão-52)
 - [**-Versão 5.1.***](#-versão-51)
 - [**-Versão 5.0.***](#-versão-50)
 - [**-Versão 4.4.***](#-versão-440)
@@ -7,6 +8,24 @@
 - [**-Versão 4.2.***](#-versão-42)
 - [**-Versão 4.1.***](#-versão-41)
 - [**-Versão 4.0.***](#-versão-40)
+
+# **-Versão 5.2.*** 
+### **Novidades nesta versão - App prestador, App cliente e Painel Admin:** 
+- Correções gerais;
+- Melhoria na consulta de endereços gravados na base de dados (Places DevBase), para redução de custos com API;
+- Correção relatório de performance motoristas (ID 7);
+- Correção relatório dados estatísticos e status dos prestadores (ID 22);
+- Inclusão dos relatórios:
+   * Média de prestadores aprovados no mês;
+   * Quantidade de Prestadores Aprovados por dia;
+
+
+- Disponibilização do aplicativo Totem DevMobility, para instalação em locais públicos.
+  * Custos:
+          ** Setup / Customização para a sua marca: R$ 399,00 (uma única vez - referente ao custo de desenvolvimento da customização);
+          ** Mensalidade: R$ 29,90 por Totem (quantidade de totens utilizados durante o mês x R$ 29,90 - ativação somente via solicitação ao suporte);
+          OBS: para contratação, enviar e-mail para suporte@devbase.com.br autorizando a customização e a cobrança dos valores em sua mensalidade.
+
 
 # **-Versão 5.1.*** 
 ### **Novidades nesta versão - App prestador, App cliente e Painel Admin:** 
@@ -22,8 +41,8 @@
 
 # **-Versão 5.0.***  
 ### **Novidades nesta versão - App prestador, App cliente e Painel Admin:**  
-- Correções gerais;  
-- Melhorias de performance;  
+- Correções gerais;
+- Melhorias de performance;
 - Atualização dos SDKs Google, Firebase e Facebook;  
 - Inclusão da funcionalidade Parcerias no app iOS ([Ver wiki "Parcerias"](https://github.com/devbasetecnologia/devmobility/wiki/Parcerias));  
 - Janela de confirmação no botão voltar da tela quando está localizando motorista avisando que a solicitação será cancelada;  ([Ver wiki "App Cliente"](https://github.com/devbasetecnologia/devmobility/wiki/App-Cliente)); 
