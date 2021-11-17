@@ -20,7 +20,7 @@
    * Quantidade de Prestadores Aprovados por dia;
 
 
-- Disponibilização do aplicativo Totem DevMobility, para instalação em locais públicos.  
+- Disponibilização do aplicativo Totem DevMobility, para instalação em locais públicos ([Ver documentação](https://github.com/devbasetecnologia/devmobility/wiki/Totem)).  
   * Custos:  
           ** Setup / Customização para a sua marca: R$ 399,00 (uma única vez - referente ao custo de desenvolvimento da customização);  
           ** Mensalidade: R$ 29,90 por Totem (quantidade de totens utilizados durante o mês x R$ 29,90 - ativação somente via solicitação ao suporte);  
