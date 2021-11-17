@@ -1,7 +1,7 @@
 ## Totem - Devbase
 
-O Aplicativo Totem DevMobility é um aplicativo para a solicitação de corridas para clientes sem o acesso ao aplicativo, que poderá ser instalado em locais públicos como Shoppings, rodoviárias, supermercados e etc.  
-Basicamente o Totem será configurado com endereço de origem do local onde será instalado, e os clientes poderão fazer suas solicitações informando apenas o número de telefone (caso já sejam cadastrados, ou caso não sejam, informando telefone e nome) e o endereço de destino.  
+O Aplicativo Totem DevMobility é um aplicativo para a solicitação de corridas para clientes sem o acesso ao aplicativo, que poderá ser instalado em locais públicos como Shoppings, Rodoviárias, Supermercados e etc.  
+Basicamente o Totem será configurado com endereço de origem do local onde será instalado, e os clientes poderão fazer suas solicitações informando apenas o número de telefone (_caso já sejam cadastrados, ou caso não sejam, informando telefone e nome_) e o endereço de destino.  
 
 Disponibilização do aplicativo Totem DevMobility, para instalação em locais públicos.  
 #Custos:  
