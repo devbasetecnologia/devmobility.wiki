@@ -1,10 +1,14 @@
 ## Totem - Devbase
 
+O Aplicativo Totem DevMobility é um aplicativo para a solicitação de corridas para clientes sem o acesso ao aplicativo.
+Basicamente o Totem será configurado com endereço de origem do local onde será instalado, e os clientes poderão fazer suas solicitações informando apenas o número de telefone (caso já sejam cadastrados, ou caso não sejam, informando telefone e nome) e o endereço de destino.
+
+
 Disponibilização do aplicativo Totem DevMobility, para instalação em locais públicos.
 
 #Custos:
 - Setup / Customização para a sua marca: R$ 399,00 (uma única vez - referente ao custo de desenvolvimento da customização);
-- Mensalidade: R$ 29,90 por Totem (quantidade de totens utilizados durante o mês x R$ 29,90 - ativação somente via solicitação ao suporte);
+- Mensalidade: R$ 29,90 por Totem (quantidade de totens utilizados durante o mês x R$ 29,90 - ativação somente via solicitação ao suporte);  
 OBS: para contratação, enviar e-mail para suporte@devbase.com.br autorizando a customização e a cobrança dos valores em sua mensalidade.  
 
 Enviar email solicitando e autorizando para suporte@devbase.com.br , para documentarmos, com o seguinte texto:  
