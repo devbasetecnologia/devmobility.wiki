@@ -1,20 +1,15 @@
 ## Totem - Devbase
 
-O Aplicativo Totem DevMobility é um aplicativo para a solicitação de corridas para clientes sem o acesso ao aplicativo.
-Basicamente o Totem será configurado com endereço de origem do local onde será instalado, e os clientes poderão fazer suas solicitações informando apenas o número de telefone (caso já sejam cadastrados, ou caso não sejam, informando telefone e nome) e o endereço de destino.
+O Aplicativo Totem DevMobility é um aplicativo para a solicitação de corridas para clientes sem o acesso ao aplicativo, que poderá ser instalado em locais públicos como Shoppings, rodoviárias, supermercados e etc.  
+Basicamente o Totem será configurado com endereço de origem do local onde será instalado, e os clientes poderão fazer suas solicitações informando apenas o número de telefone (caso já sejam cadastrados, ou caso não sejam, informando telefone e nome) e o endereço de destino.  
 
-
-Disponibilização do aplicativo Totem DevMobility, para instalação em locais públicos.
-
-#Custos:
-- Setup / Customização para a sua marca: R$ 399,00 (uma única vez - referente ao custo de desenvolvimento da customização);
-- Mensalidade: R$ 29,90 por Totem (quantidade de totens utilizados durante o mês x R$ 29,90 - ativação somente via solicitação ao suporte);  
-OBS: para contratação, enviar e-mail para suporte@devbase.com.br autorizando a customização e a cobrança dos valores em sua mensalidade.  
-
-Enviar email solicitando e autorizando para suporte@devbase.com.br , para documentarmos, com o seguinte texto:  
-
-Eu "Nome Cliente" solicito a customização do aplicativo Totem para a minha marca (Nome App).  
-Autorizo e aceito a cobrança da taxa de customização de R$ 399,00 uma única vez, e a adição do valor de R$ 29,90 por mês, por cada totem cadastrado.  
+Disponibilização do aplicativo Totem DevMobility, para instalação em locais públicos.  
+#Custos:  
+- Setup / Customização para a sua marca: R$ 399,00 (uma única vez - referente ao custo de desenvolvimento da customização);  
+- Mensalidade: R$ 29,90 por Totem (quantidade de totens utilizados durante o mês x R$ 29,90 - ativação somente via solicitação ao suporte);    
+OBS: para contratação, enviar e-mail para suporte@devbase.com.br autorizando a customização e a cobrança dos valores em sua mensalidade, com o seguinte texto:  
+_Eu "Nome Cliente" solicito a customização do aplicativo Totem para a minha marca (Nome App)._
+_Autorizo e aceito a cobrança da taxa de customização de R$ 399,00 uma única vez, e a adição do valor de R$ 29,90 por mês, por cada totem cadastrado._
 
 **Informações sobre o Totem:**
 
