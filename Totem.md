@@ -34,6 +34,8 @@ Será cadastrado um totem para Devbase, com nossos dados, para realizarmos os te
 **Esse totem não será cobrado!**
 
 ## Telas de exemplo do Totem
+  
+Tela inicial, onde é necessário utilizar o login e senha do Totem, para deixar habilitado e os clientes conseguirem utilizar:  
 
 ![image](https://user-images.githubusercontent.com/73498763/142438103-fab1e4b1-16dc-4fac-964a-5b947fe16b1c.png)  
 
