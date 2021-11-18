@@ -63,10 +63,12 @@ Já com prestadores disponíveis, os serviços aparecem conforme estão cadastra
  
 ![image](https://user-images.githubusercontent.com/73498763/142439194-6bcc1b7c-030e-42a4-adca-47657c08e28e.png)  
 
-Após solicitar o prestador:
+Após selecionar o serviço e tipo de pagamento (somente "em posse do prestador", exemplo "dinheiro" ou "maquininha de cartão do prestador"), o sistem tentará localizar o prestador mais próximo (como já acontece normalmente no app):  
+
 ![image](https://user-images.githubusercontent.com/73498763/142439342-1e862258-bb9c-4784-b720-0caa7114ed7c.png)  
 
-Tela após o aceite do motorista (informações para o cliente):
+Tela após o aceite do motorista (informações para o cliente):  
+
 ![image](https://user-images.githubusercontent.com/73498763/142439688-a988887d-bad6-4d5f-b63b-56ede45ddab5.png)    
 
 
