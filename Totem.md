@@ -11,7 +11,13 @@ OBS: para contratação, enviar e-mail para suporte@devbase.com.br autorizando a
 _Eu "Nome Cliente" solicito a customização do aplicativo Totem para a minha marca (Nome App)._
 _Autorizo e aceito a cobrança da taxa de customização de R$ 399,00 uma única vez, e a adição do valor de R$ 29,90 por mês, por cada totem cadastrado._
 
-**Informações sobre o Totem:**
+### Observações importantes
+* Não disponibilizamos o móvel;  
+* Não disponibilizamos o tablet;  
+* Não fazemos instalação no local;  
+
+
+## **Informações sobre o Totem:**
 
 Usamos as cores do app de passageiro como base. Se achar necessário podemos mudar.O visual dele aproveita telas grandes, então no celular pode ficar um pouco apertado.   
 Mas o app funciona normalmente e pode testar a funcionalidade por ele.É necessário cadastrar o usuário totem (Menu Cadastros > Totens) para logar no aplicativo.  
@@ -21,12 +27,6 @@ O que precisa para utilizar:
 - tablet android
 - acima da versão 5.1
 - usar o tablet em pé
-
-
-Enviar email solicitando e autorizando para suporte@devbase.com.br , para documentarmos, com o seguinte texto:
-
-Eu "Nome Cliente" solicito a customização do aplicativo Totem para a minha marca (Nome App).
-Autorizo e aceito a cobrança da taxa de customização de R$ 399,00 uma única vez, e a adição do valor de R$ 29,90 por mês, por cada totem cadastrado.
 
 
 Após contratar:
