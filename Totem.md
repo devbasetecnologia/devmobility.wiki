@@ -30,7 +30,41 @@ O que precisa para utilizar:
 
 
 Após contratar:
-Será cadastrado um totem para Devbase, com nossos dados, para realizarmos os testes necessários.**Esse totem não será cobrado!**
+Será cadastrado um totem para Devbase, com nossos dados, para realizarmos os testes necessários.  
+**Esse totem não será cobrado!**
+
+## Telas de exemplo do Totem
+
+![image](https://user-images.githubusercontent.com/73498763/142438103-fab1e4b1-16dc-4fac-964a-5b947fe16b1c.png)  
+
+![image](https://user-images.githubusercontent.com/73498763/142438551-ac33e556-e48f-4069-9c2e-2ba9a1e88fb8.png)  
+
+Exemplo de Telefone e cliente não cadastrado na plataforma:
+![image](https://user-images.githubusercontent.com/73498763/142438688-c4bd337d-338c-4e82-905a-f861a6ff2d70.png)  
+
+Exemplo de quando é utilizado um telefone já cadastrado na plataforma, para cliente que já utilizam o app (por exemplo):
+![image](https://user-images.githubusercontent.com/73498763/142440067-012d75d7-d61a-4589-9c29-6e1fd8db07e3.png)
+
+![image](https://user-images.githubusercontent.com/73498763/142438927-602d7891-cc4e-4159-9978-e69340dc862d.png)  
+
+Sem prestadores disponível no raio de atendimento:  
+![image](https://user-images.githubusercontent.com/73498763/142439050-f0256ca7-a8b9-4b4a-85b3-87bc1d36166b.png)  
+
+Com prestadores disponíveis, os serviços aparecem conforme estão cadastrados nesses prestadores:  
+![image](https://user-images.githubusercontent.com/73498763/142439194-6bcc1b7c-030e-42a4-adca-47657c08e28e.png)  
+
+Após solicitar o prestador:
+![image](https://user-images.githubusercontent.com/73498763/142439342-1e862258-bb9c-4784-b720-0caa7114ed7c.png)  
+
+Tela após o aceite do motorista (informações para o cliente):
+![image](https://user-images.githubusercontent.com/73498763/142439688-a988887d-bad6-4d5f-b63b-56ede45ddab5.png)    
+
+
+
+
+
+
+
 
 
 
