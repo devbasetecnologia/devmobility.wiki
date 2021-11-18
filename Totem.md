@@ -43,10 +43,12 @@ Após logado no Totem, a tela "inicial" para os cliente será essa abaixo, solic
 
 ![image](https://user-images.githubusercontent.com/73498763/142438551-ac33e556-e48f-4069-9c2e-2ba9a1e88fb8.png)  
 
-Exemplo de Telefone e cliente não cadastrado na plataforma. O sistema solicita mais alguns dados para efetuar um pré-cadastro:
-![image](https://user-images.githubusercontent.com/73498763/142438688-c4bd337d-338c-4e82-905a-f861a6ff2d70.png)  
+Exemplo de Telefone e cliente não cadastrado na plataforma. O sistema solicita mais alguns dados, que são opcionais para o cliente.  
 
-Exemplo de quando é utilizado um telefone já cadastrado na plataforma, para cliente que já utilizam o app (por exemplo):
+![image](https://user-images.githubusercontent.com/73498763/142438688-c4bd337d-338c-4e82-905a-f861a6ff2d70.png)    
+
+Exemplo de quando é utilizado um telefone já cadastrado na plataforma, para clientes que já utilizam o app (por exemplo). Nesse caso o sistema já "apresenta" as informações dele:  
+
 ![image](https://user-images.githubusercontent.com/73498763/142440067-012d75d7-d61a-4589-9c29-6e1fd8db07e3.png)
 
 ![image](https://user-images.githubusercontent.com/73498763/142438927-602d7891-cc4e-4159-9978-e69340dc862d.png)  
