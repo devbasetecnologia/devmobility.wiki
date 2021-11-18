@@ -51,12 +51,16 @@ Exemplo de quando é utilizado um telefone já cadastrado na plataforma, para cl
 
 ![image](https://user-images.githubusercontent.com/73498763/142440067-012d75d7-d61a-4589-9c29-6e1fd8db07e3.png)
 
+Após clicar em "Avançar", a próxima tela é onde o cliente informará o "destino". Lembre-se que a origem é o local do Totem:  
+
 ![image](https://user-images.githubusercontent.com/73498763/142438927-602d7891-cc4e-4159-9978-e69340dc862d.png)  
 
-Sem prestadores disponível no raio de atendimento:  
+Caso não tenha prestadores disponível no raio de atendimento, será apresentada a informação conforme abaixo:   
+ 
 ![image](https://user-images.githubusercontent.com/73498763/142439050-f0256ca7-a8b9-4b4a-85b3-87bc1d36166b.png)  
 
-Com prestadores disponíveis, os serviços aparecem conforme estão cadastrados nesses prestadores:  
+Já com prestadores disponíveis, os serviços aparecem conforme estão cadastrados nesses prestadores, e com isso o cliente pode escolher:   
+ 
 ![image](https://user-images.githubusercontent.com/73498763/142439194-6bcc1b7c-030e-42a4-adca-47657c08e28e.png)  
 
 Após solicitar o prestador:
