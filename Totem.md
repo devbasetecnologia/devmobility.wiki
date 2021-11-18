@@ -39,9 +39,11 @@ Tela inicial, onde é necessário utilizar o login e senha do Totem, para deixar
 
 ![image](https://user-images.githubusercontent.com/73498763/142438103-fab1e4b1-16dc-4fac-964a-5b947fe16b1c.png)  
 
+Após logado no Totem, a tela "inicial" para os cliente será essa abaixo, solicitando o número do telefone dele. Depois que o cliente informar, o sistema consultará se ele já tem cadastro na plataforma, ou se trata-se de um cliente novo (celular ainda não cadastrado):  
+
 ![image](https://user-images.githubusercontent.com/73498763/142438551-ac33e556-e48f-4069-9c2e-2ba9a1e88fb8.png)  
 
-Exemplo de Telefone e cliente não cadastrado na plataforma:
+Exemplo de Telefone e cliente não cadastrado na plataforma. O sistema solicita mais alguns dados para efetuar um pré-cadastro:
 ![image](https://user-images.githubusercontent.com/73498763/142438688-c4bd337d-338c-4e82-905a-f861a6ff2d70.png)  
 
 Exemplo de quando é utilizado um telefone já cadastrado na plataforma, para cliente que já utilizam o app (por exemplo):
