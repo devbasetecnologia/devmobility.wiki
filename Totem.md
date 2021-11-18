@@ -43,7 +43,7 @@ Após logado no Totem, a tela "inicial" para os cliente será essa abaixo, solic
 
 ![image](https://user-images.githubusercontent.com/73498763/142438551-ac33e556-e48f-4069-9c2e-2ba9a1e88fb8.png)  
 
-Exemplo de Telefone e cliente não cadastrado na plataforma. O sistema solicita mais alguns dados, que são opcionais para o cliente.  
+Exemplo de Telefone e cliente não cadastrado na plataforma. O sistema solicita mais alguns dados para o cliente. O email é opcional, para envio do recibo.  
 
 ![image](https://user-images.githubusercontent.com/73498763/142438688-c4bd337d-338c-4e82-905a-f861a6ff2d70.png)    
 
