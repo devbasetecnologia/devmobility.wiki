@@ -43,7 +43,10 @@ Após contratar:
 Será cadastrado um totem para Devbase, com nossos dados, para realizarmos os testes necessários.  
 **Esse totem não será cobrado!**
 
-## Telas de exemplo do Totem
+## Funcionamento do Totem  
+
+- O Totem somente faz solicitações em que o tipo de pagamento fica em posse do prestador. Exemplo: dinheiro, "Maquinha do prestador", Pix do prestador.
+- Na hora de solicitar a corrida, o Totem mostra todos os serviços baseados no prestador que está dentro do raio. **NÃO é possível "vincular" um serviço ao totem**, ou seja, definir um tipo de serviço (categoria) que funcione apenas para o Totem.
   
 Tela inicial, onde é necessário utilizar o login e senha do Totem, para deixar habilitado e os clientes conseguirem utilizar:  
 
