@@ -1,4 +1,4 @@
-- [Introdução](#introdução)
+opp- [Introdução](#introdução)
 - [Bancos](#bancos)
 - [Tipo Pagamento](#tipo-pagamento)
   * [Relação de Tipos de pagamento](#relação-de-tipos-de-pagamento)
@@ -67,7 +67,8 @@ No final da tela, existe uma Grid que lista os Serviços por Região já cadastr
 ---
 Através do menu **Financeiro > Configurar Acertos**, é possível acessar a tela que configura em quais dias o acerto pós pago será cobrado, e qual o limite negativo para o acerto pré pago.
 
-<img src="./.attachments/image-531cf98e-c4d6-4c18-9ed5-d885520d22a0.png">
+![image](https://user-images.githubusercontent.com/73498763/142666380-f322fcf6-5b56-4393-85d3-b8fd523674c9.png)
+
 
 1- **Dia Acerto Semanal:** Dia da semana em que os prestadores **pós pagos** que tiverem com opção **Semanal** configurada na **Periodicidade** devem ser cobrados. O dia da semana deverá ser informado. Ex: 1 Domingo, 2 Segunda, 3 Terça, 4 Quarta, 5 Quinta, 6 Sexta e 7 Sábado.
 
