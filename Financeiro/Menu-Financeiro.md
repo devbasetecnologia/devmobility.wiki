@@ -98,10 +98,10 @@ Através do menu **Financeiro > Configurar Acertos**, é possível acessar a tel
 10- **Pós Pago - Dias Tolerância:** Permite que o prestador pague a quantidade de dias configurada após a data de vencimento. Por exemplo: Se um prestador tem vencimento mensal para dia 20, e o campo **Pós Pago - Dias Tolerância** estiver com um valor de 3, o prestador poderá pagar até o dia 24.
 
 
-11- **Pré pago** valor mínimo para saque-  
+11- **Pré pago** valor mínimo para saque- Valor mínimo que o prestador pode sacar 
 
 
-12- **Pós pago** mínimo para saque- 
+12- **Pós pago** mínimo para saque- valor mínimo que o prestador pode sacar 
 
 
 
