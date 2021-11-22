@@ -29,7 +29,9 @@ R: As taxas terão que ser negociadas direto com eles.
 R: Caso tenha interesse, basta criar uma conta nesse link abaixo:
 
 https://bit.ly/Indicacao_Pagarme_DevBase  
-
+  
+- **Atenção**: Oriente a equipe da Pagar.me, quer a dashboard que eles irão criar (conta) precisa estar na **versão "1.0"**, para que funcione com o sistema.
+O sistema foi desenvolvido somente nessa versão (1.0), ele não funcionará com a versão 2.0 da dashboard da pagar.me.
 
 
 
