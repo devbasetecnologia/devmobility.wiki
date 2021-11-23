@@ -34,9 +34,9 @@ Mas o app funciona normalmente e pode testar a funcionalidade por ele.É necess�
  O endereço do totem será usado como ponto de origem da solicitação criada e não é possível mudar pelo app durante a criação da solicitação. Após o login não é possível deslogar do app, então terá que reinstalar se precisar fazer isso.Cada totem precisa do seu cadastro. Se logar com o mesmo usuário (totem) em outro app, vai desconectar do anterior. Igual é nos apps de passageiro e motorista.Esse app será sempre disponibilizado como teste, não faz sentido ficar ali na playstore para todo mundo baixar. Então sempre que quiser instalar em algum celular/tablet, precisa nos informar o e-mail que está na conta google do aparelho e assim adicionamos ele na lista.
 
 O que precisa para utilizar:
-- tablet android
-- acima da versão 5.1
-- usar o tablet em pé
+- Tablet "Android".
+- Acima da versão "5.1".
+- Usar o tablet "em pé" (vertical).
 
 
 Após contratar:
