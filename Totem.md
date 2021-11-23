@@ -80,7 +80,7 @@ Após selecionar o serviço e tipo de pagamento (somente "em posse do prestador"
 
 ![image](https://user-images.githubusercontent.com/73498763/142439342-1e862258-bb9c-4784-b720-0caa7114ed7c.png)  
 
-Tela após o aceite do motorista (informações para o cliente):  
+Tela após o aceite do motorista (informações para o cliente). Atençao: o botão "Sair" é apenas para "fechar" a tela (sair da "sessão"), para que outro cliente possa utilizar, caso ele não clique em "Sair", após finalizar o tempo que é apresentado ao lado (em segundos), a tela "fechará automaticamente" e estará disponível para o próximo cliente fazer a solicitação:  
 
 ![image](https://user-images.githubusercontent.com/73498763/142439688-a988887d-bad6-4d5f-b63b-56ede45ddab5.png)    
 
