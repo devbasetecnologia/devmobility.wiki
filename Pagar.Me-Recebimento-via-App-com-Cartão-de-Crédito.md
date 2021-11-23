@@ -42,6 +42,6 @@ O sistema foi desenvolvido somente nessa versão (1.0), ele não funcionará com
 ### R: **Apenas avisar a gente**, enviando um email com seu Login e senha para o suporte@devbase.com.br, para podermos configurar sua plataforma com os dados necessários.   
 
 
-Após sua conta estar criada, você pode acessá-la sempre que necessário utilizando o link abaixo, com seu login e senha (cadastrados no momento da criação da conta), tanto para verificar se a conta foi aprovada, como também para consultar e acompanhar os lançamentos:  
-https://bit.ly/Indicacao_Pagarme_DevBase
+Após sua conta estar criada, você pode acessá-la sempre que necessário utilizando o link abaixo, com seu login e senha (cadastrados no momento da criação da conta), tanto para verificar se a conta foi aprovada, como também para consultar e acompanhar os lançamentos:    
+https://beta.dashboard.pagar.me/#/account/login
 
