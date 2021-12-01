@@ -94,8 +94,8 @@ Tempo (em minutos) após o horário agendado, que o prestador poderá iniciar a 
 
 - Quantidade de prestadores próximos: O número informado nesse campo, representa a quantidade máxima de imagens de veículos que aparecerão próximos da origem da solicitação, caso haja essa quantidade de prestadores online. 
 Se o número de prestadores online nessa região e raio informado for menor do que o valor que consta nesse campo, o sistema mostrará o valor real de motoristas online.
-(Recomendamos não definir um valor muito alto nesse campo, para não gerar lentidão nos aparelhos dos passageiros ao consultar. Lembre-se, quanto mais informações geradas na tela do celular, maior o consumo de memória).
-**Sugerimos utilizar por volta de 10 prestadores nesse campo, para evitar lentidão conforme informado acima. Nunca ultrapasse 20**
+(Recomendamos não definir um valor muito alto nesse campo, para não gerar lentidão nos aparelhos dos passageiros ao consultar. Lembre-se, quanto mais informações geradas na tela do celular, maior o consumo de memória).  
+**Sugerimos utilizar por volta de 10 prestadores nesse campo, para evitar lentidão conforme informado acima. Nunca ultrapasse 20.**
 
 <img src="./.attachments/image-caa378f6-a53c-4415-992a-576bc051f1f1.png">
 
