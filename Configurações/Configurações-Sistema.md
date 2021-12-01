@@ -98,9 +98,9 @@ Se o número de prestadores online nessa região e raio informado for menor do q
 **Sugerimos utilizar por volta de 10 prestadores nesse campo, para evitar lentidão conforme informado acima. Nunca ultrapasse 20.**  
 
 - Algumas considerações:  
-1 - O app exibe os motoristas disponíveis, online, no raio (conforme mais abaixo);
-2 - O app exibe apenas motoristas que não estão na blacklist do cliente;
-3 - O app exibe apenas motoristas em dia, e com saldo acima do limite negativo permitido.
+1 - O app exibe os motoristas disponíveis, online, no raio (conforme mais abaixo);  
+2 - O app exibe apenas motoristas que não estão na blacklist do cliente;  
+3 - O app exibe apenas motoristas em dia, e com saldo acima do limite negativo permitido.  
 
 <img src="./.attachments/image-caa378f6-a53c-4415-992a-576bc051f1f1.png">
 
