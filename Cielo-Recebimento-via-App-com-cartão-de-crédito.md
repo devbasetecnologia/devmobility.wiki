@@ -25,7 +25,7 @@ Você pode verificar a taxa diretamente no site da Cielo **E** até mesmo tentar
 https://www.cielo.com.br/e-commerce/api/
 
 ## **Como faço para criar uma conta na Cielo?**
-R: **Atenção: conforme orientado mais acima, essas informações são apenas para clientes "antigos" que utilizam o Gateway de Pagamento da Cielo.**
+R: Através do link abaixo ... tem que ser a opção informada.
 
 
 https://www.cielo.com.br/e-commerce/api/
