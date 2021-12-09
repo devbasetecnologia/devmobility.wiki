@@ -58,6 +58,8 @@ Após logado no Totem, a tela "inicial" para os cliente será essa abaixo, solic
 
 ![image](https://user-images.githubusercontent.com/73498763/142438551-ac33e556-e48f-4069-9c2e-2ba9a1e88fb8.png)  
 
+O Botão "Sair" dessas telas serve para "desistir" de fazer a solicitação.
+
 Exemplo de Telefone e cliente não cadastrado na plataforma. O sistema solicita mais alguns dados para o cliente. O email é opcional, para envio do recibo.  
 
 ![image](https://user-images.githubusercontent.com/73498763/142438688-c4bd337d-338c-4e82-905a-f861a6ff2d70.png)    
@@ -82,7 +84,8 @@ Após selecionar o serviço e tipo de pagamento (somente "em posse do prestador"
 
 ![image](https://user-images.githubusercontent.com/73498763/142439342-1e862258-bb9c-4784-b720-0caa7114ed7c.png)  
 
-Tela após o aceite do motorista (informações para o cliente). Atençao: o botão "Sair" é apenas para "fechar" a tela (sair da "sessão"), para que outro cliente possa utilizar, caso ele não clique em "Sair", após finalizar o tempo que é apresentado ao lado (em segundos), a tela "fechará automaticamente" e estará disponível para o próximo cliente fazer a solicitação:  
+Tela após o aceite do motorista (informações para o cliente).   
+**Atençao:** o botão "Sair" nessa tela é apenas para "fechar" a tela (sair da "sessão"), para que outro cliente possa utilizar, caso ele não clique em "Sair", após finalizar o tempo que é apresentado ao lado (em segundos), a tela "fechará automaticamente" e estará disponível para o próximo cliente fazer a solicitação. O Botão "Sair" dessa tela não cancelará a solicitação.  
 
 ![image](https://user-images.githubusercontent.com/73498763/142439688-a988887d-bad6-4d5f-b63b-56ede45ddab5.png)    
 
