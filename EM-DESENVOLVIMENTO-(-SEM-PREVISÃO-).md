@@ -9,5 +9,6 @@
 
 - Parametrizar se o cliente/prestador pode utilizar CNPJ para um novo cadastro, ou somente cadastro com CPF.
 - Inclusão do número de SAC por Whatsapp, usuário deverá ter o app (whatsapp) instalado no celular para utilizar
-- Novo campo de PIX no cadastro de conta bancária dos prestadores
-- Nova função que gera uma ocorrência e um alerta se o prestador iniciar a corrida longe d
+- Novo campo da chave do PIX no cadastro de conta bancária dos prestadores
+- Nova função que gera uma ocorrência e um alerta se o prestador iniciar a corrida longe da origem
+- Novo campo de observação no cadastro de motorista
