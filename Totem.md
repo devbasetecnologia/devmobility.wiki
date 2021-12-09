@@ -81,10 +81,11 @@ Já com prestadores disponíveis, os serviços aparecem conforme estão cadastra
 ![image](https://user-images.githubusercontent.com/73498763/142439194-6bcc1b7c-030e-42a4-adca-47657c08e28e.png)  
 
 Após selecionar o serviço e tipo de pagamento (somente "em posse do prestador", exemplo "dinheiro" ou "maquininha de cartão do prestador"), o sistem tentará localizar o prestador mais próximo (como já acontece normalmente no app):  
+- O botão "Cancelar" é para fazer com que o app "pare" de localizar o motorista.
 
 ![image](https://user-images.githubusercontent.com/73498763/142439342-1e862258-bb9c-4784-b720-0caa7114ed7c.png)  
 
-Tela após o aceite do motorista (informações para o cliente).   
+### Tela após o aceite do motorista (informações para o cliente).   
 **Atençao:** o botão "Sair" nessa tela é apenas para "fechar" a tela (sair da "sessão"), para que outro cliente possa utilizar, caso ele não clique em "Sair", após finalizar o tempo que é apresentado ao lado (em segundos), a tela "fechará automaticamente" e estará disponível para o próximo cliente fazer a solicitação. O Botão "Sair" dessa tela não cancelará a solicitação.  
 
 ![image](https://user-images.githubusercontent.com/73498763/142439688-a988887d-bad6-4d5f-b63b-56ede45ddab5.png)    
