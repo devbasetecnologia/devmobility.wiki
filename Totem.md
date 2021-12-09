@@ -31,9 +31,13 @@ Autorizo e aceito a cobrança da taxa de customização de R$ 399,00 uma única 
 
 ## **Informações sobre o Totem:**
 
-Usamos as cores do app de passageiro como base. Se achar necessário podemos mudar.O visual dele aproveita telas grandes, então no celular pode ficar um pouco apertado.   
-Mas o app funciona normalmente e pode testar a funcionalidade por ele.É necessário cadastrar o usuário totem (Menu Cadastros > Totens) para logar no aplicativo.  
- O endereço do totem será usado como ponto de origem da solicitação criada e não é possível mudar pelo app durante a criação da solicitação. Após o login não é possível deslogar do app, então terá que reinstalar se precisar fazer isso.Cada totem precisa do seu cadastro. Se logar com o mesmo usuário (totem) em outro app, vai desconectar do anterior. Igual é nos apps de passageiro e motorista.Esse app será sempre disponibilizado como teste, não faz sentido ficar ali na playstore para todo mundo baixar. Então sempre que quiser instalar em algum celular/tablet, precisa nos informar o e-mail que está na conta google do aparelho e assim adicionamos ele na lista.
+Usamos as cores do app de passageiro como base, mas se achar necessário podemos alterar.
+É necessário cadastrar o usuário totem (Menu Cadastros > Totens) para logar no aplicativo.  
+O endereço do totem será usado como ponto de origem da solicitação criada e não é possível mudar pelo app durante a criação da solicitação. Após o login não é possível deslogar do app, então terá que reinstalar se precisar fazer isso. 
+Cada totem precisa do seu cadastro. 
+Se logar com o mesmo usuário (totem) em outro app, vai desconectar do anterior. 
+Esse app será sempre disponibilizado como internalTest, não será disponibilizado na Play Store. 
+Sempre que precisar instalar em algum celular/tablet, o cliente precisa nos informar o e-mail que está na conta google do aparelho para incluirmos na lista.
 
 O que precisa para utilizar:
 - Tablet "Android".
@@ -42,12 +46,12 @@ O que precisa para utilizar:
 
 
 Após contratar:
-Será cadastrado um totem para Devbase, com nossos dados, para realizarmos os testes necessários.  
+Será cadastrado um totem para DevBase, com nossos dados, para realizarmos os testes necessários.  
 **Esse totem não será cobrado!**
 
 ## Funcionamento do Totem  
 
-- O Totem somente faz solicitações em que o tipo de pagamento fica em posse do prestador. Exemplo: dinheiro, "Maquinha do prestador", Pix do prestador.
+- O Totem somente faz solicitações em que o tipo de pagamento fica em posse do prestador. Exemplo: dinheiro, "Maquininha do prestador", Pix do prestador.
 - Na hora de solicitar a corrida, o Totem mostra todos os serviços baseados no prestador que está dentro do raio. **NÃO é possível "vincular" um serviço ao totem**, ou seja, definir um tipo de serviço (categoria) que funcione apenas para o Totem.
   
 Tela inicial, onde é necessário utilizar o login e senha do Totem, para deixar habilitado e os clientes conseguirem utilizar:  
