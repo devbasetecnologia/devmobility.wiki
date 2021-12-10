@@ -42,7 +42,8 @@ Sempre que precisar instalar em algum celular/tablet, o cliente precisa nos info
 O que precisa para utilizar:
 - Tablet "Android".
 - Acima da versão "5.1".
-- Usar o tablet "em pé" (vertical).
+- Usar o tablet "em pé" (vertical).  
+- Recomendamos um tablet com pelo menos "2 Gb" de memória ram.
 
 
 Após contratar:
