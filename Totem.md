@@ -86,7 +86,7 @@ Já com prestadores disponíveis, os serviços aparecem conforme estão cadastra
 ![image](https://user-images.githubusercontent.com/73498763/142439194-6bcc1b7c-030e-42a4-adca-47657c08e28e.png)  
 
 Após selecionar o serviço e tipo de pagamento (somente "em posse do prestador", exemplo "dinheiro" ou "maquininha de cartão do prestador"), o sistem tentará localizar o prestador mais próximo (como já acontece normalmente no app):  
-- O botão "Cancelar" é para fazer com que o app "pare" de localizar o motorista.
+- O botão "Cancelar" é para fazer com que o app "pare" de localizar o motorista. Ele cancelará a solicitação, mas somente enquanto estiver localizando o motorista. Após encontrar o motorista, não será mais possível efetuar o cancelamento.
 
 ![image](https://user-images.githubusercontent.com/73498763/142439342-1e862258-bb9c-4784-b720-0caa7114ed7c.png)  
 
