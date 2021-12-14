@@ -123,14 +123,14 @@
 [Faturamento Plataforma](https://github.com/devbasetecnologia/devmobility/wiki/Faturamento-Plataforma)  
 [API de Integração](https://github.com/devbasetecnologia/devmobility/wiki/API-de-Integra%C3%A7%C3%A3o)  
 [Nova Tela Configuração Maps](https://github.com/devbasetecnologia/devmobility/wiki/Nova-Tela-_-Configura%C3%A7%C3%A3o-Mapas)  
+[Integração Whatsapp - Oratrix](https://github.com/devbasetecnologia/devmobility/wiki/Oratrix-Integra%C3%A7%C3%A3o-Whatsapp)
 
-[EM DESENVOLVIMENTO - SEM PREVISÃO](https://github.com/devbasetecnologia/devmobility/wiki/EM-DESENVOLVIMENTO-(-SEM-PREVIS%C3%83O-))  
 
 * **APP Cliente**   
 [Aguardando Prestador](https://github.com/devbasetecnologia/devmobility/wiki/Tela-Aguardando-Prestador-no-APP-Cliente)
 
-* **APP Prestador**   
+* **APP Prestador**     
 
 
-
+[EM DESENVOLVIMENTO - SEM PREVISÃO](https://github.com/devbasetecnologia/devmobility/wiki/EM-DESENVOLVIMENTO-(-SEM-PREVIS%C3%83O-)) 
 
