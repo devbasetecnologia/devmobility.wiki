@@ -75,7 +75,7 @@ R.: Quando você ativa a integração e o sistema informa que não tem prestador
 
 R.: Tem esse custo por que teremos que publicar API Externa ... trata-se de um recurso "extra" diretamente na infra estrutura ... e esse recurso exige mais processamento ... e consequentemente teremos um custo adicional para disponibilizar isso.
 
-## - Teste do Whatsapp no DevMobility
+### - Teste do Whatsapp no DevMobility
 
 R.: Caso queira testar o funcionamento em nossa plataforma de testes, o DevMobility, você pode usar o número abaixo. Lembrando que você terá que ter um prestador cadastrado na plataforma de teste, aprovado, e Online no raio de atendimento para que o testes funcionem corretamente.
 
