@@ -74,3 +74,10 @@ R.: Quando você ativa a integração e o sistema informa que não tem prestador
 #### - Porque o custo de 100 reais para Devbase?
 
 R.: Tem esse custo por que teremos que publicar API Externa ... trata-se de um recurso "extra" diretamente na infra estrutura ... e esse recurso exige mais processamento ... e consequentemente teremos um custo adicional para disponibilizar isso.
+
+## - Teste do Whatsapp no DevMobility
+
+R.: Caso queira testar o funcionamento em nossa plataforma de testes, o DevMobility, você pode usar o número abaixo. Lembrando que você terá que ter um prestador cadastrado na plataforma de teste, aprovado, e Online no raio de atendimento para que o testes funcionem corretamente.
+
+Whatsapp Devmobility
++55 11 95026-9886
