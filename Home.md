@@ -1,3 +1,4 @@
+# Atenção: dias "24" e "31.12.21" (sexta-feira vésperas) não haverá atendimento de suporte.
 
 ## Bem vindo à Wiki do DevMobility!
 
