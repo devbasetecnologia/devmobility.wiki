@@ -1,5 +1,3 @@
-# Atenção: dias "24" e "31" de Dezembro (sexta-feira vésperas) não haverá atendimento de suporte.  
-Os demais dias serão "normais", de Segunda a Sexta-feira, das 09:00 hrs às 18:00 hrs. (Horário de Brasília)
 
 ## Bem vindo à Wiki do DevMobility!
 
