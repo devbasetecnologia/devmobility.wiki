@@ -17,10 +17,10 @@ Para incluir uma solicitação, o caminho é:
 
 <B>Solicitações > Viagens > "Nova viagem" </b>
 
-<img src="./.attachments/image-7165aca9-4c17-4393-b982-56c47df6a9e4.png">
+![image](https://user-images.githubusercontent.com/73498763/148397737-f7d90797-3721-4777-b242-1c49a8d06bc2.png)
 
 
-#Como incluir um pedido 
+# Como incluir um pedido 
 
 A inclusão de pedidos pelo painel do administrador é um processo simples e intuitivo. A seguir, serão detalhados os passos necessários:
 
