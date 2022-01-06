@@ -15,7 +15,7 @@ Apenas usuários com os seguintes perfis tem acesso a essa funcionalidade: <b>Ma
 
 Para incluir uma solicitação, o caminho é:
 
-<B>Solicitações > Novo Pedido </b>
+<B>Solicitações > Viagens > "Nova viagem" </b>
 
 <img src="./.attachments/image-7165aca9-4c17-4393-b982-56c47df6a9e4.png">
 
