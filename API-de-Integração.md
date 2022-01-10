@@ -937,7 +937,14 @@ Ex. de retorno bem sucedido:
         "resultado": {
             "ClienteID": 311,
             "ClienteNome": "Cliente Teste 311",
-            "Documento": "36677705889"
+            "Documento": "36677705889",
+            "DataCadastro": "2022-01-03T22:56:14.3",
+            "Email": "syldyska2002@hotmail.com",
+            "Status": "Ativo",
+            "Plataforma": "Android",
+            "Genero": "Masculino",
+            "Versao": "b193-v5.1.2",
+            "Saldo": 0.00
         }
     }
 }
