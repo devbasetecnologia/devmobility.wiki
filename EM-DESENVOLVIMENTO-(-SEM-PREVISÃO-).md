@@ -11,4 +11,6 @@
 - Inclusão do número de SAC por Whatsapp, usuário deverá ter o app (whatsapp) instalado no celular para utilizar
 - Novo campo da chave do PIX no cadastro de conta bancária dos prestadores
 - Nova função que gera uma ocorrência e um alerta se o prestador iniciar a corrida longe da origem
-- Novo campo de observação no cadastro de motorista
+- Novo campo de observação no cadastro de motorista  
+- Acesso admin empresa novo Menu de importação excel de cliente já vinculado a empresa  
+- Tela de histórico de alterações prestador chamada da tela detalhe do prestador
