@@ -37,3 +37,10 @@ Segue um exemplo para ajudar no entendimento:
 - Se não entrar em nenhuma das regras (ou seja, se ultrapassar os 40 reais), o repasse será de 20%.  
 Lembrando que é possível utilizar valores fixos ao invés de porcentagem caso deseje. E isso é apenas um exemplo para facilitar na compreensão.  
 Se não quiser utilizar as regras, basta definir o valor apenas no "terceiro" campo (onde não tem regras).  
+
+Caso não vá utilizar regras, preencha apenas a terceira linha (sem regra) conforme o print abaixo:  
+
+![image](https://user-images.githubusercontent.com/73498763/150159152-7ddda3d0-ef42-4589-b8d5-8f82a675bb1c.png)  
+
+Nesse caso, será 15% de repasse sempre, não será considerado regras.  
+
