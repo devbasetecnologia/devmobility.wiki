@@ -26,10 +26,14 @@ Ao lado do título do campo, tem um pequeno ícone com a letra "i" (veja imagem 
 
 ![image](https://user-images.githubusercontent.com/73498763/136280397-7104c535-c7bd-447e-9fc4-a4a1678b9895.png)  
 
-**Exemplo:**  
+## **Exemplo:**  
+
+Segue um exemplo para ajudar no entendimento:
 
 ![image](https://user-images.githubusercontent.com/73498763/150156303-6d46fac6-9d45-4506-8e50-8fabaec1990a.png)
 
-- Regra 1 ... solicitação até 20 reais .. o repasse é de 10%  
-- Regra 2 ... solicitação até 40 Reais .. o repasse é de 15%  
-- Se não entrar em nenhuma das regras (ou seja, se ultrapassar os 40 reais) ... o repasse será de 20%
+- Regra 1: Solicitação até 20 reais. O repasse será de 10%;  
+- Regra 2: Solicitação até 40 Reais. O repasse será de 15%;  
+- Se não entrar em nenhuma das regras (ou seja, se ultrapassar os 40 reais), o repasse será de 20%.  
+Lembrando que é possível utilizar valores fixos ao invés de porcentagem caso deseje. E isso é apenas um exemplo para facilitar na compreensão.  
+Se não quiser utilizar as regras, basta definir o valor apenas no "terceiro" campo (onde não tem regras).  
