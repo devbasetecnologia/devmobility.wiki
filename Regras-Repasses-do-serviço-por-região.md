@@ -24,4 +24,12 @@ Dentro do menu "Configurações > Serviços > Serviços por Região", é possive
 
 Ao lado do título do campo, tem um pequeno ícone com a letra "i" (veja imagem abaixo), com alguma orientações para lembrar quando estiver preenchendo os campos das regras e repasses.
 
-![image](https://user-images.githubusercontent.com/73498763/136280397-7104c535-c7bd-447e-9fc4-a4a1678b9895.png)
+![image](https://user-images.githubusercontent.com/73498763/136280397-7104c535-c7bd-447e-9fc4-a4a1678b9895.png)  
+
+**Exemplo:**  
+
+![image](https://user-images.githubusercontent.com/73498763/150156303-6d46fac6-9d45-4506-8e50-8fabaec1990a.png)
+
+- Regra 1 ... solicitação até 20 reais .. o repasse é de 10%  
+- Regra 2 ... solicitação até 40 Reais .. o repasse é de 15%  
+- Se não entrar em nenhuma das regras (ou seja, se ultrapassar os 40 reais) ... o repasse será de 20%
