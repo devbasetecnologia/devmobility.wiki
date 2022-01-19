@@ -96,7 +96,13 @@ Ao clicar no ícone correspondente a linha da Mapbox, será necessário informar
 - **HERE:**
 Ao clicar no ícone correspondente a linha da "api" HERE, será necessário informar os campos "WebserviceKey", "AppID" e "AppCode", com as chaves que foram geradas ao criar a conta no site da HERE pelo proprio administrador da plataforma. Após informar é necessário clicar em "Gravar" para salvar as informações dos campos que foram alterados/cadastrados. 
 
-<img src="./.attachments/image-56184651-962a-4162-93ab-edf596a780b1.png">
+<img src="./.attachments/image-56184651-962a-4162-93ab-edf596a780b1.png">  
+
+- Além das 3 APIs pagas (HERE, Mapbox, e Google), está disponível também uma opção de Mapas Gratuito (o Devbase).   
+Esse mapa teve boa precisão nos nossos testes, o detalhe é apenas em relação ao tempo que é estimado. As APIs pagas são mais precisas, pois levam em consideração uma série de outros fatores (tempo, transito, obras, até acidentes na pista dependendo).  
+Nessa opção gratuita, leva apenas um tempo médio de um ponto ao outro.  
+Não há opção de alteração de rota, ou melhora de tempo. Não temos como interferir nos resultados que esse mapa apresenta.  
+Se mesmo assim quiser testar fique a vontade, mas esteja ciente dessas orientações.  
 
 
 20- **Gravar**: No final da tela, terá outro botão "gravar" para Salvar as demais alterações dos campos que foram realizadas nessa tela.
