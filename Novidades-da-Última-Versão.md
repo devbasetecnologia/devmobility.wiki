@@ -13,12 +13,17 @@
 ### **Novidades nesta versão - App prestador, App cliente e Painel Admin:** 
 - Correções gerais;
 - Melhoria na consulta de endereços gravados na base de dados (Places DevBase), para redução de custos com API;
-- Correção relatório de performance motoristas (ID 7);
-- Correção relatório dados estatísticos e status dos prestadores (ID 22);
-- Inclusão dos relatórios:
+- Correção relatório de performance motoristas (Relatórios > Geração Excel - ID 7);
+- Correção relatório dados estatísticos e status dos prestadores (Relatórios > Geração Excel - ID 22);  
+- Inclusão dos relatórios (Relatórios > Geração Excel):
    * Média de prestadores aprovados no mês;
-   * Quantidade de Prestadores Aprovados por dia;
-
+   * Quantidade de Prestadores Aprovados por dia;  
+- Melhoria pra usar o repositório "places" da devbase em solicitações via web também.
+- Parametrizar se o cliente/prestador pode utilizar CNPJ para um novo cadastro, ou somente cadastro com CPF.
+- Inclusão do número de SAC por Whatsapp, usuário deverá ter o app (whatsapp) instalado no celular para utilizar.
+- Novo campo da chave do PIX no cadastro de conta bancária dos prestadores.
+- Nova função que gera uma ocorrência e um alerta se o prestador iniciar a corrida longe da origem.
+- Novo campo de observação no cadastro de motorista.
 
 - Disponibilização do aplicativo Totem DevMobility, para instalação em locais públicos ([Ver documentação](https://github.com/devbasetecnologia/devmobility/wiki/Totem)).  
   * Custos:  
