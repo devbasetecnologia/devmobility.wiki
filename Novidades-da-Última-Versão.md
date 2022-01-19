@@ -8,7 +8,7 @@
 
 # **-Versão 5.2.*** 
 ### **Novidades nesta versão - App prestador, App cliente e Painel Admin:** 
-- Correções gerais;  
+- Correções gerais e Melhorias de performance;  
 - Melhoria na consulta de endereços gravados na base de dados (Places DevBase), para redução de custos com API;  
 - Correção relatório de performance motoristas (Relatórios > Geração Excel - ID 7);  
 - Correção relatório dados estatísticos e status dos prestadores (Relatórios > Geração Excel - ID 22);    
