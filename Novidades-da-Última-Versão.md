@@ -5,25 +5,22 @@
 - [**-Versão 4.3.2***](#-versão-432)
 - [**-Versão 4.3.1***](#-versão-431)
 - [**-Versão 4.3.***](#-versão-43)
-- [**-Versão 4.2.***](#-versão-42)
-- [**-Versão 4.1.***](#-versão-41)
-- [**-Versão 4.0.***](#-versão-40)
 
 # **-Versão 5.2.*** 
 ### **Novidades nesta versão - App prestador, App cliente e Painel Admin:** 
-- Correções gerais;
-- Melhoria na consulta de endereços gravados na base de dados (Places DevBase), para redução de custos com API;
-- Correção relatório de performance motoristas (Relatórios > Geração Excel - ID 7);
-- Correção relatório dados estatísticos e status dos prestadores (Relatórios > Geração Excel - ID 22);  
-- Inclusão dos relatórios (Relatórios > Geração Excel):
+- Correções gerais;  
+- Melhoria na consulta de endereços gravados na base de dados (Places DevBase), para redução de custos com API;  
+- Correção relatório de performance motoristas (Relatórios > Geração Excel - ID 7);  
+- Correção relatório dados estatísticos e status dos prestadores (Relatórios > Geração Excel - ID 22);    
+- Inclusão dos relatórios (Relatórios > Geração Excel):  
    * Média de prestadores aprovados no mês;
    * Quantidade de Prestadores Aprovados por dia;  
-- Melhoria pra usar o repositório "places" da devbase em solicitações via web também.
-- Parametrizar se o cliente/prestador pode utilizar CNPJ para um novo cadastro, ou somente cadastro com CPF.
-- Inclusão do número de SAC por Whatsapp, usuário deverá ter o app (whatsapp) instalado no celular para utilizar.
-- Novo campo da chave do PIX no cadastro de conta bancária dos prestadores.
-- Nova função que gera uma ocorrência e um alerta se o prestador iniciar a corrida longe da origem.
-- Novo campo de observação no cadastro de motorista.
+- Melhoria pra usar o repositório "places" da devbase em solicitações via web também.  
+- Parametrizar se o cliente/prestador pode utilizar CNPJ para um novo cadastro, ou somente cadastro com CPF.  
+- Inclusão do número de SAC por Whatsapp, usuário deverá ter o app (whatsapp) instalado no celular para utilizar.  
+- Novo campo da chave do PIX no cadastro de conta bancária dos prestadores.  
+- Nova função que gera uma ocorrência e um alerta se o prestador iniciar a corrida longe da origem.  
+- Novo campo de observação no cadastro de motorista.  
 
 - Disponibilização do aplicativo Totem DevMobility, para instalação em locais públicos ([Ver documentação](https://github.com/devbasetecnologia/devmobility/wiki/Totem)).  
   * Custos:  
