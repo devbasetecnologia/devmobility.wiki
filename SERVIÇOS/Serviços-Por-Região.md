@@ -132,6 +132,7 @@ Valor final da corrida: 16,97
 Valor calculado pelo sistema: (4,00) + (2,5 * 1,05) + (5 * 0,75) = 10,375  
 Valor final da corrida: 10,37
 
+### Atenção: Para saber mais sobre os Repasses e as Regras, acesse a wiki [Regras de Repasses do serviço por região, ou clique aqui.](https://github.com/devbasetecnologia/devmobility/wiki/Regras-Repasses-do-servi%C3%A7o-por-regi%C3%A3o)  
 
 9- **Tipo de Repasse**: Define a modalidade de repasse de valor para a plataforma: Porcentagem ou Valor Fixo.
 - **Atenção:** Serviços do tipo **"entrega"** (coleta/entrega) **somente** podem utilizar o repasse do tipo **"porcentagem"**. 
