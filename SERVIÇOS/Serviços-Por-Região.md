@@ -163,7 +163,7 @@ Valor final da corrida: 10,37
 
 3- **Porcentagem Retorno Prestador**: Percentual a ser adicionado no valor da corrida, caso se enquadre na regra definida para Distância de Retorno do Prestador.
 
-4- **Distância Retorno Prestador**: Define a partir de quantos km totais de corrida será cobrada uma taxa de retorno do prestador (que será adicionada ao valor estimado da corrida).
+4- **Distância Retorno Prestador**: Define a partir de quantos km totais de corrida será cobrada uma taxa de retorno do prestador (que será adicionada ao valor estimado da corrida). **Atenção:** a cobrança de retorno sempre será recalculada ao final da corrida, baseada na distancia que foi realmente realizada pelo prestador, ou seja, se ele finalizar a corrida com um distancia inferior ao que foi definido no campo de retorno, o valor de retorno NÃO será cobrado do cliente, mesmo que tenha sido estimado inicialmente. Somente será cobrado, se o prestador finalizar com a distancia superior ao configurado.
 
 5- **Cobrar Retirada do Passageiro**: Indica se será cobrada a retirada do passageiro (de acordo com as regras e valores informados nos parâmetros relativos a essa cobrança).
 
