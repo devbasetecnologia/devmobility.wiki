@@ -68,7 +68,8 @@ Obs: Para um envio de e-mails massivo indicamos a contratação da plataforma tr
 
 - **Atenção:** Não existe tamanho exato definido. Porém, recomendamos que a imagem não seja muito grande (tanto em Dimensão, como em tamanho), e assim evitar que ela não seja "carregada" no e-mail enviado ao cliente. 
 - O ideal é que as **dimensões tenha aproximadamente 300x300 ou 400x400** (se for imagem quadrada). Se for uma imagem retangular, tente **evitar que ela passe essas dimensões** na altura, ou na largura.
-- **Além das dimensões, é muito importante evitar usar imagens "pesadas"**, ou seja, com muitos KB (KBytes) ou MB (MegaBytes), pois isso também pode causar demora ao carregar para o cliente. **Utilize imagens com poucos "KBs"** (KBytes). Veja imagens de exemplo abaixo: *(quadrada e retangular)*
+- **Além das dimensões, é muito importante evitar usar imagens "pesadas"**, ou seja, com muitos KB (KBytes) ou MB (MegaBytes), pois isso também pode causar demora ao carregar para o cliente. **Utilize imagens com poucos "KBs"** (KBytes). Veja imagens de exemplo abaixo: *(quadrada e retangular)*  
+- A texto da imagem enviada não pode ter "espaço" entre uma palavra e outra. Deve ser "tudo junto". Exemplo: não usar "imagem email.jpg", pois não vai funcionar, **precisa ser "imagememail.jpg" (tudo junto), assim funcionará.**
 
 <img src="./.attachments/image-61223a88-8bfe-4679-949f-3d946dd43e9e.png" width="250">  ...  <img src="./.attachments/image-7bdae762-8bb4-49a1-8cea-0a72ffb851a8.png" width="270">
 
