@@ -6,8 +6,11 @@ Preencha os campos com os seus dados:
 
 ![image](https://user-images.githubusercontent.com/73498763/152211568-fe339fa0-a10f-447c-8f6c-09ec2cc2f104.png)
 
+Segundo passo: 
+
 
 ![image](https://user-images.githubusercontent.com/73498763/152228289-c6950860-0f4a-4a53-97fe-ecbf9fad3f8f.png)
+
 
 ![image](https://user-images.githubusercontent.com/73498763/152228341-b8cf595c-f5a0-42c0-8f71-0de781e65940.png)
 
