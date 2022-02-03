@@ -50,6 +50,18 @@ Após contratar:
 Será cadastrado um totem para DevBase, com nossos dados, para realizarmos os testes necessários.  
 **Esse totem não será cobrado!**
 
+## Teste de Totem em nossa plataforma de testes DevMobility  
+
+Para fazer um teste com o totem em nossa base, é necessário nos informar um email para criarmos um login de acesso no app de totem (que você precisará baixar na loja android), e informar tambem o endereço exato de onde fará seus testes com o totem, pois o acesso será liberado somente nessa localização.
+Depois de criarmos, basta fazer download do app (conforme link abaixo) e logar com o email e senha (que informaremos).
+
+Link para baixar o app de teste:  
+https://play.google.com/store/apps/details?id=br.com.devbase.devmobility.totem  
+
+Além disso, você precisará acessar a base de teste do devmobility, baixar o app de prestador, fazer o cadastro como prestador, para conseguir realizar seus testes.
+Veja mais informações sobre a base de testes nesse link abaixo:  
+https://github.com/devbasetecnologia/devmobility/wiki/1.-Perguntas-Frequentes#ambiente-de-demonstra%C3%A7%C3%A3o-do-dev-mobility
+
 ## Funcionamento do Totem  
 
 - O Totem somente faz solicitações em que o tipo de pagamento fica em posse do prestador. Exemplo: dinheiro, "Maquininha do prestador", Pix do prestador.
