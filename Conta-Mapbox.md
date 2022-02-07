@@ -26,8 +26,8 @@ Após a criação da Conta você receberá um e-mail para validação da sua con
 
 
 
-Precisamos que nos envie a “Default Public Token” (copie e cole (onde está setinha de baixo) em um e-mail para suporte@devbase.com.br) juntamente com seu UserName, E-mail e Password.
-E também será necessário cadastrar um cartão de crédito para cobrança, caso sua utilização ultrapasse o limite gratuito (clique onde está a senha de cima) em View Billing.
+
+Será necessário cadastrar um cartão de crédito para cobrança, caso sua utilização ultrapasse o limite gratuito (clique onde está a senha de cima) em View Billing.
   Você será redirecionado para esta tela:
 
 ![image](https://user-images.githubusercontent.com/73498763/152228529-22d9b8dc-447d-41a5-9408-40dfbc9cd0ef.png)
