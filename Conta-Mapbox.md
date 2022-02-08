@@ -1,5 +1,6 @@
 ... passo a passo ... 
 
+URL: https://account.mapbox.com/auth/signup/
 
 Preencha os campos com os seus dados:
 (Obs: lembre se de armazenar os dados de username, e-mail e password utilizados para a criação da conta)
@@ -35,4 +36,9 @@ Será necessário cadastrar um cartão de crédito para cobrança, caso sua util
 Deslize a tela até o final...
 
 ![image](https://user-images.githubusercontent.com/73498763/152228582-a271c6ca-cb5c-4759-a61a-34c6f2248e73.png)
+
+Clique em “+ Add payment method” e insira os dados do seu cartão na tela abaixo:
+
+![image](https://user-images.githubusercontent.com/73498763/153062350-5d8f7370-9f3d-4ce5-bec8-b64eef44683c.png)
+
 
