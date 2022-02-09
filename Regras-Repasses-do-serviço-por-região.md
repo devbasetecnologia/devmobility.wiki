@@ -1,3 +1,5 @@
+Abaixo tem orientações sobre as regras de repasse, não se esqueça de verificar os outros itens sobre o serviço por região na página [Serviços por região, ou clique aqui](https://github.com/devbasetecnologia/devmobility/wiki/Servi%C3%A7os-Por-Regi%C3%A3o)  
+
 ## Regras Para Aplicar Repasse dos Valores
 
 Dentro do menu "Configurações > Serviços > Serviços por Região", é possivel configurar regras para aplicação de repasses diferentes dentro de uma mesma solicitação.
