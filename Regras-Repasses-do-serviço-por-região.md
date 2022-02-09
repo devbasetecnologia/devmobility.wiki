@@ -1,4 +1,4 @@
-Abaixo tem orientações sobre as regras de repasse, não se esqueça de verificar os outros itens sobre o serviço por região na página [Serviços por região, ou clique aqui](https://github.com/devbasetecnologia/devmobility/wiki/Servi%C3%A7os-Por-Regi%C3%A3o)  
+**Atenção**: Abaixo tem orientações apenas sobre as regras de repasse, não se esqueça de verificar os outros itens sobre o serviço por região na página dos ["Serviços por região", ou clique aqui para ser redirecionado.](https://github.com/devbasetecnologia/devmobility/wiki/Servi%C3%A7os-Por-Regi%C3%A3o)  
 
 ## Regras Para Aplicar Repasse dos Valores
 
