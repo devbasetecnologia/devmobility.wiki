@@ -2,7 +2,6 @@
 - [Bancos](#bancos)
 - [Tipo Pagamento](#tipo-pagamento)
   * [Relação de Tipos de pagamento](#relação-de-tipos-de-pagamento)
-- [Configurar Acertos](#configurar-acertos)
 - [Tipo de Pagamento Acerto](#tipo-de-pagamento-acerto)
 - [Periodicidade de Acerto](#periodicidade-de-acerto)
 - [Pagamentos Acerto](#pagamentos-acerto)
