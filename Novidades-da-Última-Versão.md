@@ -1,3 +1,4 @@
+- [**-Versão 5.3.***](#-versão-53)
 - [**-Versão 5.2.***](#-versão-52)
 - [**-Versão 5.1.***](#-versão-51)
 - [**-Versão 5.0.***](#-versão-50)
@@ -5,6 +6,45 @@
 - [**-Versão 4.3.2***](#-versão-432)
 - [**-Versão 4.3.1***](#-versão-431)
 - [**-Versão 4.3.***](#-versão-43)
+
+
+# **-Versão 5.3.*** 
+### **Novidades nesta versão - App prestador, App cliente e Painel Admin:**  
+- Correções gerais e Melhorias de performance;   
+- Navegação GPS na tela do aplicativo do prestador:  
+  **LEIA COM ATENÇÃO**   
+Atualmente ao iniciar uma corrida, o aplicativo do prestador envia a localização para um aplicativo de GPS, podendo o prestador escolher se tiver mais de um, dependendo de configuração.  
+Com esta versão, quando o motorista receber a corrida, receberá também a rota estimada e poderá segui-la sem sair do aplicativo. Isso certamente reduzirá as reclamações de recálculo de corridas, visto que o motorista poderá seguir a rota que o sistema estimou no momento do cálculo do valor, e não a rota sugerida pelo seu programa de GPS favorito (Google, Waze, etc).  
+**SUGESTÃO - RECOMENDAMOS FORTEMENTE:**  
+    1 - que a configuração **"Permite Informar Destino Depois"** ([Ver Documentação (Item 4)](https://github.com/devbasetecnologia/devmobility/wiki/Configura%C3%A7%C3%B5es-Sistema#checks-diversos)) seja Desmarcada, para que esta funcionalidade seja efetivamente positiva;  
+    2 - que os campos de **"Percentual Tolerância de Distância"** (20%) e **"Percentual Tolerância de Tempo"** (35%) sejam preenchidos com valores razoavelmente parecidos com os sugeridos ([Ver Documentação](https://github.com/devbasetecnologia/devmobility/wiki/Servi%C3%A7os-Por-Regi%C3%A3o#rec%C3%A1lculo-do-valor-da-corrida));  
+    3 - que em caso de destino informado incorretamente, o prestador solicite diretamente ao cliente a alteração de destino pelo aplicativo;  
+- Detecção de GPS Impreciso:  
+Durante a navegação, caso o aplicativo detecte imprecisão do GPS no dispositivo do prestador, a SETA da navegação no mapa será paralisada e um AVISO de GPS impreciso será exibido para o prestador durante a corrida.   
+Durante a finalização, utilizando algumas regras de verificação, o sistema poderá gravar uma informação de GPS Impreciso na solicitação, e será possível verificar esta informação no detalhe da solicitação pelo painel admin WEB.  
+Posteriormente esta informação será utilizada para mais melhorias em corridas finalizadas com GPS Impreciso;    
+- Correção de Cálculo para Maçaneta e Finalização Offline:   
+Passando a considerar as faixas de valor fixo ou faixas de valor entre cidades para corridas maçaneta da mesma forma que as corridas feitas via aplicativo cliente e Web;  
+- Correção na inserção de Endereços com caracteres especiais;    
+- Inclusão de teste de proximidade do prestador para iniciar a viagem (ao iniciar a viagem, se estiver mais distante da origem que a KM parametrizada, será gerado um alerta e uma mensagem para de confirmação para o prestador);    
+- Correção da tela BlackList;    
+- Inclusão de coluna de da Data/Hora Criação na lista de solicitações;   
+- Correção no cancelamento das solicitações, cujo cliente pagou saldo pendente;  
+- Gravação de simulação em rota maçaneta;  
+- Inclusão de margem fixa de correção de trajetos para evitar recálculos;  
+- Inclusão de tela de histórico de PIX nos apps de Cliente e Prestador;  
+- Inclusão de botão para abertura de ocorrências relacionadas a PIX;  
+- Botão para enviar mensagem por WhatsApp pela tela de Fale Conosco/SAC;  
+- Configuração (Menu > Configurações > Sistema) para não permitir cadastros com CNPJ para clientes e prestadores;  
+- Inclusão de indicador de agendamento assumido na lista de solicitações agendadas;  
+- Implementação o uso do Plus Code nos endereços das solicitações web;  
+- Implementação de pesquisa no PlacesDevBase se o usuário informar Plus Code;  
+- Implementação de botão de histórico de alterações do prestador na tela de cadastro;  
+- Implementação de botão de histórico de Saques Pagar.me do prestador na tela de cadastro;  
+- Implementação de botão para Remover ID do Recebedor (Pagar.me) do prestador na tela de cadastro;  
+- Implementação de botão para CAPTURAR pagamentos via cartão de crédito não autorizados na tela de detalhe da solicitação;  
+- Implementação de botão para ANULAR pagamentos via cartão de crédito não autorizados na tela de detalhe da solicitação (para resolver problema de pré-autorizações visíveis na fatura do cliente);    
+- Correção no desenho da rota no "ANALISAR ROTA NO MAPA" (situação que acontecia em alguns casos, mesmo quando GPS estava OK);  
 
 # **-Versão 5.2.*** 
 ### **Novidades nesta versão - App prestador, App cliente e Painel Admin:** 
