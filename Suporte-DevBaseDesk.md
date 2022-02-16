@@ -123,4 +123,4 @@ Suporte técnico é um serviço que presta assistência intelectual (conheciment
 Atividades operacionais, tais como:
 1 - Testes de cupons;
 2 - Configuração de serviços, preços, etc; (oferecemos ajuda no entendimento, fazer a configuração é responsabilidade do cliente);
-3 - ...
+3 - Análise de solicitações (com ou sem recálculo) sem que antes um problema seja indicado (recálculo não é problema);
