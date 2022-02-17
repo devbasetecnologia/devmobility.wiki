@@ -1,10 +1,6 @@
-- [<center>**Boas Práticas**</center>](#boas-práticas)
-
 
 ### **ATENÇÃO: O horário de atendimento do suporte é, de Segunda a Sexta-feira (exceto feriados), das 09:00 hrs às 18:00 hrs. (Horário de Brasília)**
-350">
 
-## <center>**Dúvidas**</center>
 
 ## <center>**Boas Práticas**</center>
 
