@@ -131,7 +131,7 @@ Essa configuração visa minimizar os casos de taxa que são aplicadas, quando o
 
 - **Distância mínima que o Prestador deve estar para Iniciar a Viagem:** Defina nesse campo a distância mínima (em "KMs") que o prestador deve estar do ponto de origem, para iniciar a corrida. Se ao iniciar a corrida, o prestador estiver acima da distância informada (ou seja, mais longe do local de embarque), será gerado uma ocorrência e um alerta na plataforma. Ex.: 0,30 são 300 metros "de tolerância" do local de embarque (ponto de origem da solicitação).  
 
-Exemplo de Alerta na plataforma:  
+**Exemplo de Alerta na plataforma, caso o prestador esteja "além" da distância informada:**  
 ![image](https://user-images.githubusercontent.com/73498763/155315755-1a6f15f0-0494-43a1-b727-105f02dba988.png)  
 
 
