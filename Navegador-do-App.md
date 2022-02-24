@@ -1,4 +1,4 @@
-Navegador Interno do APP - ("GPS" do app)
+## Navegador Interno do APP - ("GPS" do app)
 
 O sistema possui uma Navegador próprio dentro do App do prestador. Apesar de normalmente usarem o termo "GPS" do app, não se tratada de GPS, é apenas um navegador para facilitar, caso não queiram utilizar o navegadores tradicionais (ex.: Waze, Google Maps, outros).
 
