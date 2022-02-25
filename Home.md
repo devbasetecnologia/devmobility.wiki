@@ -1,4 +1,4 @@
-### **Atenção:** Próxima segunda e terça-feira (28/02/22 e 01/03/22), NÃO HAVERÁ EXPEDIENTE (carnaval). Voltaremos a atender na quarta-feira (02/03/22) no horário normal, das 09:00 às 18 hrs.
+### **Atenção:** Próxima segunda e terça-feira (28/02/22 e 01/03/22), NÃO HAVERÁ EXPEDIENTE (carnaval). Voltaremos a atender na quarta-feira (02/03/22) no horário normal, das 09:00 às 18:00 hrs.
 ### Obrigado pela compreensão.
 ### Att. Equipe DevBase.
 
