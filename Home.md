@@ -1,7 +1,3 @@
-### **Atenção:** Próxima segunda e terça-feira (28/02/22 e 01/03/22), NÃO HAVERÁ EXPEDIENTE (carnaval). Voltaremos a atender na quarta-feira (02/03/22) no horário normal, das 09:00 às 18:00 hrs.
-### Obrigado pela compreensão.
-### Att. Equipe DevBase.
-
 ## Bem vindo à Wiki do DevMobility!
 
 O **DevMobility** é um sistema com aplicativos Android e iOS, que pode ser utilizado para transporte de passageiros e para entregas, por diferentes tipos de veículos (motos, carros), oferecer produtos e serviços através de parcerias com distribuidoras de gás e água, com plataforma de publicidade integrada e muito mais.  
