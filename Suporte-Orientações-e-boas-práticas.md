@@ -1,5 +1,4 @@
-### **Atenção:** 
-### **O horário de atendimento do suporte é, de Segunda a Sexta-feira (exceto feriados), das 09:00 hrs às 18:00 hrs. (Horário de Brasília)**
+### **Atenção: O horário de atendimento do suporte é, de Segunda a Sexta-feira (exceto feriados), das 09:00 hrs às 18:00 hrs. (Horário de Brasília)**
 
 
 ## <center>**Boas Práticas**</center>
