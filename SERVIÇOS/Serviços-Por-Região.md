@@ -232,7 +232,7 @@ Caso o motorista cancele uma solicitação e esteja próximo do endereço de ori
 
 26.	**Percentual Tolerância de Tempo**: (ATENÇÃO: DEVE SER INFORMADO UM PERCENTUAL, Ex.: 10,00) Estabelece quanto "por cento" de minutos a corrida deve ultrapassar o tempo estimado inicialmente pelo sistema para que o seja efetuado o recálculo do componente valor tempo, no valor total da corrida. Ou seja, somente após ultrapassar o valor percentual informado, que será efetuado o recálculo. Se não for informado, o recálculo será efetuado normalmente.
 
-27.	**Valor Pré Calculado**: Se esse indicador for marcado, será cobrado do cliente sempre o valor que for exibido inicialmente no aplicativo. O valor jamais será recalculado, independentemente de qualquer outra configuração de tolerância ou afins. *(veja exceção mais abaixo)*
+27.	**Valor Pré Calculado**: Se esse indicador for marcado, será cobrado do cliente sempre o valor que for exibido inicialmente no aplicativo. O valor jamais será recalculado, independentemente de qualquer outra configuração de tolerância ou afins, **porém existem algumas exceções, como alteração de rota, ou adicionar paradas durante a corrida**. *(veja exceções mais abaixo)*
 
 - **Atenção:** O "Valor pré calculado", **não pode ser usado quando a opção "informar o destino depois" esteja marcada**. Pois o serviço com "valor pré calculado", utilizará o valor que foi estimado, conforme o destino informado na hora que é feita a solicitação. Se o passageiro marcar "Informar destino depois", não haverá destino informado, e com isso o valor da distância ficará "0" (zero).
   **Resumindo**, para o funcionamento correto do sistema, o admin precisa escolher:
