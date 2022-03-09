@@ -4,7 +4,7 @@ Nessa opção você consegue alterar a Política de privacidade e os Termos de u
 
 ![image](https://user-images.githubusercontent.com/73498763/157516662-96f20f59-2f25-4343-90f7-7e6b6080f380.png)
 
-Editando (onde a seta vermelha indica) irá aparecer o texto padrão que nós mesmo da DevBase fornecemos, você consegue alterar algumas palavras ou até mesmo colocar outro texto.
+Editando (onde a seta vermelha indica) irá aparecer o texto padrão que nós mesmo da DevBase fornecemos. Você consegue alterar algumas palavras ou até mesmo alterar o texto todo.
 
 
 
