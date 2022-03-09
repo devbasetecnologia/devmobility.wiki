@@ -1,6 +1,6 @@
 Essa opção você encontra em *Menu > Configurações > Política e Termos de uso*
 
-Nessa opção você consegue alterar a Política de privacidade e os Termos de uso dos apps (do motorista e do passageiro) 
+Nessa opção você consegue alterar a Política de privacidade e os Termos de uso dos apps (motorista/passageiro) 
 
 ![image](https://user-images.githubusercontent.com/73498763/157516662-96f20f59-2f25-4343-90f7-7e6b6080f380.png)
 
