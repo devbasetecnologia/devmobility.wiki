@@ -287,11 +287,6 @@ de 4,001 a 6,000 KM = R$ 15,00
 R: Sim, se tiver faixa de preços configurada e a corrida cair numa faixa da tabela, o sistema cobrará pelo valor definido na faixa. 
 Se não tiver, ou se não cair em uma faixa, o cálculo será por km e minuto;
 
-<img src="./.attachments/image-8635fbd5-60ef-4592-8aa6-d3bc9a07f8e4.png">
-
-32.	**Tipos de Pagamento**: Aqui devem ser selecionados quais tipos de pagamento são válidos para esse tipo de serviço, nesta filial/região.
-
-33.	**Gravar**: Este botão deve ser pressionado para confirmar qualquer alteração feita no cadastro.
 
 ## **Faixa Preço Cidade**
 
@@ -309,7 +304,16 @@ Se não tiver, ou se não cair em uma faixa, o cálculo será por km e minuto;
 
 39. **Valor Fixo**: Nesse campo é possivel definir um valor fixo para o trajeto entre as cidades escolhidas. Os valores definidos nos Serviços por Região, serão desconsiderados nesse caso.
 
-40. **Valor Adicional (Pedágio)**: Nesse campo é possivel definir um valor adicional para o trajeto entre as cidades escolhidas. Os valores definidos nesse campo serão adicionados ao valor final da corrida, conforme estipulado nos Serviços por Região. Esse é o campo ideal para definir valores como o Pedágio entre cidades.
+40. **Valor Adicional (Pedágio)**: Nesse campo é possivel definir um valor adicional para o trajeto entre as cidades escolhidas. Os valores definidos nesse campo serão adicionados ao valor final da corrida, conforme estipulado nos Serviços por Região. Esse é o campo ideal para definir valores como o Pedágio entre cidades.  
+
+## **Tipos de pagamento**
+
+<img src="./.attachments/image-8635fbd5-60ef-4592-8aa6-d3bc9a07f8e4.png">
+
+32.	**Tipos de Pagamento**: Aqui devem ser selecionados quais tipos de pagamento são válidos para esse tipo de serviço, nesta filial/região.
+
+33.	**Gravar**: Este botão deve ser pressionado para confirmar qualquer alteração feita no cadastro.
+
 
 41.	**Gravar**: Este botão deve ser pressionado para confirmar qualquer alteração feita no cadastro.
 
