@@ -94,7 +94,7 @@ Ao clicar no ícone correspondente a linha da Mapbox, será necessário informar
 
 
 - **HERE:**
-Ao clicar no ícone correspondente a linha da "api" HERE, será necessário informar os campos "WebserviceKey", "AppID" e "AppCode", com as chaves que foram geradas ao criar a conta no site da HERE pelo proprio administrador da plataforma. Após informar é necessário clicar em "Gravar" para salvar as informações dos campos que foram alterados/cadastrados. 
+Ao clicar no ícone correspondente a linha da "api" HERE, será necessário informar os campos "WebserviceKey", "AppID" e "AppCode" (Appcode não é obrigatório), com as chaves que foram geradas ao criar a conta no site da HERE pelo proprio administrador da plataforma. Após informar é necessário clicar em "Gravar" para salvar as informações dos campos que foram alterados/cadastrados. 
 
 <img src="./.attachments/image-56184651-962a-4162-93ab-edf596a780b1.png">  
 
