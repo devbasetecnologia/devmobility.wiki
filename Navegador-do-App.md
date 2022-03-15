@@ -8,5 +8,13 @@ Para que o prestador tem a opção no app dele, de "ativar / desativar" a funç�
 
 ![image](https://user-images.githubusercontent.com/73498763/155568384-96766cc9-dde8-44d7-8e93-d367958f7b79.png)  
 
-Com essa opção marcada, dentro do app do prestador aparecerá a opção "Mapa navegador do app" na tela de configurações (do app), sendo possivel "marcar" ou "desmarcar" (ativar/desativar).
+Com essa opção marcada, dentro do app do prestador aparecerá a opção "Mapa navegador do app" na tela de configurações (do app), sendo possível "marcar" ou "desmarcar" (ativar/desativar).
+
+- Caso o motorista não queira usar esse navegador, ele consegue desativar em Menu app > Configurações > Mapa Navegador app e desmarcar a opção 
+
+![image](https://user-images.githubusercontent.com/73498763/158402195-8cd83d72-367c-4618-a258-9065c9337bf0.png)
+
+Segue alguns prints de exemplo se a opção de navegador de mapa estiver marcada 
+
+
 
