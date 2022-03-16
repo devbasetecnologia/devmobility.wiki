@@ -8,9 +8,13 @@ Essa funcionalidade é liberada através da configuração de dois parâmetros n
 
 <img src="./.attachments/image-40452397-d0d4-4ea6-9704-108b843de36b.png">  
 
- - 1 - Inclui o serviço por região em questão na lista de serviços (categorias) que podem ser iniciados pelo aplicativo do prestador. Ex:  
+ - 1 - Inclui o serviço por região em questão na lista de serviços (categorias) que podem ser iniciados pelo aplicativo do prestador. Basta clicar no botão superior na tela do mapa **"Abrir Corrida"**. Veja prints de exemplo abaixo:  
 
-<img src="./.attachments/image-5cfede8d-3231-4e73-b193-03be93a241e0.png" width="250"> <img src="./.attachments/image-9c23c520-d79b-4fa8-a980-de2bccaafa7e.png" width="250">  
+<img src="./.attachments/image-5cfede8d-3231-4e73-b193-03be93a241e0.png" width="250">   
+
+Após clicar em "abri corrida", serão apresentados os serviços que ele pode utilizar para abrir uma corrida avulsa, conforme configurado pelo administrador na plataforma (em Serviços por Região, conforme explicado acima):  
+
+<img src="./.attachments/image-9c23c520-d79b-4fa8-a980-de2bccaafa7e.png" width="250">  
 
  - 2 - Possibilita que o prestador possa informar qual será o valor da corrida. Ex:  
 Check Desmarcado:  
