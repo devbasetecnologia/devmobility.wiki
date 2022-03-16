@@ -12,7 +12,7 @@ Essa funcionalidade é liberada através da configuração de dois parâmetros n
 
 <img src="./.attachments/image-5cfede8d-3231-4e73-b193-03be93a241e0.png" width="250">   
 
-Após clicar em "abri corrida", serão apresentados os serviços que ele pode utilizar para abrir uma corrida avulsa, conforme configurado pelo administrador na plataforma (em Serviços por Região, conforme explicado acima):  
+Após clicar em "Abrir corrida", serão apresentados os serviços que ele pode utilizar para abrir uma corrida avulsa, conforme configurado pelo administrador na plataforma (em Serviços por Região, conforme explicado acima):  
 
 <img src="./.attachments/image-9c23c520-d79b-4fa8-a980-de2bccaafa7e.png" width="250">  
 
