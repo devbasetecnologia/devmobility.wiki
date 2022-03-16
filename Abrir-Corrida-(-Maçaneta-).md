@@ -16,11 +16,11 @@ Após clicar em "Abrir corrida", serão apresentados os serviços que ele pode u
 
 <img src="./.attachments/image-9c23c520-d79b-4fa8-a980-de2bccaafa7e.png" width="250">  
 
- - 2 - Possibilita que o prestador possa informar qual será o valor da corrida. Ex:  
-Check Desmarcado:  
+ - 2 - A opção "Valor combinado", possibilita que o prestador possa informar qual será o valor da corrida, ou efetuar o calculo estimado.
+Abaixo tem um Exemplo com a opção **"Desmarcada"**:  
 <img src="./.attachments/image-d11a1099-69d8-4ca6-822e-3585baa2b09a.png" width="250">   
 
- - - Check Marcado: (com essa opção, o aplicativo oferece duas opções para o prestador: o botão **Calcular o valor** que calcula o valor da corrida de acordo com os parâmetros configurados no [Serviço por Região](/SERVIÇOS/Serviços-Por-Região), e o botão **Valor combinado**, que permite que o prestador informe um valor acordado com o cliente.  
+ - Já com a opção **"Marcada"**: o aplicativo oferece duas opções para o prestador: o botão **Calcular o valor** que calcula o valor da corrida de acordo com os parâmetros configurados no [Serviço por Região](/SERVIÇOS/Serviços-Por-Região), e o botão **Valor combinado**, que permite que o prestador informe um valor acordado com o cliente.  
 
 <img src="./.attachments/image-015dec12-ad6f-4f3f-8493-288f257e3952.png" width="250">  
 
