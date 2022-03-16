@@ -16,5 +16,15 @@ Com essa opção marcada, dentro do app do prestador aparecerá a opção "Mapa 
 
 Segue alguns prints de exemplo se a opção de navegador de mapa estiver marcada 
 
+- Chegada ao local de partida
+![image](https://user-images.githubusercontent.com/73498763/158662067-3f763bac-0407-42b5-a6fb-f403077959bf.png)
 
+- Inicio da viagem 
+![image](https://user-images.githubusercontent.com/73498763/158662559-bc08184e-7d67-4f26-8ba5-9ed296b78c51.png)
+
+
+- Durante a viagem 
+![image](https://user-images.githubusercontent.com/73498763/158662627-ef7ecc95-3d27-45de-b0e9-7c6cf4e7f7be.png)
+
+O botão para que a seta vermelha aponta serve para recentralizar o mapa, caso o prestador mova.
 
