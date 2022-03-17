@@ -118,10 +118,10 @@ Se o número de prestadores online nessa região e raio informado for menor do q
 
 ![image](https://user-images.githubusercontent.com/73498763/117462679-474fe080-af25-11eb-8442-946a9c43e641.png)  
 
-- **Cancelamento Distância que o Prestador Deve Andar Até Passageiro:** Informe nesse campo a distância em KMs, que o prestador deve se locomover em relação ao passageiro, para que a Taxa de cancelamento, por parte do passageiro, seja aplicada. O prestador precisa se locomover (percorrer) no mínimo a distância informada nesse campo, EM DIREÇÃO AO PASSAGEIRO, para que a taxa de cancelamento seja aplicada no passageiro, caso o passageiro cancele a solicitação.
-Caso o passageiro cancele, e o prestador não percorreu a distância informada (em sua direeção), a taxa não será aplicada.
-Essa configuração visa minimizar os casos de taxa que são aplicadas, quando o motorista "não foi até o passageiro", ou mesmo esteja demorando para ir até ele.
-Lembrando que o prestador precisar percorrer essa distância, em sentido ao ponto de origem (baseado no momento em que ele aceito), se ele não andar, ou andar "em sentido oposto" por exemplo, a taxa não será aplicada também.
+- **Cancelamento Distância que o Prestador Deve Andar Até Passageiro:** Informe nesse campo a distância em KMs, que o prestador deve se locomover em relação ao passageiro, para que a Taxa de cancelamento, por parte do passageiro, seja aplicada. O prestador precisa se locomover (percorrer) no mínimo a distância informada nesse campo, EM DIREÇÃO AO PASSAGEIRO, para que a taxa de cancelamento seja aplicada no passageiro, caso o passageiro cancele a solicitação.  
+Caso o passageiro cancele, e o prestador não percorreu a distância informada (em sua direeção), a taxa não será aplicada.  
+Essa configuração visa minimizar os casos de taxa que são aplicadas, quando o motorista "não foi até o passageiro", ou mesmo esteja demorando para ir até ele.  
+Lembrando que o prestador precisar percorrer essa distância, em sentido ao ponto de origem (baseado no momento em que ele aceito), se ele não andar, ou andar "em sentido oposto" por exemplo, a taxa não será aplicada também.  
 Atenção: Além disso, também deve ser considerado o TEMPO para aplicar a taxa no cliente, que é configurado dentro de cada serviço por região. Ou seja, o sistema considera o a DISTANCIA desse campo e o TEMPO do serviço por região, para aplicar (ou não) a taxa de cancelamento.
 
 
