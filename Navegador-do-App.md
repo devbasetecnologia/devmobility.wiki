@@ -53,11 +53,21 @@ O botão para que a seta vermelha aponta serve para recentralizar o mapa, caso o
 ![image](https://user-images.githubusercontent.com/73498763/158888974-0d917da8-0059-4621-a1fa-32f212e71b76.png)
 
 
+Aqui ele seleciona qual deseja usar 
+
+
 ![image](https://user-images.githubusercontent.com/73498763/158890293-82ef963d-c3b4-42a5-8f3d-3eed13269b22.png)
+
+
+Selecionando o mapa que ele deseja como mostramos na imagem acima, para poder acessar basta ele clicar no botão que a seta vermelha indica no exemplo abaixo.
 
 
 
 ![image](https://user-images.githubusercontent.com/73498763/158890362-d1ca91c9-b208-440d-bc7a-be8fa2008774.png)
+
+
+
+Após clicar no botão vai ser listado as opções que ele selecionou. 
 
 
 ![image](https://user-images.githubusercontent.com/73498763/158890429-dce785e6-9c2d-480a-a02d-17a75c32aa1c.png)
