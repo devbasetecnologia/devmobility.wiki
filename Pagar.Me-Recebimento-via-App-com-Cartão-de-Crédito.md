@@ -40,8 +40,8 @@ O sistema foi desenvolvido somente nessa versão (1.0), ele não funcionará com
 
 
 
-## **Após criar a conta, e enviar os documentos solicitados, o que devo fazer?**
-### R: **Apenas avisar a gente**, enviando um email com seu Login e senha para o suporte@devbase.com.br, para podermos configurar sua plataforma com os dados necessários.   
+## **Após criar a conta na Pagar.me, e enviar os documentos solicitados, o que devo fazer?**
+### R: **Apenas comunicar a DevBase por email**. Envie um email para o suporte@devbase.com.br, com o seu **Login e Senha** da conta pagar.me, para podermos verificar se a conta foi criada da forma correta e coletar as "chaves" (e outras informações necessárias) para configurar em sua plataforma.  
 
 
 Após sua conta estar criada, você pode acessá-la sempre que necessário utilizando o link abaixo, com seu login e senha (cadastrados no momento da criação da conta), tanto para verificar se a conta foi aprovada, como também para consultar e acompanhar os lançamentos:    
