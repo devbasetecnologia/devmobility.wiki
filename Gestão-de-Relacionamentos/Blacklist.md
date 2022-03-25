@@ -57,9 +57,9 @@ No aplicativo do Passageiro, quando ele avalia o Prestador com apenas uma estrel
 ## **No painel adiministrativo**
 
 
-- O administrador também consegue adicionar a essa lista negra acessando Menu > Gestão de relacionamentos > Black list 
+- O administrador também consegue adicionar a essa lista negra pelo painel acessando Menu > Gestão de relacionamentos > Black list 
 
-No print abaixo mostra os campos que precisão ser preenchidos 
+No print abaixo mostra os campos que precisaram ser preenchidos para que seja adicionado a lista 
 
 ![image](https://user-images.githubusercontent.com/73498763/160183626-0960f7c3-25bc-4bb1-adbb-0b486c03c228.png)
 
