@@ -41,6 +41,6 @@ Entendendo que toda sugestão de melhoria do produto é importante e deve ser an
 
 É por estas diferenças que empresas como a DevBase aproveitam sugestões e solicitações como uma fonte de entendimento das necessidades dos clientes ao invés de oferecer o serviço de desenvolvimento sob demanda.  
 
-# A Quem cabe decidir o que está sendo e o que ainda será feito  
+# A Quem cabe decidir OQUE e QUANDO será feito?
 
 Embora a sua solicitação seja importante para a DevBase, quem deverá decidir o momento ideal para o desenvolvimento das melhorias solicitadas será a equipe de desenvolvimento, que geralmente tem uma grande demanda de solicitações de melhorias, correções de possíveis problemas, e até mesmo de manutenção em termos de performance, processamento, armazenamento e tráfico de dados. No caso do DevMobility (sistema de mobilidade urbana) que exige altíssima disponibilidade e performance, questões que envolvem disponibilidade e performance são sempre prioridade sobre todas as outras solicitações de melhorias. 
