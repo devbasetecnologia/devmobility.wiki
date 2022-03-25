@@ -54,3 +54,30 @@ No aplicativo do Passageiro, quando ele avalia o Prestador com apenas uma estrel
 
 .
 .
+
+- O administrador também consegue adicionar a essa lista 
+
+
+![image](https://user-images.githubusercontent.com/73498763/160183626-0960f7c3-25bc-4bb1-adbb-0b486c03c228.png)
+
+
+1- Quem solicitou, cliente ou o prestador 
+
+2- Filtrar o cliente desejado 
+
+3- Filtrar o prestador desejado 
+
+4- Gravar, para que fique salvo na lista negra 
+
+
+![image](https://user-images.githubusercontent.com/73498763/160188820-0d31dab1-f41a-47ab-baf2-7dae3a817e85.png)
+
+
+
+
+
+
+
+
+
+
