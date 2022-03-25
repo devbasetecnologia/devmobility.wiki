@@ -54,6 +54,8 @@ No aplicativo do Passageiro, quando ele avalia o Prestador com apenas uma estrel
 
 .
 .
+## **Na Plataforma**
+
 
 - O administrador também consegue adicionar a essa lista negra acessando Menu > Gestão de relacionamentos > Black list 
 
