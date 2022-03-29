@@ -1,13 +1,13 @@
 # **Pagar Prestadores**
 
-Nesta tela é possível ver o valor necessário a pagar de cada Prestador, conforme filtrado no período selecionado. Para acessar esta tela basta ir no Menu **Profissionais > Financeiro Prestadores > Pagar Prestadores **.
+Nesta tela é possível ver o valor necessário a pagar de cada Prestador, conforme filtrado no período selecionado. Para acessar esta tela basta ir no Menu **Profissionais > Financeiro Prestadores > Pagar Prestadores Pagar.me**.
 
 
 ![image](https://user-images.githubusercontent.com/73498763/119893955-63d2ad80-bf12-11eb-8257-b16033e17e05.png)
 
 
 
-1- **Saldo EC BFPay:** É o Saldo do Estabelecimento Comercial BFPay que está disponível no momento.
+1- **Saldo:** .
 
 2- **Até:** A data final que o sistema utilizará para realizar o pagamento do prestador. 
 
