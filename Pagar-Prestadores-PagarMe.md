@@ -3,7 +3,7 @@
 Nesta tela é possível ver o valor necessário a pagar de cada Prestador, conforme filtrado no período selecionado. Para acessar esta tela basta ir no Menu **Prestadores > Financeiro Prestadores > Pagar Prestadores PagarMe**.
 
 
-![image](https://user-images.githubusercontent.com/73498763/119893955-63d2ad80-bf12-11eb-8257-b16033e17e05.png)
+![image](https://user-images.githubusercontent.com/73498763/160876513-40082384-5080-4b3a-b3a4-96299af64c6c.png)
 
 
 
