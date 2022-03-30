@@ -12,7 +12,7 @@ Algumas versões do android e de alguns aparelhos especificos, não vem com esse
 - Se o app estiver aberto (logado), mas não sendo exibido na tela (exemplo em "Segundo plano", ou "background", ou "minimizado"), o app NÃO exibirá a tela da chamada (justamente por não ter o "sobrepor"), e com isso chegará uma "notificação" que irá aparecer no "topo" da tela (como se fosse uma notificação "push") para avisar o motorista, e ele precisará clicar nessa "notificação" para que ele seja redirecionado a tela de "aceite" (ou recusa) da chamada recebida.
 - Ele não tem como "aceitar" ou "recusar" direto pela notificação, ela apenas avisa que chegou uma solicitação e redireciona se clicar (força a abertura do app) para a tela de aceite.
 
-- CAso o passageiro Cancele a solicitação que ja foi aceita pelo prestador, também será avisado por uma notificação (caso ele não esteja na tela), que funcionará da mesma forma do aceite, ao clicar na notificação, será redirecionado ao app com a informação de cancelamento por parte do cliente.
+- Caso o passageiro Cancele a solicitação que ja foi aceita pelo prestador, também será avisado por uma notificação (caso ele não esteja na tela), que funcionará da mesma forma do aceite, ao clicar na notificação, será redirecionado ao app com a informação de cancelamento por parte do cliente.
 - Chat tambem funcionará da mesma forma, caso o app não esteja sendo exibido na tela.
 
 Em Resumo, tudo que exige utilizar o "sobrepor", será feito através da "notificação" para esses celulares que não tem a função.
