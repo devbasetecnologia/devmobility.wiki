@@ -1,5 +1,5 @@
 Sobrepor é uma função do Android, é ele quem faz a função de sobrepor a outros apps quando a solicitação é recebida.  
-**NÃO TEM COMO CRIAR ISSO SE O ANDROID NÃO VIER COM O RECURSO DISPONIVEL NA SUA VERSÃO.**
+**NÃO TEM COMO CRIAR ISSO SE O ANDROID NÃO VIER COM O RECURSO DISPONIVEL NA SUA VERSÃO.**  
 Algumas versões do android e de alguns aparelhos especificos, não vem com esse recurso disponivel.
 
 - Android GO (é uma das Versões que não possui o recurso)
