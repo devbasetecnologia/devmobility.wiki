@@ -1,5 +1,7 @@
 Primeiramente precisamos deixar claro que o recurso de "Sobrepor" é uma função do Android, é ele quem faz a função de sobrepor a outros apps quando a solicitação é recebida.   
-Esse é um recurso/função essencial para o correto funcionamento do app, pois SEM ele, quando o motorista receber uma chamada (solicitação) e não estiver com a tela do app aberta e visivel no celular, o aparelho não irá sobrepor (trazer o aplicativo para frente) aos outros apps que possivelmente possam estar abertos, ou mesmo "minimizados". E com isso, o prestador NÃO saberá que chegou a solicitação no celular.   
+
+Esse é um recurso/função essencial para o correto funcionamento do app, pois SEM ele, quando o motorista receber uma chamada (solicitação) e não estiver com a tela do app aberta e visivel no celular, o aparelho não irá sobrepor (trazer o aplicativo para frente) aos outros apps que possivelmente possam estar abertos, ou mesmo "minimizados". E com isso, o prestador NÃO saberá que chegou a solicitação no celular.  
+ 
 **NÃO TEM COMO CRIAR ESSE RECURSO SE O ANDROID NÃO VIER COM O RECURSO DISPONIVEL NA SUA VERSÃO.**  
 Algumas versões do android e de alguns aparelhos especÍficos, não vem com esse recurso disponÍvel.
 
