@@ -25,4 +25,4 @@ Porém, como é um recurso essencial, o funcionamento em aparelhos que não poss
 - Caso o passageiro Cancele a solicitação que já foi aceita pelo prestador, também será avisado por uma notificação (caso ele não esteja na tela), que funcionará da mesma forma do aceite, ao clicar na notificação, será redirecionado ao app com a informação de cancelamento por parte do cliente.
 - Chat também funcionará da mesma forma, caso o app não esteja sendo exibido na tela.
 
-# **Em Resumo, tudo que exige utilizar o "sobrepor", será feito através da "notificação" para esses celulares que não tem a função.**
+## **Em Resumo, tudo que exige utilizar o "sobrepor", será feito através da "notificação" para esses celulares que não tem a função.**
