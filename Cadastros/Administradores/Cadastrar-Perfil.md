@@ -15,7 +15,7 @@ O sistema permite que sejam criados novos perfis de administrados da plataforma 
 Após cadastrar um novo perfil, ele já estará disponível para ser selecionado no cadastro de administrador, através do menu: Administradores.
 
 **Atenção:** Na tela de cadastro de administradores, além do campo "Perfil", existe também o campo "Tipo". Dependendo do perfil selecionado, o Tipo de administrador será ignorado.
-Por exemplo, o tipo pode ser sempre "master", **o sistema sempre vai respeitar as permissões cadastradas no perfil** e ignorar as permissões do campo "tipo".
+Por exemplo, o tipo pode ser sempre "master", **o sistema sempre vai respeitar as permissões cadastradas no perfil** e ignorar as permissões do campo "tipo".  
 **O TIPO MASTER, precisa obrigatoriamente ter um Perfil que contenha a Dashboard Liberada**. Pois é a tela inicial desse TIPO de administrador.
 
 ## **Tela para configuração de perfis e suas permissões** 
