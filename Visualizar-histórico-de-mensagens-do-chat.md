@@ -1,3 +1,5 @@
+## 1- Dentro do detalhe da solicitação
+
 Após entrar em **Ações > Detalhe**, aparecerá a opção "Visualizar Mensagens do Chat", como mostra no exemplo abaixo.
 
 ![image](https://user-images.githubusercontent.com/73498763/127922423-06c18953-fbd9-4f5f-bcc8-dff69160446c.png)
@@ -6,4 +8,8 @@ Ao clicar no ícone que está indicado com a seta irá aparecer as mensagens tro
 
 ![image](https://user-images.githubusercontent.com/73498763/127922740-3ee6dbee-70fc-4d13-b533-716c20f1446f.png)
  
-OBS: essa opção "Visualizar Mensagens do Chat" só aparecerá se tiver troca de mensagens entre o prestador e o passageiro, caso contrário não aparecerá essa opção.
+OBS: essa opção "Visualizar Mensagens do Chat" só aparecerá se tiver troca de mensagens entre o prestador e o passageiro, caso contrário não aparecerá essa opção.  
+
+## 2- Através do Relatório  
+
+Menu: Relatorios > Geração Excel > Opção 12 - Mensagens Chat Enviadas (Mostra as mensagens dos chats trocadas entre os passageiros, motoristas e administradores
