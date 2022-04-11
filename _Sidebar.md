@@ -130,8 +130,11 @@
 * **APP Cliente**   
 [Aguardando Prestador](https://github.com/devbasetecnologia/devmobility/wiki/Tela-Aguardando-Prestador-no-APP-Cliente)
 
-* **APP Prestador**     
+* **APP Prestador**       
 
+* **Relatórios** 
+[Relatório 1]  
+[Relatório 2]
 
 [EM DESENVOLVIMENTO - SEM PREVISÃO](https://github.com/devbasetecnologia/devmobility/wiki/EM-DESENVOLVIMENTO-(-SEM-PREVIS%C3%83O-)) 
 
