@@ -1,7 +1,7 @@
 ... passo a passo...
 
 
-URL: https://developer.here.com/?create=Freemium-Basic&keepState=true&step=account&cid=www.here.com-home_ribbon
+URL: https://developer.here.com
 
 Preencha os campos com os seus dados: (Obs: lembre se de armazenar os dados de e-mail e password utilizados para a criação da conta)
 
