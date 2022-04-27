@@ -164,3 +164,21 @@ A partir de 7 solicitações, o fator será "1,30". E assim por diante conforme 
 
 <img src="./.attachments/image-79f8e06a-75f1-471c-ad82-67b732ac5aa6.png" width="550">
 
+
+
+
+-É possível adicionar uma dinâmica em toda a cidade?
+
+Sim... você pode cadastrar uma Tarifa Dinâmica nessa região e não definir nenhum fator, após isso você vai para a tela de CALCULOS e escolhe um endereço "no centro da cidade" e um "raio" que abranja praticamente toda a cidade. 
+
+
+
+
+
+
+
+
+
+
+
+
