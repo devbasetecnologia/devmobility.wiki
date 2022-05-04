@@ -1,3 +1,5 @@
+## **ATENÇÃO: RECURSO INDISPONIVEL ATUALMENTE**
+
 ### **ORATRIX Orientações e Dúvidas com a integração Whatsapp**
 
 Mais detalhes sobre a integração e explicações, acesse o link: https://oratrix.com.br/devbase/
