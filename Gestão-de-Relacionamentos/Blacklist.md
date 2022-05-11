@@ -54,10 +54,11 @@ No aplicativo do Passageiro, quando ele avalia o Prestador com apenas uma estrel
 
 .
 .
-## **No painel adiministrativo**
+## **Cadastrar "cliente/prestador" na Blacklist pelo painel administrativo**
 
 
-- O administrador também consegue adicionar a essa lista negra pelo painel acessando Menu > Gestão de relacionamentos > Black list 
+- É possível o administrador adicionar clientes e prestadores na "lista negra" pelo painel administrativo caso queira.  
+Através do Menu: **"Gestão de relacionamentos > Black list"**   
 
 No print abaixo mostra os campos que precisaram ser preenchidos para que seja adicionado a lista 
 
