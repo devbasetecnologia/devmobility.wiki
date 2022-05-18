@@ -132,13 +132,8 @@ Valor final da corrida: 16,97
 Valor calculado pelo sistema: (4,00) + (2,5 * 1,05) + (5 * 0,75) = 10,375  
 Valor final da corrida: 10,37
 
-### Atenção: Para saber mais sobre os Repasses e as Regras, acesse a wiki [Regras de Repasses do serviço por região, ou clique aqui.](https://github.com/devbasetecnologia/devmobility/wiki/Regras-Repasses-do-servi%C3%A7o-por-regi%C3%A3o)  
+### Atenção: Para saber mais sobre os Repasses e as Regras, acesse a wiki [Regras de Repasses do serviço por região, ou clique aqui.](https://github.com/devbasetecnologia/devmobility/wiki/Regras-Repasses-do-servi%C3%A7o-por-regi%C3%A3o)    
 
-9- **Tipo de Repasse**: Define a modalidade de repasse de valor para a plataforma: Porcentagem ou Valor Fixo.
-- **Atenção:** Serviços do tipo **"entrega"** (coleta/entrega) **somente** podem utilizar o repasse do tipo **"porcentagem"**. 
-*Isso é necessário, pois uma solicitação de entrega pode ser realizada por mais de um prestador (ex.: Um prestador faz a coleta, e outro realiza a entrega), e assim o sistema consegue fazer o "rateio" entre os prestadores. Não é possível utilizar o valor fixo nesse caso.*
-  
-10- **Valor do Repasse**: Aqui é definido qual o valor do repasse. Funciona de acordo com o que foi definido no parâmetro Tipo de Repasse: se no campo Valor do Repasse estiver definido o valor 10, e no campo Tipo de Repasse estiver como Porcentagem, o repasse será 10% do valor total da corrida. Se Tipo de Repasse for Valor Fixo, o repasse será de 10 reais, independente do valor da corrida.
 **(Obs: também é possível configurar valores/percentuais de repasse adicionais nos cadastros de [Grupos](https://dev.azure.com/devbasetecnologia/cluber/_wiki/wikis/cluber.wiki/13/Grupos) e [Tipos de Pagamento](https://dev.azure.com/devbasetecnologia/cluber/_wiki/wikis/cluber.wiki/56/Menu-Financeiro?anchor=tipo-pagamento)**
 
 11- **Preço por Parada Adicional**: Define o valor a ser somado ao total da viagem para cada parada adicional além da primeira.
