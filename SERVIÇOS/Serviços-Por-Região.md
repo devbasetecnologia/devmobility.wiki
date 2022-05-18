@@ -146,7 +146,9 @@ Valor final da corrida: 10,37
 
 ### Atenção: Para saber mais sobre os Repasses e as Regras, acesse a wiki [Regras de Repasses do serviço por região, ou clique aqui.](https://github.com/devbasetecnologia/devmobility/wiki/Regras-Repasses-do-servi%C3%A7o-por-regi%C3%A3o)    
 
-**Obs: também é possível configurar valores/percentuais de repasse adicionais nos cadastros de [Grupos](https://github.com/devbasetecnologia/devmobility/wiki/Grupos) e [Tipos de Pagamento](https://github.com/devbasetecnologia/devmobility/wiki/Menu-Financeiro#tipo-pagamento)**    
+**Obs: também é possível configurar valores/percentuais de repasse adicionais nos cadastros de Grupos e Tipos de pagamentos. Veja wikis abaixo sobre essas duas opções:**  
+- **[Grupos](https://github.com/devbasetecnologia/devmobility/wiki/Grupos)**  
+- **[Tipos de Pagamento](https://github.com/devbasetecnologia/devmobility/wiki/Menu-Financeiro#tipo-pagamento)**    
 
 ![image](https://user-images.githubusercontent.com/73498763/169063855-ad79deea-fc8c-4874-ac04-b872c2bae8e1.png)  
 
