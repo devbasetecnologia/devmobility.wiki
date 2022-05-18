@@ -95,8 +95,7 @@ A seguir, será apresentada uma descrição detalhada de cada um dos parâmetros
 
 ## **Parâmetros para Cálculo do Valor da Corrida**
 
-<img src="./.attachments/image-68dbde86-694b-4f8f-870d-9cb716af772b.png">
-
+![image](https://user-images.githubusercontent.com/73498763/169061416-7a4ca949-c086-44b8-a857-d8d3fa317b64.png)  
 
 1- **Tarifa Mínima**: valor mínimo a ser cobrado do cliente em uma corrida. Caso o valor calculado pelo sistema seja inferior ao valor definido nesse parâmetro, será cobrado, ao invés disso, o valor da Tarifa Mínima. Essa tarifa não leva em consideração KMs rodados e nem KMs "mínimos" para ser aplicada, é apenas um valor mínimo para cobrar como "garantia". 
 - **Atenção:** a Tarifa Mínima é sempre a última verificação na hora do cálculo de uma solicitação. Ou seja, se a somatória da distância, tempo, parada adicional, etc, ficarem abaixo da tarifa mínima, o sistema cobrará o valor dela.
@@ -130,23 +129,33 @@ Valor final da corrida: 16,97
 
 **Viagem 2: 2,5 km, 5 minutos**.  
 Valor calculado pelo sistema: (4,00) + (2,5 * 1,05) + (5 * 0,75) = 10,375  
-Valor final da corrida: 10,37
+Valor final da corrida: 10,37  
+
+9- **Preço por Parada Adicional**: Define o valor a ser somado ao total da viagem para cada parada adicional além da primeira.
+- **Atenção:** o preço da parada adicional entra na somatória de distância, tempo, e demais itens. Ou seja, se essa somatória, ficar abaixo da tarifa mínima, o sistema cobrará o valor da tarifa minima. A parada adicional não será cobrada "a mais" se o valor da solicitação ficar abaixo da tarifa mínima.
+
+10- **Taxa Fixa**: Valor definido aqui também será adicionado ao valor total no cálculo do valor da viagem. Útil para adicionar valores como impostos, que será adicionado ao valor final do corrida, e consequentemente somado ao repasse da plataforma (se houver repasse configurado). O valor informado nesse campo será repassado totalmente para a plataforma, ou seja, não entrará no cálculo do valor do prestador.
+
+11- **Taxa Percentual**: Semelhante à Taxa Fixa, porém é um percentual a ser aplicado em cima do valor total da viagem (gerando um novo valor total) que será adicionado ao valor final do corrida, e consequentemente somado ao repasse da plataforma (se houver repasse configurado). O valor informado nesse campo será repassado totalmente para a plataforma, ou seja, não entrará no cálculo do valor do prestador.
+
+12- **Fator Valor Fixo Faixa de Preço Cidade**: Funciona como a Tarifa 2 sobre o valor fixo da Faixa de preço cidade. Fator multiplicador a ser aplicado sobre o "Valor Fixo Faixa de Preço Cidade" em horário noturno. Por ex, um fator de 1,13 aumentará esse valor fixo em 13%.
+
+13- **Fator Valor Adicional Faixa de Preço Cidade**: Funciona como a Tarifa 2 sobre o valor adicional da Faixa de preço cidade. Fator multiplicador a ser aplicado sobre o "Valor Adicional Faixa de Preço Cidade" em horário noturno. Por ex, um fator de 1,15 aumentará esse valor adicional em 15%.
+  
+## **Regras Para Aplicar Repasse dos Valores**
 
 ### Atenção: Para saber mais sobre os Repasses e as Regras, acesse a wiki [Regras de Repasses do serviço por região, ou clique aqui.](https://github.com/devbasetecnologia/devmobility/wiki/Regras-Repasses-do-servi%C3%A7o-por-regi%C3%A3o)    
 
-**(Obs: também é possível configurar valores/percentuais de repasse adicionais nos cadastros de [Grupos](https://dev.azure.com/devbasetecnologia/cluber/_wiki/wikis/cluber.wiki/13/Grupos) e [Tipos de Pagamento](https://dev.azure.com/devbasetecnologia/cluber/_wiki/wikis/cluber.wiki/56/Menu-Financeiro?anchor=tipo-pagamento)**
+**(Obs: também é possível configurar valores/percentuais de repasse adicionais nos cadastros de [Grupos](https://dev.azure.com/devbasetecnologia/cluber/_wiki/wikis/cluber.wiki/13/Grupos) e [Tipos de Pagamento](https://dev.azure.com/devbasetecnologia/cluber/_wiki/wikis/cluber.wiki/56/Menu-Financeiro?anchor=tipo-pagamento)**    
 
-11- **Preço por Parada Adicional**: Define o valor a ser somado ao total da viagem para cada parada adicional além da primeira.
-- **Atenção:** o preço da parada adicional entra na somatória de distância, tempo, e demais itens. Ou seja, se essa somatória, ficar abaixo da tarifa mínima, o sistema cobrará o valor da tarifa minima. A parada adicional não será cobrada "a mais" se o valor da solicitação ficar abaixo da tarifa mínima.
+![image](https://user-images.githubusercontent.com/73498763/169063855-ad79deea-fc8c-4874-ac04-b872c2bae8e1.png)  
 
-12- **Taxa Fixa**: Valor definido aqui também será adicionado ao valor total no cálculo do valor da viagem. Útil para adicionar valores como impostos, que será adicionado ao valor final do corrida, e consequentemente somado ao repasse da plataforma (se houver repasse configurado). O valor informado nesse campo será repassado totalmente para a plataforma, ou seja, não entrará no cálculo do valor do prestador.
 
-13- **Taxa Percentual**: Semelhante à Taxa Fixa, porém é um percentual a ser aplicado em cima do valor total da viagem (gerando um novo valor total) que será adicionado ao valor final do corrida, e consequentemente somado ao repasse da plataforma (se houver repasse configurado). O valor informado nesse campo será repassado totalmente para a plataforma, ou seja, não entrará no cálculo do valor do prestador.
+1- Ao definir a primeira regra ele funcionará valor da solicitação menor ou igual ao valor definido na regra.  
 
-14- **Fator Valor Fixo Faixa de Preço Cidade**: Funciona como a Tarifa 2 sobre o valor fixo da Faixa de preço cidade. Fator multiplicador a ser aplicado sobre o "Valor Fixo Faixa de Preço Cidade" em horário noturno. Por ex, um fator de 1,13 aumentará esse valor fixo em 13%.
+2- Ao definir a Segunda regra ele funcionará valor da solicitação maior que valor regra 1 e menor igual o valor regra 2.  
 
-15- **Fator Valor Adicional Faixa de Preço Cidade**: Funciona como a Tarifa 2 sobre o valor adicional da Faixa de preço cidade. Fator multiplicador a ser aplicado sobre o "Valor Adicional Faixa de Preço Cidade" em horário noturno. Por ex, um fator de 1,15 aumentará esse valor adicional em 15%.
-
+3- Caso não se "encaixe" em nenhuma das regras acima (ou não tenha regras definidas/preenchidas), será considerado o que estiver na "terceira" opção.  
 
 
 ## **Retirada/Retorno**
