@@ -9,8 +9,8 @@ Com a opção ativada nas configurações, ao finalizar a viagem, motorista pode
 Nesses casos, ao verificar a ocorrência o administrador pode alterar as informações de pagamento, fazendo com que o sistema altere as movimentações financeiras e inclua o valor faltante como saldo negativo para o cliente - função disponibilizada através do botão "Cliente Não Pagou Corretamente" na tela de detalhe da solicitação.   
   
 **Atenção:**   
-- **Esta opção somente é exibida quando o tipo de pagamento da solicitação for de Posse do Prestador (ex: dinheiro, máquina de cartão);**  
-- **Não é possivel utilizar essa função em corridas que o cliente tenha utilizado um "Cupom desconto".**  
+- **Esta opção somente é exibida quando o tipo de pagamento da solicitação for de "Posse do Prestador" (ex: dinheiro, máquina de cartão);**  
+- **Não é possível utilizar essa função em corridas que o cliente tenha utilizado um "Cupom desconto".**Caso isso ocorrerá, o acerto/ajustes, deverá ser feito direto pelo admin da plataforma.    
 
 
 Após finalizar a corrida o prestador terá que selecionar o campo de exemplo abaixo. 
