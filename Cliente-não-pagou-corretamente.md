@@ -10,7 +10,7 @@ Nesses casos, ao verificar a ocorrência o administrador pode alterar as informa
   
 **Atenção:**   
 - **Esta opção somente é exibida quando o tipo de pagamento da solicitação for de "Posse do Prestador" (ex: dinheiro, máquina de cartão);**  
-- **Não é possível utilizar essa função em corridas que o cliente tenha utilizado um "Cupom desconto".**Caso isso ocorrerá, o acerto/ajustes, deverá ser feito direto pelo admin da plataforma.    
+- **Não é possível utilizar essa função em corridas que o cliente tenha utilizado um "Cupom desconto".** Caso isso ocorrerá, o acerto/ajustes, deverá ser feito direto pelo admin da plataforma.    
 
 
 Após finalizar a corrida o prestador terá que selecionar o campo de exemplo abaixo. 
