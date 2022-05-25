@@ -30,37 +30,36 @@ Logo após você precisará clicar em "Continuar":
 ![image](https://user-images.githubusercontent.com/73498763/144919036-dc8f0e61-a70e-4365-9acb-ddde9e69ec4d.png)
 
 
-
-
-
+Após clicar em continuar, será necessário criar um aplicativo, como mostra no print abaixo. 
 
 ![image](https://user-images.githubusercontent.com/73498763/170334904-a8f27b84-f023-4727-83b7-d06d94e9baec.png)
 
-
+Selecione a opção "Consumidor" e após selecionar clique em "Avançar"
 
 ![image](https://user-images.githubusercontent.com/73498763/170335117-c88c53ae-973e-41c5-852b-cbd675c5b2a1.png)
 
-
+Nessa parte você irá adicionar o nome de seu app no campo "Nome de exibição" (pode ser alterado depois). Após adicionar o nome basta clicar em "criar aplicativo" 
 
 ![image](https://user-images.githubusercontent.com/73498763/170335362-349cc396-ed89-49b5-a661-bb0b50cb1cb1.png)
-
-
+ 
+Por segurança irá pedir para que confirme a sua senha durante o processo, basta confirmar e clicar em enviar. 
 
 ![image](https://user-images.githubusercontent.com/73498763/170335764-1912ee32-4265-4f3e-aa11-70c3e36d3114.png)
 
 
-
-
+Após isso clique em Funções > Funções 
 
 ![image](https://user-images.githubusercontent.com/73498763/170336081-eb86c1cd-2414-4bcf-bc98-caef435f12b2.png)
 
+Será direcionada para a tela onde irá nos adicionar como administrador.
 
 ![image](https://user-images.githubusercontent.com/73498763/170336440-bac82d93-f92f-4ed6-bca8-dcaadbeb099c.png)
 
-
+Basta pesquisar por "devbaseaplicativos" e selecionar a opção que será listada abaixo... após isso pode clicar em "Enviar", e o convite será enviado para a nossa equipe.
 
 ![image](https://user-images.githubusercontent.com/73498763/170336684-e3b94c75-44c9-4607-ac8b-bc77d7254c7f.png)
 
+Após isso basta nos avisar que o convite foi enviado, para darmos continuidade. 
 
 ![image](https://user-images.githubusercontent.com/73498763/170336848-d0302c32-0569-43bd-8d7c-f9794b79bc91.png)
 
