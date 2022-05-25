@@ -7,6 +7,7 @@ Para ativar essa opção, acesse o menu "Configurações > Sistema", e marque a 
 
 Com a opção ativada nas configurações, ao finalizar a viagem, motorista pode abrir ocorrência informando que não recebeu ou recebeu parcialmente o pagamento da solicitação.
 Nesses casos, ao verificar a ocorrência o administrador pode alterar as informações de pagamento, fazendo com que o sistema altere as movimentações financeiras e inclua o valor faltante como saldo negativo para o cliente - função disponibilizada através do botão "Cliente Não Pagou Corretamente" na tela de detalhe da solicitação.   
+  
 **Atenção:**   
 - **Esta opção somente é exibida quando o tipo de pagamento da solicitação for de Posse do Prestador (ex: dinheiro, máquina de cartão);**  
 - **Não é possivel utilizar essa função em corridas que o cliente tenha utilizado um "Cupom desconto".**  
