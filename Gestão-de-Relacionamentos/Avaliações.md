@@ -34,3 +34,17 @@ Em seguida, será exibida uma confirmação para a exclusão:
 
 Clicando no botão Confirmar, o registro será excluído e a Nota Média (do prestador ou do passageiro) será atualizada. Uma mensagem de confirmação será exibida:
 <img src="./.attachments/image-05660840-f357-4e22-9cb4-0e04228a4875.png">
+
+
+
+
+#Desabilitar a obrigatoriedade 
+
+
+Não é possível retirar a opção de avaliação, só é possível desabilitar a obrigatoriedade.
+
+-Você desabilita a obrigatoriedade em *Menu > Configurações > Sistema*
+
+![image](https://user-images.githubusercontent.com/73498763/170568012-d33d0d9c-e15a-43ab-90d6-a5873ca5982c.png)
+
+
