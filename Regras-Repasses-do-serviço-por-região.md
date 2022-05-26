@@ -18,9 +18,11 @@ Dentro do menu "Configurações > Serviços > Serviços por Região", é possive
 
 6- **"Valor da Solicitação até Regra 2"**: Igual ao valor da regra 1. Defina nesse o valor máximo que a solicitação deve ter, para que seja aplicado os valores de repasse conforme configurado nos campos anteriores (ao lado). Se a solicitação ficar nesse valor ou menos (porém acima da regra "1"), será aplicada a regra definida na regra 2.
 
-7- **"Tipo de Repasse"**: Aqui é definido tudo que estiver fora das regras acima, ou caso não tenha regras definidas, esse será utilizado. Defina aqui modalidade de repasse de valor para a plataforma: Porcentagem ou Valor Fixo.
+7- **"Tipo de Repasse"**: Aqui é definido tudo que estiver fora das regras informadas acima, ou **caso não tenha nenhuma regra definida**, esse campo deverá ser utilizado. Defina aqui modalidade de repasse de valor para a plataforma: Porcentagem ou Valor Fixo.
 
-8- **"Valor do Repasse"**: Aqui é definido qual o valor do repasse, quando estiver fora das regras acima, ou caso não tenha regras definidas. Funciona de acordo com o que foi definido no parâmetro Tipo de Repasse: se no campo Valor do Repasse estiver definido o valor 10, e no campo Tipo de Repasse estiver como Porcentagem, o repasse será 10% do valor total da corrida. Se Tipo de Repasse for Valor Fixo, o repasse será de 10 reais, independente do valor da corrida.
+8- **"Valor do Repasse"**: Aqui é definido qual o valor do repasse, quando estiver fora das regras informadas acima, ou **caso não tenha nenhuma regra definida**. Funciona de acordo com o que foi definido no parâmetro Tipo de Repasse: se no campo Valor do Repasse estiver definido o valor 10, e no campo Tipo de Repasse estiver como Porcentagem, o repasse será 10% do valor total da corrida. Se Tipo de Repasse for Valor Fixo, o repasse será de 10 reais, independente do valor da corrida.
+
+**Reforçando: Caso não queria utilizar regras, os campos sobre o repasse que devem ser utilizados são da "terceira linha" (campos 7 e 8), onde não há a informação de "regra". Não utilize os campos anteriores, pois podem não funcionar corretamente caso não seja informado uma regra (o valor para aplicar o repasse).**  
 
 # Orientações 
 
