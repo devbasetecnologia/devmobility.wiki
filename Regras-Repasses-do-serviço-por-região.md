@@ -22,7 +22,7 @@ Dentro do menu "Configurações > Serviços > Serviços por Região", é possive
 
 8- **"Valor do Repasse"**: Aqui é definido qual o valor do repasse, quando estiver fora das regras informadas acima, ou **caso não tenha nenhuma regra definida**. Funciona de acordo com o que foi definido no parâmetro Tipo de Repasse: se no campo Valor do Repasse estiver definido o valor 10, e no campo Tipo de Repasse estiver como Porcentagem, o repasse será 10% do valor total da corrida. Se Tipo de Repasse for Valor Fixo, o repasse será de 10 reais, independente do valor da corrida.
 
--**Reforçando: Caso não queria utilizar regras, os campos sobre o repasse que devem ser utilizados são da "terceira linha" (campos 7 e 8), onde não há a informação de "regra". Não utilize os campos anteriores, pois podem não funcionar corretamente caso não seja informado uma regra (o valor para aplicar o repasse).**  
+- **Reforçando: Caso não queria utilizar regras, os campos sobre o repasse que devem ser utilizados são da "terceira linha" (campos 7 e 8), onde não há a informação de "regra". Não utilize os campos anteriores, pois podem não funcionar corretamente caso não seja informado uma regra (o valor para aplicar o repasse).**  
 
 # Orientações 
 
