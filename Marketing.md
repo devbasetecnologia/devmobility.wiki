@@ -1,4 +1,6 @@
-## Submenus do menu Marketing
+## Submenus do menu Marketing  
+
+Clique sobre os links abaixo para ver as orientações de cada item do menu "Marketing":  
 
 - [Alerta de Notificações](https://github.com/devbasetecnologia/devmobility/wiki/Alerta-de-Notifica%C3%A7%C3%B5es)  
 -- [Central de Alertas e seus tipos](https://github.com/devbasetecnologia/devmobility/wiki/Central-de-Alertas-e-seus-Tipos)
