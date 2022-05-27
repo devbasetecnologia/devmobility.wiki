@@ -30,7 +30,9 @@ Através do painel do administrador, no menu **Prestador> Listar** utilize os fi
 Escolha o Tipo de pagamento desejado (não é possível realizar um pagamento por cartão de crédito no painel do administrador), o valor e a operação. Para **ADICIONAR** um saldo a prestador, escolha a operação **Adicionar ao Saldo**.
 Após gravar o prestador terá este valor adicionado ao seu saldo.   
 
-![image](https://user-images.githubusercontent.com/73498763/170776052-167e94d1-2b3b-4c74-9aac-cecc4d7919d7.png)  
+ 
+![recarga](https://user-images.githubusercontent.com/73498763/170776339-19e67603-eef8-4dad-9bd8-97a4600018ee.gif)
+ 
 
 Caso o saldo esteja negativo anteriormente, a tela irá trazer automaticamente a operação preenchida como **Adicionar ao Saldo** e o valor suficiente para **zerar** o saldo, podendo ser alterado para o valor que o administrador desejar
 
