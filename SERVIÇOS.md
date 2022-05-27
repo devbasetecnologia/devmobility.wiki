@@ -6,7 +6,7 @@
 
 A tela **Serviços** existe para cadastrar todos os tipos de serviços que estarão disponíveis em sua plataforma.
 Nesta tela é possivel além de cadastrar novos tipos de serviços, também alterar os tipos já existentes.
-*É importante ressaltar que essa tela se trata dos tipos de serviços, posteriormente é necessário configurar esses serviços dentro de cada região. Caso já tenha executado as orientações abaixo, e queira saber mais sobre os [Serviços por Região, clique aqui.](/SERVIÇOS/Serviços-Por-Região)*
+*É importante ressaltar que essa tela se trata dos tipos de serviços, posteriormente é necessário configurar esses serviços dentro de cada região. Caso já tenha executado as orientações abaixo, e queira saber mais sobre os [Serviços por Região, clique aqui.](https://github.com/devbasetecnologia/devmobility/wiki/Servi%C3%A7os-Por-Regi%C3%A3o)*
 
 O caminho para acessar essa tela é: **Configurações > Serviços > Serviços**
 
