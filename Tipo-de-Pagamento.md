@@ -4,7 +4,8 @@
 Através do menu **Financeiro > Tipo de Pagamento**, é possível configurar quais são os tipos de pagamento aceitos pelo sistema para a realização de solicitações.
 Ao acessar a função, será apresentada uma tela em modo de inclusão de novo registro, com todos os campos em branco:
 
-<img src="./.attachments/image-3c422be8-7742-42a5-b190-4a39e5861e2e.png">
+![image](https://user-images.githubusercontent.com/73498763/170780390-ad96535e-9b41-420c-9528-ad6fa11d21f1.png)
+
 
 1- **Descrição:** A Descrição aparecerá no aplicativo indicando qual é a forma de pagamento.
 
@@ -30,9 +31,20 @@ Dessa forma a plataforma "deixará" de receber esse valor (no caso receberá "a 
 7- **Viagem:** Marque essa opção se esse tipo de pagamento será utilizado para solicitações do tipo "viagem".
 
 8- **Entrega:** Marque essa opção se esse tipo de pagamento será utilizado para solicitações do tipo "Entrega" (coleta x entrega). 
-- **Atenção:** se o tipo de pagamento for utilizado para entrega, ele não poderá utilizar a "Taxa Fixa", somente a "Taxa Percentual" (caso queira).
+- **Atenção:** se o tipo de pagamento for utilizado para entrega, ele não poderá utilizar a "Taxa Fixa", somente a "Taxa Percentual" (caso queira).  
 
-9- **Gravar:** Para incluir um novo registro, basta popular cada um dos campos, e **Gravar**.
+9- **Calcular retorno para pagamento:**  
+
+10- **Exibir Valor:** 
+
+11- **Exibir Valor do Prestador:**  
+
+12- **Permite prestador desabilitar:**  
+
+13- **Ícone:**  
+
+
+14- **Gravar:** Para incluir um novo registro, basta popular cada um dos campos, e **Gravar**.
 
 
 ## **Relação de Tipos de pagamento**
