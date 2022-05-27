@@ -9,7 +9,8 @@ Ao acessar a função, será apresentada uma tela em modo de inclusão de novo r
 
 1- **Descrição:** A Descrição aparecerá no aplicativo indicando qual é a forma de pagamento.
 
-2- **Taxa Fixa:** É um valor que será **repassado para a plataforma**, adicionalmente ao já configurado no serviço. Não pode ser utilizado em serviços do tipo "entrega".
+2- **Taxa Fixa:** É um valor que será **repassado para a plataforma**, adicionalmente ao já configurado no serviço. 
+**Não pode ser utilizado em serviços do tipo "entrega"**.  
 - **Atenção:** o valor informado nesse campo, **NÃO** será adicionado ao valor da corrida. Trata-se apenas do valor que será repassado para a plataforma, "a mais" do que o valor já configurado nos serviços que utilizem essa forma de pagamento. **O valor da corrida não será alterado.**
 - **Exemplo:** Uma corrida de **R$20,00** onde o repasse é de **25%**, O valor da corrida seria dividido em **R$15,00** para o prestador e **R$5,00** para a plataforma. Ao colocar uma taxa fixa de **R$2,00**, além dos **R$5,00**, a plataforma receberá mais **R$2,00**. Ficando **R$13,00** para o prestador e **R$7,00** para a plataforma.
 - O valor definido aqui é somado ao repasse que é feito para a plataforma. Caso queira que esse valor não seja repassado para a plataforma, e ao invés disso, seja "somado" ao valor do prestador, é necessário definir o valor como "negativo" (ex.: "-3,00"). 
