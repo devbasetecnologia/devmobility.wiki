@@ -10,13 +10,14 @@ O sistema possui um menu onde é possível realizar as configurações de vário
 
 ## **Submenus do menu "Configurações"**
 
-- Sistema: Tela para configurar inúmeras funcionalidades e parâmetros, que tem impacto a nível de sistema, verifique o tópico [**"Configurações Sistema"**](/Configurações/Configurações-Sistema), para mais informações.
+- Sistema: Tela para configurar inúmeras funcionalidades e parâmetros, que tem impacto a nível de sistema, verifique o tópico [**"Configurações Sistema"**](https://github.com/devbasetecnologia/devmobility/wiki/Configura%C3%A7%C3%B5es-Sistema), para mais informações.
 
-- Apis/Integrações: Sub-menu, exclusivo para configurar as API´s que fazem as integrações no sistema. Normalmente, essas configurações são realizadas pela equipe DevBase, e após cadastradas, essas informações não precisam ser alteradas. Verifique o tópico [**"Menu Config. APIs Integrações"**](/Configurações/Menu-Config.-APIs%2DIntegrações) para mais informações.
+- Apis/Integrações: Sub-menu, exclusivo para configurar as API´s que fazem as integrações no sistema. Normalmente, essas configurações são realizadas pela equipe DevBase, e após cadastradas, essas informações não precisam ser alteradas. Verifique o tópico [**"Menu Config. APIs Integrações"**](https://github.com/devbasetecnologia/devmobility/wiki/Menu-Config.-de-APIs-e-Integra%C3%A7%C3%B5es) para mais informações.
 
-- Serviços: A tela Serviços existe para cadastrar todos os tipos de serviços que estarão disponíveis em sua plataforma. Veja o tópico: [**"SERVIÇOS"**](/SERVIÇOS) e [**"Serviços Por Região"**](/SERVIÇOS/Serviços-Por-Região) para mais informações sobre os serviços. Além disso, nesse menu é possivel cadastrar a "Tarifa 2" para esses serviços, veja o tópico sobre [**"Agenda Tarifa 2"**](/Configurações/Agenda-Tarifa-2) para mais detalhes.
+- Serviços: A tela Serviços existe para cadastrar todos os tipos de serviços que estarão disponíveis em sua plataforma. Veja o tópico: [**"SERVIÇOS"**](https://github.com/devbasetecnologia/devmobility/wiki/SERVI%C3%87OS) e [**"Serviços Por Região"**](https://github.com/devbasetecnologia/devmobility/wiki/Servi%C3%A7os-Por-Regi%C3%A3o) para mais informações sobre os serviços. 
+Além disso, nesse menu é possível cadastrar a "Tarifa 2" para esses serviços, veja o tópico sobre [**"Agenda Tarifa 2"**](https://github.com/devbasetecnologia/devmobility/wiki/Agenda-Tarifa-2) para mais detalhes.
 
-- Tabela Dinâmica: Trata-se da configuração de precificação dinâmica, que permite que os preços sejam, conforme parametrizado. Veja os tópicos sobre: [**"Tabela Dinâmica   Cadastrar Tarifa"**](/Configurações/Tabela-Dinâmica-%2D-Cadastrar-Tarifa) e [**"Tabela Dinâmica   CÁLCULOS"**](/Configurações/Tabela-Dinâmica-%2D-CÁLCULOS), com mais informações sobre essas telas.
+- Tabela Dinâmica: Trata-se da configuração de precificação dinâmica, que permite que os preços sejam, conforme parametrizado. Veja os tópicos sobre: [**"Tabela Dinâmica   Cadastrar Tarifa"**](https://github.com/devbasetecnologia/devmobility/wiki/Tabela-Din%C3%A2mica-(-Cadastrar-Tarifa-)) e [**"Tabela Dinâmica   CÁLCULOS"**](https://github.com/devbasetecnologia/devmobility/wiki/Tabela-Din%C3%A2mica-(-C%C3%81LCULOS-)), com mais informações sobre essas telas.
 
 - Template de Mensagens: Tela onde é possível verificar e alterar se necessário, os templates de mensagens que são enviadas pelo sistema. Ex.: Recibo, Entregas, Sac, etc.
 
