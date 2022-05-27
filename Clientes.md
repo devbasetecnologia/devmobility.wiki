@@ -11,7 +11,7 @@ Menu destinado às funcionalidades e opções referente aos Clientes.
 
 Acesse o menu: "Clientes", e escolha o submenu desejado.
 
-- **Vincular Serviço por Região:** veja tópico sobre [Vincular Serviço X Cliente](/Clientes/Vincular-Serviço-X-Cliente)
+- **Vincular Serviço por Região:** veja tópico sobre [Vincular Serviço X Cliente](https://github.com/devbasetecnologia/devmobility/wiki/Vincular-Servi%C3%A7o-X-Cliente)
 
 .
 .
