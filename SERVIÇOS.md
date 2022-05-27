@@ -20,7 +20,7 @@ O caminho para acessar essa tela é: **Configurações > Serviços > Serviços**
 
 3- **Descrição**: Informe a descrição do novo tipo de Serviço que deseja cadastrar.
 
-4- **Tipo de Veículo**: Selecione nesse campo o tipo de veículo que será utilizado nesse serviço. O Tipo de veículo pode ser cadastrado em ["Veículos>Tipo"](/Cadastros/Veículos/Tipos-de-veículos).
+4- **Tipo de Veículo**: Selecione nesse campo o tipo de veículo que será utilizado nesse serviço. O Tipo de veículo pode ser cadastrado em ["Veículos>Tipo"](https://github.com/devbasetecnologia/devmobility/wiki/Tipos-de-ve%C3%ADculos).
 
 5- **Status**: Informe o status que esse Serviço está na plataforma, Ativo ou Inativo. Caso queira desabilitar temporariamente um tipo de serviço, basta acessar o tipo de serviço e marcar como "Inativo", não sendo necessário apagá-lo.
 
