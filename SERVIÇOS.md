@@ -41,17 +41,17 @@ O caminho para acessar essa tela é: **Configurações > Serviços > Serviços**
 
 9- **Viagem**: Marque essa opção se esse serviço será do tipo "Viagem". Trata-se do tipo tradicional, em que o cliente solicita uma corrida, de um ponto a outro, sendo possível fazer paradas adicionais caso necessário.
 
-10- **Entrega**: Marque essa opção se esse serviço será do tipo "Entrega". Trata-se do tipo de retirada de produtos, a "Coleta e Entrega", de um lugar a outro (ou outros caso necessário). Para mais informações, consulte [Serviço de Entregas, clicando aqui](/SERVIÇOS/Serviço-de-Entregas).
+10- **Entrega**: Marque essa opção se esse serviço será do tipo "Entrega". Trata-se do tipo de retirada de produtos, a "Coleta e Entrega", de um lugar a outro (ou outros caso necessário). Para mais informações, consulte [Serviço de Entregas, clicando aqui](https://github.com/devbasetecnologia/devmobility/wiki/Servi%C3%A7o-de-Entregas).
 
-11- **Venda de Produtos**: Marque essa opção se esse serviço será do tipo "Venda de Produtos". Trata-se do tipo de serviço utilizado para Vendas de itens, exemplo "Água e Gás". Para mais informações, consulte [Serviços de Vendas, clicando aqui](/SERVIÇOS/Serviços-de-venda-\(Ex:-Água-e-Gás\)).
+11- **Venda de Produtos**: Marque essa opção se esse serviço será do tipo "Venda de Produtos". Trata-se do tipo de serviço utilizado para Vendas de itens, exemplo "Água e Gás". Para mais informações, consulte [Serviços de Vendas, clicando aqui](https://github.com/devbasetecnologia/devmobility/wiki/Servi%C3%A7os-de-venda-(Exemplo-%C3%81gua-e-G%C3%A1s)).
 
 12- **Devolução de Objetos**: Marque essa opção se esse serviço será do tipo "Devolução de itens". Trata-se dos "Itens perdidos", em que o cliente esquece ou perde algum item no veículo durante uma corrida. Com esse tipo de serviço, o cliente consegue solicitar a devolução do item, diretamente através do histórico de corridas dentro do app do passageiro, basta consultar a corrida, solicitar a devolução do item (preencher um pequeno formulário).
 
 13- **Serviço Conveniado**: Marque essa opção se esse serviço será do tipo "Conveniado".
 Serviços conveniados são uma categoria especial de serviços, que possibilitam o uso de funcionalidades normalmente não disponíveis para os tipos de serviços convencionais.
-Um serviço conveniado pode ser vinculado a uma empresa cadastrada no sistema, ou pode ser associado diretamente aos clientes. Para mais informações, consulte [Serviços Conveniados, clicando aqui](/SERVIÇOS/Serviços-Conveniados).
+Um serviço conveniado pode ser vinculado a uma empresa cadastrada no sistema, ou pode ser associado diretamente aos clientes. Para mais informações, consulte [Serviços Conveniados, clicando aqui](https://github.com/devbasetecnologia/devmobility/wiki/Servi%C3%A7os-Conveniados).
 
-14- **Feminino**: Marque essa opção se esse serviço será do tipo "Feminino". Para mais informações, consulte [Serviço Feminino, clicando aqui](/SERVIÇOS/Serviço-Feminino).
+14- **Feminino**: Marque essa opção se esse serviço será do tipo "Feminino". Para mais informações, consulte [Serviço Feminino, clicando aqui](https://github.com/devbasetecnologia/devmobility/wiki/Servi%C3%A7o-Feminino).
 
 15- **Guincho**: Marque essa opção se esse serviço será do tipo "Guincho". 
 O sistema permite configurar serviços (categorias) específicos para guincho. Com isso é possível tratar os serviços de guinchos de forma parecida com os serviços de transporte de passageiros, mas com algumas diferenças que podem ser importantes para o atendimento deste tipo de serviço. Para mais informações, consulte [Serviços Modo Guincho, clicando aqui](/SERVIÇOS/Serviços:-Modo-Guincho).
