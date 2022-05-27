@@ -208,7 +208,7 @@ Obs: Antes de ativar essa validação, verifique se o cadastro no serviço Markt
 
 <img src="./.attachments/image-0c7bc219-a57a-4413-b8d0-00be7f55b677.png" width="250">
  
-16- **Avaliação Obrigatória:** Exige avaliação obrigatória após o término de uma solicitação. Esta opção está interligada e também utiliza a configuração "13" (***Qtde dias avaliação obrigatória***) dos [campos diversos](https://dev.azure.com/devbasetecnologia/cluber/_wiki/wikis/cluber.wiki/54/Configura%C3%A7%C3%B5es-Sistema?anchor=**campos-diversos**), veja mais acima;
+16- **Avaliação Obrigatória:** Exige avaliação obrigatória após o término de uma solicitação. Esta opção está interligada e também utiliza a configuração "13" (***Qtde dias avaliação obrigatória***) dos [campos diversos](https://github.com/devbasetecnologia/devmobility/wiki/Configura%C3%A7%C3%B5es-Sistema#campos-diversos), veja mais acima;
 
 17- **Exibe celular do cliente:** Durante uma chamada, através do detalhe da solicitação em andamento, permite ao motorista ter acesso ao número de telefone do passageiro (veja abaixo);
 
