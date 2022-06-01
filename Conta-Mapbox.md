@@ -25,9 +25,6 @@ Após a criação da Conta você receberá um e-mail para validação da sua con
 
 
 
-
-
-
 Será necessário cadastrar um cartão de crédito para cobrança, caso sua utilização ultrapasse o limite gratuito (clique onde está a senha de cima) em View Billing.
   Você será redirecionado para esta tela:
 
@@ -39,7 +36,10 @@ Deslize a tela até o final...
 
 Clique em “+ Add payment method” e insira os dados do seu cartão na tela abaixo:
 
-OBS: é necessário que adicione o cartão de crédito para darmos continuidade no projeto.
+É **necessário** que adicione o cartão de crédito para darmos continuidade no projeto.
+
+-Recomendamos que a conta seja feita com os mesmo dados do cartão de crédito que será utilizado, pois se for diferente pode ser que o Mapbox não aceite o cartão de crédito 
+
 
 ![image](https://user-images.githubusercontent.com/73498763/153062350-5d8f7370-9f3d-4ce5-bec8-b64eef44683c.png)
 
