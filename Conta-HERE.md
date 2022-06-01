@@ -38,7 +38,9 @@ Após verificar o e-mail você precisa confirmar os dados (e-mail, senha e regi�
 ![image](https://user-images.githubusercontent.com/73498763/157958951-dcb1c803-0fc3-43e2-8fb8-cde69dad3cb1.png)
 
 
-Após seguir os passos acima, você será direcionado para esta tela, onde é **Necessário** que adicione o cartão de crédito
+Após seguir os passos acima, você será direcionado para esta tela, onde é **Necessário** que adicione o cartão de crédito.
+
+-Recomendamos que a conta seja feita com os mesmo dados do cartão de crédito que será utilizado, pois se for diferente pode ser que o Here não aceite o cartão de crédito 
 
 
 Clique no botão "Add billing details" como mostra a seta vermelha 
