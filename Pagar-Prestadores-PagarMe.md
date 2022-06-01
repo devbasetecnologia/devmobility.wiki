@@ -1,6 +1,6 @@
 # **Pagar Prestadores pela "Pagar.me"**
 
-**Atenção: Função disponível somente para plataformas que utilizam o gateway de pagamento da PAGAR.ME e com o SPLIT ativo (divisão de valores entre plataforma e prestadores na pagar.me).**  
+- **ATENÇÃO: Função disponível somente para plataformas que utilizam o gateway de pagamento da PAGAR.ME e com o SPLIT ativo (divisão de valores entre plataforma e prestadores na pagar.me).**  
 
 Nesta tela é possível ver o valor necessário a pagar de cada Prestador, conforme filtrado no período selecionado. Para acessar esta tela basta ir no Menu **Prestadores > Financeiro Prestadores > Pagar Prestadores PagarMe**.
 
