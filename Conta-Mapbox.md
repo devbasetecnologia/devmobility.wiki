@@ -39,6 +39,8 @@ Deslize a tela até o final...
 
 Clique em “+ Add payment method” e insira os dados do seu cartão na tela abaixo:
 
+OBS: é necessário que adicione o cartão de crédito para darmos continuidade no projeto.
+
 ![image](https://user-images.githubusercontent.com/73498763/153062350-5d8f7370-9f3d-4ce5-bec8-b64eef44683c.png)
 
 
