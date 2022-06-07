@@ -2,6 +2,11 @@ Para ativar a opção de finalizar em modo "off-line", é necessário marcar a o
 
 ![image](https://user-images.githubusercontent.com/73498763/134245649-e97fa3be-995c-41f0-9c93-3bd459077368.png)  
 
+#**Informações importantes no uso do "finalizar off-line".**
+
+- Durante uma viagem, o app salva as coordenadas em um banco de dados do próprio aplicativo. Essas informações ficam no celular do motorista, e no final da viagem, o app utiliza essas coordenadas para realizar o recálculo, caso esteja off-line.
+- Lembrando que esse recálculo, depende da configuração do serviço por região.
+Por exemplo, se o serviço estiver usando a opção "Valor pré-calculado", o recálculo não será feito, e será cobrado o valor que foi estimado inicialmente, com já acontece em uma solicitação normalmente. Se estiver configurado a opção de recalcular no serviço por região, então será recalculado off-line também.  
 
 A opção de Finalizar off-line, permite que o prestador finalize a corrida mesmo estando sem internet. 
 
