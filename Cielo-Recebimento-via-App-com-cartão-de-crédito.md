@@ -16,7 +16,10 @@
 
 Obs: a conta deve ser criada a partir de um CNPJ, **contas de pessoa física podem não funcionar corretamente no sistema**.
 
-Obs: uma conta bancária deve ser vinculada à conta da Cielo, onde você irá receber o saldo das corridas que foram feitas no cartão de crédito. **Esta conta deverá estar vinculada ao CNPJ da sua conta Cielo**.
+Obs: uma conta bancária deve ser vinculada à conta da Cielo, onde você irá receber o saldo das corridas que foram feitas no cartão de crédito. **Esta conta deverá estar vinculada ao CNPJ da sua conta Cielo**.  
+
+**Atenção: Tipos de pagamento ou recarga via PIX ou Boleto NÃO estão disponíveis na plataforma com o gateway da CIELO.**
+Caso queira utilizar pagamentos via Pix (direto para a plataforma) e ou Boleto, necessário utilizar o outro gateway (Pagar.me).
 
 
 ## **Qual a taxa da Cielo?**
