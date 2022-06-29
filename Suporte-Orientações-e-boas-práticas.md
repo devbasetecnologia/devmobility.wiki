@@ -16,7 +16,7 @@
 **6 - E por favor, seja sempre cordial com a equipe de suporte. Afinal de contas, ela existe somente para te ajudar com dúvidas e problemas que possa ter. Antes de discordar de uma explicação sobre o funcionamento do sistema, lembre-se que se trata de uma pessoa treinada e capacitada para esclarecer sobre o funcionamento do sistema que você está utilizando, e que a forma como o sistema funciona não depende dela, nem de apenas um cliente, mesmo que o seu ponto de vista possa lhe parecer óbvio.**
 
 **7- A DevBase oferece suporte técnico de qualidade, com pessoal treinado e atendimento rápido.**  
-**Veja o significado de suporte técnico:**  
+- **Veja o significado de suporte técnico:**  
 Suporte técnico é um serviço que presta assistência intelectual (conhecimentos), tecnológica (manutenção: regulagens, calibrações, correções, atualizações de software etc.) e material a um cliente ou grupo de clientes, com o fim de solucionar problemas técnicos, portanto relacionados a produtos tecnológicos tais como telefones celulares, televisões, aparelhos de som, computadores e software.   
 **De maneira geral, o foco do serviço é ajudar o cliente a resolver problemas específicos de um produto/sistema, ao invés de fornecer treinamento, personalização ou qualquer outro serviço de suporte.**  
    
