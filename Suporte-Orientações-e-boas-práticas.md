@@ -17,8 +17,10 @@
 
 **7- A DevBase oferece suporte técnico de qualidade, com pessoal treinado e atendimento rápido.**  
 **Veja o significado de suporte técnico:**  
-Suporte técnico é um serviço que presta assistência intelectual (conhecimentos), tecnológica (manutenção: regulagens, calibrações, correções, atualizações de software etc.) e material a um cliente ou grupo de clientes, com o fim de solucionar problemas técnicos, portanto relacionados a produtos tecnológicos tais como telefones celulares, televisões, aparelhos de som, computadores e software. De maneira geral, o foco do serviço é ajudar o cliente a resolver problemas específicos de um produto/sistema, ao invés de fornecer treinamento, personalização ou qualquer outro serviço de suporte.   
-**O que o suporte técnico da DevBase não faz**  
+Suporte técnico é um serviço que presta assistência intelectual (conhecimentos), tecnológica (manutenção: regulagens, calibrações, correções, atualizações de software etc.) e material a um cliente ou grupo de clientes, com o fim de solucionar problemas técnicos, portanto relacionados a produtos tecnológicos tais como telefones celulares, televisões, aparelhos de som, computadores e software. 
+**De maneira geral, o foco do serviço é ajudar o cliente a resolver problemas específicos de um produto/sistema, ao invés de fornecer treinamento, personalização ou qualquer outro serviço de suporte.**  
+   
+# **O que o suporte técnico da DevBase não faz**  
 Atividades operacionais, tais como:  
 1 - Testes de cupons;  
 2 - Configuração de serviços, preços, etc; (oferecemos ajuda no entendimento, fazer a configuração é responsabilidade do cliente);  
