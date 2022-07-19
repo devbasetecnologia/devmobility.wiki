@@ -98,7 +98,8 @@ A seguir, será apresentada uma descrição detalhada de cada um dos parâmetros
 ![image](https://user-images.githubusercontent.com/73498763/169061416-7a4ca949-c086-44b8-a857-d8d3fa317b64.png)  
 
 1- **Tarifa Mínima**: valor mínimo a ser cobrado do cliente em uma corrida. Caso o valor calculado pelo sistema seja inferior ao valor definido nesse parâmetro, será cobrado, ao invés disso, o valor da Tarifa Mínima. Essa tarifa não leva em consideração KMs rodados e nem KMs "mínimos" para ser aplicada, é apenas um valor mínimo para cobrar como "garantia". 
-- **Atenção:** a Tarifa Mínima é sempre a última verificação na hora do cálculo de uma solicitação. Ou seja, se a somatória da distância, tempo, parada adicional, etc, ficarem abaixo da tarifa mínima, o sistema cobrará o valor dela.
+- **Atenção:** a Tarifa Mínima é sempre a última verificação na hora do cálculo de uma solicitação. Ou seja, se a somatória da distância, tempo, parada adicional, retirada, etc, ficarem ABAIXO da tarifa mínima, o sistema cobrará o valor dela (Tarifa minima).  
+- Lembre-se, os valores de Parada Adicional e Retirada, nunca são "somados" a tarifa mínima.  
 
 2- **Tarifa 2 Sobre Tarifa Mínima**: Fator multiplicador a ser aplicado sobre a tarifa mínima em horário noturno. Por ex, um fator de 1,15 aumentará a tarifa mínima em 15%
 
