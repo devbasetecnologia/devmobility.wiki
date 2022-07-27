@@ -39,15 +39,16 @@ Se logar com o mesmo usuário (totem) em outro app, vai desconectar do anterior.
 Esse app será sempre disponibilizado como internalTest, não será disponibilizado na Play Store. 
 Sempre que precisar instalar em algum celular/tablet, o cliente precisa nos informar o e-mail que está na conta google do aparelho para incluirmos na lista.
 
-O que precisa para utilizar:
+**O que precisa para utilizar:**
 - Tablet "Android".
 - Acima da versão "5.1".
 - Usar o tablet "em pé" (vertical).  
-- Recomendamos um tablet com pelo menos "2 Gb" de memória ram.
+- Recomendamos um tablet com pelo menos "2 Gb" de memória ram.  
+- Conexão com a internet (3g/4g/wi-fi).
 
 
 Após contratar:
-Será cadastrado um totem para DevBase, com nossos dados, para realizarmos os testes necessários.  
+Além do(s) totem(s) que você contratou, também será cadastrado um totem em sua plataforma para **DevBase**, com nossos dados, para realizarmos os testes necessários.  
 **Esse totem não será cobrado!**
 
 ## Teste de Totem em nossa plataforma de testes DevMobility  
