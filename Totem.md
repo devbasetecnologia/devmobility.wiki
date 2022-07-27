@@ -31,12 +31,12 @@ Autorizo e aceito a cobrança da taxa de customização de R$ 399,00 uma única 
 
 ## **Informações sobre o Totem:**
 
-Usamos as cores do app de passageiro como base, mas se achar necessário podemos alterar.
-É necessário cadastrar o usuário totem (Menu Cadastros > Totens) para logar no aplicativo.  
-O endereço do totem será usado como ponto de origem da solicitação criada e não é possível mudar pelo app durante a criação da solicitação. Após o login não é possível deslogar do app, então terá que reinstalar se precisar fazer isso. 
-Cada totem precisa do seu cadastro. 
+Usamos as cores do app de passageiro como base, mas se achar necessário podemos alterar.  
+É necessário cadastrar o usuário totem (Menu Cadastros > Totens) para logar no aplicativo.    
+O endereço do totem será usado como ponto de origem da solicitação criada e não é possível mudar pelo app durante a criação da solicitação. Após o login não é possível deslogar do app, então terá que reinstalar se precisar fazer isso.  
+Cada totem precisa do seu cadastro.   
 Se logar com o mesmo usuário (totem) em outro app, vai desconectar do anterior. 
-Esse app será sempre disponibilizado como internalTest, não será disponibilizado na Play Store. 
+Esse app será sempre disponibilizado como "internalTest" (teste interno na loja), não será disponibilizado na Play Store, ou seja, somente será possível baixar o app do totem através do link que disponibilizarmos. 
 Sempre que precisar instalar em algum celular/tablet, o cliente precisa nos informar o e-mail que está na conta google do aparelho para incluirmos na lista.
 
 **O que precisa para utilizar:**
