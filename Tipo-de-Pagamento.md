@@ -27,7 +27,7 @@ Dessa forma a plataforma "deixará" de receber esse valor (no caso receberá "a 
 5- **Ativo:** define se o tipo de pagamento aparecerá ou não como opção de pagamento.
 
 6- **Depende do Prestador:** Marcando essa opção, define se o pagamento aparece para todos os prestadores ou não.
-- Se este indicador **estiver marcado**, o tipo de pagamento estará disponível apenas para os prestadores que estiverem selecionados. Se **NÃO estiver marcado**, todos os prestadores terão este tipo de pagamento ativo.
+- Se este indicador **estiver marcado**, o tipo de pagamento estará disponível apenas para os prestadores que estiverem selecionados. Se **NÃO estiver marcado**, todos os prestadores terão este tipo de pagamento ativo (desde que ele esteja marcado/definido no serviço por região).
 
 7- **Viagem:** Marque essa opção se esse tipo de pagamento será utilizado para solicitações do tipo "viagem".
 
