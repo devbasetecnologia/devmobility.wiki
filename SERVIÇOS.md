@@ -10,6 +10,9 @@ Nesta tela é possivel além de cadastrar novos tipos de serviços, também alte
 
 O caminho para acessar essa tela é: **Configurações > Serviços > Serviços**
 
+![image](https://user-images.githubusercontent.com/73498763/182933861-fcc5bca1-a9db-47e5-b6f6-a62e14bb4eba.png)
+
+
 <img src="./.attachments/image-ec0a2dfd-a5a2-4c79-a51f-4ed104687a7a.png" width="200">
 
 <img src="./.attachments/image-f0f8dc99-e1e6-4265-9800-c2af17b1189b.png">
