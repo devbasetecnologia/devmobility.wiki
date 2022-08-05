@@ -10,23 +10,35 @@ Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/SR
 
 Trata-se do menu com os dados do usuário que está logado na plataforma. É possível alterar algumas dessas informações, como foto, email e senha. Veja imagem e explicações abaixo:
 
-<img src="./.attachments/image-700dd596-74a6-4c39-96a0-d3d51b774907.png">
+
+<!--Imagem do campo cadastro -->
+![image](https://user-images.githubusercontent.com/73498763/182980370-867f373b-991a-45a1-86c9-0165a6ccbc65.png)
+
 
 1- **Alterar Foto:** Para alterar a foto do perfil, basta clicar nessa opção e escolher a nova foto/imagem desejada.
 
 2- **Nome:** Nome do login usuário. Caso deseje é possível alterá-lo nesse campo.
-- **Atenção:** não é possível alterar o CNPJ informado.
+<!-- - **Atenção:** não é possível alterar o CNPJ informado. -->
 
-3- **E-mail:** E-mail do login. . Caso deseje é possível alterá-lo nesse campo.
+3- **Documento:** CNPJ do login usuário. Caso deseje é possível alterá-lo nesse campo.
 
-4- **Gravar:** Após alterar o "Nome" e/ou "e-mail", clique nesse botão para "Salvar" as alterações.
+4- **E-mail:** E-mail do login. . Caso deseje é possível alterá-lo nesse campo.
 
-5- **Alterar Senha:** Campos para alterar a senha, caso necessário. 
-- **Atenção:** é necessário **"clicar"** sobre o texto "Alterar senha", para que os campos sejam apresentados logo abaixo.
-<img src="./.attachments/image-6af5426b-bb80-44d3-bedb-aaebd08fad52.png">
+5- **Gravar:** Após alterar o "Nome", "Documento" e "e-mail", clique nesse botão para "Salvar" as alterações.
 
-6- **Nova senha:** Após clicar sobre o texto "Alterar senha", será apresentado o campo para digitar a nova senha que será utilizada. Após isso, basta redigitar a mesma senha no campo abaixo **"Confirma nova senha"**.
+6- **Alterar Senha:** Abre o um campos para alterar a senha, caso necessário.
 
-7- **Alterar Senha:** Após digitar a nova senha e confirmar nos campos acima, bastar clicar nesse botão para "Alterar a senha" definitivamente.
+
+<!-- Imagem do campo senha  -->
+![image](https://user-images.githubusercontent.com/73498763/182980588-ccdf07a7-4ba2-4bd2-85d3-6d7c06d118c1.png)
+
+
+7- **Senha Atual:** Digitar a senha atual cadastrada do usuário.
+
+8- **Nova Senha:** Campos para alterar uma senha nova, caso necessário.
+
+9- **Confirmar Senha:** Campo para confirmar a nova senha digitado acima.
+
+10- **Alterar Senha:** Após digitar a nova senha e confirmar nos campos acima, bastar clicar nesse botão para "Alterar a senha" definitivamente.
 
 
