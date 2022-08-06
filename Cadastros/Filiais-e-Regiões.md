@@ -38,7 +38,7 @@ Para cadastrar uma filial basta preencher os campos da imagem abaixo:
 Acesse o menu: "Cadastros > Regiões".
 <!--<img src="./.attachments/image-bc431a31-49cb-4aaa-8e7e-fbfc515bcaf4.png" width="200">-->
 
-    <!--Imagem do menu Região-->
+<!-- Menu Região -->    
 ![image](https://user-images.githubusercontent.com/73498763/183260737-83875742-2d1b-4368-be8a-8e07be9c820d.png)
 
 
@@ -47,19 +47,31 @@ Para criar uma região é necessário seguir os seguintes passos:
  - 2 - Selecionar uma filial para qual a região em questão deverá pertencer;  
  - 3 - Escreva um Fuso horário para a Região;
  - 4 - Definir ser será uma região atendida apenas por prestadores locais, coleta e entrega (veja explicação mais abaixo);
- - 5 - E finalmente clicar em "Gravar".
+ - 5 - Antes de gravar deve vincular uma cidade na região;
+ - 6 - Selecione um estado a qual a cidade que queira adicionar pertence;
+ - 7 - Escolha uma cidade para incluir na região;
+ - 8 - Clique no botão "Adicionar" para acrescentar a lista de cidades na região; 
+ - 9 - E finalmente clicar em "Gravar".
+ - 10 - Nesse Poup defina quais serviço que deseja replicar na região;
+<!--Gravar Região-->
+![image](https://user-images.githubusercontent.com/73498763/183263439-f949e0dd-95cb-4df9-8b20-4093282d995d.png)
+<!--Vincular Região/Cidade-->
+![image](https://user-images.githubusercontent.com/73498763/183263483-10f9c2d7-45ad-470c-812d-24f0c0b2c0af.png)
+<!--Serviço na Região-->
+![image](https://user-images.githubusercontent.com/73498763/183263697-c71cdfb4-6e0b-421a-af89-3618ea849ae9.png)
+
+
 
 **Atenção: uma cidade não pode estar cadastradas em duas regiões.**
  Caso tente incluir uma cidade que já foi cadastrada em uma outra Região, por segurança, o sistema não apresentará essa cidade.
 
 <!--<img src="./.attachments/image-44a4089d-b63d-44a3-96b1-3f8cd8a484ba.png">-->
 
-    <!--Imagem Gravar Região-->
-![image](https://user-images.githubusercontent.com/73498763/183261815-055c79ff-8d95-4724-bf97-33ca88e50e93.png)
 
 
 
-## **Região atendida exclusivamente por prestadores locais**
+
+## **Atendimento exclusivo por prestadores locais**
 
 Com esta opção marcada, quando houver uma solicitação em uma cidade da região, somente os prestadores aprovados para esta região serão chamados. Caso tenha algum prestador aprovado em outra região nesta cidade, e no raio de atendimento das chamadas ele será ignorado pelo sistema, até que ele seja o prestador mais próximo do endereço de origem de uma solicitação cujo destino seja a cidade para a qual está aprovado.
 
