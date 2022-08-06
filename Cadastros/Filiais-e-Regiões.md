@@ -110,7 +110,17 @@ Caso queira criar um novo serviço, verifique o tópico [SERVIÇOS (clique aqui)
 
 A partir dai, basta apenas configurar os serviços por região, conforme explicado no tópico [Serviços Por Região (clique aqui)](https://github.com/devbasetecnologia/devmobility/wiki/Servi%C3%A7os-Por-Regi%C3%A3o).
 
-Após a configuração dos [Serviços por Região](https://github.com/devbasetecnologia/devmobility/wiki/Servi%C3%A7os-Por-Regi%C3%A3o) seus valores e condições, é necessário aprovar os prestadores para atuarem nesta nova filial/região, através da tela **Menu > Prestadores > Listar > Aprovar >**, seguindo a ordem numérica conforme imagem abaixo ou seguindo a documentação específica de [Cadastro e Aprovação de Prestadores](https://github.com/devbasetecnologia/devmobility/wiki/Cadastro-e-Aprova%C3%A7%C3%A3o-de-Prestadores):
+Após a configuração dos [Serviços por Região](https://github.com/devbasetecnologia/devmobility/wiki/Servi%C3%A7os-Por-Regi%C3%A3o) seus valores e condições, é necessário aprovar os prestadores para atuarem nesta nova filial/região, através da tela **Menu > Prestadores > Listar:
+
+<!--MENU PRESTADRO/LISTAR -->
+![image](https://user-images.githubusercontent.com/73498763/183268018-793b6dfd-d808-4f2d-b87a-ae84537b76d4.png)
+
+Escolha o prestador que deseja aprovar e clique no botão "**Ações**" e escolha a opção **Aprovar/Detalhe**
+<!--BOTÃO AÇÃO -- >
+![image](https://user-images.githubusercontent.com/73498763/183268200-26f7d44d-ce7b-4508-afae-3f08d4bb72dd.png)
+
+
+Seguindo a ordem numérica conforme imagem abaixo ou seguindo a documentação específica de [Cadastro e Aprovação de Prestadores](https://github.com/devbasetecnologia/devmobility/wiki/Cadastro-e-Aprova%C3%A7%C3%A3o-de-Prestadores):
 
 
 <!--configuração na tela do prestador -->
