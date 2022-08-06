@@ -14,12 +14,24 @@ O sistema permite a configuração de uma ou várias filiais e regiões, possibi
 ## **Filial**
 
 Acesse o menu: "Cadastros > Filiais".
+<!-- Menu Filiais -->
+![image](https://user-images.githubusercontent.com/73498763/183254586-e90d6504-a630-494b-b2de-e74c7ec2d0eb.png)
 
-<img src="./.attachments/image-d240c558-0de8-46c6-ae80-4c46f7442545.png" width="200">
+<!--<img src="./.attachments/image-d240c558-0de8-46c6-ae80-4c46f7442545.png" width="200">-->
 
-Para criar uma filial basta informar um nome ou descrição para a filial que deseja criar:
-<img src="./.attachments/image-86bf80e1-ad3a-4390-8a2e-c50eecd1ae10.png">
+Para cadastrar uma filial basta preencher os campos da imagens abaixo:
 
+<!-- Criar filial-->
+![image](https://user-images.githubusercontent.com/73498763/183254870-889b0f94-0ae5-4dde-bcf1-f98437fbe418.png)
+
+<!--<img src="./.attachments/image-86bf80e1-ad3a-4390-8a2e-c50eecd1ae10.png">-->
+1- **Filial ID**: Numero de identificação referente a filial. (Criação automática).
+2- **Data Cadastro**: Dada do dia da criação do cadastro. (Criação automática).
+3- **Nome**: Campo em que cria ou altera o nome de uma filial.
+4- **Telefone**: Define um telefone para o cadastro que esteja alterando ou criando.
+5- **Email**: Cadastra ou altera um email para filial.
+6- **Gravar**: Grava a filial com os dados informado.
+7- **Cancelar**: Apaga os dados dos campo ou sai sem salvar quando estiver editando um filial.
 
 ## **Região**
 
