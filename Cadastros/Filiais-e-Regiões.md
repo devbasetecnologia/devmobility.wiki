@@ -75,7 +75,7 @@ Para criar uma região é necessário seguir os seguintes passos:
 
 Com esta opção marcada, quando houver uma solicitação em uma cidade da região, somente os prestadores aprovados para esta região serão chamados. Caso tenha algum prestador aprovado em outra região nesta cidade, e no raio de atendimento das chamadas ele será ignorado pelo sistema, até que ele seja o prestador mais próximo do endereço de origem de uma solicitação cujo destino seja a cidade para a qual está aprovado.
 
-**Exemplo:** O prestador "Fulano" aprovado para a região "Central de São Paulo", que contém apenas a cidade de São Paulo vai levar um cliente para Guarulhos, onde há a região "Central de Guarulhos" configurada, que está com a opção **Região atendida exclusivamente por prestadores locais** marcada. Enquanto o prestador fulano estiver em Guarulhos o sistema não irá enviar chamadas para ele, mesmo estando mais próximo dos endereços de origem das solicitações. Ele só será chamado caso seja o mais próximo do endereço de origem **E** o endereço de destino da solicitação seja para a "Central de São Paulo";
+**Exemplo:** O prestador "Fulano" aprovado para a região "Central de São Paulo", que contém apenas a cidade de São Paulo vai levar um cliente para Guarulhos, onde há a região "Central de Guarulhos" configurada, que está com a opção **Atendimento exclusivo por prestadores locais** marcada. Enquanto o prestador fulano estiver em Guarulhos o sistema não irá enviar chamadas para ele, mesmo estando mais próximo dos endereços de origem das solicitações. Ele só será chamado caso seja o mais próximo do endereço de origem **E** o endereço de destino da solicitação seja para a "Central de São Paulo";
 
 ## **Opções relacionadas a Coleta e Entrega**
 
@@ -88,7 +88,7 @@ Com esta opção marcada, quando houver uma solicitação em uma cidade da regi�
 - **"Atenção"**: caso queira que na região esteja disponibilizada ambos os serviços, marque os dois campos "Coleta e Entrega". 
 
 3- **Região entrega em qualquer endereço**: Se marcada, essa opção na região que **já esteja marcada com a opção "Coleta"**, tem o seguinte efeito:
-Caso habilitado, se uma solictação de entrega for feita nessa região de coleta, a entrega da solicitação poderá ser feita em qualquer endereço (sem validação da região de entrega).  
+Caso habilitado, se uma solicitação de entrega for feita nessa região de coleta, a entrega da solicitação poderá ser feita em qualquer endereço (sem validação da região de entrega).  
     Se a opção NÃO estiver marcada, só será possível fazer entregas para cidades que estejam associadas a essa região, desde que a opção "Entrega" esteja marcada.
 
 ![image](https://user-images.githubusercontent.com/73498763/118812996-16589f80-b885-11eb-889b-61b79ad643ae.png)
