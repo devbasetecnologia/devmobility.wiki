@@ -38,7 +38,7 @@ Para cadastrar uma filial basta preencher os campos da imagem abaixo:
 
 6- **Gravar**: Grava a filial com os dados informado.
 
-7- **Cancelar**: Apaga os dados dos campo ou sai sem salvar quando estiver editando um filial.
+7- **Cancelar**: Apaga os dados dos campos ou sai sem salvar quando estiver editando um filial.
 
 ## **Região**
 
@@ -104,7 +104,7 @@ Caso habilitado, se uma solicitação de entrega for feita nessa região de cole
 
 # **Replicação de Serviços**
 Quando uma região é criada, o sistema permite que escolha quais ou todos os serviços atuais sejam replicado para esta nova região, para facilitar o cadastro, bastando apenas a configuração dos valores e condições, sem necessidade de criar os registros "do zero".
-Quando um serviço novo é criado, essa mesma replicação também ocorre, porém é do serviço para todas as regiões existentes.
+Quando um serviço novo é criado, essa mesma escolha de replicação também ocorre, porém é do serviço para todas as regiões existentes.
 
 Caso queira criar um novo serviço, verifique o tópico [SERVIÇOS (clique aqui)](https://github.com/devbasetecnologia/devmobility/wiki/SERVI%C3%87OS).
 
