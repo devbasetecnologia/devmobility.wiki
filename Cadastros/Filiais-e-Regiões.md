@@ -121,9 +121,19 @@ Após a configuração dos [Serviços por Região](https://github.com/devbasetec
 ## **Administradores da Filial / Região**
 
 Após filial e região criadas, se necessário, é possivel criar o(s) usuário(s) administrador(es) que será(ão) responsável(is) por esta filial;
-É possível criar o(s) administrador(es) através do menu **Cadastros > Administradores**, preenchendo os campos como na imagem abaixo:
+É possível criar o(s) administrador(es) através do menu **Cadastros > Administradores**:
 
-<img src="./.attachments/image-e7c2bce2-2f0e-41bc-9f94-8f15c4f2d60a.png">
+<!--Menu Administrador -->
+![image](https://user-images.githubusercontent.com/73498763/183267356-42f792d5-72d3-416a-8330-19dd1cd21918.png)
+
+
+e preenchendo os campos como na imagem abaixo:
+
+<!--<img src="./.attachments/image-e7c2bce2-2f0e-41bc-9f94-8f15c4f2d60a.png">-->
+
+<!--CADASTRO ADMINISTRADOR PERFIL -->
+![image](https://user-images.githubusercontent.com/73498763/183267624-a64a74e3-ead1-4769-8156-678a01b1396f.png)
+
 
 Assim que o administrador for criado, receberá um e-mail para cadastrar uma senha e assim também poder acessar o painel web.
 
