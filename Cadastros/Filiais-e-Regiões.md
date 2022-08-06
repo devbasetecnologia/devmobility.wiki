@@ -25,6 +25,7 @@ Para cadastrar uma filial basta preencher os campos da imagem abaixo:
 ![image](https://user-images.githubusercontent.com/73498763/183254870-889b0f94-0ae5-4dde-bcf1-f98437fbe418.png)
 
 <!--<img src="./.attachments/image-86bf80e1-ad3a-4390-8a2e-c50eecd1ae10.png">-->
+
 1- **Filial ID**: Numero de identificação referente a filial. (Criação automática).
 2- **Data Cadastro**: Dada do dia da criação do cadastro. (Criação automática).
 3- **Nome**: Campo em que cria ou altera o nome de uma filial.
