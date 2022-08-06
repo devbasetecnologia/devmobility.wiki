@@ -34,6 +34,7 @@ Para cadastrar uma filial basta preencher os campos da imagem abaixo:
 6- **Gravar**: Grava a filial com os dados informado.
 7- **Cancelar**: Apaga os dados dos campo ou sai sem salvar quando estiver editando um filial.
 
+
 ## **Região**
 
 Acesse o menu: "Cadastros > Regiões".
@@ -44,16 +45,27 @@ Acesse o menu: "Cadastros > Regiões".
 
 
 Para criar uma região é necessário seguir os seguintes passos:
+
  - 1 - Informar um nome ou descrição para a região que deseja criar;
- - 2 - Selecionar uma filial para qual a região em questão deverá pertencer;  
+
+ - 2 - Selecionar uma filial para qual a região em questão deverá pertencer; 
+ 
  - 3 - Escreva um Fuso horário para a Região;
+
  - 4 - Definir ser será uma região atendida apenas por prestadores locais, coleta e entrega (veja explicação mais abaixo);
+
  - 5 - Antes de gravar deve vincular uma cidade na região;
+
  - 6 - Selecione um estado a qual a cidade que queira adicionar pertence;
+
  - 7 - Escolha uma cidade para incluir na região;
+
  - 8 - Clique no botão "Adicionar" para acrescentar a lista de cidades na região; 
- - 9 - E finalmente clicar em "Gravar".
- - 10 - Nesse Poup defina quais serviço que deseja replicar na região;
+
+ - 9 - E finalmente clicar em "Gravar";
+
+ - 10 - Nesse Poup defina quais serviço que deseja replicar na região.
+
 <!--Gravar Região-->
 ![image](https://user-images.githubusercontent.com/73498763/183263439-f949e0dd-95cb-4df9-8b20-4093282d995d.png)
 <!--Vincular Região/Cidade-->
