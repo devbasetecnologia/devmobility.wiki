@@ -19,7 +19,7 @@ Acesse o menu: "Cadastros > Filiais".
 
 <!--<img src="./.attachments/image-d240c558-0de8-46c6-ae80-4c46f7442545.png" width="200">-->
 
-Para cadastrar uma filial basta preencher os campos da imagens abaixo:
+Para cadastrar uma filial basta preencher os campos da imagem abaixo:
 
 <!-- Criar filial-->
 ![image](https://user-images.githubusercontent.com/73498763/183254870-889b0f94-0ae5-4dde-bcf1-f98437fbe418.png)
@@ -36,20 +36,28 @@ Para cadastrar uma filial basta preencher os campos da imagens abaixo:
 ## **Região**
 
 Acesse o menu: "Cadastros > Regiões".
+<!--<img src="./.attachments/image-bc431a31-49cb-4aaa-8e7e-fbfc515bcaf4.png" width="200">-->
 
-<img src="./.attachments/image-bc431a31-49cb-4aaa-8e7e-fbfc515bcaf4.png" width="200">
+    <!--Imagem do menu Região-->
+![image](https://user-images.githubusercontent.com/73498763/183260737-83875742-2d1b-4368-be8a-8e07be9c820d.png)
+
 
 Para criar uma região é necessário seguir os seguintes passos:
  - 1 - Informar um nome ou descrição para a região que deseja criar;
  - 2 - Selecionar uma filial para qual a região em questão deverá pertencer;  
- - 3 - Definir ser será uma região atendida apenas por prestadores locais, coleta e entrega (veja explicação mais abaixo);
- - 4 - Escolher um Estado, depois uma Cidade desse Estado, e clicar em "Adicionar";
+ - 3 - Escreva um Fuso horário para a Região;
+ - 4 - Definir ser será uma região atendida apenas por prestadores locais, coleta e entrega (veja explicação mais abaixo);
  - 5 - E finalmente clicar em "Gravar".
 
 **Atenção: uma cidade não pode estar cadastradas em duas regiões.**
  Caso tente incluir uma cidade que já foi cadastrada em uma outra Região, por segurança, o sistema não apresentará essa cidade.
 
-<img src="./.attachments/image-44a4089d-b63d-44a3-96b1-3f8cd8a484ba.png">
+<!--<img src="./.attachments/image-44a4089d-b63d-44a3-96b1-3f8cd8a484ba.png">-->
+
+    <!--Imagem Gravar Região-->
+![image](https://user-images.githubusercontent.com/73498763/183261815-055c79ff-8d95-4724-bf97-33ca88e50e93.png)
+
+
 
 ## **Região atendida exclusivamente por prestadores locais**
 
