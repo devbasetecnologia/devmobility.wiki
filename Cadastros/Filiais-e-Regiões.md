@@ -27,13 +27,18 @@ Para cadastrar uma filial basta preencher os campos da imagem abaixo:
 <!--<img src="./.attachments/image-86bf80e1-ad3a-4390-8a2e-c50eecd1ae10.png">-->
 
 1- **Filial ID**: Numero de identificação referente a filial. (Criação automática).
-2- **Data Cadastro**: Dada do dia da criação do cadastro. (Criação automática).
-3- **Nome**: Campo em que cria ou altera o nome de uma filial.
-4- **Telefone**: Define um telefone para o cadastro que esteja alterando ou criando.
-5- **Email**: Cadastra ou altera um email para filial.
-6- **Gravar**: Grava a filial com os dados informado.
-7- **Cancelar**: Apaga os dados dos campo ou sai sem salvar quando estiver editando um filial.
 
+2- **Data Cadastro**: Dada do dia da criação do cadastro. (Criação automática).
+
+3- **Nome**: Campo em que cria ou altera o nome de uma filial.
+
+4- **Telefone**: Define um telefone para o cadastro que esteja alterando ou criando.
+
+5- **Email**: Cadastra ou altera um email para filial.
+
+6- **Gravar**: Grava a filial com os dados informado.
+
+7- **Cancelar**: Apaga os dados dos campo ou sai sem salvar quando estiver editando um filial.
 
 ## **Região**
 
@@ -83,7 +88,7 @@ Com esta opção marcada, quando houver uma solicitação em uma cidade da regi�
 
 ## **Opções relacionadas a Coleta e Entrega**
 
-![image](https://user-images.githubusercontent.com/73498763/118811414-5cacff00-b883-11eb-9d57-44eddcf1f164.png)  
+![image](https://user-images.githubusercontent.com/73498763/183265783-34a07245-5fc6-41d4-8dd9-a5ad7d40c09e.png)  
 
 1- **Coleta**: Marque essa opção se essa região atenderá serviços do tipo de Entrega. Essa opção define apenas que ela estará disponível para "Coletas". Caso queira que ela atenda também para "Entrega", o campo ao lado também deve ser marcado. Veja explicação abaixo.
 
@@ -95,19 +100,23 @@ Com esta opção marcada, quando houver uma solicitação em uma cidade da regi�
 Caso habilitado, se uma solicitação de entrega for feita nessa região de coleta, a entrega da solicitação poderá ser feita em qualquer endereço (sem validação da região de entrega).  
     Se a opção NÃO estiver marcada, só será possível fazer entregas para cidades que estejam associadas a essa região, desde que a opção "Entrega" esteja marcada.
 
-![image](https://user-images.githubusercontent.com/73498763/118812996-16589f80-b885-11eb-889b-61b79ad643ae.png)
+![image](https://user-images.githubusercontent.com/73498763/183265981-639ea644-3360-4e1c-9a3e-7a6580156214.png)
 
 # **Replicação de Serviços**
-Quando uma região é criada, o sistema replica todos os serviços atuais para esta nova região, para facilitar o cadastro, bastando apenas a configuração dos valores e condições, sem necessidade de criar os registros "do zero".
-Quando um serviço novo é criado, essa replicação também ocorre, porém é do serviço para todas as regiões existentes.
+Quando uma região é criada, o sistema permite que escolha quais ou todos os serviços atuais sejam replicado para esta nova região, para facilitar o cadastro, bastando apenas a configuração dos valores e condições, sem necessidade de criar os registros "do zero".
+Quando um serviço novo é criado, essa mesma replicação também ocorre, porém é do serviço para todas as regiões existentes.
 
 Caso queira criar um novo serviço, verifique o tópico [SERVIÇOS (clique aqui)](https://github.com/devbasetecnologia/devmobility/wiki/SERVI%C3%87OS).
 
-A partir dai, basta apenas configurar os serviços por região, conforme explicado no tópido [Serviços Por Região (clique aqui)](https://github.com/devbasetecnologia/devmobility/wiki/Servi%C3%A7os-Por-Regi%C3%A3o).
+A partir dai, basta apenas configurar os serviços por região, conforme explicado no tópico [Serviços Por Região (clique aqui)](https://github.com/devbasetecnologia/devmobility/wiki/Servi%C3%A7os-Por-Regi%C3%A3o).
 
 Após a configuração dos [Serviços por Região](https://github.com/devbasetecnologia/devmobility/wiki/Servi%C3%A7os-Por-Regi%C3%A3o) seus valores e condições, é necessário aprovar os prestadores para atuarem nesta nova filial/região, através da tela **Menu > Prestadores > Listar > Aprovar >**, seguindo a ordem numérica conforme imagem abaixo ou seguindo a documentação específica de [Cadastro e Aprovação de Prestadores](https://github.com/devbasetecnologia/devmobility/wiki/Cadastro-e-Aprova%C3%A7%C3%A3o-de-Prestadores):
 
-<img src="./.attachments/image-fe976a11-0ae3-4e06-9816-6e3f3435eccf.png">
+
+<!--configuração na tela do prestador -->
+![image](https://user-images.githubusercontent.com/73498763/183267255-32361726-7445-4660-8679-a3644b383ac9.png)
+
+<!--<img src="./.attachments/image-fe976a11-0ae3-4e06-9816-6e3f3435eccf.png">-->
 
 ## **Administradores da Filial / Região**
 
