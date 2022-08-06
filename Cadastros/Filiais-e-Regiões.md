@@ -115,13 +115,12 @@ Após a configuração dos [Serviços por Região](https://github.com/devbasetec
 <!--MENU PRESTADRO/LISTAR -->
 ![image](https://user-images.githubusercontent.com/73498763/183268018-793b6dfd-d808-4f2d-b87a-ae84537b76d4.png)
 
-Escolha o prestador que deseja aprovar e clique no botão "**Ações**" e escolha a opção **Aprovar/Detalhe**
-<!--BOTÃO AÇÃO -- >
-![image](https://user-images.githubusercontent.com/73498763/183268289-f8f528a4-9ec6-4525-80a5-a94e30cbf32c.png)
+Escolha o prestador que deseja aprovar e clique no botão "**Ações**" e escolha a opção **Aprovar/Detalhe**.
 
+<!--BOTÃO AÇÃO -->
+![image](https://user-images.githubusercontent.com/73498763/183268489-b097f4c1-b0a8-48f5-acc7-046bc71e8fca.png)
 
-Seguindo a ordem numérica conforme imagem abaixo ou seguindo a documentação específica de [Cadastro e Aprovação de Prestadores](https://github.com/devbasetecnologia/devmobility/wiki/Cadastro-e-Aprova%C3%A7%C3%A3o-de-Prestadores):
-
+Seguindo a ordem numérica conforme imagem abaixo ou seguindo a documentação específica de [Cadastro e Aprovação de Prestadores](https://github.com/devbasetecnologia/devmobility/wiki/Cadastro-e-Aprova%C3%A7%C3%A3o-de-Prestadores)
 <!--configuração na tela do prestador -->
 ![image](https://user-images.githubusercontent.com/73498763/183267255-32361726-7445-4660-8679-a3644b383ac9.png)
 
