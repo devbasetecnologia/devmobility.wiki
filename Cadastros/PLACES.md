@@ -32,18 +32,23 @@ Basta clicar com o botão direito do mouse sobre o lugar deseja no mapa do googl
 
 Com essas informações, acesse o menu "Cadastros > Places".
 
-<img src="./.attachments/image-7fa41194-6d59-49eb-9573-37f25f5fd091.png">
+<!--MENU PLACES-->
+![image](https://user-images.githubusercontent.com/73498763/183305851-5eb3f8d5-0d28-4deb-85f2-a30675a5f9ec.png)
+<!--<img src="./.attachments/image-7fa41194-6d59-49eb-9573-37f25f5fd091.png">-->
 
 Após acessar essa tela, pesquise/procure o endereço desejado, e clique no ícone para "Editar" o registro (endereço) em questão, conforme exemplo abaixo.
+<!-- LISTA DE ENDEREÇO -->
+![image](https://user-images.githubusercontent.com/73498763/183306127-31a33d15-7a52-4b6c-95d5-ca8b7f5a090f.png)
+<!--<img src="./.attachments/image-eae98e08-fd60-456a-88da-2692248d8969.png">-->
 
-<img src="./.attachments/image-eae98e08-fd60-456a-88da-2692248d8969.png">
+Substituir a Latitude e Longitude "errada" pela informação "correta" (conforme pesquisado brevemente), Somente após isso clicar em "Gravar". Veja imagem exemplo abaixo.
+<!-- GRAVAR ENDEREÇO -->
+![image](https://user-images.githubusercontent.com/73498763/183306464-f9d55003-d4d6-4cd9-9236-2c0eef03e6fd.png)
+<!--<img src="./.attachments/image-5e387ff8-07df-4661-a090-606da6ca599a.png">-->
 
-Substituir a Latitude e Longitude "errada" pela informação "correta" (conforme pesquisado breveamente), e apagar as informações do campo "PlacesID" (deixar esse campo "em branco/vazio").
-Somente após isso clicar em "Gravar". Veja imagem exemplo abaixo.
 
-<img src="./.attachments/image-5e387ff8-07df-4661-a090-606da6ca599a.png">
-
-- **Importante:** SEMPRE que alterar uma "latitude e longitude" de um endereço, é necessário **"apagar" as informações do campo "Places ID" antes de clicar em "Gravar"**, caso contrário a informação não será alterada.
+<!-- CONTEUDO OBSOLETO-->
+<!-- - **Importante:** SEMPRE que alterar uma "latitude e longitude" de um endereço, é necessário **"apagar" as informações do campo "Places ID" antes de clicar em "Gravar"**, caso contrário a informação não será alterada.
 
 **Quando não devo apagar as informações do campo "Places ID"**
 
@@ -51,12 +56,5 @@ Se quiser apenas alterar o texto de um "endereço", por exemplo, apenas corrigir
 Basta alterar a informação do campo "Endereço" e clicar em "Gravar". 
 Nesse caso, **NÃO se deve apagar as informações do campo "PlacesID"**.
 
-<img src="./.attachments/image-2a077dc1-3f53-4093-8be5-a62146ac3843.png">
+<img src="./.attachments/image-2a077dc1-3f53-4093-8be5-a62146ac3843.png">-->
 
-
-
-
-
-
-
-.
