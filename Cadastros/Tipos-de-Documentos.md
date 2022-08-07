@@ -1,11 +1,9 @@
 - [**Tipos de Documentos**](#tipos-de-documentos)
 
-<!--Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/d9gL8PMCmtQ)-->
-Se preferir, [![Nome videos](https://img.youtube.com/vi/d9gL8PMCmtQ/1.jpg)](https://youtu.be/d9gL8PMCmtQ)
+Se preferir, [clique aqui para ver o vídeo sobre o assunto.](https://youtu.be/d9gL8PMCmtQ)
+<!--Se preferir, [![Nome videos](https://img.youtube.com/vi/d9gL8PMCmtQ/1.jpg)](https://youtu.be/d9gL8PMCmtQ)-->
 
-
-
-- **Atenção: Menu - "Cadastros - Tipos de Documentos"**
+- **Atenção: Menu - "Cadastros - Tipo de Documento"**
 <!-- MENU TIPO DE DOCUMENTOS -->
 ![image](https://user-images.githubusercontent.com/73498763/183312579-fbd7c751-9c74-4581-b538-1929ac335c81.png)
 
