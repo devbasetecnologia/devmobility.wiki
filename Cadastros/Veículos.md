@@ -13,13 +13,10 @@ Acesse o menu: "Cadastros > Veículos", e escolha o submenu desejado:
 
 - **Tipo:** veja tópico sobre [Cadastro e config. dos Tipos de veículos](https://github.com/devbasetecnologia/devmobility/wiki/Tipos-de-ve%C3%ADculos).
 
-.
+
 Se preferir, [clique aqui para ver o video Agrupamento.](https://youtu.be/8A0dCgPpPSE)
 
 Ou [clique aqui para ver o video sobre Tipo.](https://youtu.be/IAggBW01fq0)
 
-
-
-.
 
 
