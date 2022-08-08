@@ -8,11 +8,15 @@ O sistema permite que sejam cadastrados e configurados os tipos de veículos par
 
 **Para acessar essa tela, vá em "Cadastros > Veículos > Tipo".**
 
-<img src="./.attachments/image-548a76d9-0d4e-43e1-8d41-fe7fadb3a750.png" width="200">
+<!-- TIPOS VEÍCULOS > TIPO -->
+![image](https://user-images.githubusercontent.com/73498763/183325443-6004b746-c0af-4eca-8ac2-f2ab5f952e44.png)
+<!--<img src="./.attachments/image-548a76d9-0d4e-43e1-8d41-fe7fadb3a750.png" width="200">-->
 
 Após acessar esse menu, será apresentada uma tela conforme imagem abaixo, com as opções de incluir novos tipos de veículos, ou editar os existentes.
 
-<img src="./.attachments/image-872a146a-4145-47ff-87d4-fe76025cb32c.png">
+<!--GRAVAR TIPOS DE VEÍCULOS -->
+![image](https://user-images.githubusercontent.com/73498763/183327056-877fc23e-1dc5-437f-a9cb-9c4d239e77fe.png)
+<!--<img src="./.attachments/image-872a146a-4145-47ff-87d4-fe76025cb32c.png">-->
 
 1- **ID**: Número identificador, gerado automaticamente pelo sistema.
 
