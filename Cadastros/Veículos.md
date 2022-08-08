@@ -3,8 +3,9 @@
 # Veículos
 
 Menu destinado ao cadastro do Tipo e Agrupamento de Veículos.
-
-<img src="./.attachments/image-05bb8952-ba90-4392-83e6-ffe093961b6c.png" width="200">
+<!-- MENU VEICULOS -->
+![image](https://user-images.githubusercontent.com/73498763/183322109-dc0f2a43-e775-42a8-b564-01249fde9bff.png)
+<!--<img src="./.attachments/image-05bb8952-ba90-4392-83e6-ffe093961b6c.png" width="200">-->
 
 Acesse o menu: "Cadastros > Veículos", e escolha o submenu desejado:
 
