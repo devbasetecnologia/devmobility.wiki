@@ -10,14 +10,18 @@ Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/ds
 
 O sistema permite que sejam configurados os horários de entrega.
 
-Para acessar essa tela, vá em "Cadastros > Entregas > Horários de Entrega". 
+Para acessar essa tela, vá em "Cadastros > Entregas > Horários de Entrega".
 
-<img src="./.attachments/image-bb2a2ff6-606a-41aa-880e-6b773730b400.png" width="200">
+<!-- MENU HORÁRIO DE ENTREGA -->
+![image](https://user-images.githubusercontent.com/73498763/183542915-5433c691-f807-48f6-96f1-ac400a5c6551.png)
+<!--<img src="./.attachments/image-bb2a2ff6-606a-41aa-880e-6b773730b400.png" width="200">-->
 
 
 Após acessar esse menu, será apresentada uma tela conforme imagem abaixo, com as opções de gravar os horários de entrega, ou editar os existentes.
 
-<img src="./.attachments/image-3667cced-04ce-4e99-9e3a-5af4049beb12.png">
+<!-- GRAVAR AGENDA -->
+![image](https://user-images.githubusercontent.com/73498763/183542681-eb72defd-3fa6-4adb-b227-55e0fd787c07.png)
+<!--<img src="./.attachments/image-3667cced-04ce-4e99-9e3a-5af4049beb12.png">-->
 
 1- **Filial**: Informe a Filial desejada para cadastrar o horário de entrega.
 
