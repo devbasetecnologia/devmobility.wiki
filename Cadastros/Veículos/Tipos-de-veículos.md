@@ -62,7 +62,7 @@ Após acessar esse menu, será apresentada uma tela conforme imagem abaixo, com 
 <!--<img src="./.attachments/image-4fb46e8c-30ab-46ed-9d94-42b6e355394d.png">-->
 
 
-13- **Tipos de Veículos**: Esse campo mostra todos os Tipos de Veículos já cadastrados na plataforma, bem como seu status atual.
+13- **Lista de Tipos de Veículos**: Esse campo mostra todos os Tipos de Veículos já cadastrados na plataforma, bem como seu status atual.
 
 14- **Ativo?**: Essa coluna mostra se o tipo de veículo está com seu status atual Ativo (sim ou não).
 
