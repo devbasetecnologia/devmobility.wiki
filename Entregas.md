@@ -4,10 +4,12 @@
 
 Menu destinado às funcionalidades e opções referente a Entregas.
 
-<img src="./.attachments/image-957bd588-b509-4b02-9a97-a820317482ca.png" width="200">
+<!-- MENU ENTREGAS -->
+![image](https://user-images.githubusercontent.com/73498763/183540292-d66931f2-b05c-4277-836d-d70a375e90e4.png)
+<!--<img src="./.attachments/image-957bd588-b509-4b02-9a97-a820317482ca.png" width="200">-->
 
 Acesse o menu: "Cadastros > Entregas", e escolha o submenu desejado.
-Verifique os tópicos referente a esse menu, no indice ao lado (esquerdo), conforme assunto desejado
+Verifique os tópicos referente a esse menu, no índice ao lado (esquerdo), conforme assunto desejado
 
 - **Categoria Mercadoria:** veja tópico sobre [Categoria Mercadoria](https://github.com/devbasetecnologia/devmobility/wiki/Categoria-Mercadoria).
 
