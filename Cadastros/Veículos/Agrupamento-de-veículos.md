@@ -9,11 +9,15 @@ O sistema permite que sejam cadastrados e configurados os agrupamentos de veícu
 
 Para acessar essa tela, vá em "Cadastros > Veículos > Agrupamento".
 
-<img src="./.attachments/image-72681d3b-05bd-45c5-9b92-53ae1ade5fce.png" width="200">
+<!-- MENU AGRUPAMENTO -->
+![image](https://user-images.githubusercontent.com/73498763/183537354-af7925fa-56b2-4363-b1a4-432b003c9b88.png)
+<!--<img src="./.attachments/image-72681d3b-05bd-45c5-9b92-53ae1ade5fce.png" width="200">-->
 
 Após acessar esse menu, será apresentada uma tela conforme imagem abaixo, com as opções de gravar novos agrupamentos, ou editar os existentes.
 
-<img src="./.attachments/image-cbcee4ea-5c20-41b8-96e1-f4e96500ed7d.png">
+<!-- GRAVAR GRUPOS DE VEÍCULOS -- >
+![image](https://user-images.githubusercontent.com/73498763/183537846-8985f7e1-5bbc-4758-8022-82f732362029.png)
+<!--<img src="./.attachments/image-cbcee4ea-5c20-41b8-96e1-f4e96500ed7d.png">-->
 
 **As informações cadastradas nessa tela, são exatamente os tipos de Pedidos de entrega que são apresentados na primeira tela ao solicita um novo pedido.**
 
@@ -43,19 +47,23 @@ Após acessar esse menu, será apresentada uma tela conforme imagem abaixo, com 
 
 8- **Informa produtos**: Marque essa opção se deseja que esse tipo de agrupamento disponibilize os campos para informar os produtos que constarão no pedido de entrega. **Descrição, quantidade e valor.**
 
-9- **Produto Único**: Marque essa opção se deseja que esse tipo de agrupamento permita incluir um único produto por item na hora de solicitar um novo pedido de entrega.
+9- **Informa Documento Fiscal**: Campo destina para informar documento fiscal.
 
-10- **Ativo**: Marque essa opção para deixar esse tipo de agrupamento Ativo. Caso essa opção esteja desmarcada, esse agrupamento não será disponibilizado na hora de solicitar um novo pedido de entrega.
+10- **Produto Único**: Marque essa opção se deseja que esse tipo de agrupamento permita incluir um único produto por item na hora de solicitar um novo pedido de entrega.
 
-11- **Gravar**: Após informar todos os campos (ou alterar os desejados), clique no botão "Gravar" para salvar o agrupamento.
+11- **Ativo**: Marque essa opção para deixar esse tipo de agrupamento Ativo. Caso essa opção esteja desmarcada, esse agrupamento não será disponibilizado na hora de solicitar um novo pedido de entrega.
 
-12- **Agrupamentos**: Esse campo mostra todos os agrupamentos já cadastrados na plataforma, bem como seu status atual (Coluna "Ativo?"... sim ou não).
+12- **Gravar**: Após informar todos os campos (ou alterar os desejados), clique no botão "Gravar" para salvar o agrupamento.
+<!-- LISTA DE GRUPOS DE VEÍCULOS -->
+![image](https://user-images.githubusercontent.com/73498763/183538629-b0596c00-8f4c-4dd8-9774-55cc3286a684.png)
+ 
+13- **Lista de Agrupamentos de Veículos**: Esse campo mostra todos os agrupamentos já cadastrados na plataforma, bem como seu status atual (Coluna "Ativo?"... sim ou não).
 
-13- **Downloads**: Nesse ícone, é possível fazer o download da imagem que está sendo utilizada no agrupamento da linha correspondente.
+14- **Downloads**: Nesse ícone, é possível fazer o download da imagem que está sendo utilizada no agrupamento da linha correspondente.
 
-14- **Editar**: Caso queira alterar as informações, bem como a imagem, de um agrupamento, clique nesse ícone que representa uma "pequena caneta", na linha do agrupamento desejado.
+15- **Editar**: Caso queira alterar as informações, bem como a imagem, de um agrupamento, clique nesse ícone que representa uma "pequena caneta", na linha do agrupamento desejado.
 
-15- **Excluir**: Caso queira excluir um agrupamento existente, clique nesse ícone que representa uma "lixeira", na linha do agrupamento desejado.
+16- **Excluir**: Caso queira excluir um agrupamento existente, clique nesse ícone que representa uma "lixeira", na linha do agrupamento desejado.
 
 <center>.....</center>
 <center>.</center>
