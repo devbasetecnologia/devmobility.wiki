@@ -56,8 +56,10 @@ Após acessar esse menu, será apresentada uma tela conforme imagem abaixo, com 
 
 12- **Gravar**: Após informar todos os campos (ou alterar os desejados), clique no botão "Gravar" para salvar o tipo de veículo.
 
+<!-- LISTA DE TIPOS DE VEÍCULOS -->
+![image](https://user-images.githubusercontent.com/73498763/183535861-b45750de-c82e-4a93-8e68-5d8a1e58a370.png)
 
-<img src="./.attachments/image-4fb46e8c-30ab-46ed-9d94-42b6e355394d.png">
+<!--<img src="./.attachments/image-4fb46e8c-30ab-46ed-9d94-42b6e355394d.png">-->
 
 
 13- **Tipos de Veículos**: Esse campo mostra todos os Tipos de Veículos já cadastrados na plataforma, bem como seu status atual.
