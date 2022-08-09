@@ -15,9 +15,8 @@ Para acessar essa tela, vá em "Cadastros > Veículos > Agrupamento".
 
 Após acessar esse menu, será apresentada uma tela conforme imagem abaixo, com as opções de gravar novos agrupamentos, ou editar os existentes.
 
-<!-- GRAVAR GRUPOS DE VEÍCULOS -- >
-![image](https://user-images.githubusercontent.com/73498763/183537846-8985f7e1-5bbc-4758-8022-82f732362029.png)
-<!--<img src="./.attachments/image-cbcee4ea-5c20-41b8-96e1-f4e96500ed7d.png">-->
+<!-- GRAVAR AGRUPAMENTOS DE VEÍCULOS-->
+![image](https://user-images.githubusercontent.com/73498763/183539171-70516005-da8c-44ed-b40d-ee247ce07c48.png)
 
 **As informações cadastradas nessa tela, são exatamente os tipos de Pedidos de entrega que são apresentados na primeira tela ao solicita um novo pedido.**
 
