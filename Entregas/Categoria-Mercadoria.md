@@ -26,7 +26,7 @@ Após acessar esse menu, será apresentada uma tela conforme imagem abaixo, com 
 
 3- **Gravar**: Após informar a descrição desejada, clique no botão "Gravar" para salvar a nova categoria.
 
-4- **Categorias Mercadorias**: Esse campo mostra todas as categorias já cadastradas na plataforma.
+4- **Lista de Categorias Mercadorias**: Esse campo mostra todas as categorias já cadastradas na plataforma.
 
 5- **Editar**: Caso queira alterar a descrição de alguma categoria, clique nesse ícone que representa uma "pequena caneta", na linha da categoria desejada.
 
