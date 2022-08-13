@@ -46,7 +46,7 @@ Após acessar esse menu, será apresentada uma tela conforme imagem abaixo, com 
 
 8- **Informa produtos**: Marque essa opção se deseja que esse tipo de agrupamento disponibilize os campos para informar os produtos que constarão no pedido de entrega. **Descrição, quantidade e valor.**
 
-9- **Informa Documento Fiscal**: Campo destina para informar documento fiscal.
+9- **Informa Documento Fiscal**: Campo destinado para informar documento fiscal.
 
 10- **Produto Único**: Marque essa opção se deseja que esse tipo de agrupamento permita incluir um único produto por item na hora de solicitar um novo pedido de entrega.
 
