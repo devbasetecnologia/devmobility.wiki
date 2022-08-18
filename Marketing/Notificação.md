@@ -38,7 +38,7 @@ Caso não marque essas opções, o envio abrangerá todos os clientes/prestadore
 
 <img src="./.attachments/image-880d40e2-f609-478b-86a4-303330e4f9b5.png">
 
-Após preenchimento do filtro, deverá ser selecionado o tipo de notificação que se quer enviar (selecionar apenas um tipo por vez).
+Após preenchimento do filtro, deverá ser selecionado o tipo de notificação que se quer enviar (**Atenção**: selecionar apenas UM tipo por vez).  
 Digitar uma descrição e o titulo da notificação, após selecionar o tipo de notificação o sistema libera o campo de texto para digitação da notificação. Não esqueça de selecionar a "aba" correspondente ao tipo de envio (ex.: se for usar o tipo SMS, selecione a aba "SMS" antes de digitar o texto).
 Ao enviar o sistema ira gravar esta notificação e o mesmo aparecerá no Grid no final da tela e lá mostrará o alcance da notificação, ou seja, para quantos clientes/prestadores foi enviado essa notificação com base nos filtros.
 
