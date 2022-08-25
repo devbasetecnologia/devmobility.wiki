@@ -14,7 +14,7 @@ Criada para ganhar tempo, uma tela que reúne todos os documentos relacionado ao
 <!--TELA CONSULTA DE DOCUMENTOS-->
 ![image](https://user-images.githubusercontent.com/73498763/186563484-67a98a8a-ca3b-4840-a4a2-c4fc803d81b5.png)
 
-1- **Lista de Documentos:** A tela que exibi informações de documentação dos prestadores.
+1- **Lista Documentos:** A tela que exibi informações de documentação dos prestadores.
 
 2- **Filtros:** Diversos campos para refinar a consulta e chegar no resultado mais rápido.
 
