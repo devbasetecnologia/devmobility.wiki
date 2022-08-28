@@ -28,8 +28,9 @@ Tela de simulação de entregas sem login no painel web. Essa tela contém as du
 
 
 
-<!--CONTEUDO ANTGO-->
-<!--
+
+<!--                           ###### CONTEUDO ANTIGO ########
+
 <img src="./.attachments/image-99ab2dd8-aa3d-451c-9f4f-6ce692f74fd5.png">
 
 1- **Expresso**: Trata-se da entrega expressa, para ser entregue no mesmo dia (dependendo do horário em que foi realizada). Serviço normalmente realizado por moto, por isso necessário ser utilizado por volumes menores (de até 40 x 30 x 30 cms e máximo de 20 kgs).
@@ -123,6 +124,26 @@ Após informar o endereço para entrega, abrirá mais campos a serem preenchidos
 
 ### **Mercadorias**
 
+<!--CAMPO MERCADORIAS-->
+![image](https://user-images.githubusercontent.com/73498763/187096190-e8cf96c5-061d-4cd8-a146-e552346e3022.png)
+
+1- **Descrição do Produto**: Campo para digitar a descrição do produto que será coletado e entregue.
+
+2- **Tipo de Produto**: Ao clicar nesse campo são apresentados 3 tipos de produtos (Consumo, Eletros e Móveis).
+
+3- **Quantidade**: Informe aqui a quantidade referente ao produto informado.
+
+4- **Valor**: Informe aqui o valor referente ao produto informado.
+
+5- **Peso**: Informe aqui o peso referente ao produto informado.
+
+6- **Documento Fiscal**: Informe aqui o numero do documento fiscal referente ao produto.
+
+7- **Incluir Mercadoria**: Após preencher todos os campos acima, clique em "Incluir mercadoria". Caso queira informar outros tipos de mercadorias que deverão ser coletados e entregues, basta preencher novamente os campos e clicar novamente em "Incluir mercadoria, caso contrário, basta clicar em "Avançar" no rodapé da tela, para seguir para o final da simulação.
+
+
+<!--                          ###### CONTEUDO ANTIGO ######
+
 <img src="./.attachments/image-6934c4a3-80e9-49ad-a2fd-156cc58ea59c.png">
 
 1- **Descrição do Produto**: Campo para digitar a descrição do produto que será coletado e entregue.
@@ -136,6 +157,8 @@ Após informar o endereço para entrega, abrirá mais campos a serem preenchidos
 5- **Peso**: Informe aqui o peso referente ao produto informado.
 
 6- **Incluir Mercadoria**: Após preencher todos os campos acima, clique em "Incluir mercadoria". Caso queira informar outros tipos de mercadorias que deverão ser coletados e entregues, basta preencher novamente os campos e clicar novamente em "Incluir mercadoria, caso contrário, basta clicar em "Avançar" no rodapé da tela, para seguir para o final da simulação.
+
+-->
 
 ### **Serviços Disponíveis**
 
