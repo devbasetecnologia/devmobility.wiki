@@ -12,12 +12,30 @@
 
 Tela de simulação de entregas sem login no painel web. Essa tela contém as duas opções de entregas para serem simuladas:
 
+<!--ENTREGA EXPRESSA-->
+![image](https://user-images.githubusercontent.com/73498763/187088600-6d8b3f11-a6df-44f9-85c7-f7adc806cb1e.png)
+
+1- **Expresso**: Trata-se da entrega expressa, para ser entregue no mesmo dia (dependendo do horário em que foi realizada). Serviço normalmente realizado por moto, por isso necessário ser utilizado por volumes menores (de até 40 x 30 x 30 cms e máximo de 20 kgs).
+
+2- **Paginação**: Troca de pagina entre as opções de entregas cadastradas.
+
+<!--Entregas em até 24 hrs-->
+![image](https://user-images.githubusercontent.com/73498763/187088831-f94c2ae9-4dcc-4925-8bab-b3339e5ecde7.png)
+
+1- **Entregas em até 24 hrs**: Trata-se das entregas de cargas e pacotes de maior volume e/ou dimensão. Dependendo do horário da solicitação, a entrega pode ser realizada no mesmo dia, caso contrário será no dia seguinte (salvo algumas excessões). Recomendamos sempre consultar a disponibilidade na cidade de origem.
+
+2- **Paginação**: Troca de pagina entre as opções de entregas cadastradas.
+
+
+
+<!--CONTEUDO ANTGO-->
+<!--
 <img src="./.attachments/image-99ab2dd8-aa3d-451c-9f4f-6ce692f74fd5.png">
 
 1- **Expresso**: Trata-se da entrega expressa, para ser entregue no mesmo dia (dependendo do horário em que foi realizada). Serviço normalmente realizado por moto, por isso necessário ser utilizado por volumes menores (de até 40 x 30 x 30 cms e máximo de 20 kgs).
 
 2- **Entregas em até 24 hrs**: Trata-se das entregas de cargas e pacotes de maior volume e/ou dimensão. Dependendo do horário da solicitação, a entrega pode ser realizada no mesmo dia, caso contrário será no dia seguinte (salvo algumas excessões). Recomendamos sempre consultar a disponibilidade na cidade de origem.
-
+-->
 
 ## **Simulando uma entrega em até 24 hrs**
 
@@ -25,6 +43,20 @@ Após clicar na opção "Entregas em até 24hrs, será apresentado a tela confor
 
 ### **Coleta**
 
+<!--CAMPOS DA COLETA-->
+![image](https://user-images.githubusercontent.com/73498763/187089327-165a8da9-b2b7-4e9f-acbf-8b06fb46b01b.png)
+
+1- **Endereço**: Campo para informar o endereço de coleta do item a ser entregue.
+
+2- **Instruções**: Campo opcional, disponível para informar alguma observação que seja relevante, ou orientação necessária para realizar a coleta (ex.: "aguardar na recepção).
+
+3- **Dados do contato**: Caso queira informar os dados do contato do item que será coletado, basta marcar essa opção. Esse campo também é opcional. Ao marcá-lo, será apresentada a tela abaixo, com apenas três itens a serem informados: Nome do contato, Email e Telefone.
+
+4- **Cancelar**: Botão para apagar informações digitado nos campos.
+
+<!--
+
+                                                     #####CONTEUDO ANTIGO#####
 <img src="./.attachments/image-18666a38-589b-4d16-abb3-31aa055440f3.png">
 
 1- **Linha dos passos da simulação**: Apenas para informar em qual passo você está na simulação. Nesse caso acima estamos no primeiro passo "Coleta".
@@ -40,8 +72,33 @@ Após clicar na opção "Entregas em até 24hrs, será apresentado a tela confor
 <img src="./.attachments/image-9226c64f-8a7a-4842-af35-f3fab09faa03.png">
 
 6- **Próximo**: Clique aqui para seguir para o próximo passo.
-
+-->
 ### **Entrega**
+
+<!-- CAMPO DE ENTREGA -->
+![image](https://user-images.githubusercontent.com/73498763/187090029-886ec283-aa58-4aea-b753-25822eb569b1.png)
+
+1- **Endereço**: Campo para informar o endereço de entrega do item.
+
+Após informar o endereço para entrega, abrirá mais campos a serem preenchidos.
+
+<!--CAMPO DE ENTREGAS II-->
+![image](https://user-images.githubusercontent.com/73498763/187090503-17ae6d21-1cab-4a1f-a152-4c7443d0321f.png)
+
+
+1- **Endereço**: Campo para informar mais endereços de entrega do item.
+
+2- **Endereço**: Campo informado do primeiro endereço de entrega do item.
+
+3- **Observação**: Campo opcional, disponível para informar alguma observação que seja relevante, ou orientação necessária para realizar a entrega (ex.: "entregar para a secretária na recepção).
+
+4- **Dados do contato**: Caso queira informar os dados do contato que receberá o item, basta marcar essa opção. Esse campo também é opcional. Ao marcá-lo, será apresentada a tela (igual do passo anterior), com apenas três itens a serem informados: Nome do contato, Email e Telefone.
+
+5- **Excluir Endereço**: Botão pra excluir endereços e seus campos informados.
+
+
+
+<!--                       ##### CONTEUDO ANTIGO ######
 
 <img src="./.attachments/image-1f597bfa-5c50-49c7-b9a2-9d6788811826.png">
 
@@ -54,6 +111,8 @@ Após clicar na opção "Entregas em até 24hrs, será apresentado a tela confor
 4- **Informar dados do contato**: Caso queira informar os dados do contato que receberá o item, basta marcar essa opção. Esse campo também é opcional. Ao marcá-lo, será apresentada a tela (igual do passo anterior), com apenas três itens a serem informados: Nome do contato, Email e Telefone.
 
 5- **Próximo**: Clique aqui para seguir para o próximo passo.
+-->
+
 
 ### **Mercadorias**
 
