@@ -43,6 +43,13 @@ Após clicar na opção "Entregas em até 24hrs, será apresentado a tela confor
 
 ### **Coleta**
 
+<!-- CAMPO INFORMAR ENDEREÇO PARA COLETA-->
+![image](https://user-images.githubusercontent.com/73498763/187091262-1864ab5d-0a35-405e-a3da-d110cde7ac88.png)
+
+1- **Endereço de coleta**: Campo para informar o endereço de coleta do item a ser entregue.
+
+Após adicionar um endereços para coleta abrirá mais campos de informações.
+
 <!--CAMPOS DA COLETA-->
 ![image](https://user-images.githubusercontent.com/73498763/187089327-165a8da9-b2b7-4e9f-acbf-8b06fb46b01b.png)
 
@@ -78,7 +85,7 @@ Após clicar na opção "Entregas em até 24hrs, será apresentado a tela confor
 <!-- CAMPO DE ENTREGA -->
 ![image](https://user-images.githubusercontent.com/73498763/187090029-886ec283-aa58-4aea-b753-25822eb569b1.png)
 
-1- **Endereço**: Campo para informar o endereço de entrega do item.
+1- **Endereço de entrega**: Campo para informar o endereço de entrega do item.
 
 Após informar o endereço para entrega, abrirá mais campos a serem preenchidos.
 
