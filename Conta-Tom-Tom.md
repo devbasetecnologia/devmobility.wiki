@@ -15,8 +15,30 @@ Preencha todos os campos, com informações válidas:
 
 ![image](https://user-images.githubusercontent.com/73498763/187731132-89c23b8b-d2be-4a77-a71c-bd85f4f94764.png)  
 
-Depois de tudo preenchido, clique no botão "register"
+Depois de tudo preenchido, clique no botão "register"  
 
-![image](https://user-images.githubusercontent.com/73498763/187731229-864ff926-b014-4a03-9637-c0c7495c1c67.png)
+Siga as orientações, preencha os campos conforme solicitado (abaixo é só um exemplo, isso sempre muda), e clique em verificar:  
+
+![image](https://user-images.githubusercontent.com/73498763/187731753-699440d5-6fad-48a5-ae9c-ff8610b3965d.png)
+  
+Depois você vai receber a mensagem que foi enviado um email para a conta que foi informada na tela anterior (conforme print abaixo):
+Basta verificar seu email depois de alguns minutos.
+
+![image](https://user-images.githubusercontent.com/73498763/187731936-db1d2542-c7a8-4384-ad56-3e2380a608bc.png)  
+
+Abaixo tem um exemplo do email que receberá.  
+Basta clicar em "Activate Account" (para ativar a conta).
+
+![image](https://user-images.githubusercontent.com/73498763/187732258-52f5cdc2-cfee-4251-84ea-0dd209063bc7.png)  
+
+Após Ativar a conta, será redirecionado para essa tela abaixo:
+- Clique em "My Dashboard"
+
+![image](https://user-images.githubusercontent.com/73498763/187733280-46a2d111-f2a9-4349-887f-5e447a90376f.png)  
+
+
+
+
+
 
 
