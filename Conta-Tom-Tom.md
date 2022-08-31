@@ -1,4 +1,4 @@
-## Orientações para criação da conta da API de mapas "Tom Tom"
+## Orientações para criação da conta da API de mapas "Tom Tom".
 
 - Site para criação:
 https://developer.tomtom.com/
