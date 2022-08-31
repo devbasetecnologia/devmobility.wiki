@@ -36,6 +36,11 @@ Após Ativar a conta, será redirecionado para essa tela abaixo:
 
 ![image](https://user-images.githubusercontent.com/73498763/187733280-46a2d111-f2a9-4349-887f-5e447a90376f.png)  
 
+Na próxima tela, clique em (1)"Payments" e depois em (2)"Add Prepaid Balance"
+
+![image](https://user-images.githubusercontent.com/73498763/187734227-72420943-b380-40ba-8054-b3885bd0eb6a.png)
+
+
 
 
 
