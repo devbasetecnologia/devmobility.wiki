@@ -1,9 +1,14 @@
 ## Orientações para criação da conta da API de mapas "Tom Tom".
 
+A API de mapas Tom Tom, atualmente, está disponibilizando 2.500 consultas DIÁRIAS gratuitas ao mapa.  
+Caso utilize todo o limite gratuito, ela começa a cobrar "por pacotes". O Pacote mínimo são US$ 25,00 (dolares).  
+É importante cadastrar um cartão de crédito na conta, e deixar a opção de recarga automática, para caso utilize todo limite gratuito diário, a recarga seja feita e sua plataforma continue utilizando o serviço da Tom Tom.
+Siga as orientações abaixo para criação de conta e cadastro de cartão de crédito (Importante, precisa ser um cartão de **crédito liberado para compras internacionais**, já que a cobrança será em Dolar).  
+  
 - Site para criação:
 https://developer.tomtom.com/
 
-Register  
+Após acessar o link acima, clique sobre a opção "Register" (siga as imagens de exemplo abaixo):  
 
 ![image](https://user-images.githubusercontent.com/73498763/187728934-81c74ead-d1d8-4919-b72e-a0e4cc149219.png)  
 
