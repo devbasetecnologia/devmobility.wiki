@@ -72,7 +72,7 @@ Se essa opção não for marcada, a recarga não será feito automaticamente, e 
 
 ![image](https://user-images.githubusercontent.com/73498763/188001851-9c9e4230-d4f3-432b-b2a4-e97a9feba2d8.png)
 
-##Após finalizar sua conta, e cadastrar os dados do cartão, envie um email para nossa equipe (com login e senha), informando que a conta Tom Tom está criada e deseja que seja configurada em sua plataforma.  
+## Após finalizar sua conta, e cadastrar os dados do cartão, envie um email para nossa equipe (com login e senha), informando que a conta Tom Tom está criada e deseja que seja configurada em sua plataforma.  
 - Envie o email para suporte@devbase.com.br  
 **Juntamente com seu Login e Senha**, para coletarmos as informações necessárias para configurar em sua plataforma.
 
