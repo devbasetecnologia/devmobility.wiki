@@ -51,10 +51,12 @@ Depois de tudo preenchido, clique em "Review":
 ![image](https://user-images.githubusercontent.com/73498763/188000348-07879e80-cfb9-4deb-b7a8-684aecdec711.png)
 
 
-Revise todos os dados, e não esqueça de marcar a opção "Recurring Payment Enable".
+Revise todos os dados, e não esqueça de marcar a opção "Recurring Payment Enabled".
 ![image](https://user-images.githubusercontent.com/73498763/188001285-f03f3472-b629-4aeb-b037-5befd87d8b9e.png)
 
 Conforme o exemplo abaixo:  
+É importante marcar a opção "Recurring Payment Enabled", pois a Tom Tom trabalha com recargas, e com essa opção ativada, sempre que sua conta ficar com menos de 1 dolar de crédito, será feito uma "recarga" automaticamente nesse valor do pacote (25 dolares).
+Se essa opção não for marcada, a recarga não será feito automaticamente, e sua conta pode parar de funcionar no sistema (caso "zere" o valor, e utilize o limite gratuito diário).  
 ![image](https://user-images.githubusercontent.com/73498763/188001472-3d2881cc-df40-4dc7-95a9-cc225950027a.png)  
 
 Na proxima tela, informe todos os dados do seu cartão de crédito corretamente (conforme exemplo abaixo), e clique em "Pay":  
