@@ -42,12 +42,24 @@ Na próxima tela, clique em (1)"Payments" e depois em (2)"Add Prepaid Balance"
 
 Selecione o pacote de 25 dolares (ou maior se preferir), 
 
+![image](https://user-images.githubusercontent.com/73498763/188001017-b08220f0-4552-4c4a-8e36-f7d5b11b5da6.png)
+
+
 
 Na proxima tela preencha todos os seus dados (e da empresa) conforme exemplo abaixo. 
 Depois de tudo preenchido, clique em "Review":  
 ![image](https://user-images.githubusercontent.com/73498763/188000348-07879e80-cfb9-4deb-b7a8-684aecdec711.png)
 
 
+Revise todos os dados, e não esqueça de marcar a opção "Recurring Payment Enable".
+![image](https://user-images.githubusercontent.com/73498763/188001285-f03f3472-b629-4aeb-b037-5befd87d8b9e.png)
+
+Conforme o exemplo abaixo:  
+![image](https://user-images.githubusercontent.com/73498763/188001472-3d2881cc-df40-4dc7-95a9-cc225950027a.png)  
+
+Na proxima tela, informe todos os dados do seu cartão de crédito corretamente (conforme exemplo abaixo), e clique em "Pay":  
+
+![image](https://user-images.githubusercontent.com/73498763/188001851-9c9e4230-d4f3-432b-b2a4-e97a9feba2d8.png)
 
 
 
