@@ -44,34 +44,35 @@ Após Ativar a conta, será redirecionado para essa tela abaixo:
 
 ![image](https://user-images.githubusercontent.com/73498763/187733280-46a2d111-f2a9-4349-887f-5e447a90376f.png)  
 
-Na próxima tela, clique em (1)"Payments" e depois em (2)"Add Prepaid Balance"
+Na próxima tela, clique em:  
+**(1)"Payments"** e depois em **(2)"Add Prepaid Balance"**
 
 ![image](https://user-images.githubusercontent.com/73498763/187734227-72420943-b380-40ba-8054-b3885bd0eb6a.png)  
 
-Selecione o pacote de 25 dolares (ou maior se preferir), 
+**Selecione o pacote de 25 dolares** (ou maior se preferir), 
 
 ![image](https://user-images.githubusercontent.com/73498763/188001017-b08220f0-4552-4c4a-8e36-f7d5b11b5da6.png)
 
 
 
-Na proxima tela preencha todos os seus dados (e da empresa) conforme exemplo abaixo. 
+**Na proxima tela preencha todos os seus dados (e da empresa) conforme exemplo abaixo.**   
 Depois de tudo preenchido, clique em "Review":  
 ![image](https://user-images.githubusercontent.com/73498763/188000348-07879e80-cfb9-4deb-b7a8-684aecdec711.png)
 
 
-Revise todos os dados, e não esqueça de marcar a opção "Recurring Payment Enabled".
+**Revise todos os dados, e não esqueça de marcar a opção "Recurring Payment Enabled".**  
 ![image](https://user-images.githubusercontent.com/73498763/188001285-f03f3472-b629-4aeb-b037-5befd87d8b9e.png)
 
-Conforme o exemplo abaixo:  
-É importante marcar a opção "Recurring Payment Enabled", pois a Tom Tom trabalha com recargas, e com essa opção ativada, sempre que sua conta ficar com menos de 1 dolar de crédito, será feito uma "recarga" automaticamente nesse valor do pacote (25 dolares).
+**Conforme o exemplo abaixo:**  
+Atenção: É importante marcar a opção **"Recurring Payment Enabled"**, pois a Tom Tom trabalha com recargas, e com essa opção ativada, sempre que sua conta ficar com menos de 1 dolar de crédito, será feito uma "recarga" automaticamente nesse valor do pacote (25 dolares).  
 Se essa opção não for marcada, a recarga não será feito automaticamente, e sua conta pode parar de funcionar no sistema (caso "zere" o valor, e utilize o limite gratuito diário).  
 ![image](https://user-images.githubusercontent.com/73498763/188001472-3d2881cc-df40-4dc7-95a9-cc225950027a.png)  
 
-Na proxima tela, informe todos os dados do seu cartão de crédito corretamente (conforme exemplo abaixo), e clique em "Pay":  
+**Na proxima tela, informe todos os dados do seu cartão de crédito corretamente (conforme exemplo abaixo), e clique em "Pay":**  
 
 ![image](https://user-images.githubusercontent.com/73498763/188001851-9c9e4230-d4f3-432b-b2a4-e97a9feba2d8.png)
 
-Após finalizar sua conta, e cadastrar os dados do cartão, envie um email para nossa equipe (com login e senha), informando que a conta Tom Tom está criada e deseja que seja configurada em sua plataforma.  
+##Após finalizar sua conta, e cadastrar os dados do cartão, envie um email para nossa equipe (com login e senha), informando que a conta Tom Tom está criada e deseja que seja configurada em sua plataforma.  
 - Envie o email para suporte@devbase.com.br  
 **Juntamente com seu Login e Senha**, para coletarmos as informações necessárias para configurar em sua plataforma.
 
