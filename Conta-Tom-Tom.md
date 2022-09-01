@@ -38,7 +38,15 @@ Após Ativar a conta, será redirecionado para essa tela abaixo:
 
 Na próxima tela, clique em (1)"Payments" e depois em (2)"Add Prepaid Balance"
 
-![image](https://user-images.githubusercontent.com/73498763/187734227-72420943-b380-40ba-8054-b3885bd0eb6a.png)
+![image](https://user-images.githubusercontent.com/73498763/187734227-72420943-b380-40ba-8054-b3885bd0eb6a.png)  
+
+Selecione o pacote de 25 dolares (ou maior se preferir), 
+
+
+Na proxima tela preencha todos os seus dados (e da empresa) conforme exemplo abaixo. 
+Depois de tudo preenchido, clique em "Review":  
+![image](https://user-images.githubusercontent.com/73498763/188000348-07879e80-cfb9-4deb-b7a8-684aecdec711.png)
+
 
 
 
