@@ -19,6 +19,7 @@ https://developer.tomtom.com/
 ![image](https://user-images.githubusercontent.com/73498763/187729422-61d89c93-19c7-40a0-a87d-19466ffb7016.png)
   
 **Preencha todos os campos**, com informações válidas:  
+(abaixo é só um exemplo, você deve utilizar seus dados para criação da conta)
 
 ![image](https://user-images.githubusercontent.com/73498763/187731132-89c23b8b-d2be-4a77-a71c-bd85f4f94764.png)  
 
