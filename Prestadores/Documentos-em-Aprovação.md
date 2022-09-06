@@ -23,7 +23,7 @@ Criada para ganhar tempo, uma tela que reúne todos os documentos em aprovação
 
 4- 5- **Botão Ações:** Quando tiver certeza de que o documento esteja em ordem, selecione a opção Aprovar ou se estiver em duvida escolha Detalhes Prestador e verifique se realmente é o certo.
 
-# **Detalhes Prestador**
+# **Detalhe Prestador**
 
 Ao escolher a opção detalhes prestador será redirecionado a tela do prestador referente ao documento no qual poderá selecionar entre algumas ações disponível como Alterar, Aprovar, Suspender ou Rejeitar.
 
