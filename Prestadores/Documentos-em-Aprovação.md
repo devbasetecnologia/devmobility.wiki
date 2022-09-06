@@ -25,12 +25,14 @@ Criada para ganhar tempo, uma tela que reúne todos os documentos em aprovação
 
 # **Detalhe Prestador**
 
-Ao escolher a opção detalhes prestador será redirecionado a tela do prestador referente ao documento no qual poderá selecionar entre algumas ações disponível como Alterar, Aprovar, Suspender ou Rejeitar.
+Ao escolher a opção detalhe prestador será redirecionado a tela do prestador referente ao documento, role a tela para baixo até achar o campo Documentos no qual poderá cadastrar um novo documento ou selecionar entre os já adicionado e escolher  alguma ações disponível como Alterar, Aprovar, Rejeitar, Excluir ou Download.
 
 <!-- DETALHES DO PRESTADOR, APROVAÇÃO DE DOCUMENTOS -->
-![image](https://user-images.githubusercontent.com/73498763/188543167-056eb26b-8ed5-47e5-b0c4-e3b47ce32f86.png)
+![image](https://user-images.githubusercontent.com/73498763/188546307-7b5fccfc-4cbc-4232-9f79-5d75ab9ac024.png)
+
 
 Ao escolher uma opção será apresentado na tela um poup confirmando a ação
 
 <!-- POUP DE CONFIRMAÇÃO -->
-![image](https://user-images.githubusercontent.com/73498763/188543570-2aec299f-abf8-4089-9e1d-bb675e91dd40.png)
+![image](https://user-images.githubusercontent.com/73498763/188546452-f10c26f6-f60e-473d-a40f-fa191d7ef823.png)
+
