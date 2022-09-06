@@ -22,7 +22,7 @@ Verifique os tópicos referente a esse menu, no indice ao lado, conforme assunto
 - **Veículos em Aprovação:** veja tópico sobre [Veículos em Aprovação](https://github.com/devbasetecnologia/devmobility/wiki/Ve%C3%ADculos-em-Aprova%C3%A7%C3%A3o)
 - **Grupos:** veja tópico sobre [Grupos](https://github.com/devbasetecnologia/devmobility/wiki/Grupos)
 - **Financeiro:** veja tópico sobre [Financeiro Prestadores](https://github.com/devbasetecnologia/devmobility/wiki/Financeiro-Prestadores)
-- ** Prestadores Inadiplentes:** 
+- **Prestadores Inadimplentes:** veja tópico sobre [Prestadores Inadimplentes](https://github.com/devbasetecnologia/devmobility/wiki/Prestadores)
 - **Premiação:** veja tópico sobre [Premiação](https://github.com/devbasetecnologia/devmobility/wiki/Premia%C3%A7%C3%A3o)
 - **Punição:** veja tópico sobre [Punição](https://github.com/devbasetecnologia/devmobility/wiki/Puni%C3%A7%C3%A3o)
 
