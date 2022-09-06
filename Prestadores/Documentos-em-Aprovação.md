@@ -22,5 +22,15 @@ Criada para ganhar tempo, uma tela que reúne todos os documentos em aprovação
 3- **Botão de Download:** Após achar o Documento do prestador clique nesse botão para abaixar/visualizar o arquivo.
 
 4- 5- **Botão Ações:** Quando tiver certeza de que o documento esteja em ordem, selecione a opção Aprovar ou se estiver em duvida escolha Detalhes Prestador e verifique se realmente é o certo.
-.
-.
+
+# **Detalhes Prestador**
+
+Ao escolher a opção detalhes prestador será redirecionado a tela do prestador referente ao documento no qual poderá selecionar entre algumas ações disponível como Alterar, Aprovar, Suspender ou Rejeitar.
+
+<!-- DETALHES DO PRESTADOR, APROVAÇÃO DE DOCUMENTOS -->
+![image](https://user-images.githubusercontent.com/73498763/188543167-056eb26b-8ed5-47e5-b0c4-e3b47ce32f86.png)
+
+Ao escolher uma opção será apresentado na tela um poup confirmando a ação
+
+<!-- POUP DE CONFIRMAÇÃO -->
+![image](https://user-images.githubusercontent.com/73498763/188543570-2aec299f-abf8-4089-9e1d-bb675e91dd40.png)
