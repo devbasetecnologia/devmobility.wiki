@@ -7,13 +7,20 @@
 Nesta tela é possível ver o valor necessário a pagar ou receber de cada motorista, conforme filtrado no período selecionado.
 Para acessar esta tela basta ir em **Prestadores > Financeiro Prestadores> Financeiro Prestadores**.
 
-![image](https://user-images.githubusercontent.com/73498763/138118645-2e8145ec-fcba-45d6-a9d7-53fd5d4f6a6e.png)  
+<!--ANTIGO![image](https://user-images.githubusercontent.com/73498763/138118645-2e8145ec-fcba-45d6-a9d7-53fd5d4f6a6e.png)  -->
 
-
+<!--MENU FINANCEIRO PRESTADORES-->
+![image](https://user-images.githubusercontent.com/73498763/188931855-e624d243-4f1d-453d-a495-aefdeb5c7b6a.png)
 
 # **Funcionalidades**
 
-![image](https://user-images.githubusercontent.com/73498763/138121413-fd56c10b-28d7-4286-b108-dbb2199cef89.png)  
+<!--ANTIGO![image](https://user-images.githubusercontent.com/73498763/138121413-fd56c10b-28d7-4286-b108-dbb2199cef89.png)  -->
+
+<!--FINACEIRO PRESTADOR-->
+![image](https://user-images.githubusercontent.com/73498763/188932883-ede97491-49bc-45fb-a7e5-e0469aec7b7f.png)
+
+
+
 
 1- **Exportar para Excel:** Esse botão permite que o relatório seja exportado para um arquivo do Excel, conforme o período e os filtros que estiverem definidos na tela.
 
