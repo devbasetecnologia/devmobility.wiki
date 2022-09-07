@@ -31,7 +31,7 @@ Para acessar esta tela basta ir em **Prestadores > Financeiro > Financeiro Prest
 4- **Menor que a tolerância negativa:** Ao marcar esse campo, será mostrado apenas os prestadores que estão abaixo da tolerância negativa no período.
 
 5- **Maior que tolerância positiva:** Ao marcar esse campo, será mostrado apenas os prestadores que estão com valor maior que a tolerância positiva no período. 
-- Ambos os campos são configurados na tela [Configurar Acertos](https://dev.azure.com/devbasetecnologia/cluber/_wiki/wikis/cluber.wiki/56/Menu-Financeiro?anchor=configurar-acertos).
+- Ambos os campos são configurados na tela [Configurar Acertos](https://github.com/devbasetecnologia/devmobility/wiki/Configurar-acertos).
 
 6- **Utilizar Data Inicial:** É possível utilizar o filtro de data inicial (com isso irá aparecer um novo campo de data ao lado do campo 2.  
 ![image](https://user-images.githubusercontent.com/73498763/138122259-7da82775-9725-4d23-a0fb-12b2dff087bd.png)  
