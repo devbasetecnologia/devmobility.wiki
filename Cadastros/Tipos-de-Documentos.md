@@ -1,6 +1,6 @@
 - [**Tipos de Documentos**](#tipos-de-documentos)
 
-Se preferir, [clique aqui para ver o vídeo sobre o assunto.](https://youtu.be/d9gL8PMCmtQ)
+Se preferir, [clique aqui para ver o vídeo sobre o assunto.](https://youtu.be/d9gL8PMCmtQ) :tv:
 <!--Se preferir, [![Nome videos](https://img.youtube.com/vi/d9gL8PMCmtQ/1.jpg)](https://youtu.be/d9gL8PMCmtQ)-->
 
 - **Atenção: Menu - "Cadastros - Tipo de Documento"**
