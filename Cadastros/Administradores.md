@@ -1,6 +1,6 @@
 - [**Cadastrar Administradores**](#cadastrar-administradores)
 
-Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/xZnmJ7118N8)
+Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/xZnmJ7118N8) :TV:
 
 - **Menu - "Cadastros > Administradores" e "Config. Permissão > Cadastrar Perfis".**
 
