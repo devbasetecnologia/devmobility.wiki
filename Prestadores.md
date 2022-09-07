@@ -1,6 +1,6 @@
 - [**Menu Prestadores**](#menu-prestadores)
 
-Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/RPWnob61o8Q)
+Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/RPWnob61o8Q) :tv:
 
 - **Atenção: Menu> "Prestadores > Listar"**
 
@@ -25,6 +25,3 @@ Verifique os tópicos referente a esse menu, no indice ao lado, conforme assunto
 - **Prestadores Inadimplentes:** veja tópico sobre [Prestadores Inadimplentes](https://github.com/devbasetecnologia/devmobility/wiki/Prestadores)
 - **Premiação:** veja tópico sobre [Premiação](https://github.com/devbasetecnologia/devmobility/wiki/Premia%C3%A7%C3%A3o)
 - **Punição:** veja tópico sobre [Punição](https://github.com/devbasetecnologia/devmobility/wiki/Puni%C3%A7%C3%A3o)
-
-.
-.
