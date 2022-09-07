@@ -1,6 +1,6 @@
 - [**Configuração dos horários de entrega**](#configuração-dos-horários-de-entrega)
 
-Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/ds0r-RucAc0)
+Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/ds0r-RucAc0) :tv:
 
 
 - **Atenção: Para utilizar serviços do tipo "Entrega", é OBRIGATÓRIO ter configurado os Horários de Entrega. Independente se for apenas um dia, ou todos os dias, é necessário que tenha algum horário preenchido nessa tela.**  
