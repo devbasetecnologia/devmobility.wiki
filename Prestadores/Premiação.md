@@ -142,10 +142,13 @@ Trata-se da tela "Movimentações Financeiras - Motorista". Basta selecionar o p
 
 ## **Exemplo de Campanha de Premiação**
 
-No exemplo abaixo, definimos que essa campanha de premiação, irá durar apenas 1 dia (17/07/2020), começando as 12:00 hrs e finalizando as 23:59 hrs.
+No exemplo abaixo, definimos que essa campanha de premiação, irá durar apenas 1 dia (07/09/2022), começando as 12:00 hrs e finalizando as 23:59 hrs.
 Durante esse período, o prestador que conseguir finalizar 20 corridas (veja campo "Quantidade Finalizada e Quant. Aceitas"), receberá o valor Fixo de R$ 50,00 em saldo em seu cadastro.
 Atenção: o prestador no exemplo abaixo, deve pertencer a Filial e Região que foram definidas nessa campanha.
 Lembrando novamente, que Solicitações realizada com a função "Corrida Prestador" (maçaneta), NÃO são contabilizadas nas campanhas de premiação.
 
-<img src="./.attachments/image-0c9a5153-eb37-482d-8397-5027632b8c0e.png">
+<!-- ANTIGO  <img src="./.attachments/image-0c9a5153-eb37-482d-8397-5027632b8c0e.png">-->
+<!-- CAMPANHA PREMIAÇÃO -->
+![image](https://user-images.githubusercontent.com/73498763/188976643-3b96c392-03f2-4f46-b6d1-8a27907dbcd8.png)
+
 
