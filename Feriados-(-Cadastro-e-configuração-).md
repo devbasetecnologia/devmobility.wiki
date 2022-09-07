@@ -1,6 +1,6 @@
 - [**Cadastro e alteração de feriados**](#cadastro-e-alteração-de-feriados)
 
-Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/qLFWw6k67YU)
+Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/qLFWw6k67YU) :tv:
 
 
 - **Atenção: Menu - "Cadastro > Entregas > Feriados"**
