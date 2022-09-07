@@ -1,6 +1,6 @@
 - [**Cadastro e configuração de agrupamentos de veículos**](#cadastro-e-configuração-de-agrupamentos-de-veículos)
 
-Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/8A0dCgPpPSE)
+Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/8A0dCgPpPSE) :tv:
 
 
 # **Cadastro e configuração de agrupamentos de veículos**
