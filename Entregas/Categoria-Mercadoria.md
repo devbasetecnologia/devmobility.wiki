@@ -31,6 +31,3 @@ Após acessar esse menu, será apresentada uma tela conforme imagem abaixo, com 
 5- **Editar**: Caso queira alterar a descrição de alguma categoria, clique nesse ícone que representa uma "pequena caneta", na linha da categoria desejada.
 
 6- **Excluir**: Caso queira excluir uma categoria existente, clique nesse ícone que representa uma "lixeira", na linha da categoria desejada.
-
-
-.
