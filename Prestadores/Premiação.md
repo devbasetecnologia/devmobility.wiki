@@ -6,9 +6,9 @@
   * [**Verificar Prestadores que foram Premiados**](#verificar-prestadores-que-foram-premiados)
   * [**Exemplo de Campanha de Premiação**](#exemplo-de-campanha-de-premiação)
 
-Se preferir, [clique aqui para ver o video sobre a configuração premiação.](https://youtu.be/RfiNTRpanHg) 
+Se preferir, [clique aqui para ver o video sobre a configuração premiação.](https://youtu.be/RfiNTRpanHg) :tv: 
 
-Ou [clique aqui para ver o video sobre premiação no app motorista e realtório da premiação.](https://youtu.be/FMzJmh4Qz3A)
+Ou [clique aqui para ver o video sobre premiação no app motorista e realtório da premiação.](https://youtu.be/FMzJmh4Qz3A) :tv:
 
 # **Premiação**
 
@@ -16,11 +16,18 @@ O sistema permite que seja cadastrado uma campanha para premiação de prestador
 
 Para cadastrar uma campanha de premiação acesse o Menu "Prestadores > Premiação".
 
-<img src="./.attachments/image-f84e4fc0-bf31-4cb7-ac8d-5b72b8251530.png" width="200">
+<!-- ANTIGO <img src="./.attachments/image-f84e4fc0-bf31-4cb7-ac8d-5b72b8251530.png" width="200"> -->
+<!-- MENU PREMIAÇÃO-->
+![image](https://user-images.githubusercontent.com/73498763/188968002-e3d4c75d-b8d3-44e7-b358-bc3240a92c79.png)
+
 
 Após acessar esse menu, o sistema apresentará a tela de "Gravar Campanha de Premiação", e mais abaixo a lista de campanhas que já estejam cadastradas. Conforme imagens abaixo:
 
-<img src="./.attachments/image-cc2a567f-8d24-4a99-8581-56a45b06ed94.png">
+<!--ANTIGO<img src="./.attachments/image-cc2a567f-8d24-4a99-8581-56a45b06ed94.png"> -->
+
+<!-- TELA PREMIAÇÃO -->
+![image](https://user-images.githubusercontent.com/73498763/188970448-53144441-0605-47ae-b74e-d6efd112f16a.png)
+
 
 1- **ID**: Número identificador, gerado automaticamente pelo sistema.
 
@@ -64,7 +71,12 @@ Após acessar esse menu, o sistema apresentará a tela de "Gravar Campanha de Pr
 
 Mais abaixo, na mesma tela de "Premiação", ficam registradas as campanhas cadastradas que estão "Vigentes".
 
-<img src="./.attachments/image-e47b6122-f7f3-4d79-b297-385343577e71.png">
+<!-- ANTIGO <img src="./.attachments/image-e47b6122-f7f3-4d79-b297-385343577e71.png">-->
+
+<!-- LISTA PREMIAÇÃO -->
+![image](https://user-images.githubusercontent.com/73498763/188970775-8661e06d-8c0d-4958-ad1a-19386eeba789.png)
+
+
 
 Além de consultá-las e verificar se estão "ativas", é possivel também editá-las ou exclui-las.
 
@@ -79,9 +91,10 @@ Caso queira consultar também as campanhas que foram cadastradas e não estão m
 O sistema apresentará, além da campanha vigente, também as campanhas não vigentes, porém apenas para efeito de consulta, pois elas não poderão ser editadas e nem "reativadas". Note na imagem de exemplo abaixo, que elas ficam com um status definido como "Hist" (Histórico), e as datas de fim delas são inferiores à data atual.
 
 
-<img src="./.attachments/image-5123ac3a-bb40-46d9-ba0d-5cae376bda82.png">
+<!-- ANTIGO  <img src="./.attachments/image-5123ac3a-bb40-46d9-ba0d-5cae376bda82.png"> -->
 
-
+<!-- HISTORICO PREMIAÇÃO -->
+![image](https://user-images.githubusercontent.com/73498763/188971308-9a31e751-e4cc-4815-91a5-67be0ba82231.png)
 
 ## **Orientações sobre a Premiação no App do Prestador**
 
@@ -121,7 +134,10 @@ Após o prestador ter atingido a meta da campanha e recebido o alerta, ele pode 
 Para o administrador da plataforma, verificar quais prestadores foram premiados, ele deve acessar o menu "Financeiro > Hist.Saldo Motorista".
 Trata-se da tela "Movimentações Financeiras - Motorista". Basta selecionar o período desejado (período da campanha) e filtrar pelo motivo "Gratificação Campanha de Premiação". Veja imagem abaixo:
 
-<img src="./.attachments/image-98a60cbe-c808-41c7-a193-f790f240fb1f.png">
+<!-- ANTIGO <img src="./.attachments/image-98a60cbe-c808-41c7-a193-f790f240fb1f.png"> -->
+
+<!-- Movimentações Financeiras - Motorista-->
+![image](https://user-images.githubusercontent.com/73498763/188974063-814c69ce-f2c1-4548-838c-9d50344b116e.png)
 
 
 ## **Exemplo de Campanha de Premiação**
