@@ -2,7 +2,7 @@
   * [**Como funciona**](#como-funciona)
   * [**Alterando / Corrigindo um endereço**](#alterando--corrigindo-um-endereço)
 
-Se preferir, [clique aqui para ver um video sobre PLACES](https://youtu.be/cDGBI_pzyLU)
+Se preferir, [clique aqui para ver um video sobre PLACES](https://youtu.be/cDGBI_pzyLU) :tv:
 
 
 
