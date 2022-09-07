@@ -24,3 +24,18 @@ Criada para ganhar tempo, uma tela que reúne só prestadores com status de Veí
 
 4- **Detalhe Prestador:** Selecione essa opção para ir para próxima tela e aprovar o Veículo do prestador.
 
+# **Detalhe Prestador**
+
+Ao escolher a opção detalhe prestador será redirecionado a tela do prestador referente aos Veículos , role a tela para baixo até achar o campo Veículos no qual poderá cadastrar um novo Veículo ou selecionar entre os já adicionado e escolher  alguma ações disponível como Alterar, Aprovar, Suspender, Rejeitar, Excluir.
+
+<!-- DETALHES DO PRESTADOR, VEICULOS -->
+![vivaldi_qODpNmadwK](https://user-images.githubusercontent.com/73498763/188904134-01f86f9a-9bb2-4acb-9fc3-976e8a182774.png)
+
+
+Ao escolher uma opção será apresentado na tela um poup confirmando a ação
+
+<!-- POUP DE CONFIRMAÇÃO -->
+![image](https://user-images.githubusercontent.com/73498763/188907846-883af98c-18e7-439b-91a3-8485f1b4b416.png)
+
+
+
