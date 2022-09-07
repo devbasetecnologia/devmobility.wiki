@@ -5,7 +5,7 @@
 # **Financeiro Prestadores**
 
 Nesta tela é possível ver o valor necessário a pagar ou receber de cada motorista, conforme filtrado no período selecionado.
-Para acessar esta tela basta ir em **Prestadores > Financeiro Prestadores> Financeiro Prestadores**.
+Para acessar esta tela basta ir em **Prestadores > Financeiro > Financeiro Prestadores**.
 
 <!--ANTIGO![image](https://user-images.githubusercontent.com/73498763/138118645-2e8145ec-fcba-45d6-a9d7-53fd5d4f6a6e.png)  -->
 
