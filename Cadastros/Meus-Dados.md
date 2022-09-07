@@ -1,7 +1,7 @@
 - [**Meus Dados**](#meus-dados)
 
 
-Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/SRX4lUAjrI0)
+Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/SRX4lUAjrI0) :tv:
 
 
 - **Atenção: Menu> "Cadastros > Meus Dados"**
