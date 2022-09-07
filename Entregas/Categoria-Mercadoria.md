@@ -1,6 +1,6 @@
 - [**Cadastro e alteração de categorias**](#cadastro-e-alteração-de-categorias)
 
-Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/tvds0aB_3rA)
+Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/tvds0aB_3rA) :tv:
 
 - **Atenção: Menu - "Cadastros > Entregas > Categoria Mercadoria"**
 
