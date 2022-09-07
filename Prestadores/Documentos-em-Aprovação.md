@@ -1,6 +1,6 @@
 
 
-Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/QbS4BuDdAo4)
+Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/QbS4BuDdAo4) :tv:
 
 
 - **Atenção: Menu - "Prestadores > Doc. em Aprovação"**
