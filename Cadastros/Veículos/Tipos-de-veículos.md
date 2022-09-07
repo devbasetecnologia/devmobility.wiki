@@ -1,6 +1,6 @@
 - [**Cadastro e configuração dos Tipos de veículos**](#cadastro-e-configuração-dos-tipos-de-veículos)
 
-Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/IAggBW01fq0)
+Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/IAggBW01fq0) :tv:
 
 # **Cadastro e configuração dos Tipos de veículos**
 
