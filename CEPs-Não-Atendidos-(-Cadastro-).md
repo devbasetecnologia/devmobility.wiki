@@ -1,6 +1,6 @@
 - [**Cadastro de CEP não atendido**](#cadastro-de-cep-não-atendido)
 
-Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/YKCx5ULiEKI)
+Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/YKCx5ULiEKI) :tv:
 
 - **Atenção: Menu - "Cadastros > Entregas > CEPs não Atendidos"**
 
@@ -31,5 +31,3 @@ Após acessar esse menu, será apresentada uma tela conforme imagem abaixo, com 
 5- **CEPs Não Atendidos**: Esse campos mostra os CEPs que já foram cadastrados.
 
 6- **Deletar**: Caso queira excluir um CEP cadastrado, clique na palavra "Deletar" da linha correspondente.
-
-.
