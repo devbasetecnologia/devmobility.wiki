@@ -20,7 +20,7 @@ Criada para ganhar tempo, uma tela que reúne só prestadores com status de Veí
 
 2- **Filtros:** Diversos campos para refinar a consulta e chegar no resultado mais rápido.
 
-3- **Botão Ações:** Após achar o prestador com status Veículos Em Aprovação clique nesse botão para abrir o menu de opção.
+3- **Botão Ações:** Após achar o prestador com Veículos Em Aprovação clique nesse botão para abrir o menu de opção.
 
 4- **Detalhe Prestador:** Selecione essa opção para ir para próxima tela e aprovar o Veículo do prestador.
 
