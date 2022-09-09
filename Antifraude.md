@@ -8,7 +8,7 @@ Essas informações são consultadas no momento em que um cliente realiza o cada
 Atenção: O Antifraude trata-se de uma função opcional. Para ativar, é necessário a contratação e configuração de um serviço de validação de CPF.
 
 - A contratação deve ser feita diretamente com a DevBase. Nesse caso, utilizamos os serviços da empresa **"NewDbase"**.   
-O valor é aproximadamente R$ 0,17 centavos por consulta.  
+O valor é aproximadamente R$ 0,21 centavos por consulta.  
 Caso faça a contratação, esse valor será adicionado na mensalidade da sua plataforma, conforme quantidade de utilização (consultas).
 
 Após contratado o serviço e configurado na plataforma, será possivel escolher entre uma validação "livre", "média" ou "Severa" 
