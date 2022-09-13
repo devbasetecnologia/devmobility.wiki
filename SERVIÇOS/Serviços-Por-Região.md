@@ -33,11 +33,12 @@ No final da tela, existe uma Grid que lista os Serviços por Região já cadastr
 No canto direito estão os comandos (1) editar e (2) excluir.   
 Recomendamos nunca excluir um serviço por região, pois ele pode ter criado vinculos em outras tabelas. Apenas edite esses serviços, e caso não queira mais utilizar algum deles, mude o status dele para "Inativo" (após clicar para "Editar").
   
-![image](https://user-images.githubusercontent.com/73498763/101907214-ff58a780-3b98-11eb-92a6-cdbdc8e769d1.png)
+![image](https://user-images.githubusercontent.com/73498763/189976703-0a5b4a34-3166-46c2-ac53-08d600e39f40.png)
+
 
 ## **Gravar Serviço por Região**
 
-![image](https://user-images.githubusercontent.com/73498763/101904835-39c04580-3b95-11eb-983a-ae50fb17418c.png)  
+![image](https://user-images.githubusercontent.com/73498763/189977655-c716f7e1-a1e6-4f75-8d21-bf025b9f375c.png)  
 
 
 - **Lembrando novamente:** Quando um novo serviço é criado, o sistema já **"replica"** esses serviços para cada região **automaticamente**, ou seja, o sistema cria os "Serviços por região", bastando apenas acessar essa tela e configurá-los conforme sua necessidade (através do icone de "editar"). 
@@ -87,7 +88,7 @@ Quando o parâmetro estiver marcado, o aplicativo do prestador apresentará um b
 15- **Iniciar Coleta ao Aceitar**: (somente para o serviço do tipo "Entrega") Marque essa opção, se quiser que logo após o prestador aceitar a coleta, o app abra automaticamente a opção de para realizar a coleta. Dessa forma o motorista não precisará ir até o menu de "coletas" no app e iniciar a corrida.
 ***Por padrão, caso essa opção não esteja marcada, quando o motorista recebe a solicitação de um serviço de entrega, ele precisa aceitar e depois acessar o menu Coletas no app para iniciar.***
   
-
+16 - 
 
 ## **Detalhamento dos Parâmetros**
 
@@ -95,7 +96,7 @@ A seguir, será apresentada uma descrição detalhada de cada um dos parâmetros
 
 ## **Parâmetros para Cálculo do Valor da Corrida**
 
-![image](https://user-images.githubusercontent.com/73498763/169061416-7a4ca949-c086-44b8-a857-d8d3fa317b64.png)  
+![image](https://user-images.githubusercontent.com/73498763/189979845-fbae4c9a-00eb-40f1-8e27-59196b8989d4.png)
 
 1- **Tarifa Mínima**: valor mínimo a ser cobrado do cliente em uma corrida. Caso o valor calculado pelo sistema seja inferior ao valor definido nesse parâmetro, será cobrado, ao invés disso, o valor da Tarifa Mínima. Essa tarifa não leva em consideração KMs rodados e nem KMs "mínimos" para ser aplicada, é apenas um valor mínimo para cobrar como "garantia". 
 - **Atenção:** a Tarifa Mínima é sempre a última verificação na hora do cálculo de uma solicitação. Ou seja, se a somatória da distância, tempo, parada adicional, retirada, etc, ficarem ABAIXO da tarifa mínima, o sistema cobrará o valor dela (Tarifa minima).  
@@ -151,7 +152,7 @@ Valor final da corrida: 10,37
 - **[Grupos](https://github.com/devbasetecnologia/devmobility/wiki/Grupos)**  
 - **[Tipos de Pagamento](https://github.com/devbasetecnologia/devmobility/wiki/Menu-Financeiro#tipo-pagamento)**    
 
-![image](https://user-images.githubusercontent.com/73498763/169063855-ad79deea-fc8c-4874-ac04-b872c2bae8e1.png)  
+![image](https://user-images.githubusercontent.com/73498763/189981054-f5467888-edf8-4f8f-be93-34d91f2da5d0.png) 
 
 
 1- Ao definir a primeira regra ele funcionará valor da solicitação menor ou igual ao valor definido na regra.  
@@ -163,7 +164,7 @@ Valor final da corrida: 10,37
 
 ## **Retirada/Retorno**
 
-<img src="./.attachments/image-7f531512-ac42-4247-adb2-f5ee9c217774.png">
+![image](https://user-images.githubusercontent.com/73498763/189981261-43b3c231-f44f-4ce1-b45e-7a295581c705.png)
 
 1- **Distância Retirada Passageiro**: Define a partir de quantos km será cobrada uma taxa de retirada para o passageiro (que será adicionada ao valor estimado da corrida).
 
