@@ -14,7 +14,7 @@ Para configurar essas opções no sistema é necessário seguir alguns passos:
 
 Para auxiliar, abaixo criamos um exemplo de serviço de Entrega.
 
-<img src="./.attachments/image-9a8d7f7f-b004-454f-a998-9ce85482b2d3.png">
+![image](https://user-images.githubusercontent.com/73498763/190661018-e8080f62-8f69-42df-9ebb-0c2741b46846.png)
 
 1- **ID**: Número identificador, gerado automaticamente pelo sistema.
 
