@@ -46,7 +46,8 @@ Para auxiliar, abaixo criamos um exemplo de serviço de Entrega.
 Após criar o Serviço de Entrega, é necessário acessar o menu "Serviços por Região", e configurar os detalhes e valores desse tipo de serviço, para cada região atendida (e criadas) em sua plataforma.
 Abaixo tem um exemplo de alguns detalhes que cadastramos nesse exemplo. Mas para ter as informações de cada item dessa tela, acesse a página [Serviços por Região clicando aqui](/SERVIÇOS/Serviços-Por-Região).
 
-<img src="./.attachments/image-5061c11b-3691-4b58-82f8-5be514415dd1.png">
+![image](https://user-images.githubusercontent.com/73498763/190664349-7010de5d-e4c4-4a04-bd5e-fa1885383411.png)
+![image](https://user-images.githubusercontent.com/73498763/190664407-3277384c-72c7-4e4d-ad71-6dbc413051b0.png)
 
 Após configurar o Serviço por Região, conforme suas necessidades, será necessário vincular os prestadores para esse serviço.
 
@@ -57,7 +58,8 @@ Para aprovar para o serviço o caminho é:
 **"Menu > Prestadores > Listar > Filtrar pelo prestador > Botão Ações > Aprovar"**
 Após isso, marcar o **Serviço de Entrega** que este prestador deverá atender e clicar em **"Gravar Serviços"**
 
-<img src="./.attachments/image-99e8f971-2ef8-49e2-b5c4-6c378d6a2464.png">
+![image](https://user-images.githubusercontent.com/73498763/190664819-f63f2edb-9d60-4f92-a904-f38e5a0318d8.png)
+
 
 Após isso, o serviço de entrega estará disponivel para solicitação através do app, ou via web (para clientes que possuem o link da sua plataforma), e os prestadores estarão aptos a receberem chamadas desse tipo de serviço. 
 
