@@ -13,7 +13,7 @@ Trata-se da tela onde é possível verificar o mapa de suas regiões que estão 
 
 Acesse o menu "Ver Mapa", para acessar a tela com as informações conforme imagem abaixo:
 
-<img src="./.attachments/image-eece60d7-537b-4c1b-9c0f-a10337131133.png">
+![image](https://user-images.githubusercontent.com/73498763/190658695-f275f0ae-5445-4619-bcda-1eea0a80460f.png)
 
 Atenção: Os filtros dessa tela não são de uso obrigatório. Eles foram criados apenas para facilitar na localização e identificação dos prestadores.
 
