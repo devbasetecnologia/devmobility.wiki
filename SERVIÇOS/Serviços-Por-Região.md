@@ -194,7 +194,7 @@ Caso o prestador mais próximo não atender a solicitação e ela for enviada pa
 ## **Cancelamento**
 
 
-![image](https://user-images.githubusercontent.com/73498763/117467512-2473fb00-af2a-11eb-88de-9e960cb1f90a.png)
+![image](https://user-images.githubusercontent.com/73498763/190655503-0a14b3b3-0b76-45c4-8f56-4b2af797879c.png)
 
 
 1 e 3- **Tipo de Taxa de Cancelamento (Cliente/Prestador)**: Escolher entre "Porcentagem" ou "Valor Fixo". Note que existe um campo para Cliente e um para Prestador. Porém, não são obrigatórios, escolha apenas no qual será cobrado multa de cancelamento de solicitação, seguindo os demais critérios dos outros campos (ver abaixo)
@@ -232,8 +232,7 @@ Caso o motorista cancele uma solicitação e esteja próximo do endereço de ori
 
 ## **Recálculo do Valor da Corrida**
 
-<img src="./.attachments/image-f2094d33-0f76-4996-ab7a-7c8b65d2e178.png">
-
+![image](https://user-images.githubusercontent.com/73498763/190656050-c4ffcecf-94e1-4cc5-bc90-0f715c77e15c.png)
 
 
 25.	**Percentual Tolerância de Distância**: (ATENÇÃO: DEVE SER INFORMADO UM PERCENTUAL, Ex.: 10,00) Estabelece quanto "por cento" do KM estimado inicialmente pelo sistema a corrida deve ultrapassar, para que seja efetuado o recálculo do componente valor distância, no valor total da corrida. Ou seja, somente após ultrapassar o valor percentual informado, que será efetuado o recálculo. Se não for informado, o recálculo será efetuado normalmente.
@@ -267,7 +266,7 @@ Caso o motorista cancele uma solicitação e esteja próximo do endereço de ori
 ## **Outros Dados**
 ***Atenção - Alguns Campos atualmente obsoletos.***
 
-<img src="./.attachments/image-4d4a76b5-3672-45c6-ae0f-bf555ca70384.png">
+![image](https://user-images.githubusercontent.com/73498763/190656321-d56849dd-c363-4891-81fd-f9f406419b11.png)
 
 1- **Custo km**: Campo meramente informativo. ***Atualmente esse campo não é utilizado no sistema.***
 
@@ -280,7 +279,8 @@ Caso o motorista cancele uma solicitação e esteja próximo do endereço de ori
 ===============
 ## **Faixas de Preço**
 
-<img src="./.attachments/image-47473524-0b29-4594-8a53-05b9bc83c68e.png">
+![image](https://user-images.githubusercontent.com/73498763/190656849-f21305d6-3081-4622-ba75-1c4155df53ca.png)
+
 
 31. **Faixas de Preço**: A faixa de preços por km serve para configurar valores para as corridas, só que ao invés de KM e minuto, permite colocar valores fixos para faixas de KM:
 
@@ -332,7 +332,7 @@ Se não tiver, ou se não cair em uma faixa, o cálculo será por km e minuto;
 ## **Parametros para Cálculo de Espera**
 *(FUNÇÃO ATUALMENTE EM DESENVOLVIMENTO, NÃO DISPONIVEL PARA USO NO SISTEMA)
 
-<img src="./.attachments/image-bffd9485-7522-4fa2-b751-c78649ef335c.png">
+![image](https://user-images.githubusercontent.com/73498763/190657373-bb099b2b-50f2-4e76-bd8f-59f04d15774c.png)
 
 **(FUNÇÃO ATUALMENTE EM DESENVOLVIMENTO, NÃO DISPONIVEL PARA USO NO SISTEMA)**
 
