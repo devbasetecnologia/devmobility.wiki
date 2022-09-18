@@ -16,11 +16,19 @@ Nessa tela é possivel configurar a quantidade de pontos que cada prestador rece
 
 Acesse o Menu: "Prestadores > Punição > Configuração Pontuação"
 
-<img src="./.attachments/image-7067c7e1-1d35-42d8-a460-42631813c3dd.png" width="200">
+<!--  ANTIGO  <img src="./.attachments/image-7067c7e1-1d35-42d8-a460-42631813c3dd.png" width="200">-->
+
+<!--     MENU PUNIÇÃO -->
+![image](https://user-images.githubusercontent.com/73498763/190913680-1eadd608-9c31-40d0-be7c-bbc6f1c8006a.png)
 
 Após acessar esse menu, será apresentada a tela "Gravar Configuração da Pontuação", conforme imagem abaixo:
 
-<img src="./.attachments/image-d133e980-0f7e-418b-a981-75b0c455a6fc.png">
+<!-- ANTIGO  <img src="./.attachments/image-d133e980-0f7e-418b-a981-75b0c455a6fc.png">-->
+
+<!--                CONFIG. PONTUAÇÃO    -->
+![image](https://user-images.githubusercontent.com/73498763/190913883-3c8017b0-80f6-4d95-861a-9bb2844d5b2f.png)
+
+
 
 1- **ID**: Número identificador, gerado automaticamente pelo sistema.
 
@@ -56,7 +64,11 @@ Após acessar esse menu, será apresentada a tela "Gravar Configuração da Pont
 
 Também é possível verificar a lista de todas as "pontuações" cadastradas, mais abaixo na mesma tela. Pode-se utilizar filtos para auxiliar na identificação, caso tenha várias cadastradas, e também editá-las ou exclui-las se necessário.
 
-<img src="./.attachments/image-2ec89728-ccda-494c-a5c2-a72aefd88623.png">
+<!--   ANTIGO     <img src="./.attachments/image-2ec89728-ccda-494c-a5c2-a72aefd88623.png">-->
+
+<!--               LISTA PONTUAÇÃO    -->
+![image](https://user-images.githubusercontent.com/73498763/190914397-bcec647b-546a-4aa2-a62f-311bc40110bd.png)
+
 
 1- **Editar:** Caso queira alterar as informações de uma Pontuação cadastrada, ou apenas consultar todos os detalhes dela, clique nesse ícone que representa uma "pequena caneta", na linha da Pontuação desejada.
 
