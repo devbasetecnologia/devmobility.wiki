@@ -100,7 +100,12 @@ Resumindo, dessa forma que está configurado, o prestador será punido quando "C
 Dentro do detalhe do prestador, é possivel verificar a quantidade de pontos que ele possui, bem como alterar se necessário.
 Acesse o detalhe do prestador, no menu "Prestador > Listar > Ações (na linha do prestador desejado) > "Aprovar/Detalhe" (primeira opção)"
 
-<img src="./.attachments/image-cb1c8393-2d8f-4a94-ad7f-1dcbc7a4041c.png">
+<!--ANTIGO <img src="./.attachments/image-cb1c8393-2d8f-4a94-ad7f-1dcbc7a4041c.png">-->
+
+<!-- LISTA PRESTADOR -->
+![image](https://user-images.githubusercontent.com/73498763/190915733-a55e058e-16e1-4ee1-962b-4f82f78d8e36.png)
+
+
 
 1- **Pontos:** Esse campo mostra a quantidade de pontos que esse prestador tem. Caso queira alterar, basta digitar o novo valor e clicar em "Gravar" no final da página para salvar a nova informação.
 - **Lembrando que cada prestador pode ter no máximo "100 pontos"**. 
