@@ -86,7 +86,11 @@ Nesse caso de pontuação, o sistema assumirá a seguinte situação:
 - Solicitações Finalizadas (1 ponto positivo): será adicionado 1 ponto para o prestador, por solicitações que ele "aceite" e "Finalize".
 - Filial e Região: Essa pontuação abrangerá somente os prestadores dessa filial e região. 
 
-<img src="./.attachments/image-85f22fc4-0ac7-41bc-9097-14aad910d8d6.png">
+<!--     ANTIGO   <img src="./.attachments/image-85f22fc4-0ac7-41bc-9097-14aad910d8d6.png">-->
+
+<!--                   CONFIG. PONTUAÇÃO -->
+![image](https://user-images.githubusercontent.com/73498763/190914888-2afd7bd5-df5b-4bf5-93fc-32d2a2a43284.png)
+
 
 Resumindo, dessa forma que está configurado, o prestador será punido quando "Cancelar" e "Não aceitar" as solicitação. Não ganhará pontos ao apenas aceitar, e somente ganhará 1 ponto ao finalizar uma solicitação. Ou seja, se ele cancelar uma solicitação (4 pontos negativos), ele terá que Finalizar pelo menos 4 solicitações para "compensar" esse cancelamento e "recuperar" a sua pontuação.
 **Lembrando**, conforme explicado mais acima, o sistema NÃO punirá o prestador que "Cancelar" ou "Não aceitar" uma solicitação, caso ele já esteja "em andamento" em outra solicitação.
