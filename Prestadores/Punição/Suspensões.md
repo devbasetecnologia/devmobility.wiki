@@ -2,7 +2,7 @@
   * [**Consultar Suspensões Realizadas**](#consultar-suspensões-realizadas)
 - [**Mensagens de Suspensão no App do prestador**](#mensagens-de-suspensão-no-app-do-prestador)
 
-Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/5L62au74vDA) :TV:
+Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/5L62au74vDA) 📺 
 
 
 # **Suspensões**
