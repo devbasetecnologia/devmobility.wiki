@@ -2,7 +2,7 @@
   * [**Consultar Suspensões Realizadas**](#consultar-suspensões-realizadas)
 - [**Mensagens de Suspensão no App do prestador**](#mensagens-de-suspensão-no-app-do-prestador)
 
-Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/5L62au74vDA)
+Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/5L62au74vDA) :TV:
 
 
 # **Suspensões**
@@ -11,11 +11,22 @@ Através da tela "Suspensões", é possivel consultar os prestadores que estão 
 
 Para consultar ou suspender um prestador, acesse o menu "Prestadores > Punição > Suspensões".
 
-<img src="./.attachments/image-72499d37-15a2-46e2-8a98-de4380b39735.png" width="200">
+<!-- Antigo <img src="./.attachments/image-72499d37-15a2-46e2-8a98-de4380b39735.png" width="200">-->
+
+<!--                                       MENU SUSPENSÕES                                       -->
+![image](https://user-images.githubusercontent.com/73498763/191401899-a750b7d6-b11e-4195-a370-107d96a6407a.png)
+
+
 
 Após acessar esse menu, será apresentada a tela "Gravar Suspensão", conforme imagem abaixo. Aqui é possível suspender um prestador manualmente.
 
-<img src="./.attachments/image-796408fa-4741-43e5-ac0d-0be388bdac8d.png">
+<!-- ANTIGO <img src="./.attachments/image-796408fa-4741-43e5-ac0d-0be388bdac8d.png">-->
+
+<!--                                       Gravar Suspensão                                      -->
+![image](https://user-images.githubusercontent.com/73498763/191402346-8782fbb5-0921-4501-a69d-9ba75ed3ef22.png)
+
+
+
 
 
 1- **ID:** Número identificador, gerado automaticamente pelo sistema.
@@ -29,16 +40,16 @@ Após acessar esse menu, será apresentada a tela "Gravar Suspensão", conforme 
 5- **Tipo de suspensão**: Campo preenchido de forma automática pelo sistema. Se for uma suspensão que o prestador estiver cadastrando, ficará registrado como "Suspensão Administrador". 
 Caso esteja consultando uma suspensão que tenha ocorrido por causa de uma punição, que foi cadastrada no sistema (conforme explicado no [tópico Punição](https://github.com/devbasetecnologia/devmobility/wiki/Puni%C3%A7%C3%A3o)), o texto será informado conforme o tipo de punição recebida. Por exemplo: "Quantidade Pontos Seguidos", ou "Suspensão Reincidência Período", etc.
 
-6- **Data/Hora Início**: Informe aqui a data de hora que iniciará a suspensão desse prestador.
-
-7- **Data/Hora Fim**: Informe aqui a data de hora que finalizará a suspensão desse prestador.
-
-8- **Dias ou Horas**: Esse campo é preenchido em suspensões que foram realizadas "automaticamente" pelo sistema, conforme alguma regra de punição. Caso esteja cadastrando uma suspensão "manual", esse campo estará "indisponível".
-
-9- **Qtde Dias/Horas**: Esse campo é preenchido em suspensões que foram realizadas "automaticamente" pelo sistema, conforme alguma regra de punição. Caso esteja cadastrando uma suspensão "manual", esse campo estará "indisponível".
- 
-10- **Suspensão Temporária**: Marque esse campo, se essa for uma Suspensão temporária. Nesse caso, o sistema não irá alterar o status do prestador, ele continuará "aprovado", porém será avisado no app dele que ele está suspenso temporáriamente pelo período informado. 
+6- **Suspensão Temporária**: Marque esse campo, se essa for uma Suspensão temporária. Nesse caso, o sistema não irá alterar o status do prestador, ele continuará "aprovado", porém será avisado no app dele que ele está suspenso temporáriamente pelo período informado. 
 - Caso esse campo **não** seja marcado, o prestador será suspenso definitivamente, seu status será alterado para "suspenso", e o administrador precisará "aprová-lo" novamente quando quiser "remover" a suspensão.
+
+7- **Data/Hora Início**: Informe aqui a data de hora que iniciará a suspensão desse prestador.
+
+8- **Data/Hora Fim**: Informe aqui a data de hora que finalizará a suspensão desse prestador.
+
+9- **Dias ou Horas**: Esse campo é preenchido em suspensões que foram realizadas "automaticamente" pelo sistema, conforme alguma regra de punição. Caso esteja cadastrando uma suspensão "manual", esse campo estará "indisponível".
+
+10- **Qtde Dias/Horas**: Esse campo é preenchido em suspensões que foram realizadas "automaticamente" pelo sistema, conforme alguma regra de punição. Caso esteja cadastrando uma suspensão "manual", esse campo estará "indisponível".
 
 11- **Motivo**: Informe aqui um motivo para a suspensão. Campo Não obrigatório.
 
@@ -53,7 +64,13 @@ Mais abaixo, na mesma tela de "Suspensões", ficam registradas as suspensões re
 
 Trata-se dos prestadores que estão suspensos no momento. Essas suspensões podem ser "editadas", "excluídas", ou simplesmente verificar seus detalhes. Veja imagem abaixo:
 
-<img src="./.attachments/image-20832357-8af1-41d1-9ff2-5d1c9b62e1b8.png">
+<!-- ANTIGO <img src="./.attachments/image-20832357-8af1-41d1-9ff2-5d1c9b62e1b8.png">-->
+
+<!--                                       Lista de Suspensões                                      -->
+![image](https://user-images.githubusercontent.com/73498763/191403869-bc2b3be1-a3eb-472c-bc4a-c54912d55334.png)
+
+
+
 
 1- **Editar**: Caso queira alterar as informações de uma Suspensão ativa, ou apenas consultar todos os detalhes dela, clique nesse ícone que representa uma "pequena caneta", na linha da Suspensão desejada.
 
@@ -65,7 +82,12 @@ Trata-se dos prestadores que estão suspensos no momento. Essas suspensões pode
 
 Após marcar a opção "Exibe Histórico", esse relatório apresentará também o histórico de suspensões, além dos prestadores que estão suspensos no momento. Esse histórico permite apenas ser consultado os prestadores que já foram suspensos, assim como ver os detalhes de cada suspensão. Veja imagem abaixo:
 
-<img src="./.attachments/image-6e9495eb-3d58-4eba-8f9b-68f266e292fa.png">
+<!-- ANTIGO <img src="./.attachments/image-6e9495eb-3d58-4eba-8f9b-68f266e292fa.png">-->
+
+<!--                                       Exibe Histórico                                      -->
+![image](https://user-images.githubusercontent.com/73498763/191404185-3c00dc90-0f9e-4966-b6b4-4289cc797e79.png)
+
+
 
 **Apenas para consulta**. Por ser tratar de uma suspensão histórica, o sistema não apresentará as opção de "Editar" e "Excluir" nesses casos. Apenas será possível verificar os detalhes da suspensão, e o histórico de cada prestador, caso ele tenha um histórico de suspensões.
 
