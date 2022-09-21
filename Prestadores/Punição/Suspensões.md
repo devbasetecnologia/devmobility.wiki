@@ -74,7 +74,10 @@ Trata-se dos prestadores que estão suspensos no momento. Essas suspensões pode
 
 1- **Editar**: Caso queira alterar as informações de uma Suspensão ativa, ou apenas consultar todos os detalhes dela, clique nesse ícone que representa uma "pequena caneta", na linha da Suspensão desejada.
 
-2- **Excluir**: Caso queira excluir uma Suspensão que esteja ativa, clique nesse ícone que representa uma "lixeira", na linha da suspensão desejada.
+2- **Excluir**: Caso queira excluir uma Suspensão que esteja ativa, clique nesse ícone que representa uma "lixeira", na linha da suspensão desejada. Após clicar nesse ícone, abrirá um poup com seguinte mensagem!
+
+![image](https://user-images.githubusercontent.com/73498763/191406536-682730a1-d14d-4a7a-8fed-3a0bb0cc66f5.png)
+
 
 3- **Detalhar**: Caso queira ver os detalhes de uma suspensão, clique nesse ícone que representa uma "3 traços", na linha da Suspensão desejada. Após clicar nesse ícone, além de exibir os detalhes da suspensão, o sistema apresentará o Histórico de suspensão desse prestador (caso haja).
 
