@@ -5,7 +5,7 @@
 - [**App do prestador**](#app-do-prestador)
 - [**Configuração da Suspensão**](#configuração-da-suspensão)
 
-Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/pk2umLmv2Ng)
+Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/pk2umLmv2Ng) :tv:
 
 
 - **Atenção:** *caso o menu **Punição** e seus "submenus" ainda não estejam disponíveis, o admin precisará acessar o menu "Configurações > Sistema", e marcar a opção **"Utiliza Suspensão"**. Verifique a wiki [**Punição**](https://github.com/devbasetecnologia/devmobility/wiki/Puni%C3%A7%C3%A3o).*
@@ -139,5 +139,3 @@ Nessa tela, além da relação de pontos recebidos por cada solicitação, é po
 Para configurar como serão realizadas as suspensões baseadas nas pontuações que foram explicadas acima, é necessário acessar o menu **"Prestadores > Punição > Configuração Suspensões"**.
 Verifique as explicações sobre essa tela na nossa wiki especifica sobre [**Configuração Suspensões, ou clique aqui**](https://github.com/devbasetecnologia/devmobility/wiki/Configura%C3%A7%C3%A3o-Suspens%C3%B5es).
 
-.
-.
