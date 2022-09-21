@@ -26,7 +26,7 @@ Após acessar esse menu, será apresentada a tela "Gravar Configuração da Pont
 <!-- ANTIGO  <img src="./.attachments/image-d133e980-0f7e-418b-a981-75b0c455a6fc.png">-->
 
 <!--                CONFIG. PONTUAÇÃO    -->
-![image](https://user-images.githubusercontent.com/73498763/190913883-3c8017b0-80f6-4d95-861a-9bb2844d5b2f.png)
+![image](https://user-images.githubusercontent.com/73498763/191393030-82e05a8c-0201-43f4-9edc-fcd2d3f50454.png)
 
 
 
