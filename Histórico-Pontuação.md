@@ -1,6 +1,6 @@
 <!-- Evandro-->
 - [**Histórico Pontuação**](#Histórico-Pontuação)
-- [**Relatório de Histórico da Pontuação**](**Relatório-de-Histórico-da-Pontuação**)
+- [**Relatório de Histórico da Pontuação**](#Relatório-de-Histórico-da-Pontuação)
 
 Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/2SufkH6V1Cs) :tv:
 
