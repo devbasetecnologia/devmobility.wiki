@@ -1,6 +1,6 @@
 - [**Menu Clientes**](#menu-clientes)
 
-Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/wKTEm67s0pU) :TV:
+Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/wKTEm67s0pU) 📺 
 
 
 - **Atenção: Trata-se de um menu direcionado ao assunto de Clientes, contendo outros submenus para melhor administrar a plataforma.
@@ -18,12 +18,12 @@ Acesse o menu: "Clientes", e escolha o submenu desejado.
 Acesse o menu: "Prestadores", e escolha o submenu desejado.
 Verifique os tópicos referente a esse menu, no índice ao lado, conforme assunto desejado.
 
-- **xx:** veja tópico sobre[Lista](https://github.com/devbasetecnologia/devmobility/wiki/Clientes)
-- **xx:** veja tópico sobre[Histórico](https://github.com/devbasetecnologia/devmobility/wiki/Clientes)
-- **xx:** veja tópico sobre[Vincular Serviço por Região](https://github.com/devbasetecnologia/devmobility/wiki/Clientes)
-- **xx:** veja tópico sobre[Novo Cliente](https://github.com/devbasetecnologia/devmobility/wiki/Clientes)
-- **xx:** veja tópico sobre[ Importação de Clientes](https://github.com/devbasetecnologia/devmobility/wiki/Clientes)
-- **xx:** veja tópico sobre[Cartões em Aprovação](https://github.com/devbasetecnologia/devmobility/wiki/Clientes)
+- **Lista:** veja tópico sobre[Lista](https://github.com/devbasetecnologia/devmobility/wiki/Clientes)
+- **Histórico:** veja tópico sobre[Histórico](https://github.com/devbasetecnologia/devmobility/wiki/Clientes)
+- **Vincular Serviço por Região:** veja tópico sobre[Vincular Serviço por Região](https://github.com/devbasetecnologia/devmobility/wiki/Clientes)
+- **Novo Cliente:** veja tópico sobre[Novo Cliente](https://github.com/devbasetecnologia/devmobility/wiki/Clientes)
+- **Importação de Clientes:** veja tópico sobre[ Importação de Clientes](https://github.com/devbasetecnologia/devmobility/wiki/Clientes)
+- **Cartões em Aprovação:** veja tópico sobre[Cartões em Aprovação](https://github.com/devbasetecnologia/devmobility/wiki/Clientes)
 - **Vincular Serviço por Região:** veja tópico sobre [Vincular Serviço X Cliente](https://github.com/devbasetecnologia/devmobility/wiki/Vincular-Servi%C3%A7o-X-Cliente)
 
 .
