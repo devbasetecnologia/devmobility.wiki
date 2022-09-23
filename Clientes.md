@@ -1,9 +1,9 @@
 - [**Menu Clientes**](#menu-clientes)
 
-Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/wKTEm67s0pU)
+Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/wKTEm67s0pU) :TV:
 
 
-- **Atenção: Menu> "Clientes > Listar"**
+- **Atenção: Trata-se de um menu direcionado ao assunto de Clientes, contendo outros submenus para melhor administrar a plataforma.
 
 # **Menu Clientes**
 
@@ -11,6 +11,16 @@ Menu destinado às funcionalidades e opções referente aos Clientes.
 
 Acesse o menu: "Clientes", e escolha o submenu desejado.
 
+<!--                MENU CLIENTES                           -->
+![image](https://user-images.githubusercontent.com/73498763/191882113-cd92bcc7-80fe-4b01-b21c-f112ce65e10b.png)
+
+
+Acesse o menu: "Prestadores", e escolha o submenu desejado.
+Verifique os tópicos referente a esse menu, no índice ao lado, conforme assunto desejado.
+
+- **xx:** veja tópico sobre[xx](https://github.com/devbasetecnologia/devmobility/wiki/Clientes)
+- **xx:** veja tópico sobre[xx](https://github.com/devbasetecnologia/devmobility/wiki/Clientes)
+- **xx:** veja tópico sobre[xx](https://github.com/devbasetecnologia/devmobility/wiki/Clientes)
 - **Vincular Serviço por Região:** veja tópico sobre [Vincular Serviço X Cliente](https://github.com/devbasetecnologia/devmobility/wiki/Vincular-Servi%C3%A7o-X-Cliente)
 
 .
