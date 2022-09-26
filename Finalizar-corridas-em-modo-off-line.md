@@ -2,7 +2,7 @@ Para ativar a opção de finalizar em modo "off-line", é necessário marcar a o
 
 ![image](https://user-images.githubusercontent.com/73498763/134245649-e97fa3be-995c-41f0-9c93-3bd459077368.png)  
 
-# **Informações importantes no uso do "finalizar off-line".**
+# **Informações importantes no uso do "finalizar off-line".**  
 
 - Durante uma viagem, o app salva as coordenadas em um banco de dados do próprio aplicativo.  
 Essas informações ficam no celular do motorista, e no final da viagem, o app utiliza essas coordenadas para realizar o recálculo, caso esteja off-line.
