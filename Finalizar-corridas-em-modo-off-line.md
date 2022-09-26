@@ -23,5 +23,4 @@ Após o prestador escolher a opção "finalizar offline" a corrida é finalizada
 
 Após a corrida finalizada, o prestador precisa estar online para receber novas solicitações.
 
-  
-![image](https://user-images.githubusercontent.com/73498763/192310294-92b3051a-8b09-483b-8d95-528f4613e03d.png)
+
