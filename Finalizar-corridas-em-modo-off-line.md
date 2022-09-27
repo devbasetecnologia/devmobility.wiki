@@ -30,5 +30,10 @@ Após clicar na notificação na parte superior, será removida a informação d
 
 ![image](https://user-images.githubusercontent.com/73498763/192531406-746a3d33-e96b-4117-aa82-7b37d1a34684.png)
 
-Assim, o prestador já poderá receber uma nova corrida.
+Assim, o prestador já poderá receber uma nova corrida.  
+
+Caso tente realizar a sincronização de dados sem ter reconectado a internet, será notificado um erro ao tentar sincronizar. Conforme imagem abaixo.  
+
+![image](https://user-images.githubusercontent.com/73498763/192535141-8664fd7b-3b0e-4a68-983f-349e0ac6bca4.png)
+
 
