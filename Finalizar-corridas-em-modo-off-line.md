@@ -32,7 +32,7 @@ Após clicar na notificação na parte superior, será removida a informação d
 
 Assim, o prestador já poderá receber uma nova corrida.  
 
-Caso tente realizar a sincronização de dados sem ter reconectado a internet, será notificado um erro ao tentar sincronizar. Conforme imagem abaixo.  
+Caso tente realizar a sincronização de dados sem ter reconectado a internet, o prestador receberá uma mensagem ao tentar sincronizar. Conforme imagem abaixo.  
 
 ![image](https://user-images.githubusercontent.com/73498763/192535141-8664fd7b-3b0e-4a68-983f-349e0ac6bca4.png)
 
