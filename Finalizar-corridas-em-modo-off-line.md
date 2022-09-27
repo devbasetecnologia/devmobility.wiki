@@ -21,6 +21,14 @@ Após o prestador escolher a opção "finalizar offline" a corrida é finalizada
 
 ![image](https://user-images.githubusercontent.com/73498763/127885002-bf529786-acc0-41c7-9746-c0e19d6bbcbc.png)
 
-Após a corrida finalizada, o prestador precisa estar online para receber novas solicitações.
+Após a corrida finalizada, o prestador precisa estar online e realizar a sincronização dos dados da corrida finalizada no modo "Off-Line".  
+O prestador deverá clicar na notificação em vermelho na parte superior. Como na imagem abaixo.
 
+![image](https://user-images.githubusercontent.com/73498763/192529517-2e3658c2-8518-437c-ab02-19d827636df7.png)
+
+Após clicar na notificação na parte superior, será removida a informação da necessidade de sincronização e o prestador receberá logo abaixo um informativo de que os dados já foram sincronizados.
+
+![image](https://user-images.githubusercontent.com/73498763/192531406-746a3d33-e96b-4117-aa82-7b37d1a34684.png)
+
+Assim, o prestador já poderá receber uma nova corrida.
 
