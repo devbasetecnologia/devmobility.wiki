@@ -8,7 +8,11 @@ Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/VW
 
 O sistema permite Vincular um Cliente a uma Empresa. Para realizar o Vínculo, clique no menu "Empresas > Vincular Clientes/Empresas".
 
-- Atenção: para fazer esse procedimento, primeiramente é necessário ter a empresa cadastrada (veja tópico [Cadastrar Empresa](https://github.com/devbasetecnologia/devmobility/wiki/Cadastrar-Empresa)), e também um cliente.
+- Lembrando que, para fazer esse procedimento, primeiramente é necessário ter a empresa cadastrada (veja tópico [Cadastrar Empresa](https://github.com/devbasetecnologia/devmobility/wiki/Cadastrar-Empresa)), e também um cliente.
+
+- Atenção: Para que um cliente após vinculado a uma empresa, tenha acesso aos serviços comuns do sistema, é necessário que DUAS opções estejam marcadas:
+  - **"Lista Serviço Comum"** dentro do cadastro da empresa e;  
+  - **"Lista serviço comum para cliente conveniado"** na tela de "Configurações > Sistema".  
 
 <img src="./.attachments/image-07209531-7e9b-445f-b310-7437eec6a568.png">
 
