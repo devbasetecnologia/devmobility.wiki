@@ -268,9 +268,12 @@ Caso o motorista cancele uma solicitação e esteja próximo do endereço de ori
 
 ![image](https://user-images.githubusercontent.com/73498763/190656321-d56849dd-c363-4891-81fd-f9f406419b11.png)
 
-1- **Custo km**: Campo meramente informativo. ***Atualmente esse campo não é utilizado no sistema.***
+1- **Custo km**: Campo meramente informativo. Trata-se do valor que aparecerá na tela de aceite de solicitação do app do prestador (veja print abaixo). O calculo da que aparecerá na tela, é a quantidade de KM "do prestador até a origem" E "da origem até o destino", multiplicado pelo valor que foi configurado nesse campo "Custo KM". Somente aparecerá na tela de aceite, se esse campo estiver com valor preenchido.  
 
-2- **Mensagem**: Mensagem que aparece no aplicativo, quando marcado o indicador PopUp. ***Atualmente esse campo não é utilizado no sistema.***
+![image](https://user-images.githubusercontent.com/73498763/192840325-bc1fd6f4-cc23-4e39-843e-4dd330f39849.png)
+  
+
+2- **Mensagem**: Mensagem que aparece no aplicativo, quando marcado o indicador PopUp. 
 
 3- **Valor Limite para Ignorar Zero Auth**: Não obrigatório. Se informado, trata-se do valor máximo que o zero auth será realizado. Exemplo: Se informado 15 reais, transações acima desse valor não serão feitas com "ZeroAuth", ou seja, será com transação direta, que verifica o saldo na autorização.
 **Atenção: Sugerimos deixar a função ZeroAuth sempre desligada. Para que a verificação do saldo seja realizada na autorização**
