@@ -4,6 +4,10 @@
 
 # **Novo Cliente**
 Uma tela onde o administrador pode adicionar um novo cliente em ocasiões  que uma pessoa tenha dificuldades em se cadastrar por algum motivo. 
-<!--                             CADASTRAR NOVOS CLIENTES                       --> 
+<!--                             Dados                       --> 
 ![image](https://user-images.githubusercontent.com/73498763/198855578-c8262dd6-94ba-40c1-b433-eedbf7c618e8.png)
 Alguns campos são obrigatório para que se consiga concluir o cadastro. 
+
+<!--                             Endereço                     --> 
+![image](https://user-images.githubusercontent.com/73498763/198856510-8dc51ee7-265b-4189-9e6e-dbf059386bdb.png)
+ Na sequencia tem os campos em que pode ser adicionado o endereço do cliente. Após preencher todos os campos é preciso clicar no botão Gravar para concluir o cadastro.
