@@ -18,5 +18,5 @@ Uma tela onde o administrador pode adicionar um novo cliente em ocasiões  que u
 - **Cliente Verificado:** .
 
 <!--                             Endereço                     --> 
-![image](https://user-images.githubusercontent.com/73498763/198856510-8dc51ee7-265b-4189-9e6e-dbf059386bdb.png)
- Na sequencia tem os campos em que pode ser adicionado o endereço do cliente. Após preencher todos os campos é preciso clicar no botão Gravar para concluir o cadastro.
+![image](https://user-images.githubusercontent.com/73498763/198857626-9f9c7e36-5f69-46b1-a7ed-9bac56348ba4.png)
+Para incluir um endereço no cadastro do cliente, digite um local valido no campos de pesquisa, escolha umas da sugestões e os campos serão preenchidos automaticamente e clique no botão Gravar para concluir o cadastro.
