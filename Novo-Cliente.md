@@ -21,10 +21,3 @@ Uma tela onde o administrador pode adicionar um novo cliente em ocasiões  que u
 <!--                             Endereço                     --> 
 ![image](https://user-images.githubusercontent.com/73498763/198857626-9f9c7e36-5f69-46b1-a7ed-9bac56348ba4.png)
 Para incluir um endereço no cadastro do cliente, digite um local valido no campos de pesquisa, escolha umas da sugestões e os campos serão preenchidos automaticamente e clique no botão Gravar para concluir o cadastro.
-
-### Informações adicionais
-Logo em seguida estarão disponíveis mais alguns campos.
-
-<!--                 Adicionais                     -->
-![image](https://user-images.githubusercontent.com/73498763/198858099-ceb15948-7a0a-4550-97fc-634fa7381d44.png)
- 
