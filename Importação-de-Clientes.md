@@ -11,3 +11,6 @@ Quando o administrador já tem um banco de dado de clientes e ao invés de ter q
 <!--                         TELA IMPORTAÇÃO                 -->
 ![image](https://user-images.githubusercontent.com/73498763/198858804-e4821a60-7792-46de-b34d-632adfceedf4.png)
 
+**Atenção:** Esse procedimento de importação é realizado exclusivamente por nossa equipe da Devbase.
+
+Para que esse processo seja feito entre em contato com o suporte da Devbase e solicite que deseja realizar a importação de clientes em sua plataforma, nossa equipe lhe enviará uma planilha de modelo, para que seja preenchida, contendo alguns campos obrigatório. Após o preenchimento, deverá retornar a mesma, para que a equipe responsável realizar o procedimento de importação de clientes.     
