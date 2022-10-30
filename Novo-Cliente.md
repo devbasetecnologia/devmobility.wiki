@@ -9,9 +9,9 @@ Uma tela onde o administrador pode adicionar um novo cliente em ocasiões  que u
 
 - **Indicação Utilizada:**.
 
-- **Telefone Válido:** Necessário ativar essa opção quando configurado ativo na plataforma a [Utiliza Validação por SMS](https://github.com/devbasetecnologia/devmobility/wiki/Configura%C3%A7%C3%B5es-Sistema#checks-diversos).
+- **Telefone Válido:** Necessário ativar essa opção quando está ativo a configuração na plataforma [Utiliza Validação por SMS](https://github.com/devbasetecnologia/devmobility/wiki/Configura%C3%A7%C3%B5es-Sistema#checks-diversos).
 
-- **E-mail Válido:** Necessário ativar essa opção quando configurado ativo na plataforma a [Utiliza Validação por Email](https://github.com/devbasetecnologia/devmobility/wiki/Configura%C3%A7%C3%B5es-Sistema#checks-diversos).
+- **E-mail Válido:** Necessário ativar essa opção quando está ativo a configuração na plataforma [Utiliza Validação por Email](https://github.com/devbasetecnologia/devmobility/wiki/Configura%C3%A7%C3%B5es-Sistema#checks-diversos).
 
 - **Permite Informar Valor Para Cobrar na Entrega:** .
 
