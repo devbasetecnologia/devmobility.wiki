@@ -68,6 +68,20 @@ Dessa forma, o admin da plataforma pode extrair um relatório das solicitações
 
 20- **Gravar**: Após informar os campos necessários, clique em "Gravar", para salvar as informações e assim cadastrar a Empresa.
 
+
+
+## **Lista de Empresas Cadastradas na Plataforma**
+
+<img src="./.attachments/image-992161a0-11b6-4445-8e1d-d97221a25cdb.png">
+
+32- **Empresas**: Esse campo mostra todas as Empresas já cadastradas na plataforma, bem como seu status atual (Coluna "Ativo?"... sim ou não), além de outras informações. Caso queira ver todos os detalhes referente a empresa, clique no ícone "Editar", conforme explicado abaixo.
+
+33- **Editar**: Caso queira alterar as informações de uma Empresa, ou apenas consultar todos os detalhes dela, clique nesse ícone que representa uma "pequena caneta", na linha do Empresa desejada.
+
+34- **Excluir**: Caso queira excluir uma Empresa existente, clique nesse ícone que representa uma "lixeira", na linha da Empresa desejada. 
+**Atenção: se a empresa já tiver vínculos criados, ou solicitações realizadas, por segurança o sistema NÃO permitirá sua exclusão. Para esses casos, apenas "inative" a empresa (desmarcando a opção "Ativo" dentro dos detalhes dela).**
+
+### Endereço da empresa
 O quadro mais abaixo apresenta as opções referentes ao "Endereço" da empresa, conforme essa imagem:
 
 <img src="./.attachments/image-94b2c54a-8c92-4f6f-99fe-8309cfc74bca.png">
@@ -93,16 +107,3 @@ O quadro mais abaixo apresenta as opções referentes ao "Endereço" da empresa,
 30- **Gravar**: Após informar os campos necessários, clique em "Gravar", para salvar as informações e assim cadastrar a Empresa.
 
 31- **Cancelar**: Caso queira cancelar as alterações e informações recem digitadas, clique em Cancelar.
-
-## **Lista de Empresas Cadastradas na Plataforma**
-
-<img src="./.attachments/image-992161a0-11b6-4445-8e1d-d97221a25cdb.png">
-
-32- **Empresas**: Esse campo mostra todas as Empresas já cadastradas na plataforma, bem como seu status atual (Coluna "Ativo?"... sim ou não), além de outras informações. Caso queira ver todos os detalhes referente a empresa, clique no ícone "Editar", conforme explicado abaixo.
-
-33- **Editar**: Caso queira alterar as informações de uma Empresa, ou apenas consultar todos os detalhes dela, clique nesse ícone que representa uma "pequena caneta", na linha do Empresa desejada.
-
-34- **Excluir**: Caso queira excluir uma Empresa existente, clique nesse ícone que representa uma "lixeira", na linha da Empresa desejada. 
-**Atenção: se a empresa já tiver vínculos criados, ou solicitações realizadas, por segurança o sistema NÃO permitirá sua exclusão. Para esses casos, apenas "inative" a empresa (desmarcando a opção "Ativo" dentro dos detalhes dela).**
-
-.
