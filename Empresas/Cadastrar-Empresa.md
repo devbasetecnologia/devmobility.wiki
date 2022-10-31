@@ -72,13 +72,15 @@ Dessa forma, o admin da plataforma pode extrair um relatório das solicitações
 
 ## **Lista de Empresas Cadastradas na Plataforma**
 
-<img src="./.attachments/image-992161a0-11b6-4445-8e1d-d97221a25cdb.png">
+<!--                        LISTA DE EMPRESA CADASTRADA                           -->
+![image](https://user-images.githubusercontent.com/73498763/198916547-e3c853bd-c578-443e-a728-781178b37016.png)
 
-32- **Empresas**: Esse campo mostra todas as Empresas já cadastradas na plataforma, bem como seu status atual (Coluna "Ativo?"... sim ou não), além de outras informações. Caso queira ver todos os detalhes referente a empresa, clique no ícone "Editar", conforme explicado abaixo.
 
-33- **Editar**: Caso queira alterar as informações de uma Empresa, ou apenas consultar todos os detalhes dela, clique nesse ícone que representa uma "pequena caneta", na linha do Empresa desejada.
+21- **Empresas**: Esse campo mostra todas as Empresas já cadastradas na plataforma, bem como seu status atual (Coluna "Ativo?"... sim ou não), além de outras informações. Caso queira ver todos os detalhes referente a empresa, clique no ícone "Editar", conforme explicado abaixo.
 
-34- **Excluir**: Caso queira excluir uma Empresa existente, clique nesse ícone que representa uma "lixeira", na linha da Empresa desejada. 
+22- **Editar**: Caso queira alterar as informações de uma Empresa, ou apenas consultar todos os detalhes dela, clique nesse ícone que representa uma "pequena caneta", na linha do Empresa desejada.
+
+23- **Excluir**: Caso queira excluir uma Empresa existente, clique nesse ícone que representa uma "lixeira", na linha da Empresa desejada. 
 **Atenção: se a empresa já tiver vínculos criados, ou solicitações realizadas, por segurança o sistema NÃO permitirá sua exclusão. Para esses casos, apenas "inative" a empresa (desmarcando a opção "Ativo" dentro dos detalhes dela).**
 
 ### Endereço da empresa
