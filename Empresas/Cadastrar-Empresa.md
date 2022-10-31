@@ -110,10 +110,10 @@ O quadro mais abaixo apresenta as opções referentes ao "Endereço" da empresa,
 
 33- **Complemento**: Informe aqui algum Complemento (caso tenha) da Empresa que está sendo cadastrada.
 
-33- **Latitude**: Informe a Latitude do endereço desejado adicionar.
+34- **Latitude**: Informe a Latitude do endereço desejado adicionar.
 
-34- **Longitude**: Informe a Longitude do endereço que deseja adicionar.
+35- **Longitude**: Informe a Longitude do endereço que deseja adicionar.
 
-35- **Gravar**: Após informar os campos necessários, clique em "Gravar", para salvar as informações e assim cadastrar a Empresa.
+36- **Gravar**: Após informar os campos necessários, clique em "Gravar", para salvar as informações e assim cadastrar a Empresa.
 
 
