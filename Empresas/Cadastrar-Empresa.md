@@ -8,7 +8,9 @@ Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/sn
 
 O sistema permite realizar o Cadastro de empresas, e criar vinculos com clientes. Para Cadastrar, clique no menu "Empresas > Cadastrar".
 
-<!-- 
+<!--                       MENU EMPRESA               -->
+![image](https://user-images.githubusercontent.com/73498763/198911994-7085e5ab-b1ae-4bcd-8f5e-d4a31f7bc6ed.png)
+
 
 Após acessar esse menu, o sistema apresentará a tela de cadastro de nova empresa, bem como a lista de empresas que já estejam cadastradas (no final da página). Conforme imagem abaixo:
 
