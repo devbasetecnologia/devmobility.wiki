@@ -14,7 +14,8 @@ O sistema permite realizar o Cadastro de empresas, e criar vinculos com clientes
 
 Após acessar esse menu, o sistema apresentará a tela de cadastro de nova empresa, bem como a lista de empresas que já estejam cadastradas (no final da página). Conforme imagem abaixo:
 
-<img src="./.attachments/image-64daed64-00e4-4898-be93-b8615b5e40ca.png">
+<!--                  CADASTRO DE EMPRESA              -->
+![image](https://user-images.githubusercontent.com/73498763/198912623-ecf7a819-b7ac-4ab9-a547-32c6bc5efd40.png)
 
 **Atenção: Ao cadastrar a empresa, o sistema cria automaticamente um usuário administrador para a empresa.**
 
@@ -47,23 +48,25 @@ Dessa forma, o admin da plataforma pode extrair um relatório das solicitações
 
 12- **E-mail**: Digite o email da empresa ou contato responsável por ela. (Campo obrigatório)
 
-13- **CPF/CNPJ**: Trata-se do CPF ou CNPJ do cliente padrão referente a essa empresa.
+<!-- 13- **CPF/CNPJ**: Trata-se do CPF ou CNPJ do cliente padrão referente a essa empresa. -->
 
-14- **Cliente Padrão**: Selecione o Cliente Padrão referente a essa empresa.
+13- **Cliente Padrão**: Selecione o Cliente Padrão referente a essa empresa.
 
-15- **Utiliza Viagens**: Marque esse campo, se a empresa em questão irá utilizar o serviço de solicitação de Viagens no sistema.
+14- **Utiliza Viagens**: Marque esse campo, se a empresa em questão irá utilizar o serviço de solicitação de Viagens no sistema.
 
-16- **Utiliza Entrega**: Marque esse campo, se a empresa em questão irá utilizar o serviço de solicitação de Entregas no sistema.
+15- **Utiliza Entrega**: Marque esse campo, se a empresa em questão irá utilizar o serviço de solicitação de Entregas no sistema.
 ***-Atenção: É permitido marcar os dois tipos de solicitações (Viagens e Entrega) se necessário, para empresas que utilizarão os dois serviços.***
 
-17- **Ativo**: Marque essa opção para deixar a empresa em questão "Ativa". Caso esteja desmacado, a empresa ficará inativa.
+16- **Ativo**: Marque essa opção para deixar a empresa em questão "Ativa". Caso esteja desmacado, a empresa ficará inativa.
 *Por exemplo: esse campo pode ser utilizado para que não seja necessário "apagar" uma empresa que por algum motivo ficará inativa por um período.*
 
-18- **Limitar Pedido Cidade (apenas para viagens)**: Marque essa opção se deseja que os os pedidos (solicitações) feitos pela empresa sejam realizados apenas dentro da cidade cadastrada no endereço da empresa. Ou seja, tanto o endereço de origem, quanto de destino da solicitação deverão ser na mesma cidade onde a empresa estiver localizada..
+17- **Limitar Pedido Cidade (apenas para viagens)**: Marque essa opção se deseja que os os pedidos (solicitações) feitos pela empresa sejam realizados apenas dentro da cidade cadastrada no endereço da empresa. Ou seja, tanto o endereço de origem, quanto de destino da solicitação deverão ser na mesma cidade onde a empresa estiver localizada..
 
-19- **Utiliza App**: Marque essa opção para informar que essa empresa utilizará o app para realizar as solicitações. Caso não esteja marcado, somente será possível realizar solicitações através da web.
+18- **Utiliza App**: Marque essa opção para informar que essa empresa utilizará o app para realizar as solicitações. Caso não esteja marcado, somente será possível realizar solicitações através da web.
 
-20- **Lista Serviço Comum**: Marque essa opção, para mostrar os tipos de serviços "comuns" (além dos conveniados) para a empresa em questão.
+19- **Lista Serviço Comum**: Marque essa opção, para mostrar os tipos de serviços "comuns" (além dos conveniados) para a empresa em questão.
+
+20- **Gravar**: Após informar os campos necessários, clique em "Gravar", para salvar as informações e assim cadastrar a Empresa.
 
 O quadro mais abaixo apresenta as opções referentes ao "Endereço" da empresa, conforme essa imagem:
 
