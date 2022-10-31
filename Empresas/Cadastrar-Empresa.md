@@ -86,26 +86,34 @@ Dessa forma, o admin da plataforma pode extrair um relatório das solicitações
 ### Endereço da empresa
 O quadro mais abaixo apresenta as opções referentes ao "Endereço" da empresa, conforme essa imagem:
 
-<img src="./.attachments/image-94b2c54a-8c92-4f6f-99fe-8309cfc74bca.png">
 
-21- **ID**: Número identificador, gerado automaticamente pelo sistema.
+<!--                        ENDEREÇO DA EMPRESA             -->
+![image](https://user-images.githubusercontent.com/73498763/198917338-88e03bc0-2a16-4709-bf63-3f0a187b20d9.png)
 
-22- **Data/Hora Cadastro**: Data e hora do cadastro, gerado automaticamente pelo sistema.
+24- **Pesquisar Endereço**: Digite um local e escolha umas das opções sugeridas para que os campos restantes seja preenchido automaticamente ou digite manualmente.
 
-23- **CEP**: Informe aqui o CEP da Empresa que está sendo cadastrada.
+25- **ID**: Número identificador, gerado automaticamente pelo sistema.
 
-24- **Estado**: Informe aqui o Estado da Empresa que está sendo cadastrada.
+26- **Data/Hora Cadastro**: Data e hora do cadastro, gerado automaticamente pelo sistema.
 
-25- **Cidade**: Informe aqui a Cidade da Empresa que está sendo cadastrada.
+27- **CEP**: Informe aqui o CEP da Empresa que está sendo cadastrada.
 
-26- **Bairro**: Informe aqui o Bairro da Empresa que está sendo cadastrada.
+28- **Estado**: Informe aqui o Estado da Empresa que está sendo cadastrada.
 
-27- **Rua**: Informe aqui a Rua da Empresa que está sendo cadastrada.
+29- **Cidade**: Informe aqui a Cidade da Empresa que está sendo cadastrada.
 
-28- **Número**: Informe aqui o Número da Empresa que está sendo cadastrada.
+30- **Bairro**: Informe aqui o Bairro da Empresa que está sendo cadastrada.
 
-29- **Complemento**: Informe aqui algum Complemento (caso tenha) da Empresa que está sendo cadastrada.
+31- **Rua**: Informe aqui a Rua da Empresa que está sendo cadastrada.
 
-30- **Gravar**: Após informar os campos necessários, clique em "Gravar", para salvar as informações e assim cadastrar a Empresa.
+32- **Número**: Informe aqui o Número da Empresa que está sendo cadastrada.
 
-31- **Cancelar**: Caso queira cancelar as alterações e informações recem digitadas, clique em Cancelar.
+33- **Complemento**: Informe aqui algum Complemento (caso tenha) da Empresa que está sendo cadastrada.
+
+33- **Latitude**: Informe a Latitude do endereço desejado adicionar.
+
+34- **Longitude**: Informe a Longitude do endereço que deseja adicionar.
+
+35- **Gravar**: Após informar os campos necessários, clique em "Gravar", para salvar as informações e assim cadastrar a Empresa.
+
+
