@@ -14,9 +14,9 @@ Uma tela onde o administrador pode adicionar um novo cliente em ocasiões  que u
 - **E-mail Válido:** Necessário ativar essa opção quando está ativo a configuração na plataforma [Utiliza Validação por Email](https://github.com/devbasetecnologia/devmobility/wiki/Configura%C3%A7%C3%B5es-Sistema#checks-diversos).
 
 
-- **Permite Informar Valor Para Cobrar na Entrega:** .
+- **Permite Informar Valor Para Cobrar na Entrega:** Ative se necessário quando o cliente for vinculado a um serviço de entrega.
 
-- **Cliente Verificado:** .
+- **Cliente Verificado:** Quando ativado esse cliente, será considerado "já verificado" e vai poder adicionar cartões com titular de outras pessoas.
 
 <!--                             Endereço                     --> 
 ![image](https://user-images.githubusercontent.com/73498763/198857626-9f9c7e36-5f69-46b1-a7ed-9bac56348ba4.png)
