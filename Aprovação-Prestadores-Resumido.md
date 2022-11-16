@@ -1,7 +1,7 @@
 - [Aprovação de Prestadores](#aprovação-de-prestadores)
   * [1 - Aprovar veículo.](#1---Aprovar-veículo)
   * [2 - Aprovar documentos do prestador e do Veículo.](#2---aprovar-documentos-do-prestador-e-do-veículo)
-  * [3 - Definir Filial, Região e Serviço.](#3---Definir-Filial-,-Região-e-Serviço)
+  * [3 - Definir Filial, Região e Serviço.](#3---Definir-Filial,-Região-e-Serviço)
   * [4 - Escolher Formas de Pagamento](#4---Escolher-Formas-de-Pagamento)
   * [5 - Escolhe tipo de Acerto](#5---Escolhe-tipo-de-Acerto)
   * [6 - Conclusão da Aprovação](#6---Conclusão-da-Aprovação)
