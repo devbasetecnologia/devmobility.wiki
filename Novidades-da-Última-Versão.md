@@ -50,7 +50,7 @@
 
 
 ## **App Cliente**
-- Finalização da funcionalidade de Chamada em espera (quando cliente solicitar parada, motorista pode colocar a chamada em espera, sendo possível configurar cobrança adicional);
+- Finalização da funcionalidade de Chamada em espera (quando cliente solicitar parada, motorista pode colocar a chamada em espera, sendo possível configurar cobrança adicional - Em andamento);
 - Gorjeta para o motorista (Em andamento);
 - Pedido de Exclusão de cadastro (LGPD);
 
