@@ -1,3 +1,4 @@
+- [**-Versão 6.0.***](#-versão-60)
 - [**-Versão 5.3.***](#-versão-53)
 - [**-Versão 5.2.***](#-versão-52)
 - [**-Versão 5.1.***](#-versão-51)
@@ -6,6 +7,44 @@
 - [**-Versão 4.3.2***](#-versão-432)
 - [**-Versão 4.3.1***](#-versão-431)
 - [**-Versão 4.3.***](#-versão-43)
+
+
+# **-Versão 6.0.*** 
+### **Novidades nesta versão - App prestador, App cliente e Painel Web:**
+- Correções gerais e Melhorias de performance;
+- Migração do sistema para nova tecnologia;
+- Migração dos recursos de servidores Windows para Linux;
+
+## **Painel Web: Administrador do Sistema**
+- Reformulação geral do painel do administrador;
+- Inclusão de novos indicadores nos dashboards;
+- Menu > Empresas > Config. Pedido Rápido: Inclusão da tela "Config. Pedido Rápido";
+  (Pedido Rápido: funcionalidade para permitir que uma empresa faça pedidos com apenas um ou dois cliques, sem informar o destino exato, com valores fixos por bairros/regiões).
+- Menu > Relacionamentos > Exclusão de Cadastros: Inclusão da tela "Exclusão de Cadastros";
+  (Exclusão de Cadastros: funcionalidade para permitir que o administrador analise/exclua/responda o cliente sobre o pedido de exclusão do cadastro feito pelo app - LGPD).
+- Reformulação da tela Cadastrar/Aprovador Prestadores;
+  (A tela nova permite que a aprovação seja feita em sequência, liberando os passos seguintes conforme os quadros são gravados).
+- Reformulação da tela Novo Pedido;
+  (A tela nova permite que o pedido seja feito em uma tela só, sem navegação, com opção para ver em lista ou lado a lado).
+
+## **Painel Web: Administrador de Empresa**
+- Inclusão de novos indicadores no dashboard;
+- Reformulação geral do painel do administrador de empresas;
+- Menu > Viagens/Entregas> Pedido Rápido: Inclusão da tela "Pedido Rápido";
+  (Pedido Rápido: funcionalidade para permitir que uma empresa faça pedidos com apenas um ou dois cliques, sem informar o destino exato, com valores fixos por bairros/regiões).
+- Reformulação da tela Novo Pedido;
+  (A tela nova permite que o pedido seja feito em uma tela só, sem navegação, com opção para ver em lista ou lado a lado).
+
+
+## **Painel Web: Administrador de Cliente**
+- Inclusão de novos indicadores no dashboard;
+- Reformulação geral do painel do administrador de empresas;
+- Menu > Viagens/Entregas> Pedido Rápido: Inclusão da tela "Pedido Rápido";
+  (Pedido Rápido: funcionalidade para permitir que uma empresa faça pedidos com apenas um ou dois cliques, sem informar o destino exato, com valores fixos por bairros/regiões).
+- Reformulação da tela Novo Pedido;
+  (A tela nova permite que o pedido seja feito em uma tela só, sem navegação, com opção para ver em lista ou lado a lado).
+
+
 
 
 # **-Versão 5.3.*** 
