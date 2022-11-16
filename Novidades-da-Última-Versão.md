@@ -26,6 +26,12 @@
   (A tela nova permite que a aprovação seja feita em sequência, liberando os passos seguintes conforme os quadros são gravados).
 - Reformulação da tela Novo Pedido;
   (A tela nova permite que o pedido seja feito em uma tela só, sem navegação, com opção para ver em lista ou lado a lado).
+- Permitir pagamento via Pix e Boleto com os gateways GetNet e Cielo (Depende de liberação das funcionalidades direto com o Gateway para funcionar corretamente);
+- Recálculo de Retirada;
+- Tabela Dinâmica para um destino específico;
+- Audio no Chat;
+- Permitir pagamento com saldo parcial (Em andamento);
+- Configuração e premiação de Cashback (Em andamento);
 
 ## **Painel Web: Administrador de Empresa**
 - Inclusão de novos indicadores no dashboard;
@@ -43,7 +49,14 @@
   (Pedido Rápido: funcionalidade para permitir que uma empresa faça pedidos com apenas um ou dois cliques, sem informar o destino exato, com valores fixos por bairros/regiões).
 - Reformulação da tela Novo Pedido;
   (A tela nova permite que o pedido seja feito em uma tela só, sem navegação, com opção para ver em lista ou lado a lado).
+- Pedido de Exclusão de cadastro (LGPD);
 
+
+
+
+## **App Cliente**
+- Finalização da funcionalidade de Chamada em espera (quando cliente solicitar parada, motorista pode colocar a chamada em espera, sendo possível configurar cobrança adicional);
+- Gorjeta para o motorista (Em andamento);
 
 
 
