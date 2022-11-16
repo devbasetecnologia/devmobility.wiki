@@ -49,15 +49,12 @@
   (Pedido Rápido: funcionalidade para permitir que uma empresa faça pedidos com apenas um ou dois cliques, sem informar o destino exato, com valores fixos por bairros/regiões).
 - Reformulação da tela Novo Pedido;
   (A tela nova permite que o pedido seja feito em uma tela só, sem navegação, com opção para ver em lista ou lado a lado).
-- Pedido de Exclusão de cadastro (LGPD);
-
-
 
 
 ## **App Cliente**
 - Finalização da funcionalidade de Chamada em espera (quando cliente solicitar parada, motorista pode colocar a chamada em espera, sendo possível configurar cobrança adicional);
 - Gorjeta para o motorista (Em andamento);
-
+- Pedido de Exclusão de cadastro (LGPD);
 
 
 # **-Versão 5.3.*** 
