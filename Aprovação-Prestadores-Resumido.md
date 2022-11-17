@@ -51,7 +51,7 @@ _-Se for **Pré-Pago**, o campo **Limite Negativo** aparecerá e poderá ser alt
 ![vivaldi_QC58rIvrKn](https://user-images.githubusercontent.com/73498763/202019370-f7d0f1ba-0c09-43f4-b303-12726ee13a9b.gif)
 
 
-***Para orientações sobre tipo de acerto Pré-pago e Pós-pago, veja wiki refentente ao [Cadastro e Aprovação de Prestadores](/Cadastro-e-Aprovação-de-Prestadores), na parte sobre [acerto.](https://dev.azure.com/devbasetecnologia/cluber/_wiki/wikis/cluber.wiki/60/Cadastro-e-Aprova%C3%A7%C3%A3o-de-Prestadores?anchor=6---acerto)***
+***Para orientações sobre tipo de acerto Pré-pago e Pós-pago, veja wiki refentente ao [Cadastro e Aprovação de Prestadores](https://github.com/devbasetecnologia/devmobility/wiki/Cadastro-e-Aprova%C3%A7%C3%A3o-de-Prestadores), na parte sobre [acerto.](https://github.com/devbasetecnologia/devmobility/wiki/Cadastro-e-Aprova%C3%A7%C3%A3o-de-Prestadores#6---acerto)***
 
 
 ## 6 - Conclusão da Aprovação
