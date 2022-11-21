@@ -42,9 +42,9 @@
   (A tela nova permite que o pedido seja feito em uma tela só, sem navegação, com opção para ver em lista ou lado a lado).
 
 
-## **Painel Web: Administrador de Cliente**
+## **Painel Web: Cliente**
 - Inclusão de novos indicadores no dashboard;
-- Reformulação geral do painel do administrador de empresas;
+- Reformulação geral do painel web do cliente;
 - Reformulação da tela Novo Pedido;
   (A tela nova permite que o pedido seja feito em uma tela só, sem navegação, com opção para ver em lista ou lado a lado).
 
