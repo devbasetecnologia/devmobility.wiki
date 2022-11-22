@@ -7,10 +7,10 @@
 
 - Jogos iniciados às 12 hrs, o horário de atendimento do suporte será interrompido às 11:30 hrs, e retonará as 14:30 hrs.
 
-Lista de Jogos do Brasil na Copa do Mundo 2022:
-    24/11 (quinta-feira) - Brasil x Sérvia - 16h*
-    28/11 (segunda-feira) - Brasil x Suíça - 13h*
-    02/12 (sexta-feira) - Brasil x Camarões - 16h*
+Lista de Jogos do Brasil na Copa do Mundo 2022:  
+    24/11 (quinta-feira) - Brasil x Sérvia - 16h*   
+    28/11 (segunda-feira) - Brasil x Suíça - 13h*  
+    02/12 (sexta-feira) - Brasil x Camarões - 16h*  
 
 
 Em caso de classificação em primeiro lugar na fase de grupos: 
