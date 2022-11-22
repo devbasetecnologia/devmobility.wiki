@@ -1,4 +1,5 @@
-Segue horário do suporte para os dias de jogo do Brasil durante a copa 2022 (Horário de Brasília).
+### HORÁRIO COPA 2022 
+**Segue horário do suporte para os dias de jogo do Brasil durante a copa 2022 (Horário de Brasília).**
 
 - Jogo iniciado às 13 hrs, o horário de atendimento do suporte será interrompido às 12:30 hrs, e retonará as 15:30 hrs.
 
