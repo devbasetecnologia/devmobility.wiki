@@ -28,7 +28,9 @@ Nesta tela é possível verificar todos os Clientes/Prestadores que solicitaram 
 
 ![image](https://user-images.githubusercontent.com/73498763/192631588-0489091a-0f1c-49bf-9056-2f2c5b3bcb97.png)  
 
-![image](https://user-images.githubusercontent.com/73498763/192631666-8c9372ca-4a46-420d-ac0c-1e418726742e.png)  
+![image](https://user-images.githubusercontent.com/73498763/205679355-3f60ac9a-02d4-4e30-995d-4362f5a5d2eb.png)  
+
+![image](https://user-images.githubusercontent.com/73498763/205679393-314dccc3-8f1f-48d0-a69f-973b2d0fa2ec.png)  
 
 É nesta tela onde o administrador poderá verificar se o usuário possui alguma pendencia com a plataforma, saldo negativo, necessitando realizar acerto e também é aqui onde poderá ser efetuado a exclusão definitiva do cadastro.  
 
