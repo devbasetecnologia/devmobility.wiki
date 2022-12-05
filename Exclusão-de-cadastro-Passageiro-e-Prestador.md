@@ -10,7 +10,13 @@ Para realizar a exclusão de cadastro, os clientes e prestadores precisam entrar
 
 ![image](https://user-images.githubusercontent.com/73498763/192630243-0852b5ff-7408-4caf-9242-e94f8a37d4cf.png)  
 
-![image](https://user-images.githubusercontent.com/73498763/205672188-42a9c901-febe-499d-9989-23fcb5229fec.png)  
+![image](https://user-images.githubusercontent.com/73498763/205672188-42a9c901-febe-499d-9989-23fcb5229fec.png)
+
+Será solicitado para que confirme seu usuario (e-mail) e senha.  
+
+![image](https://user-images.githubusercontent.com/73498763/205677851-042685a2-9b7e-46af-846e-62747a6a4eb4.png)  
+
+![image](https://user-images.githubusercontent.com/73498763/205677943-49a240fc-7fe5-4dd8-a1f9-609a7d51a1e7.png)  
 
 ## 2 - Alerta de Solicitação de Exclusão  
 Após ser realizado a solicitação de exclusão, a plataforma irá receber um alerta de que o Cliente/Prestador "X" solicitou a exclusão do cadastro.  
