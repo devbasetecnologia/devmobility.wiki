@@ -21,7 +21,7 @@ Será solicitado para que confirme seu usuario (e-mail) e senha.
 ## 2 - Alerta de Solicitação de Exclusão  
 Após ser realizado a solicitação de exclusão, a plataforma irá receber um alerta de que o Cliente/Prestador "X" solicitou a exclusão do cadastro.  
 
-![image](https://user-images.githubusercontent.com/73498763/192630564-a277a7c7-eefa-4eef-a378-bb89f7dc9343.png)  
+![image](https://user-images.githubusercontent.com/73498763/205678203-ea6e4223-4435-463f-8d2c-a9236e1f5b34.png)  
 
 ## 3 - Menu > Relacionamentos > Exclusão Cadastros
 Nesta tela é possível verificar todos os Clientes/Prestadores que solicitaram a exclusão, com base na data da solicitação.  
