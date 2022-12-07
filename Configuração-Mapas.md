@@ -18,7 +18,9 @@ Para acessar a tela de configuração dos mapas da sua plataforma, utilize o men
 
 Após acessar esse menu, será apresentada a tela de "Configuração do Sistema dos Mapas", conforme abaixo:
 
-![image](https://user-images.githubusercontent.com/73498763/135920040-9596854a-2046-4d02-93e6-272ff7de7337.png)  
+![image](https://user-images.githubusercontent.com/73498763/206188971-b36a4413-fd09-4640-98cd-79cf20b257de.png)
+  
+
 
 
 1- **Configurações da Filial:** Selecione aqui a filial que deseja configurar. Por padrão, o sistema sempre apresentará a Matriz assim que acessar a tela (ou seja, a primeira filial que foi criada).
