@@ -15,7 +15,6 @@ Verifique os tópicos referente a esse menu, no indice ao lado (esquerdo), confo
 - **Administradores:** veja tópico sobre [Administradores](https://github.com/devbasetecnologia/devmobility/wiki/Administradores)
 - **Filiais e Regiões:** veja tópico sobre [Filiais e Regiões](https://github.com/devbasetecnologia/devmobility/wiki/Filiais-e-Regiões)
 - **Totens:** veja tópico sobre [Totem](https://github.com/devbasetecnologia/devmobility/wiki/Totem)
-- **Places:** veja tópico sobre [PLACES](https://github.com/devbasetecnologia/devmobility/wiki/PLACES)
 - **Tipos de Documento:** veja tópico sobre [Tipos de Documentos](https://github.com/devbasetecnologia/devmobility/wiki/Tipos-de-Documentos)
 - **Veículos:** veja tópico sobre [Veículos](https://github.com/devbasetecnologia/devmobility/wiki/Veículos)
 - **Entregas:** veja tópico sobre [Entregas](https://github.com/devbasetecnologia/devmobility/wiki/Entregas)
