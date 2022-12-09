@@ -70,26 +70,25 @@ Para incluir um novo registro, caso ele tenha sido excluído conforme explicado 
 11- **Exibe Mensagem PopUp**: Muda a forma como o serviço será exibido para o passageiro no aplicativo, na lista de serviços disponíveis:
 Irá aparecer uma mensagem em cima dos ícones dos serviços disponíveis. Quando o usuário clicar em cima do nome do serviço (X, nesse exemplo), será aberta uma janela PopUp com a mensagem que tiver cadastrada no parâmetro Mensagem.
 
-14- **Exibe Endereço**: Mostra os endereços da corrida para o prestador, na tela de aceitação de corrida.
-
 <img src="./.attachments/image-84a89d1d-c993-472a-9d08-66fb8033b1bd.png" width="300">
 
-12- **Corrida Prestador** (Maçaneta): Esse parâmetro permite ao prestador iniciar uma corrida, mesmo sem que um cliente realize uma solicitação (conhecido também como "maçaneta"). 
+12- **Valor Combinado**: Atenção: Essa opção funciona apenas se a opção "Corrida prestador" estiver marcada. Ao marcar esse parâmetro, o prestador tem a opção de definir um valor para a Corrida prestador (maçaneta). O aplicativo mostrará o botão "Valor Combinado". Se preferir não definir o valor, o prestador ainda poderá clicar em "Calcular Valor", que o sistema realizará o cálculo normalmente. 
+
+<img src="./.attachments/image-210bd99c-fd96-41d7-b65f-71d3b9b30c79.png" width="300">
+
+13- **Iniciar Coleta ao Aceitar**: (somente para o serviço do tipo "Entrega") Marque essa opção, se quiser que logo após o prestador aceitar a coleta, o app abra automaticamente a opção de para realizar a coleta. Dessa forma o motorista não precisará ir até o menu de "coletas" no app e iniciar a corrida.
+***Por padrão, caso essa opção não esteja marcada, quando o motorista recebe a solicitação de um serviço de entrega, ele precisa aceitar e depois acessar o menu Coletas no app para iniciar.***
+  
+14- **Exibe Endereço**: Mostra os endereços da corrida para o prestador, na tela de aceitação de corrida.
+
+15- **Corrida Prestador** (Maçaneta): Esse parâmetro permite ao prestador iniciar uma corrida, mesmo sem que um cliente realize uma solicitação (conhecido também como "maçaneta"). 
 Quando o parâmetro estiver marcado, o aplicativo do prestador apresentará um botão "Abrir Corrida".
 
 <img src="./.attachments/image-6be89fe1-ff10-47ff-b8e7-10d09410d8f2.png" width="300">
 
-13- **Valor Combinado**: Atenção: Essa opção funciona apenas se a opção "Corrida prestador" estiver marcada. Ao marcar esse parâmetro, o prestador tem a opção de definir um valor para a Corrida prestador (maçaneta). O aplicativo mostrará o botão "Valor Combinado". Se preferir não definir o valor, o prestador ainda poderá clicar em "Calcular Valor", que o sistema realizará o cálculo normalmente. 
+16- **Utiliza Tabela Dinâmica**: Marque essa opção, caso tenha configurado uma Tarifa dinâmica para essa região, e queira ativá-la nesse serviço por região. Trata-se das regras de precificação que podem ser cadastradas. Para mais informações, consulte as orientações sobre [Tabela Dinâmica, ou clique aqui.](https://github.com/devbasetecnologia/devmobility/wiki/Tabela-Din%C3%A2mica-(-Cadastrar-Tarifa-))  
 
-<img src="./.attachments/image-210bd99c-fd96-41d7-b65f-71d3b9b30c79.png" width="300">
-
-14- **Utiliza Tabela Dinâmica**: Marque essa opção, caso tenha configurado uma Tarifa dinâmica para essa região, e queira ativá-la nesse serviço por região. Trata-se das regras de precificação que podem ser cadastradas. Para mais informações, consulte as orientações sobre [Tabela Dinâmica, ou clique aqui.](https://github.com/devbasetecnologia/devmobility/wiki/Tabela-Din%C3%A2mica-(-Cadastrar-Tarifa-))  
-
-
-15- **Iniciar Coleta ao Aceitar**: (somente para o serviço do tipo "Entrega") Marque essa opção, se quiser que logo após o prestador aceitar a coleta, o app abra automaticamente a opção de para realizar a coleta. Dessa forma o motorista não precisará ir até o menu de "coletas" no app e iniciar a corrida.
-***Por padrão, caso essa opção não esteja marcada, quando o motorista recebe a solicitação de um serviço de entrega, ele precisa aceitar e depois acessar o menu Coletas no app para iniciar.***
-  
-16 - 
+17- **Calcular Faixa Segmento**: Marque essa opção, caso desejar definir se nas solicitações que possuam mais de um destino, calcule o valor da Faixa de Preço (se tiver configurada) para cada um desses destinos.
 
 ## **Detalhamento dos Parâmetros**
 
