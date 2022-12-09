@@ -38,7 +38,7 @@ Recomendamos nunca excluir um serviço por região, pois ele pode ter criado vin
 
 ## **Gravar Serviço por Região**
 
-![image](https://user-images.githubusercontent.com/73498763/189977655-c716f7e1-a1e6-4f75-8d21-bf025b9f375c.png)  
+![image](https://user-images.githubusercontent.com/73498763/206703161-42028fa7-70db-412c-a88e-081dd30e8266.png)  
 
 
 - **Lembrando novamente:** Quando um novo serviço é criado, o sistema já **"replica"** esses serviços para cada região **automaticamente**, ou seja, o sistema cria os "Serviços por região", bastando apenas acessar essa tela e configurá-los conforme sua necessidade (através do icone de "editar"). 
@@ -49,27 +49,28 @@ Para incluir um novo registro, caso ele tenha sido excluído conforme explicado 
 
 1- **ID**: Número Identificador gerado automaticamente.
 
-2- **Serviço**: Selecionar o tipo de serviço cadastrado.
+2- **Data/Hora Cadastro**: Exibe a Data e hora da realização do cadastro automaticamente.
 
-3- **Filial**: Filial do parâmetro Item de Serviço
+3- **Status**: Permite ativar ou desativar o serviço para essa filial/região. Apenas serviços ativos  aparecem para os passageiros no aplicativo.
 
-4- **Região**: Região do parâmetro Item de Serviço
+4- **Serviço**: Selecionar o tipo de serviço cadastrado.
 
-5- **Minutos de Antecedência Agendamento**: Parâmetro apenas para serviço conveniado. Define com quantos minutos de antecedência para iniciar a chamada de prestadores para realizar o atendimento da solicitação.
+5- **Filial**: Filial do parâmetro Item de Serviço
 
-6- **Raio Atendimento**: Permite definir a distância do raio de atendimento em KMs. Esse raio é baseado na origem da solicitação (passageiro). Sempre que é feita uma solicitação, o sistema procura os motoristas on-line disponíveis no raio de atendimento definido nesse campo. Caso não encontre, o status da solicitação ficará como "Fora do raio de atendimento". Esse raio é medido em linha reta em relação a origem.
+6- **Região**: Região do parâmetro Item de Serviço
 
-7- **Status**: Permite ativar ou desativar o serviço para essa filial/região. Apenas serviços ativos  aparecem para os passageiros no aplicativo.
+7- **Minutos de Antecedência Agendamento**: Parâmetro apenas para serviço conveniado. Define com quantos minutos de antecedência para iniciar a chamada de prestadores para realizar o atendimento da solicitação.
 
-8- **Data/Hora Cadastro**: Exibe a Data e hora da realização do cadastro automaticamente.
+8- **Raio Atendimento**: Permite definir a distância do raio de atendimento em KMs. Esse raio é baseado na origem da solicitação (passageiro). Sempre que é feita uma solicitação, o sistema procura os motoristas on-line disponíveis no raio de atendimento definido nesse campo. Caso não encontre, o status da solicitação ficará como "Fora do raio de atendimento". Esse raio é medido em linha reta em relação a origem.
 
-9- **Exibe Cliente**: Mostra o nome do cliente para o prestador, na tela de aceitação de corrida.
+9- **Distância para Finalizar Solicitações**: É a distância (em metros) que o prestador deve estar do endereço de destino para poder finalizar a solicitação, caso não esteja na distancia configurada, o prestador NÃO conseguirá finalizar a solicitação. (Caso esteja com "0,00" neste campo, ele será ignorado).
 
-10- **Exibe Endereço**: Mostra os endereços da corrida para o prestador, na tela de aceitação de corrida.
+10- **Exibe Cliente**: Mostra o nome do cliente para o prestador, na tela de aceitação de corrida.
 
 11- **Exibe Mensagem PopUp**: Muda a forma como o serviço será exibido para o passageiro no aplicativo, na lista de serviços disponíveis:
 Irá aparecer uma mensagem em cima dos ícones dos serviços disponíveis. Quando o usuário clicar em cima do nome do serviço (X, nesse exemplo), será aberta uma janela PopUp com a mensagem que tiver cadastrada no parâmetro Mensagem.
 
+14- **Exibe Endereço**: Mostra os endereços da corrida para o prestador, na tela de aceitação de corrida.
 
 <img src="./.attachments/image-84a89d1d-c993-472a-9d08-66fb8033b1bd.png" width="300">
 
