@@ -4,7 +4,7 @@
   * [**Configurações Agendamento**](#configurações-agendamento)
   * [**Carros apresentados no Mapa do cliente**](#carros-apresentados-no-mapa-do-cliente)
   * [**Parâmetros para aplicar a Taxa de Cancelamento**](#parâmetros-para-aplicar-a-taxa-de-cancelamento)
-  * [**Valores Gorjeta**](#valores-gorjeta)
+  * [**Valores Gorjeta**](valores-gorjeta)
   * [**Checks diversos**](#checks-diversos)
     + [**Fluxo de consulta na abertura dos aplicativos (Splash)**](#fluxo-de-consulta-na-abertura-dos-aplicativos-splash)
 
@@ -137,7 +137,7 @@ Essa configuração visa minimizar os casos de taxa que são aplicadas, quando o
 **Exemplo de Alerta na plataforma, caso o prestador esteja "além" da distância informada:**  
 ![image](https://user-images.githubusercontent.com/73498763/155315755-1a6f15f0-0494-43a1-b727-105f02dba988.png)  
 
-## **Valores Gorgeta**
+## **Valores Gorjeta**
 
 
 ## **Checks diversos**
