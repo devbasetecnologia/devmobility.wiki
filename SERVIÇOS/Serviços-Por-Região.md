@@ -83,7 +83,7 @@ Irá aparecer uma mensagem em cima dos ícones dos serviços disponíveis. Quand
 
 - **OBS 1**: No menu "Configurações > Sistemas" é possível pré-definir os valores que o cliente pode pagar de gorjeta para o prestador. Para mais informações, consulte as orientações sobre os [Valores Gorjeta, ou clique aqui.](https://github.com/devbasetecnologia/devmobility/wiki/Configurações-Sistema#valores-gorjeta)  
 
-- **OBS 2**: No menu "Financeiro > Tipo de Pagamento" é possível definir qual o "Tipo de Pagamento" poderá ser utilizado para o pagamento e recebimento da gorjeta. Para mais informações, consulte as orientações sobre os [Tipos de Pagamento, ou clique aqui.]()  
+- **OBS 2**: No menu "Financeiro > Tipo de Pagamento" é possível definir qual o "Tipo de Pagamento" poderá ser utilizado para o pagamento e recebimento da gorjeta. Para mais informações, consulte as orientações sobre os [Tipos de Pagamento, ou clique aqui.](https://github.com/devbasetecnologia/devmobility/wiki/Tipo-de-Pagamento#tipo-pagamento)  
 
 Ao final de toda solicitação com esta configuração marcada, será apresentado uma tela onde o cliente poderá informar, ou não, um valor que desejar enviar de gorjeta ao prestador e escolher o Tipo de Pagamento, conforme imagem abaixo.  
 
