@@ -85,6 +85,16 @@ Irá aparecer uma mensagem em cima dos ícones dos serviços disponíveis. Quand
 
 - **OBS 2**: No menu "Financeiro > Tipo de Pagamento" é possível definir qual o "Tipo de Pagamento" poderá ser utilizado para o pagamento e recebimento da gorjeta. Para mais informações, consulte as orientações sobre os [Tipos de Pagamento, ou clique aqui.]()  
 
+Ao final de toda solicitação com esta configuração marcada, será apresentado uma tela onde o cliente poderá informar, ou não, um valor que desejar enviar de gorjeta ao prestador e escolher o Tipo de Pagemento, conforme imagem abaixo.  
+
+![image](https://user-images.githubusercontent.com/73498763/207421940-abe0593e-d546-41a8-8e67-0e21823832c1.png)  
+
+![image](https://user-images.githubusercontent.com/73498763/207422860-89c867be-2b4f-4404-a968-fd0912942e84.png)  
+
+Dessa forma será adicionado o saldo direto no saldo do prestador.  
+
+![image](https://user-images.githubusercontent.com/73498763/207423073-41804355-57de-4bf2-a14a-8d8511a9d457.png)  
+
 15- **Exibe Endereço**: Mostra os endereços da corrida para o prestador, na tela de aceitação de corrida.
 
 16- **Corrida Prestador** (Maçaneta): Esse parâmetro permite ao prestador iniciar uma corrida, mesmo sem que um cliente realize uma solicitação (conhecido também como "maçaneta"). 
