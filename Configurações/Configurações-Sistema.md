@@ -136,6 +136,8 @@ Essa configuração visa minimizar os casos de taxa que são aplicadas, quando o
 **Exemplo de Alerta na plataforma, caso o prestador esteja "além" da distância informada:**  
 ![image](https://user-images.githubusercontent.com/73498763/155315755-1a6f15f0-0494-43a1-b727-105f02dba988.png)  
 
+## **Valores Gorgeta**
+
 
 ## **Checks diversos**
 
