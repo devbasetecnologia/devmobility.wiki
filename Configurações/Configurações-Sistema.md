@@ -139,6 +139,13 @@ Essa configuração visa minimizar os casos de taxa que são aplicadas, quando o
 
 ## **Valores Gorjeta**
 
+Neste campo é possível pré-definir até 4 valores que irão aparecer para o cliente enviar gorjeta para o prestador.
+
+![image](https://user-images.githubusercontent.com/73498763/207427212-4b6cc75f-da1b-455c-bcbe-008d757fd2e8.png)  
+
+Dessa forma que irá aparecer na tela do cliente:
+
+![image](https://user-images.githubusercontent.com/73498763/207427544-6f05345f-4baf-49f7-a5be-124f70d8b1f9.png)  
 
 ## **Checks diversos**
 
