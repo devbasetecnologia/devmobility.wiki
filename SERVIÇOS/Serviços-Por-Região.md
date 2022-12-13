@@ -79,7 +79,11 @@ Irá aparecer uma mensagem em cima dos ícones dos serviços disponíveis. Quand
 13- **Iniciar Coleta ao Aceitar**: (somente para o serviço do tipo "Entrega") Marque essa opção, se quiser que logo após o prestador aceitar a coleta, o app abra automaticamente a opção de para realizar a coleta. Dessa forma o motorista não precisará ir até o menu de "coletas" no app e iniciar a corrida.
 ***Por padrão, caso essa opção não esteja marcada, quando o motorista recebe a solicitação de um serviço de entrega, ele precisa aceitar e depois acessar o menu Coletas no app para iniciar.***
   
-14- 
+14- **Permite Receber Gorjeta**: Permite que ao final das solicitações, realizadas por este serviço, o cliente possa, caso desejar, enviar um gorjeta ao prestador.
+
+**OBS 1**: No menu "Configurações > Sistemas" é possível pré-definir os valores que o cliente pode pagar de gorjeta para o prestador. Para mais informações, consulte as orientações sobre os [Valores Gorjeta, ou clique aqui.]()  
+
+**OBS 2**: No menu "Financeiro > Tipo de Pagamento" é possível definir qual o "Tipo de Pagamento" poderá ser utilizado para o pagamento e recebimento da gorjeta. Para mais informações, consulte as orientações sobre os [Tipos de Pagamento, ou clique aqui.]()  
 
 15- **Exibe Endereço**: Mostra os endereços da corrida para o prestador, na tela de aceitação de corrida.
 
