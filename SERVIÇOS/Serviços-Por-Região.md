@@ -85,7 +85,9 @@ Irá aparecer uma mensagem em cima dos ícones dos serviços disponíveis. Quand
 
 - **OBS 2**: No menu "Financeiro > Tipo de Pagamento" é possível definir qual o "Tipo de Pagamento" poderá ser utilizado para o pagamento e recebimento da gorjeta. Para mais informações, consulte as orientações sobre os [Tipos de Pagamento, ou clique aqui.]()  
 
-Ao final de toda solicitação com esta configuração marcada, será apresentado uma tela onde o cliente poderá informar, ou não, um valor que desejar enviar de gorjeta ao prestador e escolher o Tipo de Pagemento, conforme imagem abaixo.  
+Ao final de toda solicitação com esta configuração marcada, será apresentado uma tela onde o cliente poderá informar, ou não, um valor que desejar enviar de gorjeta ao prestador e escolher o Tipo de Pagamento, conforme imagem abaixo.  
+
+Caso o cliente não desejar enviar uma gorjeta ao prestador, basta ele clicar no "X" em vermelho logo acima.
 
 ![image](https://user-images.githubusercontent.com/73498763/207421940-abe0593e-d546-41a8-8e67-0e21823832c1.png)  
 
