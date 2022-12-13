@@ -358,5 +358,3 @@ Se não tiver, ou se não cair em uma faixa, o cálculo será por km e minuto;
 45. **Tarifa 2 Sobre Preço Espera**: Trata-se do Fator multiplicador a ser aplicado sobre o "Preço Espera" e sobre a "Multa" também em **"horário noturno"**. Por ex, um fator de 1,04 aumentará o preço de espera por minuto em 4% e também a multa em 4%.
 
 .
-
-
