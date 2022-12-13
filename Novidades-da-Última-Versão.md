@@ -30,8 +30,8 @@
 - Recálculo de Retirada;
 - Tabela Dinâmica para um destino específico;
 - Audio no Chat;
-- Permitir pagamento com saldo parcial (Em andamento);
-- Configuração e premiação de Cashback (Em andamento);
+- Permitir pagamento com saldo parcial;
+- Configuração e premiação de Cashback;
 
 ## **Painel Web: Administrador de Empresa**
 - Inclusão de novos indicadores no dashboard;
@@ -50,8 +50,8 @@
 
 
 ## **App Cliente**
-- Finalização da funcionalidade de Chamada em espera (quando cliente solicitar parada, motorista pode colocar a chamada em espera, sendo possível configurar cobrança adicional - Em andamento);
-- Gorjeta para o motorista (Em andamento);
+- Finalização da funcionalidade de Chamada em espera (quando cliente solicitar parada, motorista pode colocar a chamada em espera, sendo possível configurar cobrança adicional);
+- Gorjeta para o motorista;
 - Pedido de Exclusão de cadastro (LGPD);
 
 
