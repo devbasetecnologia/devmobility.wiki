@@ -1,0 +1,33 @@
+- [**Áudio no chat**](#Áudio-no-chat)
+
+## **Áudio no chat**
+
+Para ajudar com a comunicação entre prestador e cliente é possivel enviar uma mensagem de áudio através do chat no aplicativo. Quando estiver em uma solicitação aperte no icone chat para iniciar uma conversa.
+
+![image](https://user-images.githubusercontent.com/73498763/207499873-03529953-6b8d-4156-809f-a425009b62ad.png)
+
+Ao iniciar um chat existem 3 opções para se comunicar.
+
+![image](https://user-images.githubusercontent.com/73498763/207506023-3cfe6830-fa81-417c-b127-dbffb6add375.png)
+ 
+1. Onde pode digitar livremente o texto utilizando o teclado.
+
+![image](https://user-images.githubusercontent.com/73498763/207506670-fe69e742-b787-4903-b820-9a6097fcec16.png)
+
+2. Para facilitar a utilização do Chat escolha as Mensagens Automáticas para serem auxiliar na comunicação, abaixo vamos deixar um exemplo de como funciona e como pode personalizar uma nova mensagem. 
+
+![image](https://user-images.githubusercontent.com/73498763/207508457-39a3408b-0ebd-41b7-b52c-73d3def4f0a8.png)
+
+**A - Mensagens Prontas:** Neste campo tempo mensagens prontas para facilitando o envio de mensagens rápidas entre o Prestador e o Passageiro.
+
+**B - Personalizar Mensagens:** Caso não queira utilizar as mensagens já criadas automaticamente clique na ultima opção "Criar mensagem rápida" com isso irá abrir um box para Criar a sua própria mensagem rápida.
+
+![image](https://user-images.githubusercontent.com/73498763/207508788-77715248-a40a-414f-9658-b2f51d1616db.png)
+![image](https://user-images.githubusercontent.com/73498763/207508954-00f40850-9d13-4be8-8af9-40d4f438d7bf.png)
+
+3. Ao apertar no icone da 3 opção (Microfone) inicia uma gravação de áudio, em seguida existem 3 possibilidade.
+![image](https://user-images.githubusercontent.com/73498763/207509960-9edb5872-cdde-4fd1-81eb-eba67d947835.png)
+
+**A. Enviar:** Quando terminar de falar selecione essa opção. 
+**B. Pausar:** Caso precise fazer um intervalo na gravação.  
+**C. Excluir:** Apaga o áudio que está sendo gravado.
