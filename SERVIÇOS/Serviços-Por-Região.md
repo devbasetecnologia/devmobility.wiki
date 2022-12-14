@@ -352,11 +352,8 @@ Se não tiver, ou se não cair em uma faixa, o cálculo será por km e minuto;
 
 
 ## **Parametros para Cálculo de Espera**
-*(FUNÇÃO ATUALMENTE EM DESENVOLVIMENTO, NÃO DISPONIVEL PARA USO NO SISTEMA)
 
 ![image](https://user-images.githubusercontent.com/73498763/190657373-bb099b2b-50f2-4e76-bd8f-59f04d15774c.png)
-
-**(FUNÇÃO ATUALMENTE EM DESENVOLVIMENTO, NÃO DISPONIVEL PARA USO NO SISTEMA)**
 
 42. **Tolerância Espera**: Defina nesse campo o Tempo em minutos de Tolerância da Espera. 
 -Exemplo: "1", nesse caso após 1 minutos de espera, será aplicada a multa para o passageiro.
@@ -369,7 +366,7 @@ Se não tiver, ou se não cair em uma faixa, o cálculo será por km e minuto;
 
 -Explicando: Supomos que a Tolerância foi definida com 1 minutos, e a espera dure 3 minutos. Nesse cenário seria cobrado R$0,15 adicional a cada minuto de espera, ou seja, R$1,80 (R$1,50 do valor da Multa Espera + R$0,15 por minuto adicional + R$0,15 por minuto adicional).
 
-45. **Tarifa 2 Sobre Preço Espera**: Trata-se do Fator multiplicador a ser aplicado sobre o "Preço Espera" e sobre a "Multa" também em **"horário noturno"**. Por ex, um fator de 1,04 aumentará o preço de espera por minuto em 4% e também a multa em 4%.
+45. **Tarifa 2 Sobre Preço Espera**: Trata-se do Fator multiplicador a ser aplicado sobre o "Preço Espera" e sobre a "Multa" também em **"horário noturno"**. Por exemplo, um fator de 1,04 aumentará o preço de espera por minuto em 4% e também a multa em 4%.
 
 ===============
 
