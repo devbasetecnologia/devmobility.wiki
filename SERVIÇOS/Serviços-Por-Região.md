@@ -358,15 +358,21 @@ Se não tiver, ou se não cair em uma faixa, o cálculo será por km e minuto;
 **(FUNÇÃO ATUALMENTE EM DESENVOLVIMENTO, NÃO DISPONIVEL PARA USO NO SISTEMA)**
 
 42. **Tolerância Espera**: Defina nesse campo o Tempo em minutos de Tolerância da Espera. 
--Exemplo: "5", nesse caso após 5 minutos de espera, será aplicada a multa para o passageiro.
+-Exemplo: "1", nesse caso após 1 minutos de espera, será aplicada a multa para o passageiro.
 
 43. **Multa Espera**: Coloque nesse campo o valor em reais, que será cobrado na multa caso o tempo de tolerância espera seja ultrapassado. 
--Exemplo: "10,00", nesse caso o sistema cobrará o valor adicional na solicitação de 10 reais, caso seja ultrapassado o tempo de espera definido no campo **"Tolerância Espera"**. A multa é cobrada do passageiro apenas uma vez.
+-Exemplo: "1,50", nesse caso o sistema cobrará o valor adicional na solicitação de R$1,50, caso seja ultrapassado o tempo de espera definido no campo **"Tolerância Espera"**. A multa é cobrada do passageiro apenas uma vez.
 
-44. **Preço Espera**: Esse campo se trata do Valor (em reais) que será cobrado por minuto adicional, após o Tempo de Tolerancia Espera ser ultrapassado.
--Exemplo: valor "1,00", nesse caso será cobrado R$ 1,00 (a mais) a cada minuto de espera.
--Explicando: Supomos que a Tolerância foi definida com 2 minutos, e a espera dure 3 minutos. Nesse cenário seria cobrado R$ 1,00 adicional a cada minuto de espera, ou seja, R$ 3,00.
+44. **Preço Espera**: Esse campo se trata do Valor (em reais) que será cobrado por minuto adicional, após o Tempo de Tolerância Espera ser ultrapassado.
+-Exemplo: valor "0,15", nesse caso será cobrado R$0,15 (a mais) a cada minuto de espera.
+
+-Explicando: Supomos que a Tolerância foi definida com 1 minutos, e a espera dure 3 minutos. Nesse cenário seria cobrado R$0,15 adicional a cada minuto de espera, ou seja, R$1,80 (R$1,50 do valor da Multa Espera + R$0,15 por minuto adicional + R$0,15 por minuto adicional).
 
 45. **Tarifa 2 Sobre Preço Espera**: Trata-se do Fator multiplicador a ser aplicado sobre o "Preço Espera" e sobre a "Multa" também em **"horário noturno"**. Por ex, um fator de 1,04 aumentará o preço de espera por minuto em 4% e também a multa em 4%.
+
+***Funcionamento no aplicativo do Prestador***
+
+Se 
+
 
 .
