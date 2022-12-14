@@ -47,10 +47,13 @@ Dessa forma a plataforma "deixará" de receber esse valor (no caso receberá "a 
 
 15- **Permite Receber Gorjeta**: Permite que o prestador receba gorjeta neste tipo de pagamento.
 
-16- **Permite Pagar Gorjeta**: Permite que o cliente envie a gorjeta neste tipo de pagamento.
+- **OBS 1**: Caso a opção "Permite Receber Gorjeta" estiver ativada, significa que se o cliente, ao realizar a solicitação, escolher o tipo de pagamento que estiver com essa opção ativa, ao final da solicitação, aparecerá a possibilidade de enviar gorjeta ao prestador.
+
+- **OBS 2**: Caso a opção "Permite Receber Gorjeta" estiver desmarcado, significa que se o cliente, ao realizar a solicitação, escolher o tipo de pagamento que estiver com essa opção desativada, ao final da solicitação, não aparecerá a possibilidade de enviar gorjeta ao prestador.
+
+16- **Permite Pagar Gorjeta**: Permite que o cliente pague a gorjeta com este tipo de pagamento. Na tela de "Tipo de Pagamento da Gorjeta" aparecerá as opções que estiverem com essa flag ativa.
 
 17- **Gravar:** Para incluir um novo registro, basta popular cada um dos campos, e **Gravar**.
-
 
 ## **Relação de Tipos de pagamento**
 No final da tela, existe uma Grid que lista os Serviços por Região já cadastrados. 
