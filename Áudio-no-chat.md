@@ -31,6 +31,6 @@ Ao iniciar um chat existem 3 opções para se comunicar.
 
 ![image](https://user-images.githubusercontent.com/73498763/207511365-dc5699da-f7e5-4f7f-8ccf-40d5dce6de93.png)
 
-**A. Enviar:** Quando terminar de falar selecione essa opção. 
+**A. Enviar:** Quando terminar de falar selecione essa opção.           
 **B. Pausar:** Caso precise fazer um intervalo na gravação.  
 **C. Excluir:** Apaga o áudio que está sendo gravado.
