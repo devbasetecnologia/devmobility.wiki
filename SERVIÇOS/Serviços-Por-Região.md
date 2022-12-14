@@ -396,13 +396,13 @@ Quando o Prestador coloca a solicitação "Em Espera", é enviado uma notificaç
 
 ## **CashBack**
 
-É a função destinada para o retorno de um valor para o cliente após realizar uma solicitação que possua está função configurada ativa no Serviço por Região, este valor entra direto no saldo do cliente dentro da plataforma.
+É a função destinada para o retorno de um valor para o cliente após realizar uma solicitação que possua está função configurad, este valor entra direto no saldo do cliente dentro da plataforma.
 
 ![image](https://user-images.githubusercontent.com/73498763/207698920-a639f831-7093-419b-a1ee-e228e86b26ec.png)
 
 1- **Tipo de Repasse do CashBack**: Definir como será realizado o CashBack, por "Porcentagem" ou "Valor Fixo".
 
-2- **Valor CashBack**: Caso o Tipo de Repasse do CashBack seja definido como "Porcentagem" este campo será atribuído como porcentagem (%). Caso o Tipo de Repasse do CashBack seja definido como "Valor Fixo" este campo será atribuído como real (R$).
+2- **Valor CashBack**: Caso o Tipo de Repasse do CashBack seja definido como "Porcentagem" este campo será atribuído como porcentagem (%). Caso o Tipo de Repasse do CashBack seja definido como "Valor Fixo" este campo será atribuído como real (R$). Se estiver com o valor configurado "0,00" o sistema de CashBack neste serviço não estará disponível.
 
  - **Exemplo 1**: Definir "Tipo de Repasse do CashBack" como "Porcentagem" e "Valor CashBack" como "10,00" será considerado 10%.
 
