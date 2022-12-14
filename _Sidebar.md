@@ -128,8 +128,8 @@
 
 * **APP Cliente**   
 [Aguardando Prestador](https://github.com/devbasetecnologia/devmobility/wiki/Tela-Aguardando-Prestador-no-APP-Cliente)
-
 [Pagamento com saldo parcial](https://github.com/devbasetecnologia/devmobility/wiki/Pagamento-com-saldo-parcial)
+
 * **APP Prestador**       
 
 * **Relatórios**   
