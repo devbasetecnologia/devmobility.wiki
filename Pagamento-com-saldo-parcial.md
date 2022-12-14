@@ -26,7 +26,8 @@ Em quanto espera localizar um prestador pode visualizar informações  da solici
 
 Ao chegar no destino é mostrado o valor que já foi pago com o saldo e quanto ainda tem que pagar com a outra forma de pagamento que selecionou.
 
-![image](https://user-images.githubusercontent.com/73498763/207487107-ad360816-5b86-4669-ba0d-9af225585501.png)
+<!--                        Final                       -->
+![image](https://user-images.githubusercontent.com/73498763/207615928-ee4e84da-c107-4404-9448-78e883aa7bdd.png)
 
 
  
