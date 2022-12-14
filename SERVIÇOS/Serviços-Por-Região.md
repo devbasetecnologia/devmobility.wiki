@@ -9,7 +9,7 @@
   * [**Faixas de Preço**](#faixas-de-preço)
   * [**Faixa Preço Cidade**](#faixa-preço-cidade)
   * [**Parametros para Cálculo de Espera**](#parametros-para-cálculo-de-espera)
-  * [**Cashback**](#cashback)
+  * [**CashBack**](#cashback)
 
 # **Serviços Por Região**
 
@@ -394,6 +394,14 @@ Quando o Prestador coloca a solicitação "Em Espera", é enviado uma notificaç
 
 ![image](https://user-images.githubusercontent.com/73498763/207668246-e8fb32d9-53ad-4b16-91f3-6aabf17f9d15.png)
 
-## **Cashback**
+## **CashBack**
+
+É a função destinada para o retorno de um valor para o cliente após realizar uma solicitação que possua está função configurada ativa no Serviço por Região, este valor entra direto no saldo do cliente dentro da plataforma.
+
+
+
+É possivel verificar todo o valor que entrou para o cliente no menu "Financeiro > Hist. Saldo Cliente", irá aparecer com o motivo "Recebeu CashBack"
+
+![image](https://user-images.githubusercontent.com/73498763/207698770-8c54e6ae-d6e1-409e-8c84-781d36b51d4a.png)
 
 .
