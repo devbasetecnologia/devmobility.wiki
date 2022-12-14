@@ -6,7 +6,8 @@ Quando o Cliente está com o saldo abaixo do valor da solicitação, é possivel
 Na solicitação aperte para escolher o forma de pagamento.
 
 <!--                         FORMA DE PAGAMENTO         -->
-![image](https://user-images.githubusercontent.com/73498763/207483351-8c540397-87dc-4c29-b4b2-f950d1e88809.png)
+![image](https://user-images.githubusercontent.com/73498763/207606843-429dd238-e12c-4ab6-bdf9-a76b63fcfcca.png)
+
 
 Logo em seguida ative o campo *Saldo - R$* e escolha a outra forma de pagamento que vai utilizar para pagar o restante do valor.
 
