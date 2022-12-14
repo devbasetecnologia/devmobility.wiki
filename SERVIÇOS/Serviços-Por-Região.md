@@ -372,7 +372,15 @@ Se não tiver, ou se não cair em uma faixa, o cálculo será por km e minuto;
 
 ***Funcionamento no aplicativo do Prestador***
 
-Se 
+Ao iniciar uma solicitação o prestador terá disponível no canto superior direito a opção de "Colocar Em Espera".
+
+![image](https://user-images.githubusercontent.com/73498763/207647210-865cc22d-49cb-48ee-8f40-6c22e3860e50.png)   
+
+Ao clicar no botão irá aparecer uma notificação para confirmar, está notificação irá informar todos os detalhes do que está configurado no "Serviço por Região", conforme configurações acima.
+
+![image](https://user-images.githubusercontent.com/73498763/207647697-7c06db28-4fbf-4b75-930b-86c6083418bb.png)   
+
+
 
 
 .
