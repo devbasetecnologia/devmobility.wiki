@@ -19,7 +19,7 @@ Para mais informações, consulte os tópicos sobre [SERVIÇOS](https://github.c
 
 O caminho para acessar esse cadastro é: **Configurações > Serviços > Serviços por Região**
 
-<img src="./.attachments/image-89031d1f-a5f2-4ed5-a636-3d1cf2dd2090.png" width="200">
+![image](https://user-images.githubusercontent.com/73498763/207624691-59b8a55a-d7b2-4eb3-9126-1018f7498633.png)
 
 Esse cadastro é importante, pois concentra muitas configurações que impactam diretamente no funcionamento da plataforma. Aqui são definidas a maioria das regras para o cálculo do valor da corrida, e outras configurações que mudam o comportamento do aplicativo para o usuário e para o prestador (raio de atendimento, regras para cobrança de cancelamento, cobrança de retirada em longas distâncias, etc)
 
