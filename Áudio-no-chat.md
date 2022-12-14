@@ -27,7 +27,6 @@ Ao iniciar um chat existem 3 opções para se comunicar.
 
 3. Ao apertar no icone da 3 opção (Microfone) inicia uma gravação de áudio, em seguida existem 3 possibilidade.
 
-![image](https://user-images.githubusercontent.com/73498763/207509960-9edb5872-cdde-4fd1-81eb-eba67d947835.png)
 
 ![image](https://user-images.githubusercontent.com/73498763/207511365-dc5699da-f7e5-4f7f-8ccf-40d5dce6de93.png)
 
