@@ -51,7 +51,7 @@
 
 ## **App Cliente**
 - Finalização da funcionalidade de Chamada em espera (quando cliente solicitar parada, motorista pode colocar a chamada em espera, sendo possível configurar cobrança adicional);
-- Gorjeta para o motorista;
+- Gorjeta para o motorista ([Veja mais orientações em "Serviço por região"](https://github.com/devbasetecnologia/devmobility/wiki/Servi%C3%A7os-Por-Regi%C3%A3o#gravar-servi%C3%A7o-por-regi%C3%A3o));
 - Pedido de Exclusão de cadastro (LGPD);
 
 
