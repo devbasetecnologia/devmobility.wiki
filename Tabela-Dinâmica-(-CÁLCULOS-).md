@@ -13,8 +13,7 @@ Para consultar esse cálculos (ou cadastrar um novo), acesse o Menu "Configuraç
 
 Após acessar esse menu, o sistema apresentará a tela de "Gravar Tabela Dinâmica Cálculos", e mais abaixo a lista de "Cálculos" (item 11) que já foram cadastradas. Conforme imagen abaixo:
 
-![image](https://user-images.githubusercontent.com/73498763/207701913-bdac09f0-dac9-4951-bc6a-b07fb0ac1e08.png)  
-
+![image](https://user-images.githubusercontent.com/73498763/207703372-bb87e372-06f9-4d67-b5ce-58c5a1241033.png)  
 
 1- **ID**: Número identificador, gerado automaticamente pelo sistema.
 
@@ -41,9 +40,9 @@ Após acessar esse menu, o sistema apresentará a tela de "Gravar Tabela Dinâmi
 
 12- **Tabela Dinâmica Cálculos**: Aqui é apresentada a lista de cálculos já cadastrados no sistema, seja de forma manual ou automaticamente pelo sistema (se houver uma tabela cadastrada). Além de consultá-las, é possivel também editá-las ou exclui-las.
 
-12- **Editar**: Caso queira alterar as informações de um cálculo, ou apenas consultar todos os detalhes dele, clique nesse ícone que representa uma "pequena caneta", na linha da Cálculo desejado.
+13- **Editar**: Caso queira alterar as informações de um cálculo, ou apenas consultar todos os detalhes dele, clique nesse ícone que representa uma "pequena caneta", na linha da Cálculo desejado.
 
-13- **Excluir**: Caso queira excluir uma Cálculo existente, clique nesse ícone que representa uma "lixeira", na linha da Cálculo desejado.
+14- **Excluir**: Caso queira excluir uma Cálculo existente, clique nesse ícone que representa uma "lixeira", na linha da Cálculo desejado.
 
 ## **Exemplo de como criar um Cálculo para Tabela Dinâmica**
 
