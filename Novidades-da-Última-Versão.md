@@ -31,7 +31,7 @@
 - Tabela Dinâmica para um destino específico;
 - Audio no Chat ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/%C3%81udio-no-chat));  
 - Permitir pagamento com saldo parcial ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Pagamento-com-saldo-parcial));
-- Configuração e premiação de Cashback;
+- Configuração e premiação de Cashback ([Veja mais orientações em "Serviço por região"](https://github.com/devbasetecnologia/devmobility/wiki/Servi%C3%A7os-Por-Regi%C3%A3o#cashback));
 
 ## **Painel Web: Administrador de Empresa**
 - Inclusão de novos indicadores no dashboard;
