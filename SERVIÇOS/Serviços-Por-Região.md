@@ -370,17 +370,29 @@ Se não tiver, ou se não cair em uma faixa, o cálculo será por km e minuto;
 
 45. **Tarifa 2 Sobre Preço Espera**: Trata-se do Fator multiplicador a ser aplicado sobre o "Preço Espera" e sobre a "Multa" também em **"horário noturno"**. Por ex, um fator de 1,04 aumentará o preço de espera por minuto em 4% e também a multa em 4%.
 
+===============
+
 ***Funcionamento no aplicativo do Prestador***
 
 Ao iniciar uma solicitação o prestador terá disponível no canto superior direito a opção de "Colocar Em Espera".
 
 ![image](https://user-images.githubusercontent.com/73498763/207647210-865cc22d-49cb-48ee-8f40-6c22e3860e50.png)   
 
-Ao clicar no botão irá aparecer uma notificação para confirmar, está notificação irá informar todos os detalhes do que está configurado no "Serviço por Região", conforme configurações acima.
+Ao clicar no botão irá aparecer uma notificação para confirmar, está notificação irá informar todos os detalhes do que está configurado no "Serviço por Região" acima.
 
 ![image](https://user-images.githubusercontent.com/73498763/207647697-7c06db28-4fbf-4b75-930b-86c6083418bb.png)   
 
+Após a corrida ser colocada "Em Espera" o prestador pode retorna-la, arrastando a seta para o lado, conforme imagem abaixo:
 
+![image](https://user-images.githubusercontent.com/73498763/207667390-2b9f0353-a460-4c2a-b50d-755c7a1dabe7.png)
 
+===============
 
+***Funcionamento no aplicativo do Passageiro***
+
+Quando o Prestador coloca a solicitação "Em Espera", é enviado uma notificação de Push e também no aplicativo é possível verificar uma mensagem, conforme configurações no "Serviço por Região", segue abaixo exemplo:
+
+![image](https://user-images.githubusercontent.com/73498763/207665299-3eb3a874-3e71-4aa0-863e-99611b6f6819.png)
+
+Após o prestador retornar a corrida a notificação sai da tela do cliente.
 .
