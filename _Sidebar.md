@@ -114,7 +114,7 @@
 [Analisar Rotas](https://github.com/devbasetecnologia/devmobility/wiki/Analisar-Rotas)  
 [Validação de Telefone Forma Manual](https://github.com/devbasetecnologia/devmobility/wiki/Analisar-Rotas)  
 [Abrir Corrida - Maçaneta](https://github.com/devbasetecnologia/devmobility/wiki/Abrir-Corrida-(-Ma%C3%A7aneta-))  
-[BF Pay - Recebimento via App com Cartão de Crédito](https://github.com/devbasetecnologia/devmobility/wiki/BF-Pay-:-Recebimento-via-App-com-Cart%C3%A3o-de-Cr%C3%A9dito)  
+
 [Agendamentos](https://github.com/devbasetecnologia/devmobility/wiki/Agendamentos)  
 [Inclusão de Solicitações - Painel Adm](https://github.com/devbasetecnologia/devmobility/wiki/Inclus%C3%A3o-de-Solicita%C3%A7%C3%B5es-via-Painel-Adm)  
 [Alterar Senhas de Cliente e Prestador](https://github.com/devbasetecnologia/devmobility/wiki/Alterar-Senhas-de-Cliente-e-Prestador)  
