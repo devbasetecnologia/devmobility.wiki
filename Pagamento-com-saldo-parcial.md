@@ -11,13 +11,18 @@ Na solicitação aperte para escolher o forma de pagamento.
 
 Logo em seguida ative o campo *Saldo - R$* e escolha a outra forma de pagamento que vai utilizar para pagar o restante do valor.
 
+<!--                  ESCOLHER A FORMA DE PAGAMENTO                -->
 ![image](https://user-images.githubusercontent.com/73498763/207607546-2397b3a7-4a55-4bc0-ad0d-587f269540a0.png)
 
+
 Com as escolhas já definidas aperte no botão Confirmar para dar continuação
-![image](https://user-images.githubusercontent.com/73498763/207485488-7b3a8421-ffb9-45ab-b9ff-1fb387eca01b.png)
+<!--                  CONFIRMAR A SOLICITAÇÃO               -->
+![image](https://user-images.githubusercontent.com/73498763/207613192-94052a87-7faa-4a6f-a4d0-e2fe055aab9d.png)
+
 
 Em quanto espera localizar um prestador pode visualizar informações  da solicitação.
-![image](https://user-images.githubusercontent.com/73498763/207486152-3c7075d8-f000-44d6-b1e8-a11a06601efb.png)
+<!--                       LOCALIZANDO MOTORISTA                     -->
+![image](https://user-images.githubusercontent.com/73498763/207614168-4541c989-b46b-4345-b678-a65998d4a24a.png)
 
 Ao chegar no destino é mostrado o valor que já foi pago com o saldo e quanto ainda tem que pagar com a outra forma de pagamento que selecionou.
 
