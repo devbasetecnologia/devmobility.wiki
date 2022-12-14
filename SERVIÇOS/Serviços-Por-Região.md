@@ -390,9 +390,10 @@ Após a corrida ser colocada "Em Espera" o prestador pode retorna-la, arrastando
 
 ***Funcionamento no aplicativo do Passageiro***
 
-Quando o Prestador coloca a solicitação "Em Espera", é enviado uma notificação de Push e também no aplicativo é possível verificar uma mensagem, conforme configurações no "Serviço por Região", segue abaixo exemplo:
+Quando o Prestador coloca a solicitação "Em Espera", é enviado uma notificação de Push e também no aplicativo é possível verificar uma mensagem, conforme configurações no "Serviço por Região". Após o prestador retornar a corrida a notificação sai da tela do cliente. Segue abaixo exemplo da mensagem no aplicativo e notificação do Push:
 
-![image](https://user-images.githubusercontent.com/73498763/207665299-3eb3a874-3e71-4aa0-863e-99611b6f6819.png)
+![image](https://user-images.githubusercontent.com/73498763/207667987-a697e0db-42bc-4c8d-9551-cd02d2c1a9d2.png)
 
-Após o prestador retornar a corrida a notificação sai da tela do cliente.
+![image](https://user-images.githubusercontent.com/73498763/207668246-e8fb32d9-53ad-4b16-91f3-6aabf17f9d15.png)
+
 .
