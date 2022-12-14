@@ -408,6 +408,10 @@ Quando o Prestador coloca a solicitação "Em Espera", é enviado uma notificaç
 
  -**Exemplo 2**: Definir "Tipo de Repasse do CashBack" como "Valor Fixo" e "Valor CashBack" como "10,00" será considerado R$10,00.
 
+3- **Mensagem**: É a mensagem que irá aparecer após o cliente finalizar a solicitação e receber o CashBack.
+
+ -**IMPORTANTE**: Para que mostre o Valor que o cliente recebeu é necessário manter na mensagem a tag @Valor.
+
 É possivel verificar todo o valor que entrou para o cliente no menu "Financeiro > Hist. Saldo Cliente", irá aparecer com o motivo "Recebeu CashBack"
 
 ![image](https://user-images.githubusercontent.com/73498763/207698770-8c54e6ae-d6e1-409e-8c84-781d36b51d4a.png)
