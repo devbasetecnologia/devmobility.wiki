@@ -404,13 +404,13 @@ Quando o Prestador coloca a solicitação "Em Espera", é enviado uma notificaç
 
 2- **Valor CashBack**: Caso o Tipo de Repasse do CashBack seja definido como "Porcentagem" este campo será atribuído como porcentagem (%). Caso o Tipo de Repasse do CashBack seja definido como "Valor Fixo" este campo será atribuído como real (R$).
 
- -**Exemplo 1**: Definir "Tipo de Repasse do CashBack" como "Porcentagem" e "Valor CashBack" como "10,00" será considerado 10%.
+ - **Exemplo 1**: Definir "Tipo de Repasse do CashBack" como "Porcentagem" e "Valor CashBack" como "10,00" será considerado 10%.
 
- -**Exemplo 2**: Definir "Tipo de Repasse do CashBack" como "Valor Fixo" e "Valor CashBack" como "10,00" será considerado R$10,00.
+ - **Exemplo 2**: Definir "Tipo de Repasse do CashBack" como "Valor Fixo" e "Valor CashBack" como "10,00" será considerado R$10,00.
 
 3- **Mensagem**: É a mensagem que irá aparecer após o cliente finalizar a solicitação e receber o CashBack.
 
- -**IMPORTANTE**: Para que mostre o Valor que o cliente recebeu é necessário manter na mensagem a tag @Valor.
+ - **IMPORTANTE**: Para que mostre o Valor que o cliente recebeu é necessário incluir naa mensagem a tag @Valor.
 
 É possivel verificar todo o valor que entrou para o cliente no menu "Financeiro > Hist. Saldo Cliente", irá aparecer com o motivo "Recebeu CashBack"
 
