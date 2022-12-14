@@ -396,7 +396,7 @@ Quando o Prestador coloca a solicitação "Em Espera", é enviado uma notificaç
 
 ## **CashBack**
 
-É a função destinada para o retorno de um valor para o cliente após realizar uma solicitação que possua está função configurad, este valor entra direto no saldo do cliente dentro da plataforma.
+É a função destinada para o retorno de um valor para o cliente após realizar uma solicitação que possua está função configurada, este valor entra direto no saldo do cliente dentro da plataforma.
 
 ![image](https://user-images.githubusercontent.com/73498763/207698920-a639f831-7093-419b-a1ee-e228e86b26ec.png)
 
