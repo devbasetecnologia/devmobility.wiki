@@ -18,4 +18,4 @@ O sistema permite Cadastrar empresas, Centro de custo, bem como Vincular cliente
 
 - **Vincular Serviço por Região**: Para Vincular um serviço a uma empresa, ou alterar um vinculo existente, acesse o menu "Empresas > Vincular Serviço por Região". Para maiores informações consulte ["Vincular Serviço por Região" clicando aqui](https://github.com/devbasetecnologia/devmobility/wiki/Vincular-Servi%C3%A7o-por-Regi%C3%A3o).
 
-- **Configurar Pedido Rápido**: Para Configurar Pedido Rápido, para que empresas consigam realizar uma solicitação sem precisar configurar destino e com Valor Pré-Estipulado, acesse o menu "Empresas > Configurar Pedido Rápido" Para maiores informações consulte ["Configurar Pedido Rápido" clicando aqui]().
+- **Configurar Pedido Rápido**: Para Configurar Pedido Rápido, para que empresas consigam realizar uma solicitação sem precisar configurar destino e com Valor Pré-Estipulado, acesse o menu "Empresas > Configurar Pedido Rápido" Para maiores informações consulte ["Configurar Pedido Rápido" clicando aqui](https://github.com/devbasetecnologia/devmobility/wiki/Pedido-Rápido-Empresa).
