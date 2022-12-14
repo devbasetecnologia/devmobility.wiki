@@ -9,6 +9,7 @@
   * [**Faixas de Preço**](#faixas-de-preço)
   * [**Faixa Preço Cidade**](#faixa-preço-cidade)
   * [**Parametros para Cálculo de Espera**](#parametros-para-cálculo-de-espera)
+  * [**Cashback**](#cashback)
 
 # **Serviços Por Região**
 
@@ -395,5 +396,7 @@ Quando o Prestador coloca a solicitação "Em Espera", é enviado uma notificaç
 ![image](https://user-images.githubusercontent.com/73498763/207667987-a697e0db-42bc-4c8d-9551-cd02d2c1a9d2.png)
 
 ![image](https://user-images.githubusercontent.com/73498763/207668246-e8fb32d9-53ad-4b16-91f3-6aabf17f9d15.png)
+
+## **Cashback**
 
 .
