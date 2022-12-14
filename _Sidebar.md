@@ -131,6 +131,8 @@
 [Pagamento com saldo parcial](https://github.com/devbasetecnologia/devmobility/wiki/Pagamento-com-saldo-parcial)
 
 * **APP Prestador**       
+[Pagamento com saldo parcial Prestador](https://github.com/devbasetecnologia/devmobility/wiki/Pagamento-com-saldo-parcial-Prestador)
+
 
 * **Relatórios**   
 [Relatório 1]  
