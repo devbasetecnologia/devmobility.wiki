@@ -29,8 +29,8 @@
 - Permitir pagamento via Pix e Boleto com os gateways GetNet e Cielo (Depende de liberação das funcionalidades direto com o Gateway para funcionar corretamente);
 - Recálculo de Retirada;
 - Tabela Dinâmica para um destino específico;
-- Audio no Chat, ([Veja orientações aqui] (https://github.com/devbasetecnologia/devmobility/wiki/%C3%81udio-no-chat));  
-- Permitir pagamento com saldo parcial, ([Veja orientações aqui] (https://github.com/devbasetecnologia/devmobility/wiki/Pagamento-com-saldo-parcial));
+- Audio no Chat, ([Veja orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/%C3%81udio-no-chat));  
+- Permitir pagamento com saldo parcial, ([Veja orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Pagamento-com-saldo-parcial));
 - Configuração e premiação de Cashback;
 
 ## **Painel Web: Administrador de Empresa**
