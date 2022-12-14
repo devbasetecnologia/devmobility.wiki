@@ -6,7 +6,7 @@
 O sistema permite Cadastrar empresas, Centro de custo, bem como Vincular clientes a uma empresa, ou vincular um serviço por região. Acesse o menu "Empresas" e os submenus referentes conforme sua necessidade.
 
 <!--                MENU EMPRESA              -->
-![image](https://user-images.githubusercontent.com/73498763/207710643-ec9610bd-c9d4-4fa3-b252-aca647bf6a7d.png)
+![image](https://user-images.githubusercontent.com/73498763/207710733-594a1827-7a06-493c-b6e7-986439c52e0a.png)
 
 ## **Submenus do menu empresas.**
 
