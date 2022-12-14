@@ -13,7 +13,8 @@ Para consultar esse cálculos (ou cadastrar um novo), acesse o Menu "Configuraç
 
 Após acessar esse menu, o sistema apresentará a tela de "Gravar Tabela Dinâmica Cálculos", e mais abaixo a lista de "Cálculos" (item 11) que já foram cadastradas. Conforme imagen abaixo:
 
-<img src="./.attachments/image-ce850916-9f3c-427c-8af2-ec688f966c2d.png">
+![image](https://user-images.githubusercontent.com/73498763/207701913-bdac09f0-dac9-4951-bc6a-b07fb0ac1e08.png)  
+
 
 1- **ID**: Número identificador, gerado automaticamente pelo sistema.
 
@@ -23,20 +24,22 @@ Após acessar esse menu, o sistema apresentará a tela de "Gravar Tabela Dinâmi
 
 4- **Raio de Verificação**: Raio onde a verificação de demanda ou quantidade deverá pesquisar para aplicar as regras da tabela em questão. Se estiver apenas consultando um calculo já existente, esse campo apresentará qual raio foi utilizado nesse cálculo.
 
-5- **Tempo de Verificação**: Tempo de verificação (em minutos) que esse cálculo ficará ativo, após o horário e dia informados no campo "Data/Hora". Se estiver apenas consultando um calculo já existente, esse campo apresentará qual tempo ele ficou ativo, baseado na "Data/hora", que foi utilizado nesse cálculo. **Atenção:** o tempo informado nesse campo deve somente ser **informado em minutos.**
+5- **Tempo de Verificação**: Tempo de verificação (em minutos) que esse cálculo ficará ativo, após o horário e dia informados no campo "Data/Hora". Se estiver apenas consultando um calculo já existente, esse campo apresentará qual tempo ele ficou ativo, baseado na "Data/hora", que foi utilizado nesse cálculo. **Atenção:** o tempo informado nesse campo deve somente ser **informado em minutos.**. Caso esteja preenchido com valor "0" (zero), o fator ficará sendo aplicado para sempre (a partir da data definida), até que seja excluído definitivamente. 
 
 6- **Fator**: Trata-se do fator que será aplicado em cima dos valores já definidos dentro de cada serviço por região. Se estiver apenas consultando um calculo já existente, esse campo apresentará o fator que foi utilizado nesse cálculo.
 
 7- **Data / Hora**: A partir de qual data e hora que o fator será aplicado. Se estiver apenas consultando um calculo já existente, esse campo apresentará a Data/Hora que o fator foi aplicado.
 
-8- **Endereço Cálculo**: Endereço de referência para que o cálculo seja aplicado. É através desse endereço, que o sistema encontrará a "Latitude e Longitude" para que o cálculo seja efetuado. Se estiver apenas consultando um calculo já existente, esse campo apresentará o endereço que fez com que o cálculo fosse realizado e o fator aplicado.
+8- **Endereço Cálculo**: Endereço de referência para que o cálculo seja aplicado. É através desse endereço, que o sistema encontrará a "Latitude e Longitude" para que o cálculo seja efetuado. Se estiver apenas consultando um calculo já existente, esse campo apresentará o endereço que fez com que o cálculo fosse realizado e o fator aplicado.  
 
-9- **Latitude e Longitude**: Também preenchido automaticamente pelo sistema, baseando-se no Endereço que estiver no campo anterior (Endereço Cálculo).
+9- **Endereço de Destino**: Marque esse campo para que o Fator será aplicado nas solicitações quem tiverem o ENDEREÇO (informado no campo ao lado) como DESTINO. Caso desmarcado será considera o campo de endereço como ORIGEM nas solicitações.  
 
-10- **Gravar**: Após informar os campos necessários, clique em "Gravar", para salvar as informações e assim cadastrar (ou alterar) o cálculo em questão.
+10- **Latitude e Longitude**: Também preenchido automaticamente pelo sistema, baseando-se no Endereço que estiver no campo anterior (Endereço Cálculo).
+
+11- **Gravar**: Após informar os campos necessários, clique em "Gravar", para salvar as informações e assim cadastrar (ou alterar) o cálculo em questão.
 
 
-11- **Tabela Dinâmica Cálculos**: Aqui é apresentada a lista de cálculos já cadastrados no sistema, seja de forma manual ou automaticamente pelo sistema (se houver uma tabela cadastrada). Além de consultá-las, é possivel também editá-las ou exclui-las.
+12- **Tabela Dinâmica Cálculos**: Aqui é apresentada a lista de cálculos já cadastrados no sistema, seja de forma manual ou automaticamente pelo sistema (se houver uma tabela cadastrada). Além de consultá-las, é possivel também editá-las ou exclui-las.
 
 12- **Editar**: Caso queira alterar as informações de um cálculo, ou apenas consultar todos os detalhes dele, clique nesse ícone que representa uma "pequena caneta", na linha da Cálculo desejado.
 
