@@ -11,7 +11,7 @@ Na solicitação aperte para escolher o forma de pagamento.
 
 Logo em seguida ative o campo *Saldo - R$* e escolha a outra forma de pagamento que vai utilizar para pagar o restante do valor.
 
-![image](https://user-images.githubusercontent.com/73498763/207484604-95028a6f-dca3-48b2-911e-00de29d6ce8f.png)
+![image](https://user-images.githubusercontent.com/73498763/207607546-2397b3a7-4a55-4bc0-ad0d-587f269540a0.png)
 
 Com as escolhas já definidas aperte no botão Confirmar para dar continuação
 ![image](https://user-images.githubusercontent.com/73498763/207485488-7b3a8421-ffb9-45ab-b9ff-1fb387eca01b.png)
