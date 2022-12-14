@@ -22,11 +22,14 @@ Ao iniciar um chat existem 3 opções para se comunicar.
 
 **B - Personalizar Mensagens:** Caso não queira utilizar as mensagens já criadas automaticamente clique na ultima opção "Criar mensagem rápida" com isso irá abrir um box para Criar a sua própria mensagem rápida.
 
-![image](https://user-images.githubusercontent.com/73498763/207508788-77715248-a40a-414f-9658-b2f51d1616db.png)
+![image](https://user-images.githubusercontent.com/73498763/207508788-77715248-a40a-414f-9658-b2f51d1616db.png)                                     
 ![image](https://user-images.githubusercontent.com/73498763/207508954-00f40850-9d13-4be8-8af9-40d4f438d7bf.png)
 
 3. Ao apertar no icone da 3 opção (Microfone) inicia uma gravação de áudio, em seguida existem 3 possibilidade.
+
 ![image](https://user-images.githubusercontent.com/73498763/207509960-9edb5872-cdde-4fd1-81eb-eba67d947835.png)
+![image](https://user-images.githubusercontent.com/73498763/207511106-1b7df579-ca88-4228-9624-fc975ab6abad.png)
+
 
 **A. Enviar:** Quando terminar de falar selecione essa opção. 
 **B. Pausar:** Caso precise fazer um intervalo na gravação.  
