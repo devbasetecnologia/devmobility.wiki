@@ -49,10 +49,10 @@
   (A tela nova permite que o pedido seja feito em uma tela só, sem navegação, com opção para ver em lista ou lado a lado).
 
 
-## **App Cliente**
-- Finalização da funcionalidade de Chamada em espera (quando cliente solicitar parada, motorista pode colocar a chamada em espera, sendo possível configurar cobrança adicional);
+## **App Cliente e Prestador**
+- Finalização da funcionalidade de Chamada em espera (quando cliente solicitar parada, motorista pode colocar a chamada em espera, sendo possível configurar cobrança adicional) ([Veja mais orientações em "Serviço por região"](https://github.com/devbasetecnologia/devmobility/wiki/Servi%C3%A7os-Por-Regi%C3%A3o#parametros-para-c%C3%A1lculo-de-espera));
 - Gorjeta para o motorista ([Veja mais orientações em "Serviço por região"](https://github.com/devbasetecnologia/devmobility/wiki/Servi%C3%A7os-Por-Regi%C3%A3o#gravar-servi%C3%A7o-por-regi%C3%A3o));
-- Pedido de Exclusão de cadastro (LGPD);
+- Pedido de Exclusão de cadastro (LGPD) ([Veja mais informações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Exclus%C3%A3o-de-cadastro-Passageiro-e-Prestador));
 
 
 # **-Versão 5.3.*** 
