@@ -416,21 +416,23 @@ Quando o Prestador coloca a solicitação "Em Espera", é enviado uma notificaç
 
 ![image](https://user-images.githubusercontent.com/73498763/207704286-69f3a35c-729d-4a06-974f-5cb234740441.png)
 
-***Configuração e Mensagem *SEM* a Tag @Valor***
+***Configuração / Mensagem *SEM* a Tag @Valor***
 
 ![image](https://user-images.githubusercontent.com/73498763/207704498-8074de65-517b-433c-a06e-b04a01606567.png)
 
 ![image](https://user-images.githubusercontent.com/73498763/207704526-b32ebb97-2a06-467e-834e-60e395d28f38.png)
 
-***Configuração e Mensagem *COM* a Tag @Valor***
+***Configuração / Mensagem *COM* a Tag @Valor***
 
 ![image](https://user-images.githubusercontent.com/73498763/207704568-d28bf68e-d6fd-42b4-b0f5-8ef099d7b923.png)
 
 ![image](https://user-images.githubusercontent.com/73498763/207704621-81549f08-f6bb-458d-a2e2-3d6a2bb445ae.png)
 
+No aplicativo do cliente ao realizar um solicitação, antes de escolher o serviço é possível verificar quais serviços possuem CashBack configurado. Será apresentado ao lado do valor um "Cifrão Verde", conforme imagem abaixo:
 
+![image](https://user-images.githubusercontent.com/73498763/207705064-e5ff0bc3-4e19-494c-9a69-c282cd2d3589.png)
 
-É possivel verificar todo o valor que entrou para o cliente no menu "Financeiro > Hist. Saldo Cliente", irá aparecer com o motivo "Recebeu CashBack"
+É possível também verificar todo o valor que entrou para o cliente no menu "Financeiro > Hist. Saldo Cliente", irá aparecer com o motivo "Recebeu CashBack"
 
 ![image](https://user-images.githubusercontent.com/73498763/207698770-8c54e6ae-d6e1-409e-8c84-781d36b51d4a.png)
 
