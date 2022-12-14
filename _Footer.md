@@ -1,1 +1,1 @@
-Copyright © 2020 DevBase Tecnologia. Todos os direitos reservados.
+Copyright © 2022 DevBase Tecnologia. Todos os direitos reservados.
