@@ -31,7 +31,7 @@ Após acessar esse menu, o sistema apresentará a tela de "Gravar Tabela Dinâmi
 
 8- **Endereço Cálculo**: Endereço de referência para que o cálculo seja aplicado. É através desse endereço, que o sistema encontrará a "Latitude e Longitude" para que o cálculo seja efetuado. Se estiver apenas consultando um calculo já existente, esse campo apresentará o endereço que fez com que o cálculo fosse realizado e o fator aplicado.  
 
-9- **Endereço de Destino**: Marque esse campo para que o Fator será aplicado nas solicitações quem tiverem o ENDEREÇO (informado no campo ao lado) como DESTINO. Caso desmarcado será considera o campo de endereço como ORIGEM nas solicitações.  
+9- **Endereço de Destino**: Marque esse campo para que o Fator seja aplicado nas solicitações que tiverem o ENDEREÇO (informado no campo ao lado) como DESTINO. Caso desmarcado será considerado o campo de endereço como ORIGEM nas solicitações. Lembrando que o fator será aplicado, a partir deste destino, no "raio de verificação" que foi definido.  Exemplo, se o raio estiver com "1 km", todo endereço que estiver no raio de 1km do destino configurado, será considerado esse fator definido.  
 
 10- **Latitude e Longitude**: Também preenchido automaticamente pelo sistema, baseando-se no Endereço que estiver no campo anterior (Endereço Cálculo).
 
