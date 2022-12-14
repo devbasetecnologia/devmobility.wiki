@@ -1,6 +1,6 @@
-***Em Progresso***
-
 ## **Configurar Pedido Rápido**
+
+***Em Progresso***
 
 No perfil de Administrador é possível configurar o "Pedido Rápido".
 
@@ -9,6 +9,8 @@ No perfil de Administrador é possível configurar o "Pedido Rápido".
 ***Em Progresso***
 
 # **Pedido Rápido**
+
+***Em Progresso***
 
 O "Pedido Rápido é uma função destinada exclusivamente para a utilização de um perfil de "Empresa".
 
