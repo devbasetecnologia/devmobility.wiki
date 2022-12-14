@@ -45,7 +45,7 @@ Dessa forma a plataforma "deixará" de receber esse valor (no caso receberá "a 
 
 14- **Permite prestador desabilitar:**  
 
-15- **Permite Receber Gorjeta**: Permite que o prestador receba gorjeta neste tipo de pagamento.
+15- **Permite Receber Gorjeta**: Permite que o prestador possa receber gorjeta em solicitações com esse tipo de pagamento.
 
 - **OBS 1**: Caso a opção "Permite Receber Gorjeta" estiver ativada, significa que se o cliente, ao realizar a solicitação, escolher o tipo de pagamento que estiver com essa opção ativa, ao final da solicitação, aparecerá a possibilidade de enviar gorjeta ao prestador.
 
