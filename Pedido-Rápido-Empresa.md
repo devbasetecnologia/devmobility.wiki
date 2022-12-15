@@ -57,4 +57,9 @@ A empresa ao entrar no menu de entrega terá que indicar 3 campos, não há nece
 
 **Criar Solicitação (5)**: Realiza a criação da solicitação, a mesma será enviada para um prestador disponível e poderá ser verificado no painel das solicitação.
 
+Após o pedido ser criado, nesta tela apresenta a seguinte informação em "Pedidos Rápidos em Andamento".
+
+![image](https://user-images.githubusercontent.com/73498763/207968300-6e14a72f-959b-4cbe-bb13-6cceb2a281e9.png)
+
+
 ***Em Progresso...***
