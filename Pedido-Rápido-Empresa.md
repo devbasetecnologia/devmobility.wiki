@@ -33,8 +33,13 @@ No painel do perfil da empresa é possível notar duas novas opções em "Viagen
 
 ![image](https://user-images.githubusercontent.com/73498763/207959083-76a5b15b-fde0-410f-8c8f-bd7d9e5ef480.png)
 
+-----------------------------------------------------------------
+
 ***Pedido Rápido em Serviço de Viagem***
 
+
+
+------------------------------------------------------------------
 
 ***Pedido Rápido em Serviço de Entregas***
 
