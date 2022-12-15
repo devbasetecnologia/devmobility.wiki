@@ -1,7 +1,5 @@
 ## **Configurar Pedido Rápido**
 
-***Em Progresso...***
-
 No perfil de Administrador é possível configurar o "Pedido Rápido".
 
 ![image](https://user-images.githubusercontent.com/73498763/207713750-adb9d24a-c09a-4c61-a074-124a4d3e67fd.png)
@@ -22,7 +20,6 @@ No perfil de Administrador é possível configurar o "Pedido Rápido".
 
 8- **Gravar**: Para incluir um novo registro, basta popular cada um dos campos, e Gravar.
 
-***Em Progresso...***
 
 # **Pedido Rápido**
 
