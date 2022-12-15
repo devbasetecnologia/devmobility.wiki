@@ -16,7 +16,7 @@ No perfil de Administrador é possível configurar o "Pedido Rápido".
 
  - **OBS**: Apenas "Serviços Conveniados" e Vinculados a esta Empresa poderão ser utilizados.
 
-6- **Tipo Pagamento**: Define qual o Tipo de Pagamento disponível para utilização.
+6- **Tipo Pagamento**: Define qual o Tipo de Pagamento disponível para utilização, se não selecionar nenhum, todos os Tipos de Pagamento disponíveis em "Serviço por Região" estarão disponíveis para a Empresa solicitar.
 
 7- **Valor**: Define o Valor Fixo que será cobrado para as solicitações.
 
@@ -49,7 +49,10 @@ A empresa ao entrar no menu de entrega terá que indicar 3 campos, não há nece
 
 ![image](https://user-images.githubusercontent.com/73498763/207963596-6af33945-cc57-429d-98ab-3d421372c9b3.png)
 
-**Bairro Destino (2)**:
+**Bairro Destino (2)**: Apresenta todos os Pedidos Rápidos que configurou em "Configurar Pedido Rápido" como ADM.
 
+**Serviço Itens (3)**: Apresenta todos o Serviços Por Região (Entrega) que "Configurar Pedido Rápido" como ADM.
+
+**Forma de Pagamento (4)**: Apresenta o Tipo de Pagamento que configurou em "Configurar Pedido Rápido" como ADM.
 
 ***Em Progresso...***
