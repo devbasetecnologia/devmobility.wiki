@@ -49,10 +49,10 @@ A empresa ao entrar no menu de entrega terá que indicar 3 campos, não há nece
 
 ![image](https://user-images.githubusercontent.com/73498763/207963596-6af33945-cc57-429d-98ab-3d421372c9b3.png)
 
-**Bairro Destino (2)**: Apresenta todos os Pedidos Rápidos que configurou em "Configurar Pedido Rápido" como ADM.
+**Bairro Destino (2)**: Apresenta todos os Pedidos Rápidos que foram configurados em "Configurar Pedido Rápido"
 
-**Serviço Itens (3)**: Apresenta todos o Serviços Por Região (Entrega) que "Configurar Pedido Rápido" como ADM.
+**Serviço Itens (3)**: Apresenta todos o Serviços Por Região (Entrega) que foram configurados em "Configurar Pedido Rápido".
 
-**Forma de Pagamento (4)**: Apresenta o Tipo de Pagamento que configurou em "Configurar Pedido Rápido" como ADM.
+**Forma de Pagamento (4)**: Apresenta o Tipo de Pagamento que foi configurado em "Configurar Pedido Rápido".
 
 ***Em Progresso...***
