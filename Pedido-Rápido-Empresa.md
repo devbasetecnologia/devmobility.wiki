@@ -12,7 +12,9 @@ No perfil de Administrador é possível configurar o "Pedido Rápido".
 
 4- **Empresa (Obrigatório)**: É a Empresa que você vai vincular esta configuração de "Pedido Rápido".
 
-5- **Serviço Região**: Define qual serviço (Conveniado e Vinculado a Empresa) será utilizado na configuração.
+5- **Serviço Região**: Define qual serviço (Viagem ou Entrega) (Conveniado) será utilizado na configuração.
+
+ - **OBS**: Apenas Serviços Conveniados e Vinculados a esta Empresa poderão ser utilizados.
 
 6- **Tipo Pagamento**: Define qual o Tipo de Pagamento disponível para utilização.
 
@@ -27,6 +29,6 @@ No perfil de Administrador é possível configurar o "Pedido Rápido".
 
 O "Pedido Rápido é uma função destinada exclusivamente para a utilização de um perfil de "Empresa".
 
-![image](https://user-images.githubusercontent.com/73498763/207713959-1f2db906-4601-418d-b619-c9e5cfdf16f6.png)
+![image](https://user-images.githubusercontent.com/73498763/207959083-76a5b15b-fde0-410f-8c8f-bd7d9e5ef480.png)
 
 ***Em Progresso...***
