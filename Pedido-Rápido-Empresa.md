@@ -39,7 +39,10 @@ No painel do perfil da empresa é possível notar duas novas opções em "Viagen
 ***Pedido Rápido em Serviço de Entregas***
 
 A empresa ao entrar no menu de entrega terá que indicar 3 campos, não há necessidade de um "Endereço de Origem" ou "Endereço de Destino".
- - **OBS**: O "Endereço de Origem" é o utilizado o Endereço no cadastro da empresa.
+ - **OBS 1**: O "Endereço de Origem" é o utilizado o Endereço no cadastro da empresa.
+ - **OBS 2**: O "Endereço de Destino" seria o informado na "Descrição" do menu "Configurar Pedido Rápido" no cadastro da empresa.
+
+![image](https://user-images.githubusercontent.com/73498763/207963596-6af33945-cc57-429d-98ab-3d421372c9b3.png)
 
 
 
