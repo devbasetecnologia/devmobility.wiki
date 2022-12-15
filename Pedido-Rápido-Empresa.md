@@ -14,7 +14,7 @@ No perfil de Administrador é possível configurar o "Pedido Rápido".
 
 5- **Serviço Região**: Define qual serviço (Viagem ou Entrega) (Conveniado) será utilizado na configuração.
 
- - **OBS**: Apenas Serviços Conveniados e Vinculados a esta Empresa poderão ser utilizados.
+ - **OBS**: Apenas "Serviços Conveniados" e Vinculados a esta Empresa poderão ser utilizados.
 
 6- **Tipo Pagamento**: Define qual o Tipo de Pagamento disponível para utilização.
 
