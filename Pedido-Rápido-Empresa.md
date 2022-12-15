@@ -14,6 +14,14 @@ No perfil de Administrador é possível configurar o "Pedido Rápido".
 
 4- **Empresa (Obrigatório)**: É a Empresa que você vai vincular esta configuração de "Pedido Rápido".
 
+5- **Serviço Região**: Define qual serviço (Conveniado e Vinculado a Empresa) será utilizado na configuração.
+
+6- **Tipo Pagamento**: Define qual o Tipo de Pagamento disponível para utilização.
+
+7- **Valor**: Define o Valor Fixo que será cobrado para as solicitações.
+
+8- **Gravar**: Para incluir um novo registro, basta popular cada um dos campos, e Gravar.
+
 ***Em Progresso...***
 
 # **Pedido Rápido**
