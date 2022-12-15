@@ -55,4 +55,6 @@ A empresa ao entrar no menu de entrega terá que indicar 3 campos, não há nece
 
 **Forma de Pagamento (4)**: Apresenta o Tipo de Pagamento que foi configurado em "Configurar Pedido Rápido".
 
+**Criar Solicitação (5)**: Realiza a criação da solicitação, a mesma será enviada para um prestador disponível e poderá ser verificado no painel das solicitação.
+
 ***Em Progresso...***
