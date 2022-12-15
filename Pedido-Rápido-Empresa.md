@@ -27,8 +27,18 @@ No perfil de Administrador é possível configurar o "Pedido Rápido".
 
 ***Em Progresso...***
 
-O "Pedido Rápido é uma função destinada exclusivamente para a utilização de um perfil de "Empresa".
+O "Pedido Rápido é uma função destinada exclusivamente para a utilização de um perfil de "Empresa", para realizar solicitações de forma mais rápida e dinâmica.
+
+No painel do perfil da empresa é possível notar duas novas opções em "Viagens" e "Entregas" conforme destacado na imagem abaixo.
 
 ![image](https://user-images.githubusercontent.com/73498763/207959083-76a5b15b-fde0-410f-8c8f-bd7d9e5ef480.png)
+
+***Pedido Rápido em Viagem***
+
+
+***Pedido Rápido em Entregas***
+A empresa ao entrar no menu de entrega terá que indicar 3 campos, não há necessidade de um "Endereço de Origem" ou "Endereço de Destino".
+ - **OBS**: O Endereço de Origem é o utilizado o Endereço no cadastro da empresa
+
 
 ***Em Progresso...***
