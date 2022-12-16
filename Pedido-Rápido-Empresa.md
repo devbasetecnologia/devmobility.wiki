@@ -69,12 +69,12 @@ Será enviado a solicitação para o prestador que estiver no Raio de Atendiment
  - 2 - É o Serviço + Descrição em "Configurar Pedido Rápido". (Endereço de Destino).
 
 Após aceitar ficará disponível para visualizar a solicitação em "Coleta". 
- - **OBS**: A rota que irá apresentar vai ser a configurada na Empresa.
+ - **ATENÇÃO***: A rota que irá apresentar vai ser a configurada na Empresa.
 
 Ao realizar a "Coleta" a solicitação será encaminhada para "Entrega".
 
 Ao realizar a "Entrega" a solicitação será finalizada e o status da mesma mudara para "Finalizada".
- - **OBS**: Na Entrega, não será apresentado rota no mapa.
+ - ***ATENÇÃO***: Na Entrega, não será apresentado rota no mapa.
 
 ![image](https://user-images.githubusercontent.com/73498763/208104898-18b1f07c-49a3-4085-8e5e-a5b4c9c3971b.png)
 
