@@ -50,7 +50,7 @@ A empresa ao entrar no menu de Pedido Rápido terá que indicar 3 campos, não h
 **Bairro Destino (2)**: Apresenta todos os Pedidos Rápidos que foram configurados em "Configurar Pedido Rápido"
 
 **Serviço Itens (3)**: Apresenta o Serviço Região configurado em "Configurar Pedido Rápido".
- - Caso não tenha sido selecionado nenhum "Serviço Região" em "Configurar Pedido Rápido" será apresentado todos o Serviços Por Região (Viagem) que atendam os requisitos, informados em "Configurar Pedido Rápido".
+ - Caso não tenha sido selecionado nenhum "Serviço Região" em "Configurar Pedido Rápido" será apresentado todos o Serviços Por Região (Viagem) que atendam os requisitos.
 
 **Forma de Pagamento (4)**: Apresenta o Tipo de Pagamento que foi configurado em "Configurar Pedido Rápido".
 
