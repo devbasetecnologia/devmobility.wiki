@@ -53,6 +53,14 @@ A empresa ao entrar no menu de Pedido Rápido terá que indicar 3 campos, não h
 
 Após o pedido ser criado, nesta tela apresenta a seguinte informação em "Pedidos Rápidos em Andamento".
 
+![image](https://user-images.githubusercontent.com/73498763/208113206-1cfc96a1-6d73-4ebf-aeb0-b25a95e9b79f.png)
+
+Será enviado a solicitação para o prestador que estiver no Raio de Atendimento configurado no "Serviço por Região". Assim ele poderá aceitar ou não a solicitação, e será apresentada para ele conforme abaixo.
+
+![image](https://user-images.githubusercontent.com/73498763/208113416-252e8e6d-4d3d-4a19-a928-43a50977065d.png)
+
+ - 1 - É o Endereço cadastrado na Empresa. (Endereço de Origem).
+ - 2 - É o Serviço + Descrição em "Configurar Pedido Rápido". (Teoricamente o Endereço de Destino).
 
 ------------------------------------------------------------------
 
@@ -77,7 +85,7 @@ Será enviado a solicitação para o prestador que estiver no Raio de Atendiment
 ![image](https://user-images.githubusercontent.com/73498763/208100434-a2aa8748-bb44-41ae-a4a5-bc55677fbba5.png)
 
  - 1 - É o Endereço cadastrado na Empresa. (Endereço de Origem).
- - 2 - É o Serviço + Descrição em "Configurar Pedido Rápido". (Endereço de Destino).
+ - 2 - É o Serviço + Descrição em "Configurar Pedido Rápido". (Teoricamente o Endereço de Destino).
 
 Após aceitar ficará disponível para visualizar a solicitação em "Coleta". 
  - **ATENÇÃO***: Na Coleta, a rota que irá apresentar vai ser a configurada na Empresa.
