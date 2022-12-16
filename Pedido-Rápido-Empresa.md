@@ -68,7 +68,14 @@ Será enviado a solicitação para o prestador que estiver no Raio de Atendiment
  - 1 - É o Endereço cadastrado na Empresa. (Endereço de Origem).
  - 2 - É o Serviço + Descrição em "Configurar Pedido Rápido". (Endereço de Destino).
 
-Após aceitar ficará disponível para visualizar a solicitação em "Coleta". O prestador poderá seguir as próximas etapas conforme as solicitações de Serviço de Entrega. Consulte as orientações sobre o [Serviço de Entrega, ou clique aqui.]()  .
+Após aceitar ficará disponível para visualizar a solicitação em "Coleta". 
+
+Ao realizar a "Coleta" a solicitação será encaminhada para "Entrega".
+
+Ao realizar a "Entrega" a solicitação será finalizada e o status da mesma mudara para "Finalizada".
+
+![image](https://user-images.githubusercontent.com/73498763/208104898-18b1f07c-49a3-4085-8e5e-a5b4c9c3971b.png)
+
 
 
 ***Em Progresso...***
