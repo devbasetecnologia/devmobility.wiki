@@ -85,9 +85,11 @@ Ao chegar no local e iniciar a solicitação não será apresentado rota ao pres
 
 **Bairro Destino (2)**: Apresenta todos os Pedidos Rápidos que foram configurados em "Configurar Pedido Rápido"
 
-**Serviço Itens (3)**: Apresenta todos o Serviços Por Região (Entrega) que foram configurados em "Configurar Pedido Rápido".
+**Serviço Itens (3)**: Apresenta o Serviço Região configurado em "Configurar Pedido Rápido".
+ - Caso não tenha sido selecionado nenhum "Serviço Região" em "Configurar Pedido Rápido" será apresentado todos os Serviços Por Região (Entrega) que atendam os requisitos. (ATENÇÃO 3)
 
 **Forma de Pagamento (4)**: Apresenta o Tipo de Pagamento que foi configurado em "Configurar Pedido Rápido".
+ - Caso não tenha sido selecionado nenhum "Tipo Pagamento" em "Configurar Pedido Rápido" será apresentado todos os Tipos de Pagamento configurados dentro do menu "Serviços > Serviços por Região".
 
 **Criar Solicitação (5)**: Realiza a criação da solicitação, a mesma será enviada para um prestador disponível e poderá ser verificado no painel das solicitação.
 
