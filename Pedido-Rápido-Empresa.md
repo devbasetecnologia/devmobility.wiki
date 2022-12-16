@@ -31,6 +31,10 @@ O "Pedido Rápido" é uma função destinada exclusivamente para a utilização 
 
 No painel do perfil da empresa é possível notar duas novas opções em "Viagens" e "Entregas" conforme destacado na imagem abaixo.
 
+A empresa ao entrar no menu de Pedido Rápido terá que indicar 3 campos, não há necessidade de um "Endereço de Origem" ou "Endereço de Destino".
+ - **OBS 1**: O "Endereço de Origem" é o utilizado o Endereço no cadastro da empresa.
+ - **OBS 2**: O "Endereço de Destino" seria o informado na "Descrição" do menu "Configurar Pedido Rápido" no cadastro da empresa.
+
 ![image](https://user-images.githubusercontent.com/73498763/207959083-76a5b15b-fde0-410f-8c8f-bd7d9e5ef480.png)
 
 -----------------------------------------------------------------
@@ -42,10 +46,6 @@ No painel do perfil da empresa é possível notar duas novas opções em "Viagen
 ------------------------------------------------------------------
 
 ***Pedido Rápido em Serviço de Entregas***
-
-A empresa ao entrar no menu de entrega terá que indicar 3 campos, não há necessidade de um "Endereço de Origem" ou "Endereço de Destino".
- - **OBS 1**: O "Endereço de Origem" é o utilizado o Endereço no cadastro da empresa.
- - **OBS 2**: O "Endereço de Destino" seria o informado na "Descrição" do menu "Configurar Pedido Rápido" no cadastro da empresa.
 
 ![image](https://user-images.githubusercontent.com/73498763/207963596-6af33945-cc57-429d-98ab-3d421372c9b3.png)
 
