@@ -38,8 +38,8 @@
 ## **Painel Web: Administrador de Empresa**
 - Inclusão de novos indicadores no dashboard;
 - Reformulação geral do painel do administrador de empresas;
-- Menu > Viagens/Entregas> Pedido Rápido: Inclusão da tela "Pedido Rápido";
-  (Pedido Rápido: funcionalidade para permitir que uma empresa faça pedidos com apenas um ou dois cliques, sem informar o destino exato, com valores fixos por bairros/regiões).
+- Menu > Viagens/Entregas> Pedido Rápido: Inclusão da tela "Pedido Rápido";  
+  (Pedido Rápido: funcionalidade para permitir que uma empresa faça pedidos com apenas um ou dois cliques, sem informar o destino exato, com valores fixos por bairros/regiões)([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Pedido-R%C3%A1pido-Empresa)).
 - Reformulação da tela Novo Pedido;
   (A tela nova permite que o pedido seja feito em uma tela só, sem navegação, com opção para ver em lista ou lado a lado).
 
