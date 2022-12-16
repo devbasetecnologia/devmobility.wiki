@@ -64,6 +64,16 @@ Será enviado a solicitação para o prestador que estiver no Raio de Atendiment
  - 1 - É o Endereço cadastrado na Empresa. (Endereço de Origem).
  - 2 - É o Serviço + Descrição em "Configurar Pedido Rápido". (Teoricamente o Endereço de Destino).
 
+Após aceitar a solicitação, o prestador será apresentado a rota até o Endereço de Origem (Empresa).
+
+![image](https://user-images.githubusercontent.com/73498763/208114942-d28b88ae-f026-4b06-b927-c57cf27937e8.png)
+
+Ao chegar no local e iniciar a solicitação não será apresentado rota ao prestador, mas o mesmo pode verificar a informação conforme configurado na "Descrição" em "Configurar Pedido Rápido" clicando no "i" acima da solicitação, ou em contato com a Empresa que definiu o local para "Pedido Rápido".
+
+![image](https://user-images.githubusercontent.com/73498763/208115846-507d2cc3-53d0-41ec-9d9a-0c828fd29256.png)
+
+![image](https://user-images.githubusercontent.com/73498763/208116662-32014407-8bec-4798-9cbe-a004636b5a12.png)
+
 
 ## **Pedido Rápido em Serviço de Entrega**
 
