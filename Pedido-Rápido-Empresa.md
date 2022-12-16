@@ -19,7 +19,9 @@ No perfil de Administrador é possível configurar o "Pedido Rápido".
 
 5- **Serviço Região**: Define qual serviço (Viagem ou Entrega) (Conveniado) será utilizado na configuração.
 
- - **OBS**: Apenas "Serviços Conveniados" e Vinculados a esta Empresa poderão ser utilizados.
+ - **ATENÇÃO 1**: Apenas "Serviços Conveniados" e Vinculados a esta Empresa poderão ser utilizados.
+ - **ATENÇÃO 2**: Para Serviços de Viagem, no menu "Serviços > Serviços por Região" é preciso ter a opção "Valor Combinado" marcado.
+ - **ATENÇÃO 3**: Para Serviços de Entrega, no menu "Cadastrar > Veículos > Agrupamentos" as opções "Medida", "Peso", "Produto", "Documento Fiscal" e "Produto Único" precisam estar desmarcados.
 
 6- **Tipo Pagamento**: Define qual o Tipo de Pagamento disponível para utilização, se não selecionar nenhum, todos os Tipos de Pagamento disponíveis em "Serviço por Região" estarão disponíveis para a Empresa solicitar.
 
