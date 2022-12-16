@@ -41,6 +41,17 @@ A empresa ao entrar no menu de Pedido Rápido terá que indicar 3 campos, não h
 
 ***Pedido Rápido em Serviço de Viagem***
 
+![image](https://user-images.githubusercontent.com/73498763/208112854-8b341520-04a5-4c88-b9bb-aaf0e7014acc.png)
+
+**Bairro Destino (2)**: Apresenta todos os Pedidos Rápidos que foram configurados em "Configurar Pedido Rápido"
+
+**Serviço Itens (3)**: Apresenta todos o Serviços Por Região (Viagem) que foram configurados em "Configurar Pedido Rápido".
+
+**Forma de Pagamento (4)**: Apresenta o Tipo de Pagamento que foi configurado em "Configurar Pedido Rápido".
+
+**Criar Solicitação (5)**: Realiza a criação da solicitação, a mesma será enviada para um prestador disponível e poderá ser verificado no painel das solicitação.
+
+Após o pedido ser criado, nesta tela apresenta a seguinte informação em "Pedidos Rápidos em Andamento".
 
 
 ------------------------------------------------------------------
