@@ -18,8 +18,8 @@
 ## **Painel Web: Administrador do Sistema**
 - Reformulação geral do painel do administrador;
 - Inclusão de novos indicadores nos dashboards;
-- Menu > Empresas > Config. Pedido Rápido: Inclusão da tela "Config. Pedido Rápido";
-  (Pedido Rápido: funcionalidade para permitir que uma empresa faça pedidos com apenas um ou dois cliques, sem informar o destino exato, com valores fixos por bairros/regiões).
+- Menu > Empresas > Config. Pedido Rápido: Inclusão da tela "Config. Pedido Rápido";  
+  (Pedido Rápido: funcionalidade para permitir que uma empresa faça pedidos com apenas um ou dois cliques, sem informar o destino exato, com valores fixos por bairros/regiões)([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Pedido-R%C3%A1pido-Empresa)).
 - Menu > Relacionamentos > Exclusão de Cadastros: Inclusão da tela "Exclusão de Cadastros" ([Veja mais informações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Exclus%C3%A3o-de-cadastro-Passageiro-e-Prestador));
   (Exclusão de Cadastros: funcionalidade para permitir que o administrador analise/exclua/responda o cliente sobre o pedido de exclusão do cadastro feito pelo app - LGPD).
 - Reformulação da tela Cadastrar/Aprovador Prestadores;
