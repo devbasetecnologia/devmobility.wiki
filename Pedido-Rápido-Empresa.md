@@ -66,7 +66,7 @@ Será enviado a solicitação para o prestador que estiver no Raio de Atendiment
 ![image](https://user-images.githubusercontent.com/73498763/208113416-252e8e6d-4d3d-4a19-a928-43a50977065d.png)
 
  - 1 - É o Endereço cadastrado na Empresa. (Endereço de Origem).
- - 2 - É o Serviço + Descrição em "Configurar Pedido Rápido". (Teoricamente o Endereço de Destino).
+ - 2 - É a Observação do Endereço, mostra o que foi configurado em "Descrição". (Teoricamente o Bairro de Destino).
 
 Após aceitar a solicitação, o prestador será apresentado a rota até o Endereço de Origem (Empresa).
 
@@ -102,7 +102,7 @@ Será enviado a solicitação para o prestador que estiver no Raio de Atendiment
 ![image](https://user-images.githubusercontent.com/73498763/208100434-a2aa8748-bb44-41ae-a4a5-bc55677fbba5.png)
 
  - 1 - É o Endereço cadastrado na Empresa. (Endereço de Origem).
- - 2 - É o Serviço + Descrição em "Configurar Pedido Rápido". (Teoricamente o Endereço de Destino).
+ - 2 - É a Observação do Endereço, mostra o que foi configurado em "Descrição". (Teoricamente o Bairro de Destino).
 
 Após aceitar ficará disponível para visualizar a solicitação em "Coleta". 
  - **ATENÇÃO***: Na Coleta, a rota que irá apresentar vai ser a configurada na Empresa.
