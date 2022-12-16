@@ -183,7 +183,7 @@ Valor final da corrida: 10,37
 
 ## **Retirada/Retorno**
 
-![image](https://user-images.githubusercontent.com/73498763/189981261-43b3c231-f44f-4ce1-b45e-7a295581c705.png)
+![image](https://user-images.githubusercontent.com/73498763/208125295-4a8bd6f3-fa0e-463d-ab65-764c68ca6923.png)  
 
 1- **Distância Retirada Passageiro**: Define a partir de quantos km será cobrada uma taxa de retirada para o passageiro (que será adicionada ao valor estimado da corrida).
 
@@ -196,11 +196,17 @@ Valor final da corrida: 10,37
 
 5- **Cobrar Retirada do Passageiro**: Indica se será cobrada a retirada do passageiro (de acordo com as regras e valores informados nos parâmetros relativos a essa cobrança).
 
-6- **Cobrar Retorno Prestador**: Indica se será cobrado o retorno do prestador (de acordo com as regras e valores informados nos parâmetros relativos a essa cobrança).
+6- **Cobrar Retorno Prestador**: Indica se será cobrado o retorno do prestador (de acordo com as regras e valores informados nos parâmetros relativos a essa cobrança).  
+
+7- **Recalcular retirada do passageiro**: Função responsável por realizar o RECALCULO do valor da retirada do passageiro (distância entre o Motorista até o ponto de origem do cliente).  
+Importante: Somente será realizado um recalculo de valor ao final da corrida, E somente funcionará se a opção de recalculo do "VALOR da CORRIDA" estiver ATIVO. Nesse caso fará o recalculo da retirada também.  
+Se estiver usando a opção "Valor pré-calculado", o recalculo de retirada NÃO SERÁ REALIZADO, e será cobrado apenas o que foi estimado inicialmente, baseado no primeiro prestador que o sistema encontrou (e que consequentemente foi utilizado para o calculo).  
+Caso o recalculo seja feito, ele NUNCA será feito para baixo, ou seja, nunca será menor do que foi estimado inicialmente.  
 
 - **Atenção:** A cobrança da retirada é realizada somente se a distância do prestador, que estiver mais próximo no momento em que o cliente faz a solicitação, ultrapasse a distância definida para a retirada.
 - ***Exemplificando:*** se o primeiro prestador a ser acionado, estiver a uma distância menor que a distância configurada para a cobrança de retirada, a estimativa que é passada para o cliente não levará em consideração o valor de retirada.
-Caso o prestador mais próximo não atender a solicitação e ela for enviada para outro prestador, e esse prestador esteja a uma distância maior que a configurada para a cobrança de retirada, o sistema não irá alterar o valor para o cliente, pois o valor já foi apresentado para o cliente e portanto não pode ter o preço de sua solicitação alterado por conta disso.
+- **Se o campo "Recalcular retirada do passageiro" NÃO estiver marcado** e Caso o prestador mais próximo NÃO atender a solicitação e ela for enviada para outro prestador, e esse prestador esteja a uma distância maior que a configurada para a cobrança de retirada, o sistema não irá alterar o valor para o cliente, pois o valor já foi apresentado para o cliente e portanto não pode ter o preço de sua solicitação alterado por conta disso.  
+- **Se o campo "Recalcular retirada do passageiro" ESTIVER marcado**
 
 - Dentro do **Detalhe da solicitação**, é possivel visualizar a distância para retirada que foi considerada e também o prestador utilizado para esse cálculo, através do botão do **"Cód. Simulação"**. Fica acima do "Analisar rota no mapa". Veja imagem abaixo:
 
