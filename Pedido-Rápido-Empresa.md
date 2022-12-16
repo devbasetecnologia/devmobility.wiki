@@ -1,10 +1,9 @@
 - [**Configurar Pedido Rápido**](#configurar-pedido-rápido)
-
 - [**Pedido Rápido**](#pedido-rápido)
   * [**Pedido Rápido em Serviço de Viagem**](#pedido-rápido-em-serviço-de-viagem)
+  * [**Pedido Rápido em Serviço de Entrega**](#pedido-rápido-em-serviço-de-entrega)
 
-
-## **Configurar Pedido Rápido**
+# **Configurar Pedido Rápido**
 
 No perfil de Administrador é possível configurar o "Pedido Rápido".
 
@@ -45,7 +44,7 @@ A empresa ao entrar no menu de Pedido Rápido terá que indicar 3 campos, não h
 
 -----------------------------------------------------------------
 
-# **Pedido Rápido em Serviço de Viagem**
+## **Pedido Rápido em Serviço de Viagem**
 
 ![image](https://user-images.githubusercontent.com/73498763/208112854-8b341520-04a5-4c88-b9bb-aaf0e7014acc.png)
 
@@ -70,7 +69,7 @@ Será enviado a solicitação para o prestador que estiver no Raio de Atendiment
 
 ------------------------------------------------------------------
 
-# **Pedido Rápido em Serviço de Entregas***
+## **Pedido Rápido em Serviço de Entrega***
 
 ![image](https://user-images.githubusercontent.com/73498763/207963596-6af33945-cc57-429d-98ab-3d421372c9b3.png)
 
