@@ -61,5 +61,14 @@ Após o pedido ser criado, nesta tela apresenta a seguinte informação em "Pedi
 
 ![image](https://user-images.githubusercontent.com/73498763/207968300-6e14a72f-959b-4cbe-bb13-6cceb2a281e9.png)
 
+Será enviado a solicitação para o prestador que estiver no Raio de Atendimento configurado no "Serviço por Região". Assim ele poderá aceitar ou não a solicitação, e será apresentada para ele conforme abaixo.
+
+![image](https://user-images.githubusercontent.com/73498763/208100434-a2aa8748-bb44-41ae-a4a5-bc55677fbba5.png)
+
+ - 1 - É o Endereço cadastrado na Empresa. (Endereço de Origem).
+ - 2 - É o Serviço + Descrição em "Configurar Pedido Rápido". (Endereço de Destino).
+
+Após aceitar ficará disponível para visualizar a solicitação em "Coleta". O prestador poderá seguir as próximas etapas conforme as solicitações de Serviço de Entrega. Consulte as orientações sobre o [Serviço de Entrega, ou clique aqui.]()  .
+
 
 ***Em Progresso...***
