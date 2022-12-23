@@ -112,7 +112,7 @@
 [Aprovação Prestadores Resumido](https://github.com/devbasetecnologia/devmobility/wiki/Aprova%C3%A7%C3%A3o-Prestadores-Resumido)  
 [Cadastro e Aprovação Prestadores](https://github.com/devbasetecnologia/devmobility/wiki/Cadastro-e-Aprova%C3%A7%C3%A3o-de-Prestadores)  
 [Analisar Rotas](https://github.com/devbasetecnologia/devmobility/wiki/Analisar-Rotas)  
-[Validação de Telefone Forma Manual](https://github.com/devbasetecnologia/devmobility/wiki/Analisar-Rotas)  
+[Validação de Telefone Forma Manual](https://github.com/devbasetecnologia/devmobility/wiki/Valida%C3%A7%C3%A3o-de-Telefone-de-Forma-Manual)  
 [Abrir Corrida - Maçaneta](https://github.com/devbasetecnologia/devmobility/wiki/Abrir-Corrida-(-Ma%C3%A7aneta-))  
 
 [Agendamentos](https://github.com/devbasetecnologia/devmobility/wiki/Agendamentos)  
