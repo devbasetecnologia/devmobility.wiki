@@ -1,28 +1,3 @@
-### HORÁRIO SUPORTE COPA 2022 
-**ATENÇÃO: Segue horário do suporte para os dias de jogo do Brasil durante a copa 2022 (Horário de Brasília).**
-
-- Jogo iniciado às 13 hrs, o horário de atendimento do suporte será interrompido às 12:30 hrs, e retonará as 15:30 hrs.
-
-- Jogos iniciados às 16 hrs, o horário de atendimento do suporte será Encerrado às 15:30 hrs. Retorno somente no próximo dia útil.
-
-- Jogos iniciados às 12 hrs, o horário de atendimento do suporte será interrompido às 11:30 hrs, e retonará as 14:30 hrs.
-
-Lista de Jogos do Brasil na Copa do Mundo 2022:  
-    - 24/11 (quinta-feira) - Brasil x Sérvia - 16h*   
-    - 28/11 (segunda-feira) - Brasil x Suíça - 13h*  
-    - 02/12 (sexta-feira) - Brasil x Camarões - 16h*  
-
-
-Em caso de classificação em primeiro lugar na fase de grupos: 
-- 05/12 (segunda-feira) - oitavas de final - 16h 
-- 09/12 (sexta-feira) - quartas de final - 12h 
-- 13/12 (terça-feira) - semifinal - 16h 
-
-Em caso de classificação em segundo lugar na fase de grupos: 
-- 06/12 (terça-feira) - oitava de final - 16h 
-- 14/12 (quarta-feira) - semifinal - 16h
-
-***
 
 ### **Atenção: O horário de atendimento do suporte é, de Segunda a Sexta-feira (exceto feriados), das 09:00 hrs às 18:00 hrs. (Horário de Brasília)**
 
