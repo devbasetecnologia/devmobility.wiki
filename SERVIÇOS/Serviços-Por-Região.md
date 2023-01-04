@@ -374,6 +374,13 @@ Se não tiver, ou se não cair em uma faixa, o cálculo será por km e minuto;
 
 45. **Tarifa 2 Sobre Preço Espera**: Trata-se do Fator multiplicador a ser aplicado sobre o "Preço Espera" e sobre a "Multa" também em **"horário noturno"**. Por exemplo, um fator de 1,04 aumentará o preço de espera por minuto em 4% e também a multa em 4%.
 
+Em detalhes da solicitação é possível verificar quanto tempo a solicitação foi deixada em espera, no menu "Destino" no campo "Espera".
+
+![image](https://user-images.githubusercontent.com/73498763/210643545-58061aee-3f97-4c35-ae7f-77a17461ca5b.png)
+
+Caso não esteja marcando neste campo, a solicitação não foi deixada em espera.
+- **OBS**: O valor apresentado é em decimal, ou seja, para saber exatamente o tempo que foi deixado você pode realizar a conversão de "segundos" para "decimal".
+
 ===============
 
 ***Funcionamento no aplicativo do Prestador***
