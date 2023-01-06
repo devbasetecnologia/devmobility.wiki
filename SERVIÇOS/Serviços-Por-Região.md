@@ -203,10 +203,10 @@ Importante: Somente será realizado um recalculo de valor ao final da corrida, E
 Se estiver usando a opção "Valor pré-calculado", o recalculo de retirada NÃO SERÁ REALIZADO, e será cobrado apenas o que foi estimado inicialmente, baseado no primeiro prestador que o sistema encontrou (e que consequentemente foi utilizado para o calculo).  
 Caso o recalculo seja feito, ele NUNCA será feito para baixo, ou seja, nunca será menor do que foi estimado inicialmente.  
 
-# **Se o campo "Recalcular retirada do passageiro" ESTIVER marcado**
+### **Se o campo "Recalcular retirada do passageiro" ESTIVER marcado**
 Funcionará conforme informado acima, será feito um recalculo de valor ao final da corrida, somente funcionará o recalculo do "VALOR da CORRIDA" estiver ATIVO.  
 
-# **Se o campo "Recalcular retirada do passageiro" NÃO estiver marcado**  
+### **Se o campo "Recalcular retirada do passageiro" NÃO estiver marcado**  
 Caso o prestador mais próximo NÃO atender a solicitação e ela for enviada para outro prestador, e esse prestador esteja a uma distância maior que a configurada para a cobrança de retirada, o sistema não irá alterar o valor para o cliente, pois o valor já foi apresentado para o cliente e portanto não pode ter o preço de sua solicitação alterado por conta disso.  
 
 - **Atenção:** A cobrança da retirada é realizada somente se a distância do prestador, que estiver mais próximo no momento em que o cliente faz a solicitação, ultrapasse a distância definida para a retirada.
