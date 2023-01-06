@@ -53,6 +53,8 @@ Dessa forma a plataforma "deixará" de receber esse valor (no caso receberá "a 
 
 16- **Permite Pagar Gorjeta**: Permite que o cliente pague a gorjeta com este tipo de pagamento. Na tela de "Tipo de Pagamento da Gorjeta" aparecerá as opções que estiverem com essa flag ativa.
 
+- **ATENÇÃO**: Só é permitido ativar essa função em "Tipos de Pagamento" com posse para a PLATAFORMA, pois o saldo irá direto para a carteira do prestador. Tipos de Pagamento com posse para o PRESTADOR não são possíveis ativar.
+
 17- **Gravar:** Para incluir um novo registro, basta popular cada um dos campos, e **Gravar**.
 
 ## **Relação de Tipos de pagamento**
