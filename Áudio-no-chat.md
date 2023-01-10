@@ -1,6 +1,6 @@
 - [**Ativando Áudio no chat**](#Ativando-Áudio-no-chat)
 - [**Áudio no chat**](#Áudio-no-chat)
-
+- [**Escutar o áudio do chat**](#Escutar-o-áudio-do-chat)
 
 ## **Ativando Áudio no chat**
 Para ativar a Áudio no chat, acesse o menu "Configurações > Sistema", No campo Checks marque a opção "Utiliza Áudio no Chat", clique no botão **Gravar** conforme imagem abaixo.
@@ -42,7 +42,7 @@ Ao iniciar um chat existem 3 opções para se comunicar.
 **B. Pausar:** Caso precise fazer um intervalo na gravação.  
 **C. Excluir:** Apaga o áudio que está sendo gravado.
 
-##**Escutar o áudio do chat**
+## **Escutar o áudio do chat**
 
 O botão "Visualizar Mensagem do chat" se encontra dentro do "detalhe da solicitação". Ele serve para que o Administrador da plataforma verifique as Conversas gravadas no chat dentro da solicitação.
 
