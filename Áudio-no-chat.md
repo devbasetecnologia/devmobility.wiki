@@ -43,6 +43,7 @@ Ao iniciar um chat existem 3 opções para se comunicar.
 **C. Excluir:** Apaga o áudio que está sendo gravado.
 
 ##**Escutar o áudio do chat**
+
 O botão "Visualizar Mensagem do chat" se encontra dentro do "detalhe da solicitação". Ele serve para que o Administrador da plataforma verifique as Conversas gravadas no chat dentro da solicitação.
 
 <!--                              Web Áudio                             -->
