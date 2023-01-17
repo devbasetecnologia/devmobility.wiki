@@ -313,12 +313,12 @@ Caso o motorista cancele uma solicitação e esteja próximo do endereço de ori
 ===============
 ## **Faixas de Preço**
 
-![image](https://user-images.githubusercontent.com/73498763/212900097-dd4dee4c-2a7c-4016-9155-703f40688523.png)
+![image](https://user-images.githubusercontent.com/73498763/212900668-13e2e989-3ae9-4325-8625-bc7192bf6b75.png)  
   
 
 01. **Faixas de Preço**: A faixa de preços por km serve para configurar valores para as corridas, só que ao invés de KM e minuto, permite colocar valores fixos para faixas de KM:
 
-* Exemplo:  
+02. * Exemplo:  
 de 0,001 a 2,000 KM = R$ 5,00  
 de 2,001 a 4,000 KM = R$ 10,00  
 de 4,001 a 6,000 KM = R$ 15,00  
