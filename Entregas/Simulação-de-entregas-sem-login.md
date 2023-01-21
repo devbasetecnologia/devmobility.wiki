@@ -175,7 +175,13 @@ Após informar o endereço para entrega, abrirá mais campos a serem preenchidos
 
 ### **Serviços Disponíveis**
 
-<img src="./.attachments/image-12069d48-aafa-4639-9a25-21d3e5693bd7.png">
+
+<!--                          Serviço               -->
+  
+![image](https://user-images.githubusercontent.com/73498763/213844697-2e898b64-14d7-45b6-8ce8-70bbcf436f87.png)
+
+Para verificar ser tem algum Serviço Disponível e clique nesse botão Calcular valores.    
+
 
 Neste exemplo, temos dois tipos de Serviços Disponíveis. 
 (É possível incluir novos serviços futuramente)
