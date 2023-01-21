@@ -42,6 +42,19 @@ Tela de simulação de entregas sem login no painel web. Essa tela contém as du
 
 Após clicar na opção "Entregas em até 24hrs, será apresentado a tela conforme imagem abaixo:
 
+### **Cliente**
+
+<!--                     Cliente               -->
+![image](https://user-images.githubusercontent.com/73498763/213840833-7ad7c2d1-37f0-4903-9a24-6b615734bc3c.png)
+
+1 - **Empresas**: Nesse campo você pode escolher umas de suas empresa cadastrada na plataforma.
+
+2 - **CPF/CNPJ Cliente**: Aqui pode informar o CPF/CNPJ cadastrado referente Cliente.
+
+3 - **Telefone**: Informe nesse campo o telefone de cadastro do Cliente.
+
+4 - **Cliente**: Informe o um cliente cadastrado na plataforma 
+
 ### **Coleta**
 
 <!-- CAMPO INFORMAR ENDEREÇO PARA COLETA-->
