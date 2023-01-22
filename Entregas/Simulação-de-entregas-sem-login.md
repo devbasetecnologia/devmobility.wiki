@@ -177,7 +177,7 @@ Após informar o endereço para entrega, abrirá mais campos a serem preenchidos
 
 Para verificar ser tem algum Serviço Disponível clique nesse botão Calcular valores.
 
-<!--                          Serviço               -->
+<!--                 busca de  Serviço               -->
   
 ![image](https://user-images.githubusercontent.com/73498763/213844697-2e898b64-14d7-45b6-8ce8-70bbcf436f87.png)
 
@@ -189,18 +189,26 @@ Para verificar ser tem algum Serviço Disponível clique nesse botão Calcular v
 Neste exemplo, temos dois tipos de Serviços Disponíveis. 
 (É possível incluir novos serviços futuramente)
 Aqui já é possível consultar O serviço, valor e distancia, que ficará a entrega para cada um dos tipos de serviço.
+
+<!--                Serviços                                   -->
 ![image](https://user-images.githubusercontent.com/73498763/213915982-963348fc-f235-48cd-89e2-17d445021b5b.png)
 ![image](https://user-images.githubusercontent.com/73498763/213915991-9f6efe8e-7397-4bf8-b643-11eb4fe42939.png)
+
 
 1- **Entrega Agora**: Serviço de entrega imediata. Dependendo do horário da solicitação essa entrega será feita no mesmo dia.
 
 2- **Entrega Amanhã**: Serviço de entrega em até 24hrs dentro da mesma região, e 48 hrs para regiões mais distantes, sempre baseado em dias úteis. Esse tipo de serviço também é utilizado para Volumes maiores.
 
 Legendas do ícones no serviço selecionado.
+
+<!--                                   Legendas                -->
 ![image](https://user-images.githubusercontent.com/73498763/213916533-b57c20ba-012b-43de-96ba-f2d5cd22aed1.png)
 ![image](https://user-images.githubusercontent.com/73498763/213916535-094bdf8c-d01e-41d9-8d5f-be7e69343dde.png)
 ![image](https://user-images.githubusercontent.com/73498763/213916542-9cfcd413-255c-41eb-abaa-11c48f34325b.png)
 
+
+
+<!--                           ###### CONTEUDO ANTIGO ########
 
 Após selecionar o tipo de serviço, você será redirecionado para a tela de login do Cliente. Isso é necessário pois o próximo passo será escolher a forma de pagamento, bem como o acompanhamento da entrega (caso tenha sido efetivada a solicitação).
 
@@ -208,7 +216,8 @@ Após selecionar o tipo de serviço, você será redirecionado para a tela de lo
 
 - **Login**: Informe seu email e senha cadastrados, e clique em "Login"
 
-### **Forma de Pagamento** (somente após o Login)
+
+### **Forma de Pagamento** 
 
 <img src="./.attachments/image-a75d0f1a-471b-4fd4-a460-ab1a64672a87.png">
 
@@ -237,4 +246,24 @@ Nessa tela, é possível visualizar e alterar caso necessário, todos os itens d
 O sistema apresentará a tela do "Pedido Finalizado", onde é possível ver o "Número do pedido", os pedidos em andamento, os status deles, e também a opção de criar um "Novo Pedido".
 
 <img src="./.attachments/image-510b2177-d748-4d13-99ee-de0a0357a8f4.png">
+
+-->
+
+
+### **Forma de Pagamento**
+
+Nesse campo mostra as formas de pagamento disponível, após selecionar a forma de pagamento, clique em "Finalizar Pedido" no rodapé da página, para seguir para a tela de resumo do pedido. 
+
+<!--                     tipo de pagamento                   -->
+![image](https://user-images.githubusercontent.com/73498763/213917329-9e982f44-6b2b-411d-b996-d45cff933399.png)
+
+
+### **Pedido Finalizado**
+
+O sistema apresentará a tela do "Pedido Finalizado", onde é possível ver o "Número do pedido", os pedidos em andamento, os status deles, e também a opção de criar um "Novo Pedido".
+
+<!--                       pedido finalizado                           -->
+![image](https://user-images.githubusercontent.com/73498763/213918120-9391754c-f4ce-4305-b6fe-d960080f9b88.png)
+
+
 
