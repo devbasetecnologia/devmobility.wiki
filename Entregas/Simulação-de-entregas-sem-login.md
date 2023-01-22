@@ -175,21 +175,32 @@ Após informar o endereço para entrega, abrirá mais campos a serem preenchidos
 
 ### **Serviços Disponíveis**
 
+Para verificar ser tem algum Serviço Disponível clique nesse botão Calcular valores.
 
 <!--                          Serviço               -->
   
 ![image](https://user-images.githubusercontent.com/73498763/213844697-2e898b64-14d7-45b6-8ce8-70bbcf436f87.png)
 
-Para verificar ser tem algum Serviço Disponível e clique nesse botão Calcular valores.    
+    
+
+<!--                 Serviços disponíveis                  -->
 
 
 Neste exemplo, temos dois tipos de Serviços Disponíveis. 
 (É possível incluir novos serviços futuramente)
-Essa é a ultima tela que é possível acessar sem estar "logado" no sistema. Aqui já é possível consultar também o valor que ficará a entrega para cada um dos tipos de serviço.
+Aqui já é possível consultar O serviço, valor e distancia, que ficará a entrega para cada um dos tipos de serviço.
+![image](https://user-images.githubusercontent.com/73498763/213915982-963348fc-f235-48cd-89e2-17d445021b5b.png)
+![image](https://user-images.githubusercontent.com/73498763/213915991-9f6efe8e-7397-4bf8-b643-11eb4fe42939.png)
 
 1- **Entrega Agora**: Serviço de entrega imediata. Dependendo do horário da solicitação essa entrega será feita no mesmo dia.
 
 2- **Entrega Amanhã**: Serviço de entrega em até 24hrs dentro da mesma região, e 48 hrs para regiões mais distantes, sempre baseado em dias úteis. Esse tipo de serviço também é utilizado para Volumes maiores.
+
+Legendas do ícones no serviço selecionado.
+![image](https://user-images.githubusercontent.com/73498763/213916533-b57c20ba-012b-43de-96ba-f2d5cd22aed1.png)
+![image](https://user-images.githubusercontent.com/73498763/213916535-094bdf8c-d01e-41d9-8d5f-be7e69343dde.png)
+![image](https://user-images.githubusercontent.com/73498763/213916542-9cfcd413-255c-41eb-abaa-11c48f34325b.png)
+
 
 Após selecionar o tipo de serviço, você será redirecionado para a tela de login do Cliente. Isso é necessário pois o próximo passo será escolher a forma de pagamento, bem como o acompanhamento da entrega (caso tenha sido efetivada a solicitação).
 
