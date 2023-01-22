@@ -1,14 +1,13 @@
-- [**Simulação de entregas sem Login**](#simulação-de-entregas-sem-login)
+- [**Simulação de entregas **](#simulação-de-entregas)
 - [**Simulando uma entrega em até 24 hrs**](#simulando-uma-entrega-em-até-24-hrs)
   * [**Coleta**](#coleta)
   * [**Entrega**](#entrega)
   * [**Mercadorias**](#mercadorias)
   * [**Serviços Disponíveis**](#serviços-disponíveis)
-  * [**Forma de Pagamento** (somente após o Login)](#forma-de-pagamento-somente-após-o-login)
-  * [**Resumo do Pedido**](#resumo-do-pedido)
+  * [**Forma de Pagamento**](#forma-de-pagamento)
   * [**Pedido Finalizado**](#pedido-finalizado)
 
-## **Simulação de entregas sem Login**
+## **Simulação de entregas**
 
 Tela de simulação de entregas sem login no painel web. Essa tela contém as duas opções de entregas para serem simuladas:
 
