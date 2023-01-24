@@ -5,7 +5,8 @@
 
 # **<center>Introdução - Serviço de Entregas</center>**
 
-O sistema permite configurar serviços (categorias) específicos para Entregas. Com isso é possível tratar os serviços de entregas de forma parecida com os serviços de transporte de passageiros, mas com algumas diferenças que podem ser importantes para o atendimento deste tipo de serviço.
+O sistema permite configurar serviços (categorias) específicos para Entregas. Com isso é possível tratar os serviços de entregas de forma parecida com os serviços de transporte de passageiros, mas com algumas diferenças que podem ser importantes para o atendimento deste tipo de serviço.  
+**Atenção: O serviço do tipo entrega não faz recalculo ao final da corrida, sempre é cobrado o estimado."**  
 
 Para configurar essas opções no sistema é necessário seguir alguns passos:
 ### **Criar um serviço com a opção de "Entrega" marcada:**
@@ -44,7 +45,8 @@ Para auxiliar, abaixo criamos um exemplo de serviço de Entrega.
 ### **Configurar o preço do produto ou serviço na tela Serviços Por Região**
 
 Após criar o Serviço de Entrega, é necessário acessar o menu "Serviços por Região", e configurar os detalhes e valores desse tipo de serviço, para cada região atendida (e criadas) em sua plataforma.
-Abaixo tem um exemplo de alguns detalhes que cadastramos nesse exemplo. Mas para ter as informações de cada item dessa tela, acesse a página [Serviços por Região clicando aqui](/SERVIÇOS/Serviços-Por-Região).
+Abaixo tem um exemplo de alguns detalhes que cadastramos nesse exemplo. Mas para ter as informações de cada item dessa tela, acesse a página [Serviços por Região clicando aqui](/SERVIÇOS/Serviços-Por-Região).  
+**Atenção: Conforme informado acima, o serviço do tipo entrega NÃO faz recalculo ao final da corrida, sempre é cobrado o estimado."**  
 
 ![image](https://user-images.githubusercontent.com/73498763/190664349-7010de5d-e4c4-4a04-bd5e-fa1885383411.png)
 ![image](https://user-images.githubusercontent.com/73498763/190664407-3277384c-72c7-4e4d-ad71-6dbc413051b0.png)
