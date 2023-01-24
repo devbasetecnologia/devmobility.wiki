@@ -6,6 +6,7 @@
 # **<center>Introdução - Serviço de Entregas</center>**
 
 O sistema permite configurar serviços (categorias) específicos para Entregas. Com isso é possível tratar os serviços de entregas de forma parecida com os serviços de transporte de passageiros, mas com algumas diferenças que podem ser importantes para o atendimento deste tipo de serviço.  
+
 **Atenção: O serviço do tipo entrega não faz recalculo ao final da corrida, sempre é cobrado o estimado."**  
 
 Para configurar essas opções no sistema é necessário seguir alguns passos:
