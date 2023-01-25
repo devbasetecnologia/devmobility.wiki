@@ -47,21 +47,13 @@
 
 - [**Clientes**](https://github.com/devbasetecnologia/devmobility/wiki/Clientes)    
 --[Listar](https://github.com/devbasetecnologia/devmobility/wiki/Clientes-Listar)  
---[Histórico](https://github.com/devbasetecnologia/devmobility/wiki/Clientes-hist%C3%B3rico)  
---[Novo Cliente](https://github.com/devbasetecnologia/devmobility/wiki/Novo-Cliente)  
---[Importação de Clientes](https://github.com/devbasetecnologia/devmobility/wiki/Importa%C3%A7%C3%A3o-de-Clientes)  
---[Vincular Serviço Cliente](https://github.com/devbasetecnologia/devmobility/wiki/Vincular-Servi%C3%A7o-X-Cliente)  
+--[Histórico](https://github.com/devbasetecnologia/devmobility/wiki/Clientes-hist%C3%B3rico)                                                                                                           
+--[Vincular Serviço Cliente](https://github.com/devbasetecnologia/devmobility/wiki/Vincular-Servi%C3%A7o-X-Cliente)                                                                                                                          
+--[Novo Cliente](https://github.com/devbasetecnologia/devmobility/wiki/Novo-Cliente)                                                                                       
+--[Importação de Clientes](https://github.com/devbasetecnologia/devmobility/wiki/Importa%C3%A7%C3%A3o-de-Clientes)                                                               
+--[Cartões em Aprovação](https://github.com/devbasetecnologia/devmobility/wiki/Cart%C3%B5es-em-Aprova%C3%A7%C3%A3o)                                                   
 
 
-<!--
-- [**Prestadores**](https://github.com/devbasetecnologia/devmobility/wiki/Prestadores)
---[Listar](https://github.com/devbasetecnologia/devmobility/wiki/Clientes-Listar)
---[Histórico](https://github.com/devbasetecnologia/devmobility/wiki/Clientes-hist%C3%B3rico)
---[Vincular Serviço por Região](https://github.com/devbasetecnologia/devmobility/wiki/Vincular-Servi%C3%A7o-X-Cliente)
---[Novo Cliente](https://github.com/devbasetecnologia/devmobility/wiki/Novo-Cliente)
---[Importação de Clientes](https://github.com/devbasetecnologia/devmobility/wiki/Importa%C3%A7%C3%A3o-de-Clientes)
---[Vincular Serviço Cliente](https://github.com/devbasetecnologia/devmobility/wiki/Vincular-Servi%C3%A7o-X-Cliente)
--->
 - [**Empresas**](https://github.com/devbasetecnologia/devmobility/wiki/Empresas)  
 [Cadastrar Empresa](https://github.com/devbasetecnologia/devmobility/wiki/Cadastrar-Empresa)  
 [Centro de Custo](https://github.com/devbasetecnologia/devmobility/wiki/Centro-de-Custo)  
