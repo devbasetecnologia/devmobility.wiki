@@ -32,11 +32,11 @@
 --[Simulação de Entregas](https://github.com/devbasetecnologia/devmobility/wiki/Simula%C3%A7%C3%A3o-de-entregas)  
 
 - [**Prestadores**](https://github.com/devbasetecnologia/devmobility/wiki/Prestadores)    
-[Consulta de Documentos](https://github.com/devbasetecnologia/devmobility/wiki/Consulta-de-Documentos)  
-[Documentos em aprovação](https://github.com/devbasetecnologia/devmobility/wiki/Documentos-em-Aprova%C3%A7%C3%A3o)  
-[Veículos em aprovação](https://github.com/devbasetecnologia/devmobility/wiki/Ve%C3%ADculos-em-Aprova%C3%A7%C3%A3o)  
-[Grupos](https://github.com/devbasetecnologia/devmobility/wiki/Grupos)  
-[Financeiro Prestadores](https://github.com/devbasetecnologia/devmobility/wiki/Financeiro-Prestadores)   
+--[Consulta de Documentos](https://github.com/devbasetecnologia/devmobility/wiki/Consulta-de-Documentos)  
+--[Documentos em aprovação](https://github.com/devbasetecnologia/devmobility/wiki/Documentos-em-Aprova%C3%A7%C3%A3o)  
+--[Veículos em aprovação](https://github.com/devbasetecnologia/devmobility/wiki/Ve%C3%ADculos-em-Aprova%C3%A7%C3%A3o)  
+--[Grupos](https://github.com/devbasetecnologia/devmobility/wiki/Grupos)  
+--[Financeiro Prestadores](https://github.com/devbasetecnologia/devmobility/wiki/Financeiro-Prestadores)   
 --[Pagar Prestadores "Pagar.me"](https://github.com/devbasetecnologia/devmobility/wiki/Pagar-Prestadores-PagarMe)   
 [Premiação](https://github.com/devbasetecnologia/devmobility/wiki/Premia%C3%A7%C3%A3o)  
 [**Punição**](https://github.com/devbasetecnologia/devmobility/wiki/Puni%C3%A7%C3%A3o)  
@@ -45,20 +45,23 @@
 --[Suspensões](https://github.com/devbasetecnologia/devmobility/wiki/Suspens%C3%B5es)  
 --[Histórico Pontuação](https://github.com/devbasetecnologia/devmobility/wiki/Hist%C3%B3rico-Pontua%C3%A7%C3%A3o)  
 
-- [**Clientes**](https://github.com/devbasetecnologia/devmobility/wiki/Clientes)
+- [**Clientes**](https://github.com/devbasetecnologia/devmobility/wiki/Clientes)    
+--[Listar](https://github.com/devbasetecnologia/devmobility/wiki/Clientes-Listar)  
+--[Histórico](https://github.com/devbasetecnologia/devmobility/wiki/Clientes-hist%C3%B3rico)  
+--[Novo Cliente](https://github.com/devbasetecnologia/devmobility/wiki/Novo-Cliente)  
+--[Importação de Clientes](https://github.com/devbasetecnologia/devmobility/wiki/Importa%C3%A7%C3%A3o-de-Clientes)  
+--[Vincular Serviço Cliente](https://github.com/devbasetecnologia/devmobility/wiki/Vincular-Servi%C3%A7o-X-Cliente)  
 
+
+<!--
+- [**Prestadores**](https://github.com/devbasetecnologia/devmobility/wiki/Prestadores)
 --[Listar](https://github.com/devbasetecnologia/devmobility/wiki/Clientes-Listar)
-
 --[Histórico](https://github.com/devbasetecnologia/devmobility/wiki/Clientes-hist%C3%B3rico)
-
 --[Vincular Serviço por Região](https://github.com/devbasetecnologia/devmobility/wiki/Vincular-Servi%C3%A7o-X-Cliente)
-
 --[Novo Cliente](https://github.com/devbasetecnologia/devmobility/wiki/Novo-Cliente)
-
 --[Importação de Clientes](https://github.com/devbasetecnologia/devmobility/wiki/Importa%C3%A7%C3%A3o-de-Clientes)
-
 --[Vincular Serviço Cliente](https://github.com/devbasetecnologia/devmobility/wiki/Vincular-Servi%C3%A7o-X-Cliente)
-
+-->
 - [**Empresas**](https://github.com/devbasetecnologia/devmobility/wiki/Empresas)  
 [Cadastrar Empresa](https://github.com/devbasetecnologia/devmobility/wiki/Cadastrar-Empresa)  
 [Centro de Custo](https://github.com/devbasetecnologia/devmobility/wiki/Centro-de-Custo)  
@@ -149,4 +152,3 @@
 [Relatório 2]
 
 [EM DESENVOLVIMENTO - SEM PREVISÃO](https://github.com/devbasetecnologia/devmobility/wiki/EM-DESENVOLVIMENTO-(-SEM-PREVIS%C3%83O-)) 
-
