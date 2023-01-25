@@ -17,10 +17,10 @@ O sistema possui uma tela para configurar inúmeras funcionalidades e parâmetro
 ## **Conta de E-mail SMTP:**
 O sistema envia alguns e-mails automaticamente, como recibo, e-mail de redefinição de senha e etc.
 A conta utilizada para este envio deve ser configurada nos campos abaixo:
-<img src="./.attachments/image-3859c9d2-4186-4f2e-b11f-a690165a00aa.png">
+![image](https://user-images.githubusercontent.com/73498763/214594904-0f86a87c-84e6-4961-b57d-4cb5f4059f6a.png)
 
 Na parte inferior da tela é possível efetuar um teste se as informações informadas acima estão corretas e o e-mail está funcionando no sistema:
-<img src="./.attachments/image-04924158-5740-4501-b689-5fbfe85423bd.png">
+![image](https://user-images.githubusercontent.com/73498763/214594937-c9fa3b00-28f4-4dea-857b-93c69dd12381.png)
 
 
 Obs: Para um envio de e-mails massivo indicamos a contratação da plataforma transacional de envio de E-mail SMTP da [SendinBlue](https://pt.sendinblue.com/). O envio de e-mail massivo feito diretamente por um servidor comum de e-mails pode causar bloqueio do e-mail e até mesmo do domínio, por isso a indicação do SendinBlue pode ser em alguns casos a única maneira de evitar tal transtorno.
