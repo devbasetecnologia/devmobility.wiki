@@ -46,11 +46,17 @@
 --[Histórico Pontuação](https://github.com/devbasetecnologia/devmobility/wiki/Hist%C3%B3rico-Pontua%C3%A7%C3%A3o)  
 
 - [**Clientes**](https://github.com/devbasetecnologia/devmobility/wiki/Clientes)
+
 --[Listar](https://github.com/devbasetecnologia/devmobility/wiki/Clientes-Listar)
+
 --[Histórico](https://github.com/devbasetecnologia/devmobility/wiki/Clientes-hist%C3%B3rico)
+
 --[Vincular Serviço por Região](https://github.com/devbasetecnologia/devmobility/wiki/Vincular-Servi%C3%A7o-X-Cliente)
+
 --[Novo Cliente](https://github.com/devbasetecnologia/devmobility/wiki/Novo-Cliente)
+
 --[Importação de Clientes](https://github.com/devbasetecnologia/devmobility/wiki/Importa%C3%A7%C3%A3o-de-Clientes)
+
 --[Vincular Serviço Cliente](https://github.com/devbasetecnologia/devmobility/wiki/Vincular-Servi%C3%A7o-X-Cliente)
 
 - [**Empresas**](https://github.com/devbasetecnologia/devmobility/wiki/Empresas)  
