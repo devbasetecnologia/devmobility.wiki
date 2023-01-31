@@ -95,8 +95,8 @@
 --[Configuração de Pagamento](https://github.com/devbasetecnologia/devmobility/wiki/Configura%C3%A7%C3%A3o-de-Pagamento)  
 [Tabela Dinamica - Cadastrar Tarifa](https://github.com/devbasetecnologia/devmobility/wiki/Tabela-Din%C3%A2mica-(-Cadastrar-Tarifa-))  
 [Tabela Dinamica - CALCULOS](https://github.com/devbasetecnologia/devmobility/wiki/Tabela-Din%C3%A2mica-(-C%C3%81LCULOS-))  
-[Agenda Tarifa 2](https://github.com/devbasetecnologia/devmobility/wiki/Agenda-Tarifa-2)  
 
+  
 - [**SERVIÇOS**](https://github.com/devbasetecnologia/devmobility/wiki/SERVI%C3%87OS)  
 [Serviço por Região](https://github.com/devbasetecnologia/devmobility/wiki/Servi%C3%A7os-Por-Regi%C3%A3o)  
 [Serviço de Entregas](https://github.com/devbasetecnologia/devmobility/wiki/Servi%C3%A7o-de-Entregas)  
