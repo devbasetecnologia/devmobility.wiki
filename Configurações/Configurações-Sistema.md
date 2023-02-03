@@ -230,6 +230,8 @@ Obs: Antes de ativar essa validação, verifique se o cadastro no serviço Markt
 
 ??- **Utiliza Validação por Email:** Ao ativar essa opção, o sistema exigirá a validação do e-mail para novos cadastros de clientes via aplicativo. Será enviado para o cliente um e-mail com link de verificação, para que o cadastro seja possível.
 
+**OBS**: Limite de 3 envios por dia por cliente/prestador.
+
 ### **Fluxo de consulta na abertura dos aplicativos (Splash)**
 
 >> se instalação nova ou atualização (ou sharedpreferences foi limpo) <<
