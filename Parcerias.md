@@ -50,8 +50,8 @@ Ex: 600px por 600px
 <img src="./.attachments/image-1e8c45f7-f42f-4c63-b19a-165ce8af91ab.png" width="350">
 
 - **Essa é a Foto Capa (imagem maior, ou Banner)**
-Essa imagem da capa, precisa ser retangular, do tipo paisagem.
-Ex.: 750px de largura por 250px de altura. Ou na proporção 3 por 1.
+Essa imagem da capa, precisa ser retangular, do tipo paisagem.  
+Ex.: 500px de largura por 250px de altura. Ou na proporção 2 por 1.
 
 <img src="./.attachments/image-c18b4f73-a0db-49aa-b35e-e66dfdd0a74c.png" width="350">
 
