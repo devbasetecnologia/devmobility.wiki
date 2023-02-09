@@ -10,6 +10,9 @@
 
 
 # **-Versão 6.0.*** 
+**Atenção: algumas funções ainda não estão disponíveis para app iOS. 
+Estão em processo de finalização e somente funcionarão após a próxima atualização da versão do app para "6.1.0"**  
+
 ### **Novidades nesta versão - App prestador, App cliente e Painel Web:**
 - Correções gerais e Melhorias de performance;
 - Migração do sistema para nova tecnologia;
