@@ -9,7 +9,6 @@
 O sistema permite a configuração de uma ou várias Parcerias (convênios ou benefícios). 
 O menu "Parceria" serve para cadastrar estabelecimentos conveniados que oferecem algum beneficio para os usuários em geral. Com isso é possível atrair mais clientes para a plataforma, cativando e fidelizando, através de incentivos, como por exemplo "descontos" nos estabelecimentos parceiros. Além dos clientes e prestadores, traz benefícios para a plataforma e para o parceiro cadastrado.
 
-- **Atenção:** A função está sendo desenvolvida também no iOS, porém, somente funcionará com o app iOS atualizado com a ultima versão 5.0.0).
 
 ### **Tipo de Parceiros**
 Para criar um tipo de parceiro, basta acessar o menu "Parcerias > Tipo de Parceiros". Após isso, verificar se esse tipo já está disponivel, e caso não esteja, você pode criar um novo.
