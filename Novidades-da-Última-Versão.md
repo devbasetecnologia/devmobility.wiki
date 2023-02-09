@@ -1,3 +1,4 @@
+- [**-Versão 6.1.***](#-versão-61)
 - [**-Versão 6.0.***](#-versão-60)
 - [**-Versão 5.3.***](#-versão-53)
 - [**-Versão 5.2.***](#-versão-52)
@@ -8,10 +9,25 @@
 - [**-Versão 4.3.1***](#-versão-431)
 - [**-Versão 4.3.***](#-versão-43)
 
-
-# **-Versão 6.0.*** 
+# **-Versão 6.1.***     
 **Atenção: algumas funções ainda não estão disponíveis para app iOS. 
 Estão em processo de finalização e somente funcionarão após a próxima atualização da versão do app para "6.1.0"**  
+
+### **Novidades nesta versão - App prestador, App cliente e Painel Web:**
+- Correções gerais e Melhorias de performance;
+
+## **Painel Web: Administrador do Sistema**
+- Audio no Chat ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/%C3%81udio-no-chat));  
+- Permitir pagamento com saldo parcial ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Pagamento-com-saldo-parcial));
+- Configuração e premiação de Cashback ([Veja mais orientações em "Serviço por região"](https://github.com/devbasetecnologia/devmobility/wiki/Servi%C3%A7os-Por-Regi%C3%A3o#cashback));
+- Relatório de gorjetas em Menu > Relatórios > Geração Excel - ID 40;
+- Finalização da funcionalidade de Chamada em espera (quando cliente solicitar parada, motorista pode colocar a chamada em espera, sendo possível configurar cobrança adicional) ([Veja mais orientações em "Serviço por região"](https://github.com/devbasetecnologia/devmobility/wiki/Servi%C3%A7os-Por-Regi%C3%A3o#parametros-para-c%C3%A1lculo-de-espera));  
+
+## **App Cliente e Prestador**
+- Finalização da funcionalidade de Chamada em espera (quando cliente solicitar parada, motorista pode colocar a chamada em espera, sendo possível configurar cobrança adicional) ([Veja mais orientações em "Serviço por região"](https://github.com/devbasetecnologia/devmobility/wiki/Servi%C3%A7os-Por-Regi%C3%A3o#parametros-para-c%C3%A1lculo-de-espera));
+- Gorjeta para o motorista ([Veja mais orientações em "Serviço por região"](https://github.com/devbasetecnologia/devmobility/wiki/Servi%C3%A7os-Por-Regi%C3%A3o#gravar-servi%C3%A7o-por-regi%C3%A3o));
+
+# **-Versão 6.0.*** 
 
 ### **Novidades nesta versão - App prestador, App cliente e Painel Web:**
 - Correções gerais e Melhorias de performance;
@@ -32,11 +48,6 @@ Estão em processo de finalização e somente funcionarão após a próxima atua
 - Permitir pagamento via Pix e Boleto com os gateways GetNet e Cielo (Depende de liberação das funcionalidades direto com o Gateway para funcionar corretamente);
 - Recálculo de Retirada ([Veja mais orientações em "Serviço por região" em "Retirada/Retorno"](https://github.com/devbasetecnologia/devmobility/wiki/Servi%C3%A7os-Por-Regi%C3%A3o#retiradaretorno));
 - Tabela Dinâmica para um destino específico ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Tabela-Din%C3%A2mica-(-Cadastrar-Tarifa-)));
-- Audio no Chat ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/%C3%81udio-no-chat));  
-- Permitir pagamento com saldo parcial ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Pagamento-com-saldo-parcial));
-- Configuração e premiação de Cashback ([Veja mais orientações em "Serviço por região"](https://github.com/devbasetecnologia/devmobility/wiki/Servi%C3%A7os-Por-Regi%C3%A3o#cashback));
-- Relatório de gorjetas em Menu > Relatórios > Geração Excel - ID 40;
-- Finalização da funcionalidade de Chamada em espera (quando cliente solicitar parada, motorista pode colocar a chamada em espera, sendo possível configurar cobrança adicional) ([Veja mais orientações em "Serviço por região"](https://github.com/devbasetecnologia/devmobility/wiki/Servi%C3%A7os-Por-Regi%C3%A3o#parametros-para-c%C3%A1lculo-de-espera));
 
 ## **Painel Web: Administrador de Empresa**
 - Inclusão de novos indicadores no dashboard;
@@ -55,8 +66,6 @@ Estão em processo de finalização e somente funcionarão após a próxima atua
 
 
 ## **App Cliente e Prestador**
-- Finalização da funcionalidade de Chamada em espera (quando cliente solicitar parada, motorista pode colocar a chamada em espera, sendo possível configurar cobrança adicional) ([Veja mais orientações em "Serviço por região"](https://github.com/devbasetecnologia/devmobility/wiki/Servi%C3%A7os-Por-Regi%C3%A3o#parametros-para-c%C3%A1lculo-de-espera));
-- Gorjeta para o motorista ([Veja mais orientações em "Serviço por região"](https://github.com/devbasetecnologia/devmobility/wiki/Servi%C3%A7os-Por-Regi%C3%A3o#gravar-servi%C3%A7o-por-regi%C3%A3o));
 - Pedido de Exclusão de cadastro (LGPD) ([Veja mais informações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Exclus%C3%A3o-de-cadastro-Passageiro-e-Prestador));
 
 
