@@ -43,8 +43,9 @@ A seguir, basta preencher as informações constantes na tela e escolher as imag
 ### **Tipos de imagens**
 
 - **Essa é a Foto de Perfil (imagem menor)**
-Esse imagem (logo), trata-se da bolinha do meio da tela. É importante que seja uma imagem quadrada, com medidas iguais de todos os lados. 
-Ex: 600px por 600px
+Esse imagem (logo), trata-se da bolinha do meio da tela.  
+É importante que seja uma imagem quadrada, com medidas iguais de todos os lados.  
+Ex: 300px por 300px
 
 
 <img src="./.attachments/image-1e8c45f7-f42f-4c63-b19a-165ce8af91ab.png" width="350">
