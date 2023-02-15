@@ -1,9 +1,9 @@
 # **Atenção Senhores Clientes**
 
-**Em virtude do Carnaval, não haverá expediente no Suporte DevBase nos dias 20 e 21 de Fevereiro de 2023. **
+**Em virtude do Carnaval, não haverá expediente no Suporte DevBase nos dias 20 e 21 de Fevereiro de 2023.**
 - As atividades serão normalizadas na quarta-feira, dia 22, a partir das 09 horas.
 
-**Nossa área técnica estará de plantão monitorando os servidores.**
+**Nossa área técnica estará de plantão monitorando os servidores.**  
 Caso ocorra alguma emergência, como queda do sistema, enviar email para suporte@devbase.com.br
 
 Grato pela compreensão.
