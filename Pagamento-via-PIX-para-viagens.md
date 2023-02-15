@@ -12,7 +12,9 @@ Algumas particularidades:
 - Se houver multa, e o valor da multa for MAIOR que o valor da corrida. (Exemplo: valor da corrida for igual a R$ 5,00 (valor minimo). E a multa para o cliente for de R$ 6,00, nesse caso, não será estornado nada do PIX, e além disso, o sistema vai colocar uma pendência de "1 real" para o cliente no saldo dele.
 - Quando cria a corrida com pix, fica aguardando o pagamento, na tela de pagar pix, nessa hora, a corrida já é criada no sistema. Só que fica com status de "aguardando pagamento";
 - O pix expira depois de 15 minutos, se o cliente não realizar o pagamento, vai expirar sozinho lá no sistema
-- Se a corrida for criada com pagamento em "PIX", o sistema começará a procurar motorista, se por algum motivo não encontrar prestadores disponíveis (ex.: ninguém aceitar, ou exceder tentativas, "NÃO" será feito o estorno do valor do PIX para o cliente automaticamente. Nesse caso, o "admin" tem que acessar a plataforma, ir na lista de solicitações e "cancelar" ela para que o estorno seja realizado. Ou se preferir, esse estorno pode ser feito direto pelo painel da "pagar.me".
+- Se a corrida for criada com pagamento em "PIX", o sistema começará a procurar motorista, se por algum motivo não encontrar prestadores disponíveis (ex.: ninguém aceitar, ou exceder tentativas, "NÃO" será feito o estorno do valor do PIX para o cliente automaticamente. Nesse caso, o "admin" tem que acessar a plataforma, ir na lista de solicitações e "cancelar" ela para que o estorno seja realizado. Ou se preferir, esse estorno pode ser feito direto pelo painel da "pagar.me".  
+- **SPLIT não funciona para Pagamentos com PIX**. Explicando melhor, caso a plataforma trabalhe com a opção de SPLIT ativa no gateway de pagamento (split é a divisão que é feita dos valores da corrida), e queira usar a opção de PAGAMENTO COM PIX DIRETO PARA A PLATAFORMA, o split desse valor NÃO será feito. SPLIT funciona apenas para pagamentos com CARTÃO DE CRÉDITO. Ou seja, todo o valor do pix irá para a plataforma.  
+  
 
 
 
