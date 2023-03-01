@@ -43,7 +43,8 @@ Dessa forma a plataforma "deixará" de receber esse valor (no caso receberá "a 
 
 13- **Exibir Valor do Prestador:**  Exibe o valor que o prestador terá direito ou irá ganhar na solicitação na tela de aceite.
 
-- **Atenção**: As funções **"Exibir Valor" e "Exibir Valor do Prestador"**, são referentes ao tipo de pagamento que está editando somente. Na tela de "Configurações > Sistema", existe os mesmo campos que podem ser definido para a plataforma toda! São os campos **"Valor Visível" e "Valor prestador Visível"**, ou seja, eles precisam estar ativos para que os campos do tipo de pagamento funcionem também caso queira apresentar.  
+- **Atenção**: As funções **"Exibir Valor" e "Exibir Valor do Prestador"**, são referentes somente ao tipo de pagamento que está editando. 
+Na tela de "Configurações > Sistema", existe os mesmo campos que podem ser definido para a plataforma toda! São os campos **"Valor Visível" e "Valor prestador Visível"**, ou seja, eles precisam estar ativos para que os campos do tipo de pagamento funcionem também caso queira apresentar.  
 
 14- **Permite prestador desabilitar**:  Com esta flag ativa, junto com a flag "Depende do Prestador" também ativa, faz com que o prestador possa habilitar ou desabilitar um tipo de pagamento, assim ele não recebendo solicitações dos que foram desabilitados.
 - **OBS:** Caso o "Permite Prestador Desabilitar" estiver desativado, esta flag não terá funcionalidade.
