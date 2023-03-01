@@ -43,7 +43,8 @@ Dessa forma a plataforma "deixará" de receber esse valor (no caso receberá "a 
 
 13- **Exibir Valor do Prestador:**  
 
-14- **Permite prestador desabilitar:**  
+14- **Permite prestador desabilitar**:  Com esta flag ativa, junto com a flag "Depende do Prestador" também ativa, faz com que o prestador possa habilitar ou desabilitar um tipo de pagamento, assim ele não recebendo solicitações dos que foram desabilitados.
+- **OBS:** Caso o "Permite Prestador Desabilitar" estiver desativado, esta flag não terá funcionalidade.
 
 15- **Permite Receber Gorjeta**: Permite que o prestador possa receber gorjeta em solicitações com esse tipo de pagamento.
 
