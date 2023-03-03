@@ -209,8 +209,10 @@ Caso o recalculo seja feito, ele NUNCA será feito para baixo, ou seja, nunca se
 ### >**Se o campo "Recalcular retirada do passageiro" NÃO estiver marcado**  
 - Caso o prestador mais próximo NÃO atender a solicitação e ela for enviada para outro prestador, e esse prestador esteja a uma distância maior que a configurada para a cobrança de retirada, o sistema não irá alterar o valor para o cliente, pois o valor já foi apresentado para o cliente e portanto não pode ter o preço de sua solicitação alterado por conta disso.  
 
-- **Atenção:** A cobrança da retirada é realizada somente se a distância do prestador, que estiver mais próximo no momento em que o cliente faz a solicitação, ultrapasse a distância definida para a retirada.
+**Atenção:** A cobrança da retirada é realizada somente se a distância do prestador, que estiver mais próximo no momento em que o cliente faz a solicitação, ultrapasse a distância definida para a retirada.
 - ***Exemplificando:*** se o primeiro prestador a ser acionado, estiver a uma distância menor que a distância configurada para a cobrança de retirada, a estimativa que é passada para o cliente não levará em consideração o valor de retirada.
+
+- **OBS:** Solicitação AGENDADA não é cobrado a retirada do Passageiro, independente da localização do prestador até o passageiro.
 
 - Dentro do **Detalhe da solicitação**, é possivel visualizar a distância para retirada que foi considerada e também o prestador utilizado para esse cálculo, através do botão do **"Cód. Simulação"**. Fica acima do "Analisar rota no mapa". Veja imagem abaixo:
 
