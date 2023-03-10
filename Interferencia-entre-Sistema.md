@@ -1,6 +1,6 @@
 ## Alerta sobre a utilização de dois (ou mais) Aplicativos ao mesmo tempo.
 
-**NÃO EXISTE Interferência entre sistemas diferentes**
+**NÃO EXISTE Interferência entre sistemas diferentes**  
 **É TOTALMENTE PERMITIDO utilizar dois (ou mais) apps de prestador de plataformas diferentes ao mesmo tempo**
 
 Prezados Clientes,
