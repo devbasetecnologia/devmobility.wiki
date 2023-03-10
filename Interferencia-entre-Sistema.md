@@ -1,4 +1,4 @@
-## Alerta sobre a utilização de mais de um Aplicativo ao mesmo tempo.
+## Alerta sobre a utilização de dois (ou mais) Aplicativos ao mesmo tempo.
 
 **Não existe Interferência entre sistemas, é totalmente permitido utilizar dois (ou mais) apps de prestador de plataformas diferentes ao mesmo tempo**
 
