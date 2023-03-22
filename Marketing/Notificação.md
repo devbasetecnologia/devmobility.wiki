@@ -27,15 +27,18 @@ Após acessar o menu, será apresentada uma tela conforme a imagem abaixo:
 
 ### **Filtros**
 
-<img src="./.attachments/image-3f5316b0-5d43-4c72-b5d4-4c8c9ee38210.png">
+![image](https://user-images.githubusercontent.com/73498763/226901933-8370f086-3695-46ae-a768-8158891085c0.png)
 
-Os campos de filtro acima são utilizados para especificar o envio da notificação e os mesmos possuem uma sequencia para uso e seus preenchimentos não são obrigatórios. Caso queira filtrar somente filial não necessita selecionar demais filtros porém para que seja selecionado uma região necessário o preenchimento da filial e para selecionar cidade necessário preenchimentos dos filtros de filial e região.
+Ao clicar em "Nova Notificação" será necessário escolher para quem deseja enviar a notificação, sendo "Cliente" ou "Prestador".
 
-Após filtro "Cliente/Prestador" selecionado ele carrega os filtros de envio para um status ou cliente/prestador conforme imagens abaixo.
+![image](https://user-images.githubusercontent.com/73498763/226902210-8fd6f7c6-5457-441d-97f8-abd57174173e.png)
 
-Se quiser, você pode filtrar para que o sistema envie as notificações somente para clientes/prestadores que possuem solicitações ou somente para os que não possuem, para isso marque a opção "Sem solicitações" ou "Com Solicitações". 
+- Os campos de filtro acima são utilizados para especificar o envio da notificação e os mesmos possuem uma sequencia para uso e seus preenchimentos não são obrigatórios. Caso queira filtrar somente filial não necessita selecionar demais filtros porém para que seja selecionado uma região necessário o preenchimento da filial e para selecionar cidade necessário preenchimentos dos filtros de filial e região.
+
+- Se quiser, você pode filtrar para que o sistema envie as notificações somente para clientes/prestadores que possuem solicitações ou somente para os que não possuem, para isso marque a opção "Sem solicitações" ou "Com Solicitações". 
 *Ex.: se marcar a opção "Sem solicitações" a tela irá mandar a notificação somente para os clientes/prestadores cadastrados que nunca fizeram uma solicitação.*
-Caso não marque essas opções, o envio abrangerá todos os clientes/prestadores independente de terem ou não realizado solicitações.
+
+*OBS:* Caso não marque essas opções, o envio abrangerá todos os clientes/prestadores independente de terem ou não realizado solicitações.
 
 
 ## **Utilização**
