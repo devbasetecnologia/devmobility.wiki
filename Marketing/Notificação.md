@@ -77,7 +77,7 @@ A Notificação Push é um tipo de mensagem enviada para aplicativos de celular 
 
 Exemplo de uma notificação Push para enviar a todos os Clientes.
 
-<img src="./.attachments/image-1482cd31-8539-4918-8201-ba9b321ab4c5.png">
+![image](https://user-images.githubusercontent.com/73498763/226907298-e5a48c49-52ca-4088-b8d3-92af539c0793.png)
 
 Exemplo de recebimento da notificação Push no celular.
 Obs.: a aparência pode variar para cada tipo/modelo e configurações de cada celular.
