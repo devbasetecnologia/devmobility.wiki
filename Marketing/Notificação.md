@@ -43,26 +43,31 @@ Ao clicar em "Nova Notificação" será necessário escolher para quem deseja en
 
 ## **Utilização**
 
-<img src="./.attachments/image-880d40e2-f609-478b-86a4-303330e4f9b5.png">
+![image](https://user-images.githubusercontent.com/73498763/226904907-75d77fcb-cbf9-45e6-b55c-bbc8ff952029.png)
 
-Após preenchimento do filtro, deverá ser selecionado o tipo de notificação que se quer enviar (**Atenção**: selecionar apenas UM tipo por vez).  
-Digitar uma descrição e o titulo da notificação, após selecionar o tipo de notificação o sistema libera o campo de texto para digitação da notificação. Não esqueça de selecionar a "aba" correspondente ao tipo de envio (ex.: se for usar o tipo SMS, selecione a aba "SMS" antes de digitar o texto).
-Ao enviar o sistema ira gravar esta notificação e o mesmo aparecerá no Grid no final da tela e lá mostrará o alcance da notificação, ou seja, para quantos clientes/prestadores foi enviado essa notificação com base nos filtros.
+Após preenchimento do filtro, deverá ser selecionado o tipo de notificação que deseja enviar (**Atenção**: selecionar apenas UM tipo por vez).  
 
-1- **Envia Push e Grava Alerta**: Essa opção permite que além do sistema enviar uma notificação por Push, ele também envie um "Alerta" para o usuário (cliente ou prestador). O alerta fica gravado e pode ser visualizado posteriormente na tela do aplicativo (no simbolo do "sininho"). Não tem custo de envio.
+*Funcionamento:* Digite uma descrição e o titulo da notificação. Selecione a "aba" correspondente ao tipo de envio que deseja. (ex.: se for usar o tipo SMS, selecione a aba "SMS" antes de digitar o texto).
+**OBS:** Para notificações em Push recomendamos a utilização da flag "Gravar Alerta", assim também será apresentado no aplicativo do cliente/prestador no local de alertas.
 
-2- **Envia mensagem por Push**: Essa opção, enviará a mensagem somente por Push. Veja mais abaixo as explicações. Não tem custo de envio.
+Ao enviar o sistema ira gravar esta notificação e o mesmo aparecerá no Grid ("Notificações Enviadas") no final da tela e lá mostrará o alcance da notificação, ou seja, para quantos clientes/prestadores foi enviado essa notificação com base nos filtros.
 
-3- **Envia mensagem por Email**: Marque essa opção, caso queira que o sistema envie a notificação por email, conforme consta no cadastro do usuário (cliente/prestador). Essa opção, utilizará a cota de envios de emails conforme seu servidor de emails disponibiliza, conforme foi contratado com eles. 
-**Atenção**: antes de enviar emails "em lote", é muito importante verificar essas informações com a empresa que foi contratada com Servidor de e-mails, para saber se permitem e se estão preparados.
+1- **Descrição**: Informe nesse campo a descrição dessa notificação. Ela ficará salva no histórico das "notificações enviadas" que fica mais abaixo na tela.
 
-4- **Envia mensagem por SMS**: Marque essa opção, caso queira que o sistema envie a notificação por mensagem SMS. Será enviado o SMS conforme o número do celular, que consta no cadastro do usuário (cliente/prestador). Essa opção tem custo com a empresa contratada (Marktel ou Otimatel), e utilizará a cota de envios de SMS conforme foi contratado com essa empresa. O máximo de caracteres permitido pela operadora, no texto da mensagem, **são 140 caracteres**.
+2- **Título**: Digite nesse campo o título da Mensagem. (veja a imagem de exemplo mais abaixo)
 
-5- **Descrição**: Informe nesse campo a descrição dessa notificação. Ela ficará salva no histórico das "notificações enviadas" que fica mais abaixo na tela.
+3- **Push**: Essa opção, enviará a mensagem somente por Push. Veja mais abaixo as explicações. **Não tem custo de envio.**
 
-6- **Título**: Digite nesse campo o título da Mensagem. (veja a imagem de exemplo mais abaixo)
+4- **E-mail**: Caso queira que o sistema envie a notificação por e-mail, conforme consta no cadastro do usuário (cliente/prestador). Essa opção, utilizará a cota de envios de e-mails conforme seu servidor de e-mails disponibiliza, conforme foi contratado com eles. 
+**Atenção**: antes de enviar e-mails "em lote", é muito importante verificar essas informações com a empresa que foi contratada com Servidor de e-mails, para saber se permitem e se estão preparados.
 
-7- **Mensagem**: Digite nesse campo o texto da Mensagem. (veja a imagem de exemplo mais abaixo)
+5- **SMS**: Caso queira que o sistema envie a notificação por mensagem SMS. Será enviado o SMS conforme o número do celular, que consta no cadastro do usuário (cliente/prestador). Essa opção tem custo com a empresa contratada (Marktel ou Otimatel), e utilizará a cota de envios de SMS conforme foi contratado com essa empresa. O máximo de caracteres permitido pela operadora, no texto da mensagem, **são 140 caracteres**.
+
+6- **Mensagem**: Digite nesse campo o texto da Mensagem. (veja a imagem de exemplo mais abaixo)
+
+7- **Grava Alerta ?**: Essa opção permite que envie um "Alerta" para o usuário (cliente ou prestador). O alerta fica gravado e pode ser visualizado posteriormente na tela do aplicativo (no simbolo do "sininho"). **Não tem custo de envio.**
+
+- **OBS:** Presente apenas em envios de notificação "Push".
 
 8- **Enviar**: Clique nesse botão após informar os dados acima, para "disparar" (enviar) as notificações, conforme os filtros que foram definidos.
 
