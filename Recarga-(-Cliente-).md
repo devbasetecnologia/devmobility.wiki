@@ -6,7 +6,11 @@
 ---
 Para que a opção **"Adicionar Saldo"** esteja presente no app do passageiro (conforme mostrado mais abaixo), primeiramente é necessário acessar o menu **"Financeiro > Tipo de pagamento acerto"**, e marcar a opção **"Utiliza Recarga Cliente" dentro do tipo "Cartão de Crédito"**.
 
-<img src="./.attachments/image-cf6fd1e2-8c79-4369-b8ee-b28336f94981.png">
+![image](https://user-images.githubusercontent.com/73498763/226921550-45874816-1018-4d74-b022-f9c8ed2d2536.png)
+
+1- Para realizar a edição do Tipo de Pagamento Acerto.
+
+![image](https://user-images.githubusercontent.com/73498763/226921631-20c79256-76c3-47f0-ab50-597c02b76fe0.png)
 
 - Com essa opção marcada, no menu do cliente, é necessário tocar na opção **Forma de Pagamento** como demonstra a imagem abaixo.
 
