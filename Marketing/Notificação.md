@@ -47,8 +47,8 @@ Ao clicar em "Nova Notificação" será necessário escolher para quem deseja en
 
 Após preenchimento do filtro, deverá ser selecionado o tipo de notificação que deseja enviar (**Atenção**: selecionar apenas UM tipo por vez).  
 
-*Funcionamento:* Digite uma descrição e o titulo da notificação. Selecione a "aba" correspondente ao tipo de envio que deseja. (ex.: se for usar o tipo SMS, selecione a aba "SMS" antes de digitar o texto).
-**OBS:** Para notificações em Push recomendamos a utilização da flag "Gravar Alerta", assim também será apresentado no aplicativo do cliente/prestador no local de alertas.
+*Funcionamento:* Digite uma descrição e o titulo da notificação. Selecione a "aba" correspondente ao tipo de envio que deseja. (ex.: se for usar o tipo SMS, selecione a aba "SMS" antes de digitar o texto).  
+- **OBS:** Para notificações em Push recomendamos a utilização da flag "Gravar Alerta", assim também será apresentado no aplicativo do cliente/prestador no local de alertas.
 
 Ao enviar o sistema ira gravar esta notificação e o mesmo aparecerá no Grid ("Notificações Enviadas") no final da tela e lá mostrará o alcance da notificação, ou seja, para quantos clientes/prestadores foi enviado essa notificação com base nos filtros.
 
