@@ -15,11 +15,15 @@ Tela destinada a envio de notificação por e-mail, SMS e push (mensagens clicá
 
 Acesse essa tela através do Menu "Marketing > Notificação"
 
-<img src="./.attachments/image-016e2ff6-60b1-4e58-bb34-5935b5bf5c85.png" width="200">
+![image](https://user-images.githubusercontent.com/73498763/226901048-868f35f3-9b37-4d93-8462-a3c35139b1df.png)
 
 Após acessar o menu, será apresentada uma tela conforme a imagem abaixo:
 
-<img src="./.attachments/image-03f362b1-1cee-485f-80f4-fe7230cc5456.png">
+![image](https://user-images.githubusercontent.com/73498763/226901332-22c83cba-e514-41c0-b4eb-d3c747f11328.png)
+
+1- "Nova Notificação" - Clique neste botão para criar uma nova notificação para "Cliente" ou "Prestador".
+
+2- "Notificações Enviadas" - Histórico das notificações que já foram criadas.
 
 ### **Filtros**
 
