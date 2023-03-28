@@ -42,7 +42,7 @@ Para acessar esta tela basta ir em **Prestadores > Financeiro > Financeiro Prest
 
 <img src="./.attachments/image-99a47d3a-6551-41a2-88d7-ed2db14c5669.png">
 
-- Realizar Acerto Período e Realizar Acerto Total: que direciona o administrador para a tela de **[Acerto](https://dev.azure.com/devbasetecnologia/cluber/_wiki/wikis/cluber.wiki/49/Acerto-Prestador)** do prestador. Lembrando que o "acerto por período", levará em consideração o período informado na tela, e o "Acerto total", ignorará o período informado, e realizará o acerto total.
+- Realizar Acerto Período e Realizar Acerto Total: que direciona o administrador para a tela de **[Acerto](https://github.com/devbasetecnologia/devmobility/wiki/Acerto-Prestador)** do prestador. Lembrando que o "acerto por período", levará em consideração o período informado na tela, e o "Acerto total", ignorará o período informado, e realizará o acerto total.
 - Prestador: Para analisar o detalhe do prestador; 
 - Histórico do saldo: Será direcionado para a tela "Movimentações Financeiras - Motorista" (menu: Financeiro >[Histórico do Saldo do Prestador](https://dev.azure.com/devbasetecnologia/cluber/_wiki/wikis/cluber.wiki/36/Hist%C3%B3rico-de-Saldo?anchor=painel-do-administrador)).
 
