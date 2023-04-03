@@ -54,7 +54,9 @@ Nessa parte é necessário clicar em "Iniciar Verificação".
 Após clicar no "Iniciar verificação", será necessário preencher as informações conforme forem sendo solicitadas na tela, para que o Facebook "libere" a utilização do app. 
 Essa "validação" do Facebook pode demorar alguns dias (não temos controle sobre isso).
 
-- **ATENÇÃO: Somente após o status da conta estar como "Verificada", siga com o processo de envio de convite para nosso Administrador, conforme o passo abaixo:**  
+- **ATENÇÃO: Somente após o status da conta estar como "Verificada", siga com o processo de envio de convite para nosso Administrador**  
+
+![image](https://user-images.githubusercontent.com/73498763/229542706-b50bdc88-c121-4e81-a015-0af0dd4fdcd0.png)  
 
 
 Para enviar o convite ao nosso "adm", clique em "Funções > Funções". 
