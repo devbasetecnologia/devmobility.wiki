@@ -47,13 +47,17 @@ Por segurança irá pedir para que confirme a sua senha durante o processo, bast
 ![image](https://user-images.githubusercontent.com/73498763/170335764-1912ee32-4265-4f3e-aa11-70c3e36d3114.png)  
 
 Após informar a senha, clique em "Configurações > Básico" e procure na tela a parte "Verificações" (conforme print abaixo).
-Nessa parte é necessário clicar em "Iniciar Verificação" e preencher as informações conforme for solicitado na tela.  
+Nessa parte é necessário clicar em "Iniciar Verificação".  
 
 ![image](https://user-images.githubusercontent.com/73498763/229538295-1d5d7ffb-43f4-4a98-8199-dcf58b09ae6a.png)  
 
+Após clicar no "Iniciar verificação", será necessário preencher as informações conforme forem sendo solicitadas na tela, para que o Facebook "libere" a utilização do app. 
+Essa "validação" do Facebook pode demorar alguns dias (não temos controle sobre isso).
+
+**Somente após a conta constar como "Verificada", siga com o processo de envio de convite para nosso Administrador, conforme o passo abaixo:**  
 
 
-Após isso clique em Funções > Funções 
+Para enviar o convite ao nosso "adm", clique em "Funções > Funções". 
 
 ![image](https://user-images.githubusercontent.com/73498763/170336081-eb86c1cd-2414-4bcf-bc98-caef435f12b2.png)
 
