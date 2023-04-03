@@ -44,7 +44,11 @@ Nessa parte você irá adicionar o nome de seu app no campo "Nome de exibição"
  
 Por segurança irá pedir para que confirme a sua senha durante o processo, basta confirmar e clicar em enviar. 
 
-![image](https://user-images.githubusercontent.com/73498763/170335764-1912ee32-4265-4f3e-aa11-70c3e36d3114.png)
+![image](https://user-images.githubusercontent.com/73498763/170335764-1912ee32-4265-4f3e-aa11-70c3e36d3114.png)  
+
+
+![image](https://user-images.githubusercontent.com/73498763/229538295-1d5d7ffb-43f4-4a98-8199-dcf58b09ae6a.png)  
+
 
 
 Após isso clique em Funções > Funções 
