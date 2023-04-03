@@ -46,6 +46,8 @@ Por segurança irá pedir para que confirme a sua senha durante o processo, bast
 
 ![image](https://user-images.githubusercontent.com/73498763/170335764-1912ee32-4265-4f3e-aa11-70c3e36d3114.png)  
 
+Após informar a senha, clique em "Configurações > Básico" e procure na tela a parte "Verificações" (conforme print abaixo).
+Nessa parte é necessário clicar em "Iniciar Verificação" e preencher as informações conforme for solicitado na tela.  
 
 ![image](https://user-images.githubusercontent.com/73498763/229538295-1d5d7ffb-43f4-4a98-8199-dcf58b09ae6a.png)  
 
