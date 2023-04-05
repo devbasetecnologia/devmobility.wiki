@@ -11,7 +11,6 @@
 Tela destinada a criação de promoções (cupons de descontos) para clientes.
 
 **ATENÇÃO:** Toda promoção é de custo da Plataforma, e não do prestador
-
 <br></br>  
 
 ## **<center>Acesso: Menu - Promoção</center>**
