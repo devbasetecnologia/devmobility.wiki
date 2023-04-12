@@ -3,9 +3,10 @@
 Aprimoramos nosso sistema de atendimento de suporte para oferecer um serviço mais eficiente e personalizado.   
 Para isso, estamos migrando nosso atendimento para uma ferramenta interna de suporte dentro da própria plataforma.  
 
-Sugerimos evitar mandar dúvidas fora do horário comercial, por se tratar de um "chat".  
-Caso envie fora do expediente do suporte, a conversa se tornará um Ticket, e será respondida somente no próximo dia útil, e essa resposta será "via email".   
-**Lembre-se:** O horário de atendimento do suporte é, de Segunda a Sexta-feira (exceto feriados), das 09:00 hrs às 18:00 hrs. (Horário de Brasília)  
+Sugerimos que você evite enviar suas dúvidas fora do horário comercial, pois o suporte estará indisponível para responder em tempo real.   
+No entanto, se você enviar uma mensagem após o horário de expediente, sua solicitação será registrada como um Ticket e será respondida no próximo dia útil. É importante lembrar que a resposta será enviada por e-mail.
+
+Por favor, observe que o horário de atendimento do suporte é de segunda a sexta-feira, exceto feriados, das 9:00 às 18:00 horas no horário de Brasília.
 
 ## Como utilizar  
 
