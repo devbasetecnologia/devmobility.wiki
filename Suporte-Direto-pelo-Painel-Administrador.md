@@ -62,8 +62,21 @@ Após clicar no ícone do clipe, uma janela será aberta para que você possa pr
 
 ![image](https://user-images.githubusercontent.com/73498763/231541620-f2c53e90-a3da-44c9-9bce-9b3f6463a28b.png)
 
+Assim que o arquivo ou imagem for enviado, ele aparecerá na janela da conversa, conforme ilustrado na imagem abaixo, indicando que o envio foi bem-sucedido.  
 
 ![image](https://user-images.githubusercontent.com/73498763/231541853-18b614d5-da76-4f3e-ac26-213f9972d7e7.png)  
+
+Além disso, é possível enviar uma imagem utilizando a função de "copiar e colar" em seu computador, também conhecida como "CTRL + C / CTRL + V".  
+
+Utilizando a função de "copiar e colar", você pode facilmente enviar imagens diretamente no chat, sem precisar salvar a imagem em seu computador e depois selecioná-la para enviar. Para fazer isso, basta seguir os seguintes passos:
+
+    Abra a imagem que deseja enviar em algum programa ou site, como o Paint ou um navegador de internet;
+    Selecione a imagem com o mouse e pressione as teclas "CTRL + C" para copiá-la;
+    Volte para a janela do chat e clique na área de mensagem;
+    Pressione as teclas "CTRL + V" para colar a imagem na mensagem.
+
+Pronto! A imagem será enviada automaticamente para o chat. Note que nem todos os programas ou sites permitem que a imagem seja copiada dessa maneira. Caso tenha dificuldades, recomendamos utilizar a opção de enviar a imagem por meio de um arquivo, conforme explicado anteriormente.  
+
 
 
   
