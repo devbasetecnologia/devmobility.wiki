@@ -24,6 +24,7 @@ Lembre-se, conforme orientado mais acima, caso entre em contato fora do horário
 
 ![image](https://user-images.githubusercontent.com/73498763/231539931-dbdd3fbc-fab2-4b02-98da-f4f8ad0d4705.png)
   
+Depois de informado todos os dados, basta clicar no botão "Enviar":  
 
 ![image](https://user-images.githubusercontent.com/73498763/231539999-ad5c8bc7-e6d0-46ac-979e-42e3c4416892.png)
   
