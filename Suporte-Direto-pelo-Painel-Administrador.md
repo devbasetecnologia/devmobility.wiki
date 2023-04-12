@@ -33,6 +33,7 @@ Logo após, por favor, confirme os dados fornecidos anteriormente ou faça as al
 
 ![image](https://user-images.githubusercontent.com/73498763/231540137-1b1c15a1-61d2-4cfc-98a5-54aa9fea713a.png)  
   
+Na próxima tela, o sistema perguntará se você já possui um ticket aberto relacionado ao assunto em questão. Se sim, clique em "sim" e informe o número do ticket. Caso contrário, clique em "não":    
 
 ![image](https://user-images.githubusercontent.com/73498763/231540202-656568bf-5072-441b-8470-ffcefe046fc8.png)
   
