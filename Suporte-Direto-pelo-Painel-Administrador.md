@@ -50,6 +50,7 @@ Assim que possível, um membro de nossa equipe entrará em contato para fornecer
 
 ![image](https://user-images.githubusercontent.com/73498763/231540484-9da362ec-35f3-4b88-bb00-024e58f67bb3.png)
   
+Se já houver alguma wiki nossa com informações relevantes para responder à sua dúvida, enviaremos o link correspondente durante a conversa. Você poderá acessar essa página clicando no link fornecido e ter acesso a mais informações. Veja o exemplo abaixo:  
 
 ![image](https://user-images.githubusercontent.com/73498763/231540563-32533fc7-0f3f-4275-8b10-4c8dc9e0060d.png)  
 
