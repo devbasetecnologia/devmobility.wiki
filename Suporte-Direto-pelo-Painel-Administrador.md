@@ -1,4 +1,4 @@
-# Suporte via Painel
+### Suporte via Painel
 
 Aprimoramos nosso sistema de atendimento de suporte para oferecer um serviço mais eficiente e personalizado.   
 Para isso, estamos migrando nosso atendimento para uma ferramenta interna de suporte dentro da própria plataforma.  
