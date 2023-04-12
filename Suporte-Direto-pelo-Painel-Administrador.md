@@ -15,6 +15,7 @@ Veja imagens abaixo para facilitar no entendimento:
 
 ![image](https://user-images.githubusercontent.com/73498763/231539856-71a34956-cbab-49ee-b673-4cb0e29462c2.png)
   
+Após clicar no ícone, será aberto uma pequena janela, com a informação para "Iniciar o atendimento", basta clicar no botão:  
 
 ![image](https://user-images.githubusercontent.com/73498763/231539890-02d7bf1c-f933-4d10-bd08-cb65f53e1d92.png)
   
