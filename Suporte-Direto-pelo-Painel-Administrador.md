@@ -19,7 +19,8 @@ Após clicar no ícone, será aberto uma pequena janela, com a informação para
 
 ![image](https://user-images.githubusercontent.com/73498763/231539890-02d7bf1c-f933-4d10-bd08-cb65f53e1d92.png)
   
-
+Em seguida, preencha a informações solicitadas de forma correta.  
+Lembre-se, conforme orientado mais acima, caso entre em contato fora do horário de expediente, a resposta será enviada para o email que foi informado nos campos.   
 ![image](https://user-images.githubusercontent.com/73498763/231539931-dbdd3fbc-fab2-4b02-98da-f4f8ad0d4705.png)
   
 
