@@ -1,4 +1,4 @@
-## Suporte via Painel
+# Suporte via Painel
 
 Aprimoramos nosso sistema de atendimento de suporte para oferecer um serviço mais eficiente e personalizado.   
 Para isso, estamos migrando nosso atendimento para uma ferramenta interna de suporte dentro da própria plataforma.  
@@ -7,7 +7,7 @@ Sugerimos evitar mandar dúvidas fora do horário comercial, por se tratar de um
 Caso envie fora do expediente do suporte, a conversa se tornará um Ticket, e será respondida somente no próximo dia útil, e essa resposta será "via email".   
 **Lembre-se:** O horário de atendimento do suporte é, de Segunda a Sexta-feira (exceto feriados), das 09:00 hrs às 18:00 hrs. (Horário de Brasília)  
 
-# Como utilizar  
+## Como utilizar  
 
 Após logar em sua plataforma (painel adm) utilizando uma conta de administrador "Master", você poderá nos chamar através do ícone de "?" (interrogação), que fica na parte inferior direita da tela.  
 
