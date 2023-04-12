@@ -29,8 +29,9 @@ Depois de informado todos os dados, basta clicar no botão "Enviar":
 
 ![image](https://user-images.githubusercontent.com/73498763/231539999-ad5c8bc7-e6d0-46ac-979e-42e3c4416892.png)
   
+Logo após, por favor, confirme os dados fornecidos anteriormente ou faça as alterações necessárias:    
 
-![image](https://user-images.githubusercontent.com/73498763/231540137-1b1c15a1-61d2-4cfc-98a5-54aa9fea713a.png)
+![image](https://user-images.githubusercontent.com/73498763/231540137-1b1c15a1-61d2-4cfc-98a5-54aa9fea713a.png)  
   
 
 ![image](https://user-images.githubusercontent.com/73498763/231540202-656568bf-5072-441b-8470-ffcefe046fc8.png)
