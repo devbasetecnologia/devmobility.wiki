@@ -38,9 +38,7 @@ Na próxima tela, o sistema perguntará se você já possui um ticket aberto rel
 
 ![image](https://user-images.githubusercontent.com/73498763/231540202-656568bf-5072-441b-8470-ffcefe046fc8.png)
   
-
-![image](https://user-images.githubusercontent.com/73498763/231540249-38936c46-0412-47a4-9ef2-fa8673b7f51d.png)
-  
+Depois disso, você já pode digitar a sua dúvida no campo de texto indicado por "Escreva uma mensagem":    
 
 ![image](https://user-images.githubusercontent.com/73498763/231540378-b6049441-397d-490f-87e6-1db4d00ae5fb.png)
   
