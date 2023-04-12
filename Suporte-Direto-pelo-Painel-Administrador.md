@@ -44,8 +44,9 @@ Depois disso, você já pode digitar a sua dúvida no campo de texto indicado po
   
 Por favor, digite sua mensagem ou dúvida e clique no botão correspondente para enviar:    
 
-![image](https://user-images.githubusercontent.com/73498763/231540421-8ad1cc2e-060a-491c-8fd3-4a452b2f5c30.png)
+![image](https://user-images.githubusercontent.com/73498763/231540421-8ad1cc2e-060a-491c-8fd3-4a452b2f5c30.png)  
   
+Assim que possível, um membro de nossa equipe entrará em contato para fornecer a ajuda necessária. Solicitamos gentilmente que você aguarde sem fechar a janela do chat até ser atendido:  
 
 ![image](https://user-images.githubusercontent.com/73498763/231540484-9da362ec-35f3-4b88-bb00-024e58f67bb3.png)
   
