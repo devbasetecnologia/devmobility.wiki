@@ -42,6 +42,7 @@ Depois disso, você já pode digitar a sua dúvida no campo de texto indicado po
 
 ![image](https://user-images.githubusercontent.com/73498763/231540378-b6049441-397d-490f-87e6-1db4d00ae5fb.png)
   
+Por favor, digite sua mensagem ou dúvida e clique no botão correspondente para enviar:    
 
 ![image](https://user-images.githubusercontent.com/73498763/231540421-8ad1cc2e-060a-491c-8fd3-4a452b2f5c30.png)
   
