@@ -3,7 +3,7 @@ Esta tela pode ser acessada das seguintes formas:
 
 Pelo Menu **Cliente > Listar** clicando no botão **Ações** no cliente que se deseja realizar o acerto e então em **Realizar Acerto**; OU clicando em **Alterar Cadastro**, e dentro da tela de detalhe clicar no botão ao lado direito do campo de saldo. Veja os exemplos nas imagens a baixo  
 
-<img src="./.attachments/image-ae994af9-b92e-4ac1-872d-8e60299ee136.png"> <img src="./.attachments/image-7b556f33-129d-45fa-a6a8-b0c924aca792.png">
+![image](https://user-images.githubusercontent.com/73498763/232868050-a07db1c3-a2ff-468d-8ae8-06406c1a012c.png) ![image](https://user-images.githubusercontent.com/73498763/232868130-c9acae28-485a-4aa9-bd25-f093a83ab5d4.png)
 
 Na tela de Acerto é possível tanto **Creditar** valor ao cliente escolhendo a operação **Adicionar ao Saldo** OU **Debitar** saldo do cliente escolhendo a operação **Retirar do Saldo**  
 
