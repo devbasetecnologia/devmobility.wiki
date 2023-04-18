@@ -6,7 +6,7 @@ O aplicativo do motorista permite que o prestador possa abrir corridas sem que u
 
 Essa funcionalidade é liberada através da configuração de dois parâmetros na tela [Serviços por Região](./Serviços-Por-Região):  
 
-<img src="./.attachments/image-40452397-d0d4-4ea6-9704-108b843de36b.png">  
+![image](https://user-images.githubusercontent.com/73498763/232866024-07d44d37-0ae8-4722-9dc3-8e9cfad57cc8.png) 
 
  - 1 - Inclui o serviço por região em questão na lista de serviços (categorias) que podem ser iniciados pelo aplicativo do prestador. Basta clicar no botão superior na tela do mapa **"Abrir Corrida"**. Veja prints de exemplo abaixo:  
 
