@@ -40,7 +40,7 @@ Nesta tela deverão ser definidas as regras e fatores de multiplicação que ser
 Uma tabela dinâmica pertencerá a uma região inteira, que pode conter uma ou mais cidades. Ex: Central São Paulo, Central Jundiaí. Em outras palavras, esta mesma configuração valerá para todos os serviços dentro desta região, como **X**, **Select**, **Black** e etc... E para que as regras de precificação desta tabela sejam aplicadas aos [Serviços por Região](/SERVIÇOS/Serviços-Por-Região), uma configuração dentro do serviço por região deverá ser marcada, como na imagem abaixo:
 <img src="./.attachments/image-39ade80b-458d-4e85-8a4b-0aa5ecb8d71e.png">
 
-Dúvidas:  
+###Dúvidas:  
 - **Posso configurar uma tabela dinâmica para o Serviço por região **X** e outra para o **Select** dentro da mesma região?**  
 R: Não é possível. A tabela dinâmica é cadastrada por "Região" (e NÃO por "Serviço").  
 Ou seja, é possível habilitar o Serviço por Região em questão para utilizar a Tabela Dinâmica ou não.  
