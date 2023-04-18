@@ -13,7 +13,7 @@ Caso o saldo do prestador seja **negativo**, a operação já vira selecionada c
 
 Antes de realizar o acerto, é importante escolher o **tipo** de pagamento que é será usado para realizar este pagamento.  
 
-<img src="./.attachments/image-31a8c8ce-2ed2-4aab-916d-d08cc34cfaee.png">
+![image](https://user-images.githubusercontent.com/73498763/232870817-55215122-89ff-419a-8c9c-60903a1eeaf4.png)
 
 No vídeo abaixo, encontra-se um exemplo da utilização desta tela:  
 
