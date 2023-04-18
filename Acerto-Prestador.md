@@ -7,7 +7,7 @@ Pelo Menu **Prestador> Financeiro Prestadores** clicando no botão **Ações** n
 
 Na tela de Acerto é possível tanto **Creditar** valor ao prestador escolhendo a operação **Adicionar ao Saldo** OU **Debitar** saldo do prestador escolhendo a operação **Retirar do Saldo**  
 
-<img src="./.attachments/image-0aee9739-59e8-4982-8cf9-eaa73b9461fd.png">
+![image](https://user-images.githubusercontent.com/73498763/232870932-98f4bdfb-0353-49c1-b078-b22f3b79b7a5.png)
 
 Caso o saldo do prestador seja **negativo**, a operação já vira selecionada com a opção **Adicionar ao Saldo**, se o saldo for **positivo**, a opção selecionada será **Retirar do Saldo**. O valor carregado automaticamente será o valor suficiente para **zerar** o saldo referente ao período selecionado do prestador. Estas opções poderão ser alteradas conforme o desejo do administrador.
 
