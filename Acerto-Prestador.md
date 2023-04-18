@@ -3,7 +3,7 @@ Esta tela pode ser acessada das seguintes formas:
 
 Pelo Menu **Prestador> Financeiro Prestadores** clicando no botão **Ações** no prestador que se deseja realizar o acerto e então em **Realizar Acerto**. Veja o exemplo na imagem a baixo  
 
-<img src="./.attachments/image-3b400e6e-2ef1-41c5-b5e1-cce9f1c6697f.png">  
+![image](https://user-images.githubusercontent.com/73498763/232870705-e05127b8-9eb4-4e50-9712-533331aa14cc.png)
 
 Na tela de Acerto é possível tanto **Creditar** valor ao prestador escolhendo a operação **Adicionar ao Saldo** OU **Debitar** saldo do prestador escolhendo a operação **Retirar do Saldo**  
 
