@@ -17,7 +17,7 @@ Antes de realizar o acerto, é importante escolher o **tipo** de pagamento que �
 
 No vídeo abaixo, encontra-se um exemplo da utilização desta tela:
   
-![acerto cliente](https://user-images.githubusercontent.com/73498763/127558741-88f181a2-481d-4b8a-97d5-9c7bcb38d2d6.gif)  
+![opera_V0q2DkUKN1](https://user-images.githubusercontent.com/73498763/232867842-2d3691d4-7a78-495c-8d33-d7f5ab72af0c.gif)
 
 
 
