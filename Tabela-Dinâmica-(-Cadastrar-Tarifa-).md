@@ -40,10 +40,16 @@ Nesta tela deverão ser definidas as regras e fatores de multiplicação que ser
 Uma tabela dinâmica pertencerá a uma região inteira, que pode conter uma ou mais cidades. Ex: Central São Paulo, Central Jundiaí. Em outras palavras, esta mesma configuração valerá para todos os serviços dentro desta região, como **X**, **Select**, **Black** e etc... E para que as regras de precificação desta tabela sejam aplicadas aos [Serviços por Região](/SERVIÇOS/Serviços-Por-Região), uma configuração dentro do serviço por região deverá ser marcada, como na imagem abaixo:
 <img src="./.attachments/image-39ade80b-458d-4e85-8a4b-0aa5ecb8d71e.png">
 
-Dúvidas:
+Dúvidas:  
 **Posso configurar uma tabela dinâmica para o Serviço por região **X** e outra para o **Select** dentro da mesma região?**
-R: Não é possível. É possível habilitar o Serviço por Região em questão para utilizar a Tabela Dinâmica ou não.
-Serviços conveniados por exemplo, poderão ter a tabela dinâmica desabilitada, para que os valores contratados não sejam alterados. Assim como Serviços VIP, que já possuem preços mais altos, para que não fiquem ainda mais altos.
+R: Não é possível. A tabela dinâmica é cadastrada por "Região" (e NÃO por "Serviço").  
+Ou seja, é possível habilitar o Serviço por Região em questão para utilizar a Tabela Dinâmica ou não.  
+Serviços conveniados por exemplo, poderão ter a tabela dinâmica desabilitada, para que os valores contratados não sejam alterados. Assim como Serviços VIP, que já possuem preços mais altos, para que não fiquem ainda mais altos.  
+
+**A tabela dinâmica funcionará para corridas abertas pelo prestador (Maçaneta)**  
+R: **SIM!**. Caso tenha um tabela dinâmica ATIVA configurada na região, e consequentemente no endereço de origem que o prestador informar na abertura da solicitação, o sistema irá considerar o valor da dinâmica, desde que os serviço que ele escolher também esteja configurado para usar a dinâmica.  
+
+
 
 ## 2 - Raio de Verificação em quilômetros:
 Raio onde a verificação de demanda ou quantidade deverá pesquisar para aplicar as regras da tabela em questão;
