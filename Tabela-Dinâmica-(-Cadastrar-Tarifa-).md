@@ -41,12 +41,12 @@ Uma tabela dinâmica pertencerá a uma região inteira, que pode conter uma ou m
 <img src="./.attachments/image-39ade80b-458d-4e85-8a4b-0aa5ecb8d71e.png">
 
 Dúvidas:  
-**Posso configurar uma tabela dinâmica para o Serviço por região **X** e outra para o **Select** dentro da mesma região?**
+- **Posso configurar uma tabela dinâmica para o Serviço por região **X** e outra para o **Select** dentro da mesma região?**  
 R: Não é possível. A tabela dinâmica é cadastrada por "Região" (e NÃO por "Serviço").  
 Ou seja, é possível habilitar o Serviço por Região em questão para utilizar a Tabela Dinâmica ou não.  
 Serviços conveniados por exemplo, poderão ter a tabela dinâmica desabilitada, para que os valores contratados não sejam alterados. Assim como Serviços VIP, que já possuem preços mais altos, para que não fiquem ainda mais altos.  
 
-**A tabela dinâmica funcionará para corridas abertas pelo prestador (Maçaneta)**  
+- **A tabela dinâmica funcionará para corridas abertas pelo prestador (Maçaneta)**  
 R: **SIM!**. Caso tenha um tabela dinâmica ATIVA configurada na região, e consequentemente no endereço de origem que o prestador informar na abertura da solicitação, o sistema irá considerar o valor da dinâmica, desde que os serviço que ele escolher também esteja configurado para usar a dinâmica.  
 
 
