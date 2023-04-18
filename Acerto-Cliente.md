@@ -7,7 +7,7 @@ Pelo Menu **Cliente > Listar** clicando no botão **Ações** no cliente que se 
 
 Na tela de Acerto é possível tanto **Creditar** valor ao cliente escolhendo a operação **Adicionar ao Saldo** OU **Debitar** saldo do cliente escolhendo a operação **Retirar do Saldo**  
 
-<img src="./.attachments/image-0aee9739-59e8-4982-8cf9-eaa73b9461fd.png">  
+![image](https://user-images.githubusercontent.com/73498763/232868378-66b32b8a-0b06-4d06-ac06-a3d0a519318f.png)
 
 Caso o saldo do cliente seja **negativo**, a operação já vira selecionada com a opção **Adicionar ao Saldo**, se o saldo for **positivo**, a opção selecionada será **Retirar do Saldo**. O valor carregado automaticamente será o valor suficiente para **zerar** o saldo do cliente. Estas opções poderão ser alteradas conforme o desejo do administrador.
 
