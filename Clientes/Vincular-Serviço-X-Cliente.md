@@ -8,11 +8,21 @@ Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/1K
 O sistema permite Vincular um Serviço por Região ao Cliente. Para realizar o Vínculo, clique no menu "Clientes > Vincular Serviço por Região".
 - Atenção: para fazer esse procedimento, primeiramente é necessário ter um serviço cadastrado (veja tópico [SERVIÇOS](/SERVIÇOS)), e também o cliente desejado.
 
-<img src="./.attachments/image-a00188a6-4df6-45be-8384-46d59e0c75af.png" width="250">
+<!--                                             Menu Cliente                         -->
+
+
+![image](https://user-images.githubusercontent.com/73498763/232936873-b8f5a878-e971-41d7-9acf-5fc20a63f054.png)
+
+
 
 Após acessar esse menu, o sistema apresentará a tela de "Vincular Tipo de Serviço e Clientes", bem como a lista de vínculos que já estejam cadastrados. Conforme imagem abaixo:
 
-<img src="./.attachments/image-a07f0780-5a8f-4d3d-9183-5d5eb6ea7184.png">
+<!--                      Venculoar Clientes                        -->
+
+
+![image](https://user-images.githubusercontent.com/73498763/232937378-67e35bd4-e183-4f79-9ba3-b572e8ab8062.png)
+
+
 
 
 1- **Filial**: Selecione a Filial que deseja criar o vínculo.
@@ -24,13 +34,14 @@ Após acessar esse menu, o sistema apresentará a tela de "Vincular Tipo de Serv
 4- **Serviço**: Selecione nesse campo o tipo de serviço que será vinculado ao cliente.
 Atenção: os serviços desse campos devem ser previamente cadastrados. Você pode verificar essas informações no menu "Configurações > Serviços > Serviços por Região".
 
-5- **Filtrar Clientes:** Nesse campo, é possivel informar o nome, ou o CPF/CNPJ, para carregar o combo de cliente filtrado ao lado.
+5- **Cliente**: Selecione nesse campo o cliente que será vinculado a esse serviço.
 
-6- **Cliente**: Selecione nesse campo o cliente que será vinculado a esse serviço.
+6- **Gravar**: Após informar os campos necessários, clique em "Gravar", para salvar as informações e assim criar o vínculo entre serviço e empresa.
 
-7- **Gravar**: Após informar os campos necessários, clique em "Gravar", para salvar as informações e assim criar o vínculo entre serviço e empresa.
 
-<img src="./.attachments/image-01be6662-3d51-4db2-8cc3-b4956f9151a6.png">
+<!--                      lista de cliente cadastrados              --> 
+
+![image](https://user-images.githubusercontent.com/73498763/232937802-84a3de37-9fcb-4444-b7a0-aed113e620c8.png)
 
 
 1- **Tipos Serviços/Clientes**: Esse campo mostra todos os Vínculos já cadastrados na plataforma, além das informações deles. Caso queira ver todos os detalhes referente a um vínculo específico, clique no ícone "Editar", conforme explicado abaixo.
