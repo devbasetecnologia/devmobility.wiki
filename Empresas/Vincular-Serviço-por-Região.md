@@ -1,6 +1,6 @@
 - [**Vincular Serviço por Região**](#vincular-serviço-por-região)
 
-Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/LzXCdNP_uZE)
+Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/LzXCdNP_uZE)  :tv:
 
 - **Atenção: Menu - "Empresas > Vincular Serviço por Região"**
 
@@ -9,12 +9,11 @@ Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/Lz
 O sistema permite Vincular um Serviço por Região. Para realizar o Vínculo, clique no menu "Empresas > Vincular Serviço por Região".
 - Atenção: para fazer esse procedimento, primeiramente é necessário ter a empresa cadastrada (veja tópico [Cadastrar Empresa](https://github.com/devbasetecnologia/devmobility/wiki/Cadastrar-Empresa)), e também um serviço cadastrado (veja tópico [SERVIÇOS](https://github.com/devbasetecnologia/devmobility/wiki/SERVI%C3%87OS)).
 
-<img src="./.attachments/image-05e06329-2f20-48be-a590-0b8bb7a47722.png">
+![image](https://user-images.githubusercontent.com/73498763/232943696-12b2766f-4100-4660-9107-f7ce1723b698.png)
 
 Após acessar esse menu, o sistema apresentará a tela de Vincular Serviço por Região e Empresas, bem como a lista de vínculos que já estejam cadastrados. Conforme imagem abaixo:
 
-<img src="./.attachments/image-41572d45-6056-4bb7-bd16-4ee24da97d3b.png">
-
+![image](https://user-images.githubusercontent.com/73498763/232943814-ab18ca42-29a6-4fc6-bdfe-0b44361e39c3.png)
 
 1- **Filial**: Selecione a Filial que deseja criar o vínculo.
 
@@ -29,13 +28,15 @@ Atenção: os serviços desse campos devem ser do tipo "Conveniado" ou "Venda". 
 
 6- **Gravar**: Após informar os campos necessários, clique em "Gravar", para salvar as informações e assim criar o vínculo entre serviço e empresa.
 
+![image](https://user-images.githubusercontent.com/73498763/232943963-e1456d90-cb9f-4888-8a8c-e9cde45d8188.png)
 
 
-7- **Tipos Serviços/Empresas**: Esse campo mostra todos os Vínculos já cadastrados na plataforma, além das informações deles. Caso queira ver todos os detalhes referente a um vínculo específico, clique no ícone "Editar", conforme explicado abaixo.
 
-8- **Editar**: Caso queira alterar as informações de um Vínculo, ou apenas consultar todos os detalhes dele, clique nesse ícone que representa uma "pequena caneta", na linha do Vínculo desejado.
+1- **Tipos Serviços/Empresas**: Esse campo mostra todos os Vínculos já cadastrados na plataforma, além das informações deles. Caso queira ver todos os detalhes referente a um vínculo específico, clique no ícone "Editar", conforme explicado abaixo.
 
-9- **Excluir**: Caso queira excluir um Vínculo existente, clique nesse ícone que representa uma "lixeira", na linha do Vínculo correspondente.
+2- **Editar**: Caso queira alterar as informações de um Vínculo, ou apenas consultar todos os detalhes dele, clique nesse ícone que representa uma "pequena caneta", na linha do Vínculo desejado.
+
+3- **Excluir**: Caso queira excluir um Vínculo existente, clique nesse ícone que representa uma "lixeira", na linha do Vínculo correspondente.
 **Atenção: se o vínculo em questão já tiver sido utilizado no sistema, ou criado solicitações com ele, por segurança o sistema NÃO permitirá a sua exclusão.**
 
 
