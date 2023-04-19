@@ -1,6 +1,6 @@
 - [**Vincular Serviço por Região ao Cliente**](#vincular-serviço-por-região-ao-cliente)
 
-Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/1KpMRD-RhT4)
+Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/1KpMRD-RhT4) 📺 
 
 
 # **Vincular Serviço por Região ao Cliente**
