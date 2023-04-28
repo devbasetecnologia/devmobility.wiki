@@ -7,6 +7,8 @@
 
 O sistema permite que seja consultado os cálculos realizados por uma Tabela Dinâmica, assim como cadastrar um cálculo "manualmente" para um determinada região (por um período) caso seja necessário.
 
+- **OBS:** Caso possua 2 dinâmicas ativas próximas uma da outra, NÃO são somadas, a dinâmica que prevalece é a que estiver mais próxima do ponto de origem da solicitação.
+
 Para consultar esse cálculos (ou cadastrar um novo), acesse o Menu "Configurações > Tabela Dinâmica > Cálculos".
 
 <img src="./.attachments/image-2121fa8d-005e-4deb-9a66-f16eb3ebda65.png" width="200">
