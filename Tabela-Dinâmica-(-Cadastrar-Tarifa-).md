@@ -81,23 +81,31 @@ Exemplo de tabela por quantidade:
 Utilizando a mesma quantidade do exemplo anterior, de 15 solicitações, e com a tabela de configuração de fatores da imagem acima, o fator aplicado seria 1,70.
 
 ## 6 - Demanda versus Oferta:
-Faz o cálculo de acordo com a **{Quantidade de Solicitações}** versus **{Quantidade de Prestadores Disponíveis}** no raio de verificação (passo 2).
-**Caso preenchido**, o cálculo utilizará a contagem de solicitações (no tempo e raio configurado) dividido pela quantidade de prestadores disponíveis para chegar ao número de **{Quantidade de Solicitações}**, que deverá ser utilizado no cálculo.
+Faz o cálculo de acordo com a **{Quantidade de Solicitações "Média"}** versus **{Quantidade de Prestadores Disponíveis}** no raio de verificação (passo 2).
+**Caso preenchido**, o cálculo utilizará a **"Contagem de solicitações"** (no tempo e raio configurado) dividido pela **"Quantidade de prestadores disponíveis"** para chegar ao número de **{Quantidade de Solicitações Média}**, que deverá ser utilizado no cálculo.
 
-Ex:
-**{Quantidade de Solicitações}** = (**Contagem de Solicitações** / **{Quantidade de Prestadores Disponíveis}**)
+Ex:  
+(**{Contagem de Solicitações}** / **{Quantidade de Prestadores Disponíveis}**) = **{Quantidade de Solicitações MÉDIA}**  
 
+Seguindo esse exemplo:  
 **Contagem de Solicitações** (no tempo de verificação e com endereço de origem no raio configurado) = **15**;
 **Quantidade de Prestadores Disponíveis** (Com endereço de origem no raio configurado) = **3**;
 
 (**15** / **3**) = **5**;
 
-Nesse cenário, com o campo **Quantidade de Solicitações Base** preenchido com 3, o cálculo seria o seguinte:
-((**5** * 100) / **3**) - 100 **=** 66.666...
+- Portando Chegamos no resultado **"5"**
+
+Agora, com esse cenário, e levando em consideração que o campo **Quantidade de Solicitações BASE** esteja preenchido com o valor "3", o cálculo seria o seguinte:  
+(({Quantidade de Solicitações MÉDIA} * 100) / {Quantidade de Prestadores Disponíveis}) - 100   
+ 
+Sendo assim, usamos os seguintes valores no exemplo:  
+((**5** * 100) / **3**) - 100 **=** 66.666...  
+
+**Considerando o resultado desse exemplo, o fator aplicado seria 1.65 conforme foi configurado na tabela de fatores (veja abaixo)**  
 
 <img src="./.attachments/image-f14aca0e-514c-4d8d-bb90-b0ce9b6ebcaa.png">
 
-**Considerando a tabela de configuração de fatores (passo 7) acima, o fator aplicado seria 1.65;**
+
 
 
 ## 7 - Tabela de configuração de fatores:
