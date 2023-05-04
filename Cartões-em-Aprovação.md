@@ -8,3 +8,10 @@ Uma tela onde mostra os clientes que estão com o cartão de credito em aprovaç
 
 <!--                      TELA DE APROVAÇÃO                -->
 ![image](https://user-images.githubusercontent.com/73498763/198859654-a564852c-9d99-40ea-8329-636dfe1d6b30.png)
+
+
+É possível realizar 3 funções ao clicar no Botão "Ações"  
+
+**1 - Analisar:** Análise do Cartão de Crédito do Cliente para verificar a possibilidade de Aprovação e Reprovação do mesmo.  
+**2 - Aprovar:** Após a análise do administrador da plataforma o mesmo pode Aprovar caso o cartão de crédito do Cliente.  
+**3 - Rejeitar:** Após a análise do administrador da plataforma o mesmo pode Rejeitar caso encontre dados suspeitos deste Cliente.
