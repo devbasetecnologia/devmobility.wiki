@@ -121,6 +121,7 @@ A seguir, será apresentada uma descrição detalhada de cada um dos parâmetros
 1- **Tarifa Mínima**: valor mínimo a ser cobrado do cliente em uma corrida. Caso o valor calculado pelo sistema seja inferior ao valor definido nesse parâmetro, será cobrado, ao invés disso, o valor da Tarifa Mínima. Essa tarifa não leva em consideração KMs rodados e nem KMs "mínimos" para ser aplicada, é apenas um valor mínimo para cobrar como "garantia". 
 - **Atenção:** a Tarifa Mínima é sempre a última verificação na hora do cálculo de uma solicitação. Ou seja, se a somatória da distância, tempo, parada adicional, retirada, etc, ficarem ABAIXO da tarifa mínima, o sistema cobrará o valor dela (Tarifa minima).  
 - Lembre-se, os valores de Parada Adicional, Multa por tempo de Espera e Retirada, nunca são "somados" a tarifa mínima.  
+- **OBS:** Caso na solicitação o prestador tenha colocado a corrida "Em Espera" (conforme configurações descritas mais abaixo) o valor do "Tempo Em Espera" é "SOMADO" a tarifa minima, ou seja, é realizado a soma de distancia, tempo, parada adicional etc, caso esta soma estiver abaixo da tarifa minima, será cobrado junto ao "Tempo em Espera" o valor da Tarifa Minima. (Tarifa Minima + Tempo em Espera)
 
 2- **Tarifa 2 Sobre Tarifa Mínima**: Fator multiplicador a ser aplicado sobre a tarifa mínima em horário noturno. Por ex, um fator de 1,15 aumentará a tarifa mínima em 15%
 
