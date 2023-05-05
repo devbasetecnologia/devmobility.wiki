@@ -79,6 +79,7 @@ Menu: "Marketing > Publicidade > Anuncios"
 20. Campo para definir um texto que será exibido no anúncio.
 21. Campo para colocação de um link do site ou rede social vinculado ao anúncio que será feito e que será colocado ou no texto ou na imagem do anúncio que ao clicar levará o usuário ao endereço definido neste link.
 22. Campo para definir se este anúncio esta ativo ou não, caso queira parar a exibição do mesmo no aplicativo basta deixar desmarcado este campo.
+OBS: Necessário possuir "http://" na frente do link para que seja direcionado.
 
 ## **Alterando um Anúncio**
 
