@@ -31,4 +31,15 @@ Realizando a alteração basta apertar em "Gravar" que a alteração será salva
 
 Além de editar/incluir os Termos e Políticas, toda plataforma pode consultar o "Histórico de Alteração" desses termos. Dessa forma, além de apenas consultar, o Administrador que precisar, pode voltar alguma informação que tenha "excluído" por engano, bastando acessar a tela e copiar o Texto (ou HTML) do Histórico desejado, e "colar" utilizando a tela de edição (conforme explicado acima).  
 
-Essa opção você encontra em **Menu > Configurações > Política/Termos de uso > Histórico de Alterações**
+Essa opção você encontra em **Menu > Configurações > Política/Termos de uso > Histórico de Alterações**  
+
+Cada alteração gera uma linha de histórico. Após acessar esse menu, você visualizará as últimas alterações, e clicando no ícone ao final de cada linha, será possível visualizar o texto (e/ou código HTML) da versão em questão.  
+
+![image](https://user-images.githubusercontent.com/73498763/236849012-fd90384d-f988-4b89-99ad-3a961772c77f.png)  
+
+Exemplo de visualização de um histórico:  
+
+![image](https://user-images.githubusercontent.com/73498763/236849865-529ca91c-5d65-44e5-9ede-6f093a6c5468.png)
+
+  
+
