@@ -1,8 +1,8 @@
-# Termos de uso e Políticas de Privacidade  
+### Termos de uso e Políticas de Privacidade  
 
 Ambos os APPs (cliente e prestador) possuem os "Termos de uso" e "Política de privacidade", que o usuário ao se cadastrar precisa aceitar para conseguir finalizar seu cadastro e assim usar os APPs.  
 
-# Alterando os Termos e Políticas  
+## Alterando os Termos e Políticas  
 
 O sistema já tem um texto padrão, para todos os termos e políticas. No entanto, cada administrador pode alterar e colocar os seus próprios termos, tornando assim um texto "único" da plataforma (apps) dele.  
  
@@ -27,8 +27,8 @@ Realizando a alteração basta apertar em "Gravar" que a alteração será salva
 
 
 
-# HISTÓRICO DE ALTERAÇÕES  
+## HISTÓRICO DE ALTERAÇÕES  
 
 Além de editar/incluir os Termos e Políticas, toda plataforma pode consultar o "Histórico de Alteração" desses termos. Dessa forma, além de apenas consultar, o Administrador que precisar, pode voltar alguma informação que tenha "excluído" por engano, bastando acessar a tela e copiar o Texto (ou HTML) do Histórico desejado, e "colar" utilizando a tela de edição (conforme explicado acima).  
 
-Essa opção você encontra em *Menu > Configurações > Política/Termos de uso > Histórico de Alterações*
+Essa opção você encontra em **Menu > Configurações > Política/Termos de uso > Histórico de Alterações**
