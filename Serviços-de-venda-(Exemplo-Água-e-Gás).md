@@ -10,6 +10,8 @@
 
 O sistema permite configurar serviços para venda de produtos ou prestação de serviços que possam ser entregues ou prestados no endereço informado pelo cliente. Com isso é possível fechar parcerias com distribuidoras e oferecer estes serviços pelo aplicativo.
 
+**ATENÇÃO:**Cupom de promoção não está disponível para solicitações do tipo Serviço de venda (Entrega de Gás e Água).
+
 Para configurar essas opções no sistema é necessário seguir alguns passos:
 ### **Criar um serviço com a opção de Venda marcado:**  
 
