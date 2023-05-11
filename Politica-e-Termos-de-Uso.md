@@ -33,7 +33,13 @@ No App, será apresentado uma mensagem, obrigando que o usuário leia e aceite n
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/33c21def-7a4e-45a2-8d49-cc1088a419bf)
 
 
-Tanto o cliente como o prestador, terão que "rolar" a página até o final, para assim marcar o campo "Li e aceito ..." e em seguida clicar no botão "Aceitar".
+Após clicar em "OK", o usuário (Passageiro ou prestador), precisarão "descer" a página até o final, para assim marcar o campo "Li e aceito ..." que fica na parte inferior da tela, e em seguida clicar no botão "Aceitar". (veja prints abaixo)  
+
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/c7026c47-d48b-4fdb-8c4c-68224b1fd074)  
+
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/24b8fa29-613d-4e58-8445-4f633232a702)  
+  
+
 
 
 
