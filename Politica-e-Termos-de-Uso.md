@@ -23,7 +23,19 @@ Após a editar o que deseja alterar irá aparecer esse campo, onde terá o texto
 
 Realizando a alteração basta apertar em "Gravar" que a alteração será salva 
 
-![image](https://user-images.githubusercontent.com/73498763/157518496-99a75473-f26c-4b43-b3ed-e85cfd910f94.png)
+![image](https://user-images.githubusercontent.com/73498763/157518496-99a75473-f26c-4b43-b3ed-e85cfd910f94.png)  
+
+## Após realizar alguma alteração  
+
+Sempre que o administrador da plataforma realizar alguma alteração/inclusão nos Termos ou Políticas, será necessário que o usuário do APP referente a alteração "Aceite" novamente.  
+No App, será apresentado uma mensagem, obrigando que o usuário leia e aceite novamente, caso ele queria continuar a utilizar o app.  
+
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/33c21def-7a4e-45a2-8d49-cc1088a419bf)
+
+
+Tanto o cliente como o prestador, terão que "rolar" a página até o final, para assim marcar o campo "Li e aceito ..." e em seguida clicar no botão "Aceitar".
+
+
 
 
 
