@@ -69,7 +69,8 @@ Menu: "Marketing > Publicidade > Anuncios"
 14. **(obrigatório)** Horário que será finalizado a exibição do anúncio durante o "dia", somente será exibido o anúncio até este horário.
 15. **(obrigatório)** Tempo (em segundos) que o anuncio ficará na tela dos usuário dos apps, após decorrer este tempo mudará de anúncio na tela dos apps caso tenha outro cadastrado e ativo. Esse tempo é relacionado a troca de imagens, caso não tenha mais de um anúncio, o sistema manterá o unico anuncio existente. Funciona para o anúncio do Rodapé e o do Tela Cheia. Lembrando que o usuário tem a opção de fechar o anúncio.
 16. Campo para definir o saldo para exibição do anúncio, este saldo serve para que sistema faça uma validação com a soma dos valores dos cliques e visualizações e não ultrapasse o saldo definido. Assim que atingido este saldo o anuncio deixará de ser exibido.
-17. **(obrigatório)** O tipo de tela que será exibido o anúncio se rodapé ou tela cheia. **Após preenchido o sistema exibe informações de tamanho e proporção da imagem caso a mesma seja utilizada para que fique da melhor forma possível no aplicativo.**
+17. **(obrigatório)** O tipo de tela que será exibido o anúncio se rodapé ou tela cheia.  
+**Após preenchido o sistema exibe informações de tamanho e proporção da imagem caso a mesma seja utilizada para que fique da melhor forma possível no aplicativo. ATENÇÃO AS MEDIDAS INFORMADAS SÃO EM PIXELS**  
 
 <img src="./.attachments/image-2841eb61-4a47-41b7-9c42-5531194e958b.png">
 <img src="./.attachments/image-6a4c920e-f3a0-4818-937a-c491d5d47032.png">
