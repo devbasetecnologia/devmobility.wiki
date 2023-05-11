@@ -73,7 +73,11 @@ Menu: "Marketing > Publicidade > Anuncios"
 **Após preenchido o sistema exibe informações de tamanho e proporção da imagem caso a mesma seja utilizada para que fique da melhor forma possível no aplicativo. ATENÇÃO AS MEDIDAS INFORMADAS SÃO EM PIXELS!** Ex.: 800 X 1600 px.
 
 <img src="./.attachments/image-2841eb61-4a47-41b7-9c42-5531194e958b.png">
-<img src="./.attachments/image-6a4c920e-f3a0-4818-937a-c491d5d47032.png">
+<img src="./.attachments/image-6a4c920e-f3a0-4818-937a-c491d5d47032.png">  
+
+- É possível verificar as medidas de uma imagem, acessando as "propriedades" da imagem, ou mesmo usando alguma ferramenta de edição de imagens.  
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/b6c31dc8-f879-4fb6-9218-7f46179d9757)
+
 
 18. **(obrigatório)** Campo para selecionar em qual tela será exibido o anúncio, assim que aberto a tela no app o anúncio será exibido.
 19. Campo para carregar imagem para este anúncio caso possua.
