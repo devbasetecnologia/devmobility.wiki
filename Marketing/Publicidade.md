@@ -76,7 +76,8 @@ Menu: "Marketing > Publicidade > Anuncios"
 <img src="./.attachments/image-6a4c920e-f3a0-4818-937a-c491d5d47032.png">  
 
 - É possível verificar as medidas de uma imagem, acessando as "propriedades" da imagem, ou mesmo usando alguma ferramenta de edição de imagens.  
-![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/b6c31dc8-f879-4fb6-9218-7f46179d9757)
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/3e564e20-7866-4206-b1ab-608d9c059dbe)  
+
 
 
 18. **(obrigatório)** Campo para selecionar em qual tela será exibido o anúncio, assim que aberto a tela no app o anúncio será exibido.
