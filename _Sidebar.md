@@ -65,7 +65,7 @@
 [Avaliações](https://github.com/devbasetecnologia/devmobility/wiki/Avalia%C3%A7%C3%B5es)  
 [Blacklist](https://github.com/devbasetecnologia/devmobility/wiki/Blacklist)  
 [SAC](https://github.com/devbasetecnologia/devmobility/wiki/SAC)  
-
+[Definição de Nível](https://github.com/devbasetecnologia/devmobility/wiki/Reputa%C3%A7%C3%A3o-Configura%C3%A7%C3%A3o-N%C3%ADvel)
 
 - [**Parcerias**](https://github.com/devbasetecnologia/devmobility/wiki/Parcerias)
 
