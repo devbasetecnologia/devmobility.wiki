@@ -28,7 +28,7 @@
 - Funções em Lote:  
   Aprovar um tipo de Pagamento para todos os prestadores;  
   Remover um tipo de Pagamento de todos os prestadores;  
-
+- Integração com a versão 7 da API Here;
 
 
 ## **Painel Web: Administrador do Sistema**
