@@ -35,23 +35,23 @@ Após selecionar os filtros, clique em "Listar Cadastros" para visualizar os per
 
 1 - **Data inicial**: Defina aqui a partir de qual data o sistema deverá apresentar as informações. Será considerado do dia informado até a data atual.  
 
-2 - **Filial / Região / Cidade**: 
+2 - **Filial / Região / Cidade**: Caso queira, utilize esses campos para filtrar os clientes/prestadores por Filial, região e Cidade.  
 
-3 - **Sem Solicitação**:
+3 - **Sem Solicitação**: Marque esse campo para considerar somente os clientes/prestadores que não fizeram solicitações no período definido.  
 
-4 - **Tipo Solicitação e Status Solicitação**:
+4 - **Tipo Solicitação e Status Solicitação**: Nesses campos, é possível definir o tipo de solicitação (exemplo: mobilidade, entrega, devolução de objetos), e também filtrar por STATUS que a solicitação ficou (Exemplo: Finalizada, Cancelada, Excedeu tentativas).  
 
-5 - **Qtde de Solicitação ("De" e "Até")**:
+5 - **Qtde de Solicitação ("De" e "Até")**: Defina aqui o número mínimo de solicitações (De) e o máximo de solicitações (Até) realizadas pelo cliente/prestador durante o período escolhido.  
 
-6 - **Tipo Pagamento e Status Pagamento**:
+6 - **Tipo Pagamento e Status Pagamento**: Nesses campos é possível filtrar pelo Tipo de pagamento da solicitação (Ex. Cartão de crédito, dinheiro, saldo) e também o STATUS do pagamento (Ex.: Pago, Autorizado, Anulado).  
 
-7 - **Valor Pagamento ("De" e "Até")**:
+7 - **Valor Pagamento ("De" e "Até")**: Defina aqui o Valor de pagamento mínimo de solicitações (De) e o Valor máximo (Até) das solicitações realizadas pelo cliente/prestador durante o período escolhido.  
 
-8 - **Avaliação ("De" e "Até")**:
+8 - **Avaliação ("De" e "Até")**: Nota de avaliação mínima (DE) e máxima (Até) do cliente/prestador.
 
-9 - **Clientes**:
+9 - **Cliente/Prestador**: Caso queira, é possível pesquisar por Cliente ou Prestador específico, basta Informar aqui o nome ou documento do cliente ou prestador para realizar essa pesquisa.
 
-10 - **Listar Cadastros**:
+10 - **Listar Cadastros**: Após informar os campos dos filtros desejados, basta clicar em "Listar Cadastros" para que seja gerada uma tabela na parte inferior da tela.
 
 
 
