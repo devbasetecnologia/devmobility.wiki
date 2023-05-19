@@ -5,8 +5,8 @@ Funcionalidade para criar um sistema de reputação, tanto para passageiros quan
 Os administradores têm a capacidade de definir níveis de reputação, incentivando comportamentos positivos e proporcionando uma experiência ainda mais agradável.  
 Dessa forma, o administrador da plataforma pode ter uma rede de usuários mais confiáveis e responsáveis a cada viagem.   
 
-**ATENÇÃO:**
-- O nível de reputação de cada usuário, deve ser definido manualmente pelo administrador da plataforma. 
+### **ATENÇÃO:**
+- O nível de reputação de cada usuário, deve ser **definido manualmente pelo administrador** da plataforma. 
 - Esse nível **NÃO é definido automaticamente pelo sistema.**  
 - A definição dos níveis é **somente informativa**, para que os clientes e os motoristas verifiquem reputação um do outro.
 - O nível de reputação, **não interfere no envio de chamadas**, e nem nos valores aplicados na solicitação. 
