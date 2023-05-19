@@ -95,6 +95,7 @@
 --[Configuração de Pagamento](https://github.com/devbasetecnologia/devmobility/wiki/Configura%C3%A7%C3%A3o-de-Pagamento)  
 [Tabela Dinamica - Cadastrar Tarifa](https://github.com/devbasetecnologia/devmobility/wiki/Tabela-Din%C3%A2mica-(-Cadastrar-Tarifa-))  
 [Tabela Dinamica - CALCULOS](https://github.com/devbasetecnologia/devmobility/wiki/Tabela-Din%C3%A2mica-(-C%C3%81LCULOS-))  
+[Áreas de risco](https://github.com/devbasetecnologia/devmobility/wiki/Area-de-Risco) 
 
   
 - [**SERVIÇOS**](https://github.com/devbasetecnologia/devmobility/wiki/SERVI%C3%87OS)  
