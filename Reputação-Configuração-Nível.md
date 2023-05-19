@@ -30,26 +30,28 @@ Novamente, conforme explicado acima, esses níveis são meramente INFORMATIVOS.
 Pode ser por tipo de solicitação, status, notas de avaliações anteriores, tipos de pagamentos, entre outros.
 Após selecionar os filtros, clique em "Listar Cadastros" para visualizar os perfis que correspondem aos critérios escolhidos.   
 
-![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/9ba83c76-9794-4e03-a8d0-73f84a3e0de2)  
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/ffa9619f-d387-47bf-8867-0008ec2a37cf)  
+
 
 1 - **Data inicial**: Defina aqui a partir de qual data o sistema deverá apresentar as informações. Será considerado do dia informado até a data atual.  
 
 2 - **Filial / Região / Cidade**: 
 
-3 -
+3 - **Sem Solicitação**:
 
-4 - 
+4 - **Tipo Solicitação e Status Solicitação**:
 
-5 -
+5 - **Qtde de Solicitação ("De" e "Até")**:
 
-6 -
+6 - **Tipo Pagamento e Status Pagamento**:
 
-7 -
+7 - **Valor Pagamento ("De" e "Até")**:
 
-8 -
+8 - **Avaliação ("De" e "Até")**:
 
-9 -
+9 - **Clientes**:
 
+10 - **Listar Cadastros**:
 
 
 
