@@ -85,8 +85,8 @@
 [Recarga e retirada de Saldo - Prestador](https://github.com/devbasetecnologia/devmobility/wiki/Recarga-e-Retirada-de-Saldo-(-Prestador-))  
 [Acerto Prestador](https://github.com/devbasetecnologia/devmobility/wiki/Acerto-Prestador)  
 [Edições de Saldo e de Pagamento](https://github.com/devbasetecnologia/devmobility/wiki/Edi%C3%A7%C3%B5es-de-saldo-e-de-pagamento)  
-[Aprovação de Pagamento Acerto](https://github.com/devbasetecnologia/devmobility/wiki/Aprova%C3%A7%C3%A3o-de-Pag.-Acerto)  
-[Periodicidade - Pré Pago](https://github.com/devbasetecnologia/devmobility/wiki/Acerto-Pre-Pago-Periodo)
+[Aprovação de Pagamento Acerto](https://github.com/devbasetecnologia/devmobility/wiki/Aprova%C3%A7%C3%A3o-de-Pag.-Acerto)    
+[Periodicidade - Pré Pago](https://github.com/devbasetecnologia/devmobility/wiki/Acerto-Pre-Pago-Periodo)  
 
 
 - [**Configurações**](https://github.com/devbasetecnologia/devmobility/wiki/Configura%C3%A7%C3%B5es)  
@@ -96,7 +96,7 @@
 --[Configuração de Pagamento](https://github.com/devbasetecnologia/devmobility/wiki/Configura%C3%A7%C3%A3o-de-Pagamento)  
 [Tabela Dinamica - Cadastrar Tarifa](https://github.com/devbasetecnologia/devmobility/wiki/Tabela-Din%C3%A2mica-(-Cadastrar-Tarifa-))  
 [Tabela Dinamica - CALCULOS](https://github.com/devbasetecnologia/devmobility/wiki/Tabela-Din%C3%A2mica-(-C%C3%81LCULOS-))  
-[Política/Termos de uso](https://github.com/devbasetecnologia/devmobility/wiki/Politica-e-Termos-de-Uso) 
+[Política/Termos de uso](https://github.com/devbasetecnologia/devmobility/wiki/Politica-e-Termos-de-Uso)   
 [Áreas de risco](https://github.com/devbasetecnologia/devmobility/wiki/Area-de-Risco) 
 
   
