@@ -32,9 +32,9 @@ Após selecionar os filtros, clique em "Listar Cadastros" para visualizar os per
 
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/9ba83c76-9794-4e03-a8d0-73f84a3e0de2)  
 
-1 -
+1 - **Data inicial**: Defina aqui a partir de qual data o sistema deverá apresentar as informações. Será considerado do dia informado até a data atual.  
 
-2 -
+2 - **Filial / Região / Cidade**: 
 
 3 -
 
