@@ -1,3 +1,4 @@
+- [**-Versão 7.0.***](#-versão-70)
 - [**-Versão 6.1.***](#-versão-61)
 - [**-Versão 6.0.***](#-versão-60)
 - [**-Versão 5.3.***](#-versão-53)
@@ -9,12 +10,20 @@
 - [**-Versão 4.3.1***](#-versão-431)
 - [**-Versão 4.3.***](#-versão-43)
 
-# **-Versão 6.1.***     
-**Atenção: algumas funções ainda não estão disponíveis para app iOS. 
-Estão em processo de finalização e somente funcionarão após a próxima atualização da versão do app para "6.1.0"**  
+
+# **-Versão 7.0.***     
 
 ### **Novidades nesta versão - App prestador, App cliente e Painel Web:**
 - Correções gerais e Melhorias de performance;
+- Acerto de motoristas no formato pré-pago para a compra de períodos (diários, semanais, quinzenais, mensais, etc - configuráveis);
+- Definição de níveis para a implantação de um sistema de reputações para passageiros e motoristas;
+- Demarcação de áreas de risco no mapa, para permitir que os motoristas sejam avisados quando uma solicitação tiver origem ou destino em locais com histórico de segurança duvidosa;
+- Tela para acompanhar atendimento de solicitações em andamento e agendadas pelo painel admin, com dados do motorista, veículo e empresa;
+- Controle de versão de política de privacidade e termos de uso, para clientes e motoristas;
+
+
+
+
 
 ## **Painel Web: Administrador do Sistema**
 - Audio no Chat ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/%C3%81udio-no-chat));  
