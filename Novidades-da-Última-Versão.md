@@ -22,12 +22,12 @@
 - Controle de versão de política de privacidade e termos de uso, para clientes e motoristas;
 - Inclusão de GetEmpresas na API Externa;
 - Relatório de empresas;
-- Configuração de exibição de avaliações de clientes e prestadores, sendo:
+- Configuração de exibição de avaliações de clientes e prestadores, sendo:  
   Não exibir avaliações; exibir avaliações (apenas a nota); exibir avaliações (nota e comentário);
 - Pix - histórico;
-- Funções em Lote:
-  Aprovar um tipo de Pagamento para todos os prestadores;
-  Remover um tipo de Pagamento de todos os prestadores;
+- Funções em Lote:  
+  Aprovar um tipo de Pagamento para todos os prestadores;  
+  Remover um tipo de Pagamento de todos os prestadores;  
 
 
 
