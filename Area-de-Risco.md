@@ -40,7 +40,7 @@ Por padrão, o sistema já apresenta um "triangulo" (os 3 pontos mínimos para d
 Abaixo segue um vídeo mostrando os passos para auxiliar nessa configuração e como "arrastar" ou "apagar" os pontos no mapa:  
 
 
-![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/088109aa-741d-410e-b8be-2668c2a5521e)  
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/c99cfba4-f60a-43dc-885e-ec7dc831d1d4)
 
 
 
