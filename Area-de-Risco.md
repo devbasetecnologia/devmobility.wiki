@@ -3,9 +3,38 @@
 (AINDA EM DESENVOLVIMENTO)  
 
 Trata-se da funcionalidade de demarcação de áreas de risco no mapa, onde o administrador do sistema pode destacar locais com histórico de segurança duvidosa.   
-Isso permite que os motoristas sejam avisados quando uma viagem tiver origem ou destino em uma dessas áreas, proporcionando uma camada extra de segurança.   Esse recurso, ajuda garantir tranquilidade para os motoristas em todos os trajetos.  
+Isso permite que os motoristas sejam avisados quando uma viagem tiver origem ou destino em uma dessas áreas, proporcionando uma camada extra de segurança.   Esse recurso, ajuda garantir tranquilidade para os motoristas em todos os trajetos.    
+
+## Configuração na Plataforma    
 
 **Menu: "Configurações > Serviços > Áreas de risco"**  
+
+Ao acessar esse menu, o Administrador poderá cadastrar quantas áreas de risco desejar. Basta clicar em "+ Nova área de risco".
+Caso já tenha configurado outras, será apresentado na tela, e é possível editá-las se desejar, clicando no ícone que representa uma "caneta", conforme print abaixo.  
+
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/3e461c80-768c-4bb2-be49-3c229893ddc0)  
+
+Após clicar em "nova área de risco", será apresentado alguns campos necessários para criar a área de risco.  
+
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/97590593-ee6f-41c1-9505-7eebb29d2769)  
+
+1- **Descrição**:  
+
+2- **Ativo**:  
+
+3- **"Hora do início e Fim"**:  
+
+4- **Vincular Serviço por Região e Área de risco**:  
+
+5- **Incluir**:  
+
+
+
+
+
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/088109aa-741d-410e-b8be-2668c2a5521e)  
+
+
 
 
 ## App do Prestador  
