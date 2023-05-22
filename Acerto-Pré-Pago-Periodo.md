@@ -58,9 +58,11 @@ Ao lado possui o campo "Expiração", este campo significa o dia que irá expira
 
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/e11e0243-0af3-49f0-a8db-4a9d168c98ba)
 
-3º Após acessar o campo de "Adicionar Período" o prestador poderá verificar a quantidade de dias que esta comprando (1) e a proxima data que irá encerrar o periodo.
+3º Após acessar o campo de "Adicionar Período" o prestador poderá verificar a quantidade de dias que esta comprando (1) e a próxima data que irá encerrar o periodo.
+
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/cf0136a7-61c5-4fdf-9530-6c0f07ad4703)
 - **OBS**: Caso o prestador não queira renovar o período mas possui um saldo negativo, ele pode selecionar a opção "Períodos > Não selecionar nenhum período"
+
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/4c6c6170-4367-4ef6-86db-3370c9ffa6bc)
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/36cf63bf-1cff-43e5-955a-289206c71e7a)
  
