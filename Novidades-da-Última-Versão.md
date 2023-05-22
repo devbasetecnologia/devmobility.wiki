@@ -16,7 +16,7 @@
 ### **Novidades nesta versão - App prestador, App cliente e Painel Web:**
 - Correções gerais e Melhorias de performance;
 - Acerto de motoristas no formato pré-pago para a compra de períodos (diários, semanais, quinzenais, mensais, etc - configuráveis) ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Acerto-Pre-Pago-Periodo));
-- Definição de níveis para a implantação de um sistema de reputações para passageiros e motoristas ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Reputa%C3%A7%C3%A3o-Configura%C3%A7%C3%A3o-N%C3%ADvel));
+- Definição de níveis para a implantação de um sistema de reputações para passageiros e motoristas ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Defini%C3%A7%C3%A3o-de-N%C3%ADvel-de-Reputa%C3%A7%C3%A3o));
 - Demarcação de áreas de risco no mapa, para permitir que os motoristas sejam avisados quando uma solicitação tiver origem ou destino em locais com histórico de segurança duvidosa ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Area-de-Risco));
 - Tela para acompanhar atendimento de solicitações em andamento e agendadas pelo painel admin, com dados do motorista, veículo e empresa;
 - Controle de versão de política de privacidade e termos de uso, para clientes e motoristas ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Politica-e-Termos-de-Uso));
