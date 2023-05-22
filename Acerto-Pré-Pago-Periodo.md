@@ -49,3 +49,18 @@ Ao lado possui o campo "Expiração", este campo significa o dia que irá expira
 - *ATENÇÃO*: Quando foi definido pela primeira vez no perfil do prestador, o dia que irá aparecer será o mesmo, pois o prestador precisará pagar antes para poder acessar.
 
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/b62b0da6-f0b8-4a57-b673-1b556ca4769f)
+
+1º No aplicativo do prestador, ao realizar entrar, será possivel verificar que possui uma notificação em vermelho no topo. (Caso não apareça, basta fechar e abrir o aplicativo novamente).
+
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/f9957f8c-d347-4c99-8bb8-25be181eb447)
+
+2º Ao acessar o menu "Financeiro" do aplicativo, o prestador poderá verificar a data que encerra o periodo (1) e caso desejar comprar mais periodo (2).
+
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/e11e0243-0af3-49f0-a8db-4a9d168c98ba)
+
+3º Após acessar o campo de "Adicionar Período" o prestador poderá verificar a quantidade de dias que esta comprando (1) e a proxima data que irá encerrar o periodo.
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/cf0136a7-61c5-4fdf-9530-6c0f07ad4703)
+- **OBS**: Caso o prestador não queira renovar o período mas possui um saldo negativo, ele pode selecionar a opção "Períodos > Não selecionar nenhum período"
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/4c6c6170-4367-4ef6-86db-3370c9ffa6bc)
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/36cf63bf-1cff-43e5-955a-289206c71e7a)
+ 
