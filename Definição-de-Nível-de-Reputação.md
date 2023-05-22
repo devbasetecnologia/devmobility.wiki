@@ -91,7 +91,9 @@ Bronze, Prata, Ouro ou Diamante.
 
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/49805f57-2e7c-4de2-8de4-e4d0712824c2)  
 
-Lembrando novamente, que isso não é feito de forma automática pelo sistema.  
+Basta selecionar e clicar em "Grava", que fica mais abaixo nessa tela de cadastro.  
+
+- Lembrando novamente, que isso não é feito de forma automática pelo sistema.  
 **Quem deve definir qual será o nível do cliente ou prestador, e realizar esse controle, é o próprio administrador da plataforma.**  
 
 
