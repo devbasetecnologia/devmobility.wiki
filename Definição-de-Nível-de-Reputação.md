@@ -57,14 +57,30 @@ Após selecionar os filtros, clique em "Listar Cadastros" para visualizar os per
 
 Após informar os campos com os filtros desejados e clicar em "Listar cadastros", será apresentada uma Lista com os clientes/prestadores, conforme exemplo abaixo.  
 
-![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/372f8a5f-3caa-4125-8aad-8dc9104614f0)
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/372f8a5f-3caa-4125-8aad-8dc9104614f0)  
 
-Clique no ícone ao final de cada linha correspondente ao cliente/prestador desejado, para acessar o cadastro dele, e assim alterar o nível com a opção desejada.
+É possível marcar o campo ao lado de cada usuário desejado para selecionar ele, e na parte mais abaixo da tela, definir o nível desses usuários marcados, fazendo assim uma alteração "em lote".  
+Também é possível usar o campo "Selecionar todos" se desejar.  
+
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/dac0982b-9986-479d-9cf9-8d2dc85b05d2)  
+
+Serão apresentados os 4 níveis disponíveis para ser associado ao(s) usuário(s) selecionados.  
+Bronze, Prata, Ouro ou Diamante.  
+
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/a5365aec-0352-4272-8161-9b9e50db59d2)  
+
+Escolha um dos 4 níveis, em seguida basta clicar em "Gravar nível selecionado".  
+
+
+
+
+Se preferir, é possível acessar o cadastro do usuário nessa mesma tela.  
+Clique no ícone ao final de cada linha correspondente ao cliente/prestador desejado, para acessar o cadastro dele, e assim alterar o nível com a opção desejada direto no cadastro.
 Na tela seguinte, basta clicar em "Alterar Cadastro", e após, clicar sobre o campo "Nível".  
 
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/b0f251cf-9449-4d0c-b0bf-b920cd3da205)  
 
-Será apresentada os 4 níveis disponíveis para ser associado ao usuário.
+Serão apresentados os 4 níveis disponíveis para ser associado ao usuário.
 Bronze, Prata, Ouro ou Diamante.
 
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/49805f57-2e7c-4de2-8de4-e4d0712824c2)  
