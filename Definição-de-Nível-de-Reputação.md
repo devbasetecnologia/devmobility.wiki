@@ -77,7 +77,11 @@ Escolha um dos 4 níveis, em seguida basta clicar em "Gravar nível selecionado"
 
 
 Se preferir, é possível acessar o cadastro do usuário nessa mesma tela (3).  
-Clique no ícone ao final de cada linha correspondente ao cliente/prestador desejado, para acessar o cadastro dele, e assim alterar o nível com a opção desejada direto no cadastro.
+Clique no ícone ao final de cada linha correspondente ao cliente/prestador desejado, para acessar o cadastro dele, e assim alterar o nível com a opção desejada direto no cadastro.  
+
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/b7c4e708-bba1-4512-a42a-9f49920f0137)
+  
+
 Na tela seguinte, basta clicar em "Alterar Cadastro", e após, clicar sobre o campo "Nível".  
 
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/b0f251cf-9449-4d0c-b0bf-b920cd3da205)  
