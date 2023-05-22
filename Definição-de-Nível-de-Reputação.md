@@ -59,6 +59,23 @@ Após informar os campos com os filtros desejados e clicar em "Listar cadastros"
 
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/372f8a5f-3caa-4125-8aad-8dc9104614f0)
 
+Clique no ícone ao final de cada linha correspondente ao cliente/prestador desejado, para acessar o cadastro dele, e assim alterar o nível com a opção desejada.
+Na tela seguinte, basta clicar em "Alterar Cadastro", e após, clicar sobre o campo "Nível".  
+
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/b0f251cf-9449-4d0c-b0bf-b920cd3da205)  
+
+Será apresentada os 4 níveis disponíveis para ser associado ao usuário.
+Bronze, Prata, Ouro ou Diamante.
+
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/49805f57-2e7c-4de2-8de4-e4d0712824c2)  
+
+Lembrando novamente, que isso não é feito de forma automática pelo sistema.  
+**Quem deve definir qual será o nível do cliente ou prestador, e realizar esse controle, é o próprio administrador da plataforma.**  
+
+
+
+
+
 
 
 
