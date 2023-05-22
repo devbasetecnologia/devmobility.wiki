@@ -35,3 +35,5 @@ Ao editar a periodicidade você poderá alterar as informações do periodo corr
 - **Quantidade Dias** (2): É definido os dias que o prestador poderá ter acesso ao aplicativo ao realizar o pagamento. Após estes dias será suspenso, tendo que realizar o pagamento novamente.
 
 - **Valor** (3): É definido o valor que o prestador terá que pagar para ser ativo novamente na plataforma.
+
+- **Ativo** (4): Caso marcado este periodo será apresentado no perfil do prestador ao definir o tipo de acerto.
