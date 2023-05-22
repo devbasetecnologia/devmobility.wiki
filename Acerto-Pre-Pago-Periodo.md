@@ -1,8 +1,6 @@
 - [**Acerto Pré-Pago por Período**](#acerto-pr--pago-por-per-odo)
 - [**Diferença entre Pré-Pago "Crédito" e "Período"**](#diferen-a-entre-pr--pago--cr-dito--e--per-odo")
-
-# **Acerto Pré-Pago por Período**   
-
+ 
 (AINDA EM DESENVOLVIMENTO)  
 
 Além dos tipos de acertos "Pós-Pago" e "Pré-Pago - Crédito", também é possível utilizar um terceiro tipo de acerto, o "Pré-Pago - PERÍODO".
