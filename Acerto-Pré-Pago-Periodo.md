@@ -1,5 +1,6 @@
 - [**Sobre o Acerto Pré-Pago "Período**](#sobre-o-acerto-pré-pago-período)
 - [**Configurar o Acerto Pré-Pago "Período"**](#configurar-o-acerto-pré-pago-período)
+- [**Funcionamento no aplicativo do Prestador**](#funcionamento-no-aplicativo-do-prestador)
 
 # Sobre o Acerto Pré-Pago "Período"
  
