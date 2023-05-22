@@ -28,8 +28,16 @@ Após clicar em "nova área de risco", será apresentado alguns campos necessár
 
 5- **Incluir**: Após definir a Filia/Região/Serviço, basta clicar em "Incluir", para que ele seja considerado nas solicitações desse serviço. É possível adicionar outros serviços e também outras Filiais e Regiões para considerar nessa mesma área de risco, basta repetir o "passo 4" e clicar em "Incluir" novamente a cada serviço que escolher.  
 
+### Desenhando a área no mapa  
+
+Depois de preencher os campos acima, na parte mais abaixo da tela, se encontra o mapa, onde é possível "desenhar" a área de risco desejada.
+Por padrão, o sistema já apresenta um "triangulo" (os 3 pontos mínimos para desenhar uma área no mapa). O Administrador deve clicar nos pontos e arrastar para definir a área.  
+
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/20500a41-55d3-4a24-b8a7-2f68057e0219)  
 
 
+
+Abaixo segue um vídeo mostrando os passos para auxiliar nessa configuração e como "arrastar" ou "apagar" os pontos no mapa:  
 
 
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/088109aa-741d-410e-b8be-2668c2a5521e)  
