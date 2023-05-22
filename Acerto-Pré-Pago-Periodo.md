@@ -37,3 +37,5 @@ Ao editar a periodicidade você poderá alterar as informações do periodo corr
 - **Valor** (3): É definido o valor que o prestador terá que pagar para ser ativo novamente na plataforma.
 
 - **Ativo** (4): Caso marcado este periodo será apresentado no perfil do prestador ao definir o tipo de acerto.
+
+# **Funcionamento no aplicativo do Prestador**  
