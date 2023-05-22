@@ -73,7 +73,9 @@ Ao lado possui o campo "Expiração", este campo significa o dia que irá expira
 Caso o prestador volte ao menu "Financeiro" do aplicativo, poderá verificar que o dia de encerramento do período foi alterado. Assim como dentro do perfil do prestador na plataforma.
 
 Aplicativo:
+
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/94c8163c-5a41-454c-97d4-fa6c4cf65998)
 
 Plataforma:
+
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/476a4e4f-4400-4aa7-b982-45eae787d2e4)
