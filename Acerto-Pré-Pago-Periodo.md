@@ -12,6 +12,9 @@ Essa opção facilita o planejamento financeiro e oferece mais controle sobre os
 
 ***Pré-Pago "Período"***: Com este tipo de acerto os prestadores poderão pagar um valor para poder utilizar o aplicativo durante o periodo que esta configurado. Cada periodo terá uma quantidade de dias e valor necessário a ser pago, de acordo com a configuração.
 - **Exemplo**: Caso o Prestador esteja com o periodo definido como "Semanal" (7 dias) o prestador primeiramente terá que realizar o pagamento referente a este periodo para poder começar a utilizar o aplicativo. Após estes 7 dias, o prestador será bloqueado, tendo que realizar a renovação para voltar a realizar corridas.
+
+- **OBS**: O prestador poderá realizar o pagamento do Periodo com o saldo que ele possui em conta, ou com tipos de pagamento configurados no menu "Financeiro > Tipo Pagamento Acerto".
+
 - ***ATENÇÃO!!***: Caso o Prestador esteja configurado com este tipo de acerto, TODAS as solicitações que ele realizar NÃO será cobrado nenhum valor de REPASSE. Ou seja, TODO o valor será direcionado para o prestador.
 
 # **Configurar o Acerto Pré-Pago "Período"**  
