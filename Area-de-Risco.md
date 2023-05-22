@@ -41,6 +41,9 @@ Abaixo segue um vídeo mostrando os passos para auxiliar nessa configuração e 
 
 
 
+![firefox_G7Zkvo7Pb1](https://github.com/devbasetecnologia/devmobility/assets/73498763/fc7d2093-cf1e-4af2-a9ee-b5c39da4e351)  
+
+
 
 
 
