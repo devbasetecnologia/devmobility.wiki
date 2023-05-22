@@ -53,6 +53,11 @@ Após selecionar os filtros, clique em "Listar Cadastros" para visualizar os per
 
 10 - **Listar Cadastros**: Após informar os campos dos filtros desejados, basta clicar em "Listar Cadastros" para que seja gerada uma tabela na parte inferior da tela.
 
+## Listagem de Clientes  
+
+Após informar os campos com os filtros desejados e clicar em "Listar cadastros", será apresentada uma Lista com os clientes/prestadores, conforme exemplo abaixo.  
+
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/372f8a5f-3caa-4125-8aad-8dc9104614f0)
 
 
 
