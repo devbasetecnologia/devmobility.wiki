@@ -1,5 +1,5 @@
 - [**Sobre o Acerto Pré-Pago "Período**](#sobre-o-acerto-pr--pago-por-per-odo)
-- [**Diferença entre Pré-Pago "Crédito" e "Período"**](#diferen-a-entre-pr--pago--cr-dito--e--per-odo")
+- [**Configurar o Acerto Pré-Pago "Período"**](#configurar-o-acerto-pr--pago--per-odo)
 
 # Sobre o Acerto Pré-Pago "Período"
  
