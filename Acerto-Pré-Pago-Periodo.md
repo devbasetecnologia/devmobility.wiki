@@ -1,5 +1,5 @@
 - [**Sobre o Acerto Pré-Pago "Período**](#sobre-o-acerto-pré-pago-período)
-- [**Configurar o Acerto Pré-Pago "Período"**](#configurar-o-acerto-pr--pago--per-odo)
+- [**Configurar o Acerto Pré-Pago "Período"**](#configurar-o-acerto-pré-pago-período)
 
 # Sobre o Acerto Pré-Pago "Período"
  
