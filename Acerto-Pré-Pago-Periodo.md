@@ -50,7 +50,7 @@ Ao lado possui o campo "Expiração", este campo significa o dia que irá expira
 
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/b62b0da6-f0b8-4a57-b673-1b556ca4769f)
 
-1º No aplicativo do prestador, ao realizar entrar, será possivel verificar que possui uma notificação em vermelho no topo. (Caso não apareça, basta fechar e abrir o aplicativo novamente).
+1º No aplicativo do prestador, ao entrar no aplicativo, será possivel verificar que possui uma notificação em vermelho no topo. (Caso não apareça, basta fechar e abrir o aplicativo novamente).
 
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/f9957f8c-d347-4c99-8bb8-25be181eb447)
 
