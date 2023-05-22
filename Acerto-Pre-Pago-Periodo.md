@@ -13,7 +13,7 @@ Essa opção facilita o planejamento financeiro e oferece mais controle sobre os
 
 **Pré-Pago "Credito"**: Com este tipo de acerto o prestador não pode ultrapassar um limite negativo configurado para ele, caso ultrapasse o prestador poderá apenas receber solicitações com o tipo de pagamento "em posse do prestador", até que esteja com o valor em saldo superior a este limite.
 
-**Pré-Pago "Período": Com este tipo de acerto os prestadores poderão pagar um valor para poder utilizar o aplicativo durante o periodo que esta configurado.
+**Pré-Pago "Período"**: Com este tipo de acerto os prestadores poderão pagar um valor para poder utilizar o aplicativo durante o periodo que esta configurado.
 - *Exemplo*: Caso o Prestador esteja com o periodo definido como "Semanal" (7 dias) o prestador primeiramente terá que realizar o pagamento referente a este periodo para poder começar a utilizar o aplicativo. Após estes 7 dias, o prestador será bloqueado, tendo que realizar a renovação para voltar a realizar corridas.
 
 **Menu: "Financeiro > Periodicidade - Pré Pago"**  
