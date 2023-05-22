@@ -57,10 +57,12 @@ Após selecionar os filtros, clique em "Listar Cadastros" para visualizar os per
 
 Após informar os campos com os filtros desejados e clicar em "Listar cadastros", será apresentada uma Lista com os clientes/prestadores, conforme exemplo abaixo.  
 
-![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/372f8a5f-3caa-4125-8aad-8dc9104614f0)  
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/90b22d14-a698-47ec-b49f-48586d871364)
+    
 
-É possível marcar o campo ao lado de cada usuário desejado para selecionar ele, e na parte mais abaixo da tela, definir o nível desses usuários marcados, fazendo assim uma alteração "em lote".  
-Também é possível usar o campo "Selecionar todos" se desejar.  
+É possível marcar o campo ao lado de cada usuário desejado para selecionar ele (1), e na parte mais abaixo da tela, definir o nível desses usuários marcados, fazendo assim uma alteração "em lote".  
+Também é possível usar o campo "Selecionar todos" (2) se desejar.  
+Ou, se preferir, é possível acessar o cadastro do usuário nessa mesma tela (3).   
 
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/dac0982b-9986-479d-9cf9-8d2dc85b05d2)  
 
@@ -74,7 +76,7 @@ Escolha um dos 4 níveis, em seguida basta clicar em "Gravar nível selecionado"
 
 
 
-Se preferir, é possível acessar o cadastro do usuário nessa mesma tela.  
+Se preferir, é possível acessar o cadastro do usuário nessa mesma tela (3).  
 Clique no ícone ao final de cada linha correspondente ao cliente/prestador desejado, para acessar o cadastro dele, e assim alterar o nível com a opção desejada direto no cadastro.
 Na tela seguinte, basta clicar em "Alterar Cadastro", e após, clicar sobre o campo "Nível".  
 
