@@ -43,3 +43,9 @@ Ao editar a periodicidade você poderá alterar as informações do periodo corr
 - **Ativo** (4): Caso marcado este periodo será apresentado no perfil do prestador ao definir o tipo de acerto.
 
 # **Funcionamento no aplicativo do Prestador**  
+
+No perfil do prestador, dentro da plataforma, o administrador poderá configurar o tipo de acerto do prestador como "Pré-Pago Periodo" e definir o periodo desejado, conforme imagem abaixo. 
+Ao lado possui o campo "Expiração", este campo significa o dia que irá expirar o acesso do prestador ao aplicativo, não podendo mais receber solicitações até que realize o pagamento.
+- *ATENÇÃO*: Quando foi definido pela primeira vez no perfil do prestador, o dia que irá aparecer será o mesmo, pois o prestador precisará pagar antes para poder acessar.
+
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/b62b0da6-f0b8-4a57-b673-1b556ca4769f)
