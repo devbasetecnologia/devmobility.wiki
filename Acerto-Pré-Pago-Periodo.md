@@ -9,8 +9,8 @@ Além dos tipos de acertos "Pós-Pago" e "Pré-Pago - Crédito", também é poss
 Essa funcionalidade permite aos motoristas (e administradores) escolherem opções de pagamento semanais, quinzenais ou mensais para utilizar o aplicativo. Popularmente conhecido por "Mensalidade", porém é possível escolher outros tipos de periodicidade do acerto de pagamento do prestador (diário, semanal, etc).  
 Essa opção facilita o planejamento financeiro e oferece mais controle sobre os ganhos.   
 
-**Pré-Pago "Período"**: Com este tipo de acerto os prestadores poderão pagar um valor para poder utilizar o aplicativo durante o periodo que esta configurado. Cada periodo terá uma quantidade de dias e valor necessário a ser pago, de acordo com a configuração.
-- *Exemplo*: Caso o Prestador esteja com o periodo definido como "Semanal" (7 dias) o prestador primeiramente terá que realizar o pagamento referente a este periodo para poder começar a utilizar o aplicativo. Após estes 7 dias, o prestador será bloqueado, tendo que realizar a renovação para voltar a realizar corridas.
+***Pré-Pago "Período"***: Com este tipo de acerto os prestadores poderão pagar um valor para poder utilizar o aplicativo durante o periodo que esta configurado. Cada periodo terá uma quantidade de dias e valor necessário a ser pago, de acordo com a configuração.
+- **Exemplo**: Caso o Prestador esteja com o periodo definido como "Semanal" (7 dias) o prestador primeiramente terá que realizar o pagamento referente a este periodo para poder começar a utilizar o aplicativo. Após estes 7 dias, o prestador será bloqueado, tendo que realizar a renovação para voltar a realizar corridas.
 - ***ATENÇÃO!!***: Caso o Prestador esteja configurado com este tipo de acerto, TODAS as solicitações que ele realizar NÃO será cobrado nenhum valor de REPASSE. Ou seja, TODO o valor será direcionado para o prestador.
 
 # **Configurar o Acerto Pré-Pago "Período"**  
@@ -30,8 +30,8 @@ Ao editar a periodicidade você poderá alterar as informações do periodo corr
 
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/4b016ea7-f1e5-4c9f-9a90-0ce3221e78a7)
 
-- *Descrição* (1): A descrição do Periodo, para identificação do administrador.
+- **Descrição** (1): A descrição do Periodo, para identificação do administrador.
 
-- *Quantidade Dias* (2): É definido os dias que o prestador poderá ter acesso ao aplicativo ao realizar o pagamento. Após estes dias será suspenso, tendo que realizar o pagamento novamente.
+- **Quantidade Dias** (2): É definido os dias que o prestador poderá ter acesso ao aplicativo ao realizar o pagamento. Após estes dias será suspenso, tendo que realizar o pagamento novamente.
 
-- *Valor* (3): É definido o valor que o prestador terá que pagar para ser ativo novamente na plataforma.
+- **Valor** (3): É definido o valor que o prestador terá que pagar para ser ativo novamente na plataforma.
