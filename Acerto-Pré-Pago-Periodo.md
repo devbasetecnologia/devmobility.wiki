@@ -66,3 +66,14 @@ Ao lado possui o campo "Expiração", este campo significa o dia que irá expira
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/4c6c6170-4367-4ef6-86db-3370c9ffa6bc)
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/36cf63bf-1cff-43e5-955a-289206c71e7a)
  
+4º Após realizar a compra de um período o prestador poderá voltar para aba "mapa" e ficar online para receber solicitações.
+
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/10f229b1-1302-4fcd-a1a9-55bda8815aae)
+
+Caso o prestador volte ao menu "Financeiro" do aplicativo, poderá verificar que o dia de encerramento do período foi alterado. Assim como dentro do perfil do prestador na plataforma.
+
+Aplicativo:
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/94c8163c-5a41-454c-97d4-fa6c4cf65998)
+
+Plataforma:
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/476a4e4f-4400-4aa7-b982-45eae787d2e4)
