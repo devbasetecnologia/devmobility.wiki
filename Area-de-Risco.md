@@ -18,15 +18,15 @@ Após clicar em "nova área de risco", será apresentado alguns campos necessár
 
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/97590593-ee6f-41c1-9505-7eebb29d2769)  
 
-1- **Descrição**:  
+1- **Descrição**: Defina o nome para área de risco.  
 
-2- **Ativo**:  
+2- **Ativo**: Marque essa opção para deixar a área criada ativa. Se deixar desmarcado, a área não será apresentada quando ocorrer uma solicitação nela (veja mais abaixo como é informado no app do prestador, caso ela esteja ativa no endereço).    
 
-3- **"Hora do início e Fim"**:  
+3- **"Hora do início e Fim"**: Defina aqui um horário de início e fim, para que a área de risco seja informada ao prestador. Se quiser que seja avisada o tempo todo, defina conforme está na imagem (Início "00:00 hrs" e Fim "23:59").   
 
-4- **Vincular Serviço por Região e Área de risco**:  
+4- **Vincular Serviço por Região e Área de risco**: Escolha a Filial, Região e o Serviço por Região que essa área de risco deve ser considerada.  
 
-5- **Incluir**:  
+5- **Incluir**: Após definir a Filia/Região/Serviço, basta clicar em "Incluir", para que ele seja considerado nas solicitações desse serviço. É possível adicionar outros serviços e também outras Filiais e Regiões para considerar nessa mesma área de risco, basta repetir o "passo 4" e clicar em "Incluir" novamente a cada serviço que escolher.  
 
 
 
