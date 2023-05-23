@@ -1,3 +1,8 @@
+- [Configuração](#responsabilidades-do-cliente)  
+- [Desenhando a área no mapa](#responsabilidades-do-cliente)
+- [Vídeo exemplificando](#responsabilidades-do-cliente)  
+- [App do Prestador](#responsabilidades-do-cliente)
+
 ## Alertas de Áreas de Risco para Motoristas   
 
 (AINDA EM DESENVOLVIMENTO)  
