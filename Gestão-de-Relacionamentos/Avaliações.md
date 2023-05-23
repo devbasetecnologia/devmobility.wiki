@@ -2,7 +2,7 @@
   * [**Editar as Avaliações**](#editar-as-avaliações)
   * [**Excluir as Avaliações**](#excluir-as-avaliações)
   * [**Desabilitar a Obrigatoriedade**](#desabilitar-a-obrigatoriedade)
-  * [**Desabilitar a Obrigatoriedade**](#desabilitar-a-obrigatoriedade)
+  * [**Alterar Exibição no Aplicativo do Prestador/Cliente**](#alterar-exibição-no-aplicativo-do-prestador/cliente)
 
 # **Avaliações**
 
