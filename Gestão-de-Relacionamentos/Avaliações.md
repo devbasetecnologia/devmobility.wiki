@@ -12,7 +12,7 @@ Para verificar as avaliações dos passageiros e prestadores, acesse o menu "Rel
 Foram adicionadas novas funcionalidades na tela Avaliações: agora é possível editar o comentário e/ou nota registrado em uma avaliação. Também é possível fazer a completa remoção de uma avaliação.
 
 Para editar um comentário e/ou nota, primeiro deve-se identificar a solicitação a ser alterada na GRID e, em seguida, acionar o ícone de edição exibido na última coluna à direta:
-<img src="./.attachments/image-0af41284-9f02-44d0-aeeb-a741a383aa03.png">
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/3f1be6aa-286e-4c6c-b99e-87bfaa0234cb)
 
 
 Será exibida uma outra tela com os dados da avaliação, sendo possível fazer alterações nos campos **Nota** e **Comentário**.
