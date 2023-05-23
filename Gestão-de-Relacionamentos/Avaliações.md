@@ -51,8 +51,16 @@ Foram adicionadas novas funcionalidades na tela Avaliações: agora é possível
 
 Não é possível retirar a opção de avaliação, só é possível desabilitar a obrigatoriedade.
 
--Você desabilita a obrigatoriedade em *Menu > Configurações > Sistema*
+-Você desabilita a obrigatoriedade no menu *Configurações > Sistema*
 
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/67581252-f759-41da-bf8f-55620a88151c)
 
+# **Alterar Exibição no Aplicativo do Prestador/Cliente**
 
+O administrador poderá alterar a forma que será apresentado a avaliação no aplicativo do prestador ou cliente, podendo definir de forma diferente para cada aplicativo. No menu *Configurações > Sistema* no campo "Visibilidade das Avaliações no Aplicativo" poderá ser definido 3 opções.
+
+- **Esconder Tudo**: Fará com que os comentários e as notas não apareça no aplicativo do prestador ou cliente.
+
+- **Exibir somente as notas**: Fará com que apareça somente as notas no aplicativo do prestador ou cliente, comentário não ficaram visíveis (apenas para o administrador).
+
+- **Exibir Tudo**: Fará com que seja apresentado tanto os comentários quanto as notas no aplicativo do prestador ou cliente.
