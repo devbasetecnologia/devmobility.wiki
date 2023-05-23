@@ -1,6 +1,7 @@
 - [**Avaliações**](#avaliações)
   * [**Editar as Avaliações**](#editar-as-avaliações)
   * [**Excluir as Avaliações**](#excluir-as-avaliações)
+  * [**Desabilitar a Obrigatoriedade**](#desabilitar-a-obrigatoriedade)
 
 # **Avaliações**
 
@@ -46,7 +47,7 @@ Foram adicionadas novas funcionalidades na tela Avaliações: agora é possível
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/df9ae7e1-1394-40a7-b798-8cb71cfa87d2)
 
 
-# *Desabilitar a obrigatoriedade*
+# **Desabilitar a Obrigatoriedade**
 
 Não é possível retirar a opção de avaliação, só é possível desabilitar a obrigatoriedade.
 
