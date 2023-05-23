@@ -34,10 +34,6 @@
 - Gravação de País no cadastro de Cliente;
 - Configuração da visibilidade das Avaliações no Aplicativo;
 
-
-## **Painel Web: Administrador do Sistema**
-
-
 # **-Versão 6.0.*** 
 
 ### **Novidades nesta versão - App prestador, App cliente e Painel Web:**
