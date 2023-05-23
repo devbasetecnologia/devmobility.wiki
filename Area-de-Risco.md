@@ -1,7 +1,7 @@
 - [Configuração](#configuração-na-plataforma)  
 - [Desenhando a área no mapa](#desenhando-a-área-no-mapa)
 - [Vídeo exemplificando](#exemplificando)  
-- [App do Prestador](#responsabilidades-do-cliente)
+- [App do Prestador](#app-do-prestador)
 
 ## Alertas de Áreas de Risco para Motoristas   
 
