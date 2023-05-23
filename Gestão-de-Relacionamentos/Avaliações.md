@@ -3,9 +3,9 @@
 
 # **Avaliações**
 
-Para verificar as avaliações dos passageiros e prestadores, acesse o menu "Gestão de Relacionamentos > Avaliações": 
+Para verificar as avaliações dos passageiros e prestadores, acesse o menu "Relacionamentos > Avaliações": 
 
-<img src="./.attachments/image-65a7898c-7d06-4430-897a-1a98e7c919ef.png" width="200">
+https://github.com/devbasetecnologia/devmobility/wiki/Avaliações
 
 ## **Alterar ou Remover Comentários e Notas**
 
