@@ -5,8 +5,7 @@
   * [**Carros apresentados no Mapa do cliente**](#carros-apresentados-no-mapa-do-cliente)
   * [**Parâmetros para aplicar a Taxa de Cancelamento**](#parâmetros-para-aplicar-a-taxa-de-cancelamento)
   * [**Valores Gorjeta**](#valores-gorjeta)
-
-
+  * [**Visibilidade das Avaliações no Aplicativo**](#visibilidade-das-avaliações-no-aplicativo)
   * [**Checks diversos**](#checks-diversos)
     + [**Fluxo de consulta na abertura dos aplicativos (Splash)**](#fluxo-de-consulta-na-abertura-dos-aplicativos-splash)
 
