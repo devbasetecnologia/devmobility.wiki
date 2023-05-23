@@ -6,7 +6,13 @@
 ## Alertas de Áreas de Risco para Motoristas   
 
 Trata-se da funcionalidade de demarcação de áreas de risco no mapa, onde o administrador do sistema pode destacar locais com histórico de segurança duvidosa.   
-Isso permite que os motoristas sejam avisados quando uma viagem tiver origem ou destino em uma dessas áreas, proporcionando uma camada extra de segurança.   Esse recurso, ajuda garantir tranquilidade para os motoristas em todos os trajetos.    
+Isso permite que os motoristas sejam avisados quando uma viagem tiver origem ou destino em uma dessas áreas, proporcionando uma camada extra de segurança.   Esse recurso, ajuda garantir tranquilidade para os motoristas em todos os trajetos.   
+
+### **ATENÇÃO:**
+- A(s) Área(s) de risco, deve(m) ser **definida(s) manualmente pelo administrador** da plataforma. 
+- Essa área **NÃO é definida automaticamente pelo sistema.**  
+- As áreas configuradas são **somente informativas**, para que os motoristas tenham ciência sobre o endereço.
+- Caso tenha áreas de risco configuradas, elas **NÃO interferem no envio de chamadas**, e NEM nos valores aplicados na solicitação. São meramente informativas.  
 
 ## Configuração na Plataforma    
 
