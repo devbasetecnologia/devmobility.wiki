@@ -2,6 +2,7 @@
   * [**Editar as Avaliações**](#editar-as-avaliações)
   * [**Excluir as Avaliações**](#excluir-as-avaliações)
   * [**Desabilitar a Obrigatoriedade**](#desabilitar-a-obrigatoriedade)
+  * [**Desabilitar a Obrigatoriedade**](#desabilitar-a-obrigatoriedade)
 
 # **Avaliações**
 
