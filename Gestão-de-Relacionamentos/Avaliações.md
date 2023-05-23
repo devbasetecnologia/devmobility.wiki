@@ -5,7 +5,7 @@
 
 Para verificar as avaliações dos passageiros e prestadores, acesse o menu "Relacionamentos > Avaliações": 
 
-https://github.com/devbasetecnologia/devmobility/wiki/Avaliações
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/8a578e22-ab2b-426a-b974-a3daa8e00b36)
 
 ## **Alterar ou Remover Comentários e Notas**
 
