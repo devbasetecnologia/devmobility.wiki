@@ -1,4 +1,4 @@
-- [Configuração](#responsabilidades-do-cliente)  
+- [Configuração](#configuração-na-plataforma)  
 - [Desenhando a área no mapa](#responsabilidades-do-cliente)
 - [Vídeo exemplificando](#responsabilidades-do-cliente)  
 - [App do Prestador](#responsabilidades-do-cliente)
