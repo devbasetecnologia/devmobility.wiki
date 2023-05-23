@@ -52,7 +52,8 @@ Por fim, após terminar de desenhar a área no mapa, basta clicar em "Gravar" pa
 3- **Voltar**: Clique aqui caso queira "desfazer" ou "cancelar" as alterações realizadas nessa configuração.  
 
 
-### Abaixo segue um vídeo mostrando os passos para auxiliar nessa configuração e como "arrastar" ou "apagar" os pontos no mapa.
+### Exemplificando  
+**Abaixo segue um vídeo mostrando os passos para auxiliar nessa configuração e como "arrastar" ou "apagar" os pontos no mapa.**
 
 - Aqui é como criar uma área, definir nome, ativar, definir horários e serviços:  
 
