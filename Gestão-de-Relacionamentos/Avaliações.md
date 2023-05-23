@@ -1,5 +1,6 @@
 - [**Avaliações**](#avaliações)
-  * [**Alterar ou Remover Comentários e Notas**](#alterar-ou-remover-comentários-e-notas)
+  * [**Editar as Avaliações**](#editar-as-avaliações)
+  * [**Excluir as Avaliações**](#excluir-as-avaliações)
 
 # **Avaliações**
 
@@ -7,7 +8,7 @@ Para verificar as avaliações dos passageiros e prestadores, acesse o menu "Rel
 
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/8a578e22-ab2b-426a-b974-a3daa8e00b36)
 
-## **Alterar ou Remover Comentários e Notas**
+## **Editar as Avaliações**
 
 Foram adicionadas novas funcionalidades na tela Avaliações: agora é possível editar o comentário e/ou nota registrado em uma avaliação. Também é possível fazer a completa remoção de uma avaliação.
 
@@ -18,7 +19,6 @@ Foram adicionadas novas funcionalidades na tela Avaliações: agora é possível
 1º Para editar um comentário e/ou nota, primeiro deve-se identificar a solicitação a ser alterada na GRID e, em seguida, acionar o ícone de edição exibido na última coluna à direta:
 
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/3f1be6aa-286e-4c6c-b99e-87bfaa0234cb)
-
 
 2º Será exibida uma outra tela com os dados da avaliação, sendo possível fazer alterações nos campos **Nota** e **Comentário**.
 
@@ -34,15 +34,18 @@ Foram adicionadas novas funcionalidades na tela Avaliações: agora é possível
 
 - **OBS 2**: Importante destacar que qualquer alteração feita na Nota será refletida imediatamente na nota média (do prestador ou do passageiro) exibida no aplicativo.
 
-Caso desejar remover por completo uma avaliação, o usuário deve acionar o ícone de remoção:
+# **Excluir as Avaliações**
+
+1º Caso desejar remover por completo uma avaliação, o usuário deve acionar o ícone de remoção:
 
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/c687be59-7eb9-43ce-8e1c-cb5ff251e217)
 
-Em seguida, será exibida uma confirmação para a exclusão:
-<img src="./.attachments/image-2116ea47-fa1f-4cec-a06e-199454ea4247.png">
+2º Em seguida, será exibida uma confirmação para a exclusão:
 
-Clicando no botão Confirmar, o registro será excluído e a Nota Média (do prestador ou do passageiro) será atualizada. Uma mensagem de confirmação será exibida:
-<img src="./.attachments/image-05660840-f357-4e22-9cb4-0e04228a4875.png">
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/73e4e844-6d43-424e-9faa-ab02d95664a5)
+
+3º Clicando no botão Confirmar, o registro será excluído e a Nota Média (do prestador ou do passageiro) será atualizada. Uma mensagem de confirmação será exibida:
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/df9ae7e1-1394-40a7-b798-8cb71cfa87d2)
 
 
 
