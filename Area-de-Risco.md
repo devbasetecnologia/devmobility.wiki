@@ -40,6 +40,9 @@ Por padrão, o sistema já apresenta um "triangulo" (os 3 pontos mínimos para d
 Abaixo segue um vídeo mostrando os passos para auxiliar nessa configuração e como "arrastar" ou "apagar" os pontos no mapa:  
 
 
+![Area risco 1](https://github.com/devbasetecnologia/devmobility/assets/73498763/b16d638f-9f3d-4f1b-a1f2-4c40b1b62373)
+  
+
 
 
 
