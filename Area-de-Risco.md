@@ -1,5 +1,5 @@
 - [Configuração](#configuração-na-plataforma)  
-- [Desenhando a área no mapa](#responsabilidades-do-cliente)
+- [Desenhando a área no mapa](#desenhando-a-área-no-mapa)
 - [Vídeo exemplificando](#responsabilidades-do-cliente)  
 - [App do Prestador](#responsabilidades-do-cliente)
 
