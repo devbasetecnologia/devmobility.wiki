@@ -59,6 +59,8 @@ Não é possível retirar a opção de avaliação, só é possível desabilitar
 
 O administrador poderá alterar a forma que será apresentado a avaliação no aplicativo do prestador ou cliente, podendo definir de forma diferente para cada aplicativo. No menu *Configurações > Sistema* no campo "Visibilidade das Avaliações no Aplicativo" poderá ser definido 3 opções.
 
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/8f6def08-dd69-45bd-b6bf-9c38f9ef9c8e)
+
 - **Esconder Tudo**: Fará com que os comentários e as notas não apareça no aplicativo do prestador ou cliente.
 
 - **Exibir somente as notas**: Fará com que apareça somente as notas no aplicativo do prestador ou cliente, comentário não ficaram visíveis (apenas para o administrador).
