@@ -64,6 +64,6 @@ O administrador poderá alterar a forma que será apresentado a avaliação no a
 
 - **Esconder Tudo**: Fará com que os comentários e as notas não apareça no aplicativo do prestador ou cliente.
 
-- **Exibir somente as notas**: Fará com que apareça somente as notas no aplicativo do prestador ou cliente, comentário não ficaram visíveis (apenas para o administrador).
+- **Exibir somente as notas**: Fará com que apareça somente as notas no aplicativo do prestador ou cliente, comentários não ficarão visíveis (apenas para o administrador).
 
 - **Exibir Tudo**: Fará com que seja apresentado tanto os comentários quanto as notas no aplicativo do prestador ou cliente.
