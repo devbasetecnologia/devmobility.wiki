@@ -22,7 +22,11 @@ Foram adicionadas novas funcionalidades na tela Avaliações: agora é possível
 
 2º Será exibida uma outra tela com os dados da avaliação, sendo possível fazer alterações nos campos **Nota** e **Comentário**.
 
-<img src="./.attachments/image-a98a6dde-f019-43b2-9c6b-1e66f242c93f.png">
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/15d3d846-31b9-449d-acb8-d171cedf223a)
+
+- **Nota**: É mostrado a nota que o Cliente/Prestador incluiu, podendo ser editado pelo administrador caso desejar.
+
+- **Comentário**: É mostrado o comentário que o Cliente/Prestador fez, podendo ser editado pelo administrador caso desejar.
 
 3º Após efetuar a edição desejada, finaliza-se o processo clicando no botão “Gravar”.
 
