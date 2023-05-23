@@ -155,6 +155,7 @@ Dessa forma que irá aparecer na tela do cliente:
 ## **Visibilidade das Avaliações no Aplicativo**
 
 O administrador poderá alterar a forma que será apresentado a avaliação no aplicativo do prestador ou cliente, podendo definir de forma diferente para cada aplicativo. Dentre as opções poderá escolher entre: "Esconder Tudo", "Exibir somente as notas" ou "Exibir Tudo"
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/d9244044-1a27-41dd-8674-1d0aa275a65e)
 
 Para mais detalhes verifique na wiki de "Avaliações" ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Avaliações#alterar-exibição-no-aplicativo-do-prestadorcliente));
 
