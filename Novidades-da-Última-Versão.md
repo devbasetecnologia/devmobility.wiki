@@ -32,6 +32,7 @@
   Remover um tipo de Pagamento de todos os prestadores;  
 - Integração com a versão 7 da API Here;
 - Gravação de País no cadastro de Cliente;
+- Configuração da visibilidade das Avaliações no Aplicativo;
 
 
 ## **Painel Web: Administrador do Sistema**
