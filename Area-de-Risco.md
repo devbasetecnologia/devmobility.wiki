@@ -35,9 +35,19 @@ Por padrão, o sistema já apresenta um "triangulo" (os 3 pontos mínimos para d
 
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/20500a41-55d3-4a24-b8a7-2f68057e0219)  
 
+Por fim, após terminar de desenhar a área no mapa, basta clicar em "Gravar" para salvar a área desejada.  
+
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/79ee7c12-24bb-4756-945e-e12a26f897c9)
+  
+
+1- **Gravar**: Após definir todos os campos, e fazer o desenho da área de risco, basta clicar em Gravar para salvar as alterações.  
+
+2- **Reposicionar**: Esse botão, como o nome já sugere, serve para reposicionar os pontos no mapa, ou seja, desfazer o que o admin já tenha alterado, voltando os pontos (o desenho) ao formato padrão de quando a tela é acessada.  
+
+3- **Voltar**: Clique aqui caso queira "desfazer" ou "cancelar" as alterações realizadas nessa configuração.  
 
 
-Abaixo segue um vídeo mostrando os passos para auxiliar nessa configuração e como "arrastar" ou "apagar" os pontos no mapa.
+### Abaixo segue um vídeo mostrando os passos para auxiliar nessa configuração e como "arrastar" ou "apagar" os pontos no mapa.
 
 - Aqui é como criar uma área, definir nome, ativar, definir horários e serviços:  
 
