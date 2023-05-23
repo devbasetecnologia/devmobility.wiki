@@ -66,8 +66,8 @@ Ao lado de cada endereço, será apresentado um ícone de "atenção" em vermelh
 
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/15522efc-fc7f-4b1e-b347-8d2ed39a0110)  
 
-Isso é a única coisa que muda se o endereço for definido a uma área de risco pelo administrador da plataforma.  
-Nada mais é alterado.  
+- Isso é a única coisa que muda se o endereço for definido a uma área de risco pelo administrador da plataforma.  
+**Nada mais é alterado.**  
  
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/1b2420dc-3e16-46b8-b82d-da996dbf74b0)
 
