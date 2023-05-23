@@ -26,6 +26,7 @@ Foram adicionadas novas funcionalidades na tela Avaliações: agora é possível
 
 - **Comentário**: É mostrado o comentário que o Cliente/Prestador fez, podendo ser editado pelo administrador caso desejar.
 
+
 3º Após efetuar a edição desejada, finaliza-se o processo clicando no botão “Gravar”.
 
 - **OBS 1**: O botão Cancelar descarta quaisquer alterações realizadas e retorna a navegação para a tela de consulta à avaliações.
@@ -45,15 +46,12 @@ Foram adicionadas novas funcionalidades na tela Avaliações: agora é possível
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/df9ae7e1-1394-40a7-b798-8cb71cfa87d2)
 
 
-
-
-#Desabilitar a obrigatoriedade 
-
+# *Desabilitar a obrigatoriedade*
 
 Não é possível retirar a opção de avaliação, só é possível desabilitar a obrigatoriedade.
 
 -Você desabilita a obrigatoriedade em *Menu > Configurações > Sistema*
 
-![image](https://user-images.githubusercontent.com/73498763/170568012-d33d0d9c-e15a-43ab-90d6-a5873ca5982c.png)
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/67581252-f759-41da-bf8f-55620a88151c)
 
 
