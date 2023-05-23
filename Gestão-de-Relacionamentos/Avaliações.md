@@ -11,23 +11,28 @@ Para verificar as avaliações dos passageiros e prestadores, acesse o menu "Rel
 
 Foram adicionadas novas funcionalidades na tela Avaliações: agora é possível editar o comentário e/ou nota registrado em uma avaliação. Também é possível fazer a completa remoção de uma avaliação.
 
-Para editar um comentário e/ou nota, primeiro deve-se identificar a solicitação a ser alterada na GRID e, em seguida, acionar o ícone de edição exibido na última coluna à direta:
+- **PC**: Avaliação do Prestador (P) para o Cliente (C), ou seja, está avaliação o Prestador quem realizou.
+
+- **CP**: Avaliação do Cliente (C) para o Prestador (P), ou seja, está avaliação o Cliente quem realizou.
+
+1º Para editar um comentário e/ou nota, primeiro deve-se identificar a solicitação a ser alterada na GRID e, em seguida, acionar o ícone de edição exibido na última coluna à direta:
+
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/3f1be6aa-286e-4c6c-b99e-87bfaa0234cb)
 
 
-Será exibida uma outra tela com os dados da avaliação, sendo possível fazer alterações nos campos **Nota** e **Comentário**.
+2º Será exibida uma outra tela com os dados da avaliação, sendo possível fazer alterações nos campos **Nota** e **Comentário**.
 
 <img src="./.attachments/image-a98a6dde-f019-43b2-9c6b-1e66f242c93f.png">
 
-Após efetuar a edição desejada, finaliza-se o processo clicando no botão “Gravar”.
+3º Após efetuar a edição desejada, finaliza-se o processo clicando no botão “Gravar”.
 
-O botão Cancelar descarta quaisquer alterações realizadas e retorna a navegação para a tela de consulta à avaliações.
+- **OBS 1**: O botão Cancelar descarta quaisquer alterações realizadas e retorna a navegação para a tela de consulta à avaliações.
 
-Importante destacar que qualquer alteração feita na Nota será refletida imediatamente na nota média (do prestador ou do passageiro) exibida no aplicativo.
+- **OBS 2**: Importante destacar que qualquer alteração feita na Nota será refletida imediatamente na nota média (do prestador ou do passageiro) exibida no aplicativo.
 
-Para efetuar a remoção por completo de uma avaliação, o usuário deve acionar o ícone de remoção:
+Caso desejar remover por completo uma avaliação, o usuário deve acionar o ícone de remoção:
 
-<img src="./.attachments/image-6846d5b2-28fa-4a36-9a38-7bca8a0bcb5f.png">
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/c687be59-7eb9-43ce-8e1c-cb5ff251e217)
 
 Em seguida, será exibida uma confirmação para a exclusão:
 <img src="./.attachments/image-2116ea47-fa1f-4cec-a06e-199454ea4247.png">
