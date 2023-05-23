@@ -37,13 +37,16 @@ Por padrão, o sistema já apresenta um "triangulo" (os 3 pontos mínimos para d
 
 
 
-Abaixo segue um vídeo mostrando os passos para auxiliar nessa configuração e como "arrastar" ou "apagar" os pontos no mapa:  
+Abaixo segue um vídeo mostrando os passos para auxiliar nessa configuração e como "arrastar" ou "apagar" os pontos no mapa.
 
+- Aqui é como criar uma área, definir nome, ativar, definir horários e serviços:  
 
 ![Area risco 1](https://github.com/devbasetecnologia/devmobility/assets/73498763/b16d638f-9f3d-4f1b-a1f2-4c40b1b62373)
   
+- Após fazer os passos acima, basta "desenhar" a área no mapa, apenas arrastando as bolinhas. Note que conforme arrasta o ponto (bolinha), são gerados outros pontos para conseguir definir melhor a região desejada. Clicando com o botão direito do mouse, é possível EXCLUIR um ponto (uma bolinha) para redesenhar se necessário. Por fim, basta clicar em "Gravar" para salvar a área de risco.  
+ Veja o video abaixo para ajudar na compreensão.  
 
-
+![Area risco 2](https://github.com/devbasetecnologia/devmobility/assets/73498763/3843cd52-dd3a-4689-970f-63b1faf3e728)  
 
 
 ## App do Prestador  
