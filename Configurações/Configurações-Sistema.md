@@ -5,6 +5,8 @@
   * [**Carros apresentados no Mapa do cliente**](#carros-apresentados-no-mapa-do-cliente)
   * [**Parâmetros para aplicar a Taxa de Cancelamento**](#parâmetros-para-aplicar-a-taxa-de-cancelamento)
   * [**Valores Gorjeta**](#valores-gorjeta)
+
+
   * [**Checks diversos**](#checks-diversos)
     + [**Fluxo de consulta na abertura dos aplicativos (Splash)**](#fluxo-de-consulta-na-abertura-dos-aplicativos-splash)
 
@@ -150,6 +152,12 @@ Neste campo é possível pré-definir até 4 valores que irão aparecer para o c
 Dessa forma que irá aparecer na tela do cliente:
 
 ![image](https://user-images.githubusercontent.com/73498763/207427544-6f05345f-4baf-49f7-a5be-124f70d8b1f9.png)  
+
+## **Visibilidade das Avaliações no Aplicativo**
+
+O administrador poderá alterar a forma que será apresentado a avaliação no aplicativo do prestador ou cliente, podendo definir de forma diferente para cada aplicativo. Dentre as opções poderá escolher entre: "Esconder Tudo", "Exibir somente as notas" ou "Exibir Tudo"
+
+Para mais detalhes verifique na wiki de "Avaliações" ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Avaliações#alterar-exibição-no-aplicativo-do-prestadorcliente));
 
 ## **Checks diversos**
 
