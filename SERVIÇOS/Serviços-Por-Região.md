@@ -292,12 +292,12 @@ Caso o motorista cancele uma solicitação e esteja próximo do endereço de ori
 
 28.	**Recalcular para Valor Menor que o Estimado**: Se esse indicador for marcado, o sistema irá ignorar o Valor da corrida que foi estimado inicialmente na tela do app do passageiro, e recalculará "para baixo" caso a distancia e tempo "reais" da corrida, sejam menores do que foi estimado para o cliente.   
 **O valor da tarifa mínima ainda será considerado**, ou seja, o valor da corrida nunca será menor que o valor definido no campo "tarifa mínima".
+- **ATENÇÃO**: Caso a solicitação tenha dado alguma falha no GPS, apresentando a imagem abaixo, como segurança a distancia que será considerada será a estimada.
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/78df9eeb-38d3-4367-8426-254ebd8acef2)
 
 ### Exemplos:   
 - **Se o indicador estiver "Desmarcado"** - Caso seja estimado 10 Km e o passageiro percorrer apenas 5 Km, o sistema irá cobrar os 10 Km.  
 - **Se o indicador for "Marcado"** -  Caso seja estimado 10 Km e o passageiro percorrer apenas 5 Km, o sistema irá ignorar o valor estimado, e recalculará com a Kilometragem que foi efetivamente percorrida (nesse caso apenas 5 Km). Lembrando que o valor da tarifa mínima sempre será considerado, ou seja, se o valor real percorrido ficar com um valor "abaixo" da tarifa minima, o sistema irá considerar o valor da tarifa mínima (e não o realizado).
-- **ATENÇÃO**: Caso a solicitação tenha dado alguma falha no GPS, apresentando a imagem abaixo, como segurança a distancia que será considerada será a estimada.
-![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/78df9eeb-38d3-4367-8426-254ebd8acef2)
 
 
 ## **Outros Dados**
