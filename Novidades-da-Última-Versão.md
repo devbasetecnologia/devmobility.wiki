@@ -29,13 +29,13 @@ Sugerimos verificar se já estão disponíveis na loja antes de utilizar essas n
   - Não exibir avaliações;   
   - Exibir avaliações (apenas a nota);   
   - Exibir avaliações (nota e comentário);  
-  - ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Avalia%C3%A7%C3%B5es));  
+  - ([Clique aqui para mais orientações sobre avaliações](https://github.com/devbasetecnologia/devmobility/wiki/Avalia%C3%A7%C3%B5es));  
 - Pix - histórico;
 - Funções em Lote:  
   Aprovar um tipo de Pagamento para todos os prestadores;  
   Remover um tipo de Pagamento de todos os prestadores;  
 - Integração com a versão 7 da API Here;
-- Configuração da visibilidade das Avaliações no Aplicativo;
+
 
 # **-Versão 6.0.*** 
 
