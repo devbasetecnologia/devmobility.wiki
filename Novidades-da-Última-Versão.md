@@ -13,6 +13,9 @@
 
 # **-Versão 7.0.***     
 
+**Atenção: Algumas funções abaixo apenas funcionarão após os apps estarem atualizados com a ultima versão na loja (acima da 7.0)**  
+Sugerimos verificar se já estão disponíveis na loja antes de utilizar essas novas funções.  
+
 ### **Novidades nesta versão - App prestador, App cliente e Painel Web:**
 - Correções gerais e Melhorias de performance;
 - Acerto de motoristas no formato pré-pago para a compra de períodos (diários, semanais, quinzenais, mensais, etc - configuráveis) ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Acerto-Pr%C3%A9-Pago-Periodo));
