@@ -34,7 +34,25 @@ Sugerimos verificar se já estão disponíveis na loja antes de utilizar essas n
 - Funções em Lote:  
   Aprovar um tipo de Pagamento para todos os prestadores;  
   Remover um tipo de Pagamento de todos os prestadores;  
-- Integração com a versão 7 da API Here;
+- Integração com a versão 7 da API Here;  
+
+
+# **-Versão 6.1.***
+
+### **Novidades nesta versão - App prestador, App cliente e Painel Web:**
+- Correções gerais e Melhorias de performance;
+
+## **Painel Web: Administrador do Sistema**
+- Audio no Chat ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/%C3%81udio-no-chat));  
+- Permitir pagamento com saldo parcial ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Pagamento-com-saldo-parcial));
+- Configuração e premiação de Cashback ([Veja mais orientações em "Serviço por região"](https://github.com/devbasetecnologia/devmobility/wiki/Servi%C3%A7os-Por-Regi%C3%A3o#cashback));
+- Relatório de gorjetas em Menu > Relatórios > Geração Excel - ID 40;
+- Finalização da funcionalidade de Chamada em espera (quando cliente solicitar parada, motorista pode colocar a chamada em espera, sendo possível configurar cobrança adicional) ([Veja mais orientações em "Serviço por região"](https://github.com/devbasetecnologia/devmobility/wiki/Servi%C3%A7os-Por-Regi%C3%A3o#parametros-para-c%C3%A1lculo-de-espera));  
+
+## **App Cliente e Prestador**
+- Finalização da funcionalidade de Chamada em espera (quando cliente solicitar parada, motorista pode colocar a chamada em espera, sendo possível configurar cobrança adicional) ([Veja mais orientações em "Serviço por região"](https://github.com/devbasetecnologia/devmobility/wiki/Servi%C3%A7os-Por-Regi%C3%A3o#parametros-para-c%C3%A1lculo-de-espera));
+- Gorjeta para o motorista ([Veja mais orientações em "Serviço por região"](https://github.com/devbasetecnologia/devmobility/wiki/Servi%C3%A7os-Por-Regi%C3%A3o#gravar-servi%C3%A7o-por-regi%C3%A3o));
+
 
 
 # **-Versão 6.0.*** 
