@@ -45,7 +45,7 @@ Após selecionar os filtros, clique em "Listar Cadastros" para visualizar os per
 
 6 - **Tipo Pagamento e Status Pagamento**: Nesses campos é possível filtrar pelo Tipo de pagamento da solicitação (Ex. Cartão de crédito, dinheiro, saldo) e também o STATUS do pagamento (Ex.: Pago, Autorizado, Anulado).  
 
-7 - **Valor Pagamento ("De" e "Até")**: Defina aqui o Valor de pagamento mínimo de solicitações (De) e o Valor máximo (Até) das solicitações realizadas pelo cliente/prestador durante o período escolhido.  
+7 - **Valor Pagamento ("De" e "Até")**: Defina nestes campos o valor mínimo e o valor máximo que os prestadores/clientes realizaram, dentro do filtro que selecionou. **Este valor é a somatória total das corridas**, ou seja, se for definido um período de 10 dias por exemplo, será feito a somatória do valor de todas as solicitações nesse período, para apresentar ou não no relatório.  
 
 8 - **Avaliação ("De" e "Até")**: Nota de avaliação mínima (DE) e máxima (Até) do cliente/prestador.
 
