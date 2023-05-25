@@ -26,9 +26,10 @@ Sugerimos verificar se já estão disponíveis na loja antes de utilizar essas n
 - Inclusão de GetEmpresas na API Externa;
 - Relatório de empresas;
 - Configuração de exibição de avaliações de clientes e prestadores, sendo:    
-  Não exibir avaliações;   
-  Exibir avaliações (apenas a nota);   
-  Exibir avaliações (nota e comentário);
+  - Não exibir avaliações;   
+  - Exibir avaliações (apenas a nota);   
+  - Exibir avaliações (nota e comentário);  
+  - ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Avalia%C3%A7%C3%B5es));  
 - Pix - histórico;
 - Funções em Lote:  
   Aprovar um tipo de Pagamento para todos os prestadores;  
