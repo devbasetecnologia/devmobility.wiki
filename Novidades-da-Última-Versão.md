@@ -14,7 +14,8 @@
 # **-Versão 7.0.***     
 
 **Atenção:**  
-***Algumas funções abaixo apenas funcionarão após os apps estarem atualizados com a ultima versão na loja (acima da 7.0).***  
+***Algumas funções abaixo apenas funcionarão após os apps estarem atualizados com a última versão na loja.***    
+(Versão dos apps precisam estar com a versão 7.0 em diante).  
 Sugerimos verificar se já estão disponíveis na loja antes de utilizar essas novas funções.  
 
 ### **Novidades nesta versão - App prestador, App cliente e Painel Web:**
