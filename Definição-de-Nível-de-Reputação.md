@@ -7,7 +7,7 @@ Dessa forma, o administrador da plataforma pode ter uma rede de usuários mais c
 
 ### **ATENÇÃO:**
 - O nível de reputação de cada usuário, deve ser **definido manualmente pelo administrador** da plataforma. 
-- Esse nível **NÃO é definido automaticamente pelo sistema.**  
+- Esse nível **NÃO é definido automaticamente pelo sistema,** ou seja, o sistema nunca irá mudar o nível de um usuário, mesmo que a nota dele aumente ou diminua.    
 - A definição dos níveis é **somente informativa**, para que os clientes e os motoristas verifiquem reputação um do outro.
 - O nível de reputação, **não interfere no envio de chamadas**, e nem nos valores aplicados na solicitação. 
 
