@@ -4,7 +4,6 @@
 
 # Sobre o Acerto Pré-Pago "Período"
  
-(AINDA EM DESENVOLVIMENTO)  
 
 Além dos tipos de acertos "Pós-Pago" e "Pré-Pago - Crédito", também é possível utilizar um terceiro tipo de acerto, o "Pré-Pago - PERÍODO".
 Essa funcionalidade permite aos motoristas (e administradores) escolherem opções de pagamento semanais, quinzenais ou mensais para utilizar o aplicativo. Popularmente conhecido por "Mensalidade", porém é possível escolher outros tipos de periodicidade do acerto de pagamento do prestador (diário, semanal, etc).  
