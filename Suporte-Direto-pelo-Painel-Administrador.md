@@ -4,14 +4,17 @@ Aprimoramos nosso sistema de atendimento de suporte para oferecer um serviço ma
 Para isso, estamos migrando nosso atendimento para uma ferramenta interna de suporte dentro da própria plataforma.  
 
 - Sugerimos que você evite enviar suas dúvidas fora do horário comercial, pois o suporte estará indisponível para responder em tempo real.   
-No entanto, se você enviar uma mensagem após o horário de expediente, sua solicitação será registrada como um Ticket e será respondida no próximo dia útil.   
-- **É importante lembrar que nesse caso a resposta será enviada por e-mail.**
+No entanto, se você enviar uma mensagem após o horário de expediente, sua solicitação será respondida no próximo dia útil.   
+
 
 **Por favor, observe que o horário de atendimento do suporte é de segunda a sexta-feira, exceto feriados, das 9:00 às 18:00 horas no horário de Brasília.**  
 
 ## Como utilizar  
 
-Após logar em sua plataforma (painel adm) utilizando uma conta de administrador "Master", você poderá nos chamar através do ícone de "?" (interrogação), que fica na parte inferior direita da tela.  
+Após logar em sua plataforma (painel adm) utilizando uma conta de administrador "Master", você poderá nos chamar através do ícone que fica na parte inferior direita da tela (que representa um fone/headset).  
+
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/71123982-cd16-4289-b31d-4ba1ff7fed8b)
+  
 
 Veja imagens abaixo para facilitar no entendimento:
 
