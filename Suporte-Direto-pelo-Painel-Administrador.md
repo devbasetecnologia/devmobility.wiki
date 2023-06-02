@@ -13,16 +13,15 @@ No entanto, se você enviar uma mensagem após o horário de expediente, sua sol
 
 Após logar em sua plataforma (painel adm) utilizando uma conta de administrador "Master", você poderá nos chamar através do ícone que fica na parte inferior direita da tela (que representa um fone/headset).  
 
-![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/71123982-cd16-4289-b31d-4ba1ff7fed8b)
-  
-
 Veja imagens abaixo para facilitar no entendimento:
 
-![image](https://user-images.githubusercontent.com/73498763/231539856-71a34956-cbab-49ee-b673-4cb0e29462c2.png)
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/71123982-cd16-4289-b31d-4ba1ff7fed8b)
   
-Após clicar no ícone, será aberto uma pequena janela, com a informação para "Iniciar o atendimento", basta clicar no botão:  
+  
+Após clicar no ícone, será aberto uma pequena janela, com um campo "Escreva uma mensagem", basta clicar nesse campo e digitar sua dúvida:  
 
-![image](https://user-images.githubusercontent.com/73498763/231539890-02d7bf1c-f933-4d10-bd08-cb65f53e1d92.png)  
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/71123982-cd16-4289-b31d-4ba1ff7fed8b)
+   
   
 Em seguida, preencha a informações solicitadas de forma correta.  
 Lembre-se, conforme orientado mais acima, caso entre em contato fora do horário de expediente, a resposta será enviada para o email que foi informado nos campos.   
