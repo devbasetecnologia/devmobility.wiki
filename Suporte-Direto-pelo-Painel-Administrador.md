@@ -46,7 +46,10 @@ Em muitos casos, é mais fácil explicar dúvidas ou demonstrar erros por meio d
 Ou ainda, você pode clicar em "Procurar" para escolher o arquivo a ser enviado.
 Após clicar em "procurar", uma janela será aberta para que você possa procurar o arquivo ou imagem que deseja enviar. Selecione-o e clique em "Enviar".  
 
-![image](https://user-images.githubusercontent.com/73498763/231541620-f2c53e90-a3da-44c9-9bce-9b3f6463a28b.png)
+![image](https://user-images.githubusercontent.com/73498763/231541620-f2c53e90-a3da-44c9-9bce-9b3f6463a28b.png)  
+
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/fb35ca6c-a508-4610-ba77-05e61413e154)
+  
 
 Assim que o arquivo ou imagem for enviado, ele aparecerá na janela da conversa, conforme ilustrado na imagem abaixo, indicando que o envio foi bem-sucedido.  
 
