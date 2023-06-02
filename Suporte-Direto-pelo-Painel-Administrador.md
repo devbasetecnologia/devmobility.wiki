@@ -42,7 +42,9 @@ Em muitos casos, é mais fácil explicar dúvidas ou demonstrar erros por meio d
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/03d3b9b9-b91b-43e0-84a6-e502ed14dc86)
 
   
-Após clicar no ícone do clipe, uma janela será aberta para que você possa procurar o arquivo ou imagem que deseja enviar. Selecione-o e clique em "Enviar".  
+É possível utilizar a opção de "copiar e colar" dentro dessa área, como também "arrastar" uma imagem para dentro dela.
+Ou ainda, você pode clicar em "Procurar" para escolher o arquivo a ser enviado.
+Após clicar em "procurar", uma janela será aberta para que você possa procurar o arquivo ou imagem que deseja enviar. Selecione-o e clique em "Enviar".  
 
 ![image](https://user-images.githubusercontent.com/73498763/231541620-f2c53e90-a3da-44c9-9bce-9b3f6463a28b.png)
 
