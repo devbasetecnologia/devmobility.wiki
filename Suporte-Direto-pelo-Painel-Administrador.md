@@ -70,6 +70,6 @@ Pronto! A imagem será enviada automaticamente para o chat. Note que nem todos o
 
 
   
-![image](https://user-images.githubusercontent.com/73498763/231569531-c02eb3c3-16b7-478d-a68c-4e0a3d809e59.png)
+
 
 
