@@ -53,7 +53,8 @@ Após clicar em "procurar", uma janela será aberta para que você possa procura
 
 Assim que o arquivo ou imagem for enviado, ele aparecerá na janela da conversa, conforme ilustrado na imagem abaixo, indicando que o envio foi bem-sucedido.  
 
-![image](https://user-images.githubusercontent.com/73498763/231541853-18b614d5-da76-4f3e-ac26-213f9972d7e7.png)  
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/8ece281a-722a-4f5f-a408-3ae3a1e4676b)  
+  
 
 Além disso, é possível enviar uma imagem utilizando a função de "copiar e colar" em seu computador, também conhecida como "CTRL + C / CTRL + V".  
 
