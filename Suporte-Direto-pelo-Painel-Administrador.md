@@ -5,7 +5,7 @@ Para isso, estamos migrando nosso atendimento para uma ferramenta interna de sup
 
 - Sugerimos que você evite enviar suas dúvidas fora do horário comercial, pois o suporte estará indisponível para responder em tempo real.   
 No entanto, se você enviar uma mensagem após o horário de expediente, sua solicitação será respondida no próximo dia útil.   
-- **Atenção:** Somente o administrador com uma conta "Master" (Sem "filial" e sem "região" definidas no cadastro do adm), poderá chamar através do ícone de suporte na parte inferior direita da tela.  
+- **Atenção: Somente o administrador com uma conta "MASTER" (Sem "filial" e sem "região" definidas no cadastro do adm), poderá chamar através do ícone de suporte na parte inferior direita da tela.**  
 
 
 **Por favor, observe que o horário de atendimento do suporte é de segunda a sexta-feira, exceto feriados, das 9:00 às 18:00 horas no horário de Brasília.**  
