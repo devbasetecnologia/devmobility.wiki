@@ -330,7 +330,9 @@ de 0,001 a 2,000 KM = R$ 5,00
 de 2,001 a 4,000 KM = R$ 10,00  
 de 4,001 a 6,000 KM = R$ 15,00  
 
-**Obs:** a "tarifa mínima" ainda é considerada e o "preço base" também, então por exemplo, se a faixa estiver R$ 5,00 e o "preço base" R$ 2,50, o valor da corrida será R$ 7,50;  
+**OBS 1:** a "tarifa mínima" ainda é considerada e o "preço base" também, então por exemplo, se a faixa estiver R$ 5,00 e o "preço base" R$ 2,50, o valor da corrida será R$ 7,50;  
+
+**OBS 2:** O fator da Agenda Tarifa 2 da Faixa de Preço é considerado com base na configuração do fator do campo "Tarifa 2 Sobre Preço por Km" dentro do serviço por região em questão.
 
 **Atenção:**  A faixa de preço NÃO considera o tempo, cobra apenas a faixa, o valor fixo (mais o base como explicado).
 O sistema foi configurado para cobrar um preço fixo por uma faixa de KM. Ou seja, Solicitações de Serviços configurados com faixa de preço por KM **não contabilizam tempo**, não registram o tempo dentro do detalhe da solicitação.  
