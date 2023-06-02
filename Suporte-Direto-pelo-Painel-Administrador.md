@@ -39,7 +39,8 @@ Se já houver alguma wiki nossa com informações relevantes para responder à s
 
 Em muitos casos, é mais fácil explicar dúvidas ou demonstrar erros por meio de imagens. Por essa razão, através do chat, é possível enviar imagens ou outros arquivos para ilustrar sua solicitação. Essa funcionalidade é altamente recomendada, uma vez que pode ajudar significativamente o suporte e agilizar o atendimento prestado a você. Para utilizar essa função, basta clicar no ícone específico representado por um clipe (conforme demonstrado na imagem abaixo):  
 
-![image](https://user-images.githubusercontent.com/73498763/231540688-def97afd-9ab8-40c2-812a-46bdfc24b04b.png)
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/03d3b9b9-b91b-43e0-84a6-e502ed14dc86)
+
   
 Após clicar no ícone do clipe, uma janela será aberta para que você possa procurar o arquivo ou imagem que deseja enviar. Selecione-o e clique em "Enviar".  
 
