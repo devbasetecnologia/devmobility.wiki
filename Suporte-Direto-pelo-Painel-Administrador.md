@@ -20,34 +20,15 @@ Veja imagens abaixo para facilitar no entendimento:
   
 Após clicar no ícone, será aberto uma pequena janela, com um campo "Escreva uma mensagem", basta clicar nesse campo e digitar sua dúvida:  
 
-![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/71123982-cd16-4289-b31d-4ba1ff7fed8b)
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/dc6a885d-7e8d-4b97-a964-bcb07a436d2c)  
+
    
   
-Em seguida, preencha a informações solicitadas de forma correta.  
-Lembre-se, conforme orientado mais acima, caso entre em contato fora do horário de expediente, a resposta será enviada para o email que foi informado nos campos.   
+Em seguida, basta clicar no ícone ao lado, para enviar sua mensagem ao suporte.  
+Lembre-se, conforme orientado mais acima, caso entre em contato fora do horário de expediente, sua mensagem será respondida no próxima dia útil.   
 
-![image](https://user-images.githubusercontent.com/73498763/231539931-dbdd3fbc-fab2-4b02-98da-f4f8ad0d4705.png)
-  
-Depois de informado todos os dados, basta clicar no botão "Enviar":  
-
-![image](https://user-images.githubusercontent.com/73498763/231539999-ad5c8bc7-e6d0-46ac-979e-42e3c4416892.png)
-  
-Logo após, por favor, confirme os dados fornecidos anteriormente ou faça as alterações necessárias:    
-
-![image](https://user-images.githubusercontent.com/73498763/231540137-1b1c15a1-61d2-4cfc-98a5-54aa9fea713a.png)  
-  
-Na próxima tela, o sistema perguntará se você já possui um ticket aberto relacionado ao assunto em questão. Se sim, clique em "sim" e informe o número do ticket. Caso contrário, clique em "não":    
-
-![image](https://user-images.githubusercontent.com/73498763/231540202-656568bf-5072-441b-8470-ffcefe046fc8.png)
-  
-Depois disso, você já pode digitar a sua dúvida no campo de texto indicado por "Escreva uma mensagem":    
-
-![image](https://user-images.githubusercontent.com/73498763/231540378-b6049441-397d-490f-87e6-1db4d00ae5fb.png)
-  
-Por favor, digite sua mensagem ou dúvida e clique no botão correspondente para enviar:    
-
-![image](https://user-images.githubusercontent.com/73498763/231540421-8ad1cc2e-060a-491c-8fd3-4a452b2f5c30.png)  
-  
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/bca7028c-de10-40df-b860-b62ea8f4bd6e)   
+    
 Assim que possível, um membro de nossa equipe entrará em contato para fornecer a ajuda necessária. Solicitamos gentilmente que você aguarde sem fechar a janela do chat até ser atendido:  
 
 ![image](https://user-images.githubusercontent.com/73498763/231540484-9da362ec-35f3-4b88-bb00-024e58f67bb3.png)
