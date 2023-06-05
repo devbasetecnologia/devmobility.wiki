@@ -32,11 +32,13 @@ Lembre-se, conforme orientado mais acima, caso entre em contato fora do horário
     
 Assim que possível, um membro de nossa equipe entrará em contato para fornecer a ajuda necessária. Solicitamos gentilmente que você aguarde sem fechar a janela do chat até ser atendido:  
 
-![image](https://user-images.githubusercontent.com/73498763/231540484-9da362ec-35f3-4b88-bb00-024e58f67bb3.png)
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/7d346a87-27d3-4a25-8feb-73a63437c7ce)  
+
   
 Se já houver alguma wiki nossa com informações relevantes para responder à sua dúvida, enviaremos o link correspondente durante a conversa. Você poderá acessar essa página clicando no link fornecido e ter acesso a mais informações. Veja o exemplo abaixo:  
 
-![image](https://user-images.githubusercontent.com/73498763/231540563-32533fc7-0f3f-4275-8b10-4c8dc9e0060d.png)  
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/8cc2bf26-7f84-4d29-a1a0-f68f6e199897)  
+ 
 
 Em muitos casos, é mais fácil explicar dúvidas ou demonstrar erros por meio de imagens. Por essa razão, através do chat, é possível enviar imagens ou outros arquivos para ilustrar sua solicitação. Essa funcionalidade é altamente recomendada, uma vez que pode ajudar significativamente o suporte e agilizar o atendimento prestado a você. Para utilizar essa função, basta clicar no ícone específico representado por um clipe (conforme demonstrado na imagem abaixo):  
 
