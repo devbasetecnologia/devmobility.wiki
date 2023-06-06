@@ -1,3 +1,6 @@
+**ATENÇÃO: AS ORIENTAÇÕES ABAIXO SÃO PARA CRIAÇÃO DE CONTA DEVELOPER NO FACEBOOK.**  
+**O LOGIN DO APP VIA FACEBOOK FOI DESCONTINUADO POR BUROCRACIAS DO PRÓPRIO FACEBOOK! NÃO TEMOS MAIS SUPORTE PARA ESSE TIPO DE FUNÇÃO**  
+
 Criar aplicativo no Facebook (login)
 
 Você vai querer oferecer a opção para Cadastro/login usando a conta do Facebook nos apps (para passageiros e motoristas)?
