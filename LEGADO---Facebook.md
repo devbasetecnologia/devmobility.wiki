@@ -7,7 +7,7 @@ Você vai querer oferecer a opção para Cadastro/login usando a conta do Facebo
 
 Se sim, precisamos que seja criada e configurada uma conta site https://developers.facebook.com/ , e nos adicionem ao projeto como "Administrador" para que possamos fazer as configurações necessárias para integração com os aplicativos.
 
-Lembrando: Somente será possivel realizar o procedimento abaixo, após iniciarmos a customização da sua plataforma, pois será necessário informar a URL da Politica de Privacidade em um dos campos, e esse link somente estará disponível quando a customização for realizada/iniciada!
+Lembrando: Somente será possível realizar o procedimento abaixo, após iniciarmos a customização da sua plataforma, pois será necessário informar a URL da Política de Privacidade em um dos campos, e esse link somente estará disponível quando a customização for realizada/iniciada!
 
 Portanto, os passos são:
 
