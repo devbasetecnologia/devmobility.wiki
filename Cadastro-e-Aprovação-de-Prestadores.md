@@ -10,6 +10,7 @@
     + [6.1 - Pré-Pago](#61---pré-pago)
     + [6.2 - Pós-Pago](#62---pós-pago)
   * [7 - Conclusão da Aprovação](#7---conclusão-da-aprovação)
+- [SPLIT](#split)
 
 # Cadastro pelo Aplicativo
 Para fazer um cadastro pelo aplicativo, o prestador precisa apenas tocar no link destacado na imagem abaixo e se iniciará um passo a passo para que o cadastro seja efetuado
@@ -93,4 +94,16 @@ O prestador **Pós-Pago** é prestador que realiza o acerto após um período at
 Com tudo validado, mude o status para **Aprovado** clique em **Gravar** e o prestador estará aprovado.
 <img src="./.attachments/image-0676e076-4111-498f-ab3e-1ee11dcd1f16.png">
 
-.
+# SPLIT.
+Caso a plataforma opte pela contratação do Gateway de pagamento da "Pagar.me" é possivel configurar o "split".
+
+- O Split é a divisão que é feita dos valores das corridas, somente com o tipo de pagamento em "Cartão de Crédito" dentro da pagar.me. O VALOR que é da plataforma (repasse) "fica" no Recebedor da conta do administrador (sua padrão). O valor que é do prestador, fica "separado" no "ID Recebedor" dele, porém a plataforma não conseguirá pegar esse valor em nenhuma hipótese, somente transferir para a conta dele.
+
+- É importante ressaltar que é necessário que todos os prestadores estejam com a conta bancária cadastrada corretamente no cadastro de cada um. Se tiver faltando informação ou tenha sido informado errado algum dado, o split não será feito para o prestador.
+
+- *ATENÇÃO 1*: Alem das taxas que o administrador já pagará para a pagar.me, caso ative o split, ainda terá a taxa de transferência para a conta de cada prestador (como se fosse o "DOC ou TED")
+- *ATENÇÃO 2*: Caso escolha ativar o split, reforçamos que uma vez ativo, todo valor que for "separado" para o prestador, não poderá mais ser utilizado pela plataforma, somente transferir para a conta do prestador.
+
+
+
+
