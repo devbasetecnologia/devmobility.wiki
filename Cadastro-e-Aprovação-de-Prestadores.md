@@ -104,6 +104,10 @@ Caso a plataforma opte pela contratação do Gateway de pagamento da "Pagar.me" 
 - *ATENÇÃO 1*: Alem das taxas que o administrador já pagará para a pagar.me, caso ative o split, ainda terá a taxa de transferência para a conta de cada prestador (como se fosse o "DOC ou TED")
 - *ATENÇÃO 2*: Caso escolha ativar o split, reforçamos que uma vez ativo, todo valor que for "separado" para o prestador, não poderá mais ser utilizado pela plataforma, somente transferir para a conta do prestador.
 
+Caso tente realizar a alteração de Filial e Região para um prestador que tenha configurado um ID Recebedor é necessário que "Remova o ID Recebedor", para que assim possa realizar a alteração da Filial e Região.
 
+(FOTO)
 
+Após realizar a alteração, quando o prestador realizar uma nova solicitação via "Cartão de Credito" com o split ativo, se esta filial que registrar no prestador estiver sob a mesma conta pagar.me, pode ser que seja atribuido o mesmo recebedorID que estava (ou seja, o prestador vai continuar vendo o mesmo saldo pagar.me que tinha antes).
 
+Se for outra conta pagar.me, vai criar um outro e perder o vinculo com a conta (recebedorID) anterior.
