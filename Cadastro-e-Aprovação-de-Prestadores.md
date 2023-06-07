@@ -94,7 +94,7 @@ O prestador **Pós-Pago** é prestador que realiza o acerto após um período at
 Com tudo validado, mude o status para **Aprovado** clique em **Gravar** e o prestador estará aprovado.
 <img src="./.attachments/image-0676e076-4111-498f-ab3e-1ee11dcd1f16.png">
 
-# SPLIT.
+# SPLIT
 Caso a plataforma opte pela contratação do Gateway de pagamento da "Pagar.me" é possivel configurar o "split".
 
 - O Split é a divisão que é feita dos valores das corridas, somente com o tipo de pagamento em "Cartão de Crédito" dentro da pagar.me. O VALOR que é da plataforma (repasse) "fica" no Recebedor da conta do administrador (sua padrão). O valor que é do prestador, fica "separado" no "ID Recebedor" dele, porém a plataforma não conseguirá pegar esse valor em nenhuma hipótese, somente transferir para a conta dele.
