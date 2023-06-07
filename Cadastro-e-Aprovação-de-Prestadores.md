@@ -106,7 +106,7 @@ Caso a plataforma opte pela contratação do Gateway de pagamento da "Pagar.me" 
 
 Caso tente realizar a alteração de Filial e Região para um prestador que tenha configurado um ID Recebedor é necessário que "Remova o ID Recebedor", para que assim possa realizar a alteração da Filial e Região.
 
-(FOTO)
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/3f105f2d-8bbe-43d8-9991-06d6d7a77567)
 
 Após realizar a alteração, quando o prestador realizar uma nova solicitação via "Cartão de Credito" com o split ativo, se esta filial que registrar no prestador estiver sob a mesma conta pagar.me, pode ser que seja atribuido o mesmo recebedorID que estava (ou seja, o prestador vai continuar vendo o mesmo saldo pagar.me que tinha antes).
 
