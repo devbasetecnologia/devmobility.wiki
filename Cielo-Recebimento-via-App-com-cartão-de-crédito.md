@@ -18,8 +18,9 @@ Obs: a conta deve ser criada a partir de um CNPJ, **contas de pessoa física pod
 
 Obs: uma conta bancária deve ser vinculada à conta da Cielo, onde você irá receber o saldo das corridas que foram feitas no cartão de crédito. **Esta conta deverá estar vinculada ao CNPJ da sua conta Cielo**.  
 
-**Atenção: A utilização de pagamento via PIX (tanto para "recarga" como para pagamento direto para a plataforma nas solicitações), depende de liberação das funcionalidades direto com o Gateway (Cielo) para funcionar corretamente. Entre em contato com a Cielo e solicite a liberação em sua conta caso queira utilizar.**
-Caso queira utilizar pagamentos via Pix (direto para a plataforma), é necessário estar ciente de todas as particularidades e exigências dessa funcionalidade. Verifique a wiki sobre **"Pagamento via Pix para viagens"** com a documentação e [orientações necessárias para utilização da função](https://github.com/devbasetecnologia/devmobility/wiki/Pagamento-via-PIX-para-viagens).
+**Atenção: A utilização de pagamento via PIX (tanto para "recarga" como para pagamento direto para a plataforma nas solicitações), depende de liberação das funcionalidades direto com o Gateway (Cielo) para funcionar corretamente. Entre em contato com a Cielo e solicite a liberação em sua conta caso queira utilizar.**  
+- Caso queira utilizar pagamentos via Pix (direto para a plataforma), é necessário estar ciente de todas as **particularidades e exigências dessa funcionalidade**.  
+Verifique a wiki sobre **"Pagamento via Pix para viagens"** com as [orientações necessárias para utilização da função](https://github.com/devbasetecnologia/devmobility/wiki/Pagamento-via-PIX-para-viagens).  
 
 
 ## **Qual a taxa da Cielo?**
