@@ -75,7 +75,7 @@ Sugerimos verificar se já estão disponíveis na loja antes de utilizar essas n
   (A tela nova permite que a aprovação seja feita em sequência, liberando os passos seguintes conforme os quadros são gravados).
 - Reformulação da tela Novo Pedido;
   (A tela nova permite que o pedido seja feito em uma tela só, sem navegação, com opção para ver em lista ou lado a lado).
-- Permitir pagamento via Pix e Boleto com os gateways GetNet e Cielo (Depende de liberação das funcionalidades direto com o Gateway para funcionar corretamente);
+- Permitir pagamento via Pix com os gateways GetNet e Cielo (Depende de liberação das funcionalidades direto com o Gateway para funcionar corretamente);
 - Recálculo de Retirada ([Veja mais orientações em "Serviço por região" em "Retirada/Retorno"](https://github.com/devbasetecnologia/devmobility/wiki/Servi%C3%A7os-Por-Regi%C3%A3o#retiradaretorno));
 - Tabela Dinâmica para um destino específico ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Tabela-Din%C3%A2mica-(-Cadastrar-Tarifa-)));
 
