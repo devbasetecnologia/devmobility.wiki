@@ -4,6 +4,8 @@ O sistema possui uma Navegador próprio dentro do App do prestador. Apesar de no
 
 Por padrão esse navegador vem "ativado" no app do prestador, mas é possível desativa-lo como explicado mais abaixo.
 
+- **Atenção:** O navegador do app não funciona como os Navegadores próprios de GPS (tipo Waze), ele apenas mostra a rota sugerida que foi estimada inicialmente (baseado no endereço de origem até o destino informado). O Navegador NÃO recalcula a rota caso o prestador faça um caminho diferente do que está sendo apresentado na tela.
+
 Para que o prestador tem a opção no app dele, de "ativar / desativar" a função, é necessário que o campo "Abrir rota automático" esteja "Marcada" dentro da tela de "Configurações > Sistema" (veja print abaixo):  
 
 ![image](https://user-images.githubusercontent.com/73498763/155568384-96766cc9-dde8-44d7-8e93-d367958f7b79.png)  
