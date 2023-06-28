@@ -12,7 +12,7 @@ Após clicar sobre o ícone, será apresentada uma aba lateral conforme a imagem
 
 
 ### **Atualmente ela é dividida em duas partes para facilitar no entendimento:**
-- **A Primeira parte**, mostra os novos itens que estão em desenvolvimento, e tem uma data prevista para ficarem disponíveis. A informação fica logo na parte superior.  
+- **A Primeira parte**, mostra os novos itens que estão em desenvolvimento, e tem uma data prevista para ficarem disponíveis. A informação fica logo na parte superior. Normalmente são os itens que já estarão disponíveis nas próximas versão do sistema (estará informado no título).    
 
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/0e8a700f-5e24-4a7a-9d81-dd8c2ae4f106)  
 
@@ -29,7 +29,7 @@ Após clicar sobre o ícone, será apresentada uma aba lateral conforme a imagem
 
 
 
-- **A Segunda parte**, mostra os itens que ainda estão em análise pela equipe de desenvolvimento (junto com a Diretoria), sem data prevista para implementação.  
+- **A Segunda parte**, mostra os itens que ainda estão em análise pela equipe de desenvolvimento (junto com a Diretoria), sem data prevista para implementação. Normalmente são os itens que vão demorar um pouco mais, mas que serão desenvolvidos em versões futuras.  
 
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/0ce6ce0a-0a2a-436a-9250-56134b8c4104)  
 
@@ -47,8 +47,8 @@ Após clicar sobre o ícone, será apresentada uma aba lateral conforme a imagem
 Sempre que for votar em algum item, escolha somente os que realmente tem mais prioridade/relevância para sua plataforma.  
 Dependendo do item e do caso, isso pode ajudar a priorizar a melhoria. Se votar em todos os itens, nenhum terá maior relevância (é como se estivesse "anulando" seu voto).
 
-
-- Lembre-se, todas as sugestões que os administradores de plataforma enviam para os canais do suporte, são encaminhadas pela equipe técnica.  
+- Itens que não serão desenvolvidos, ou que ainda não passaram por uma análise prévia da equipe, não serão adicionados nessa lista.  
+- Lembre-se, todas as sugestões que os administradores de plataforma enviam para os canais do suporte, são encaminhadas para equipe técnica.  
 Todas passam por uma análise e tem um potencial de serem desenvolvidas futuramente. Porém, ela não entrará de imediato nessa lista. A decisão é feita pela Diretoria (junto com equipe de desenvolvedores), caso optem desenvolvê-la, ela passará a aparecer na lista de melhorias futuras.  
 
 
