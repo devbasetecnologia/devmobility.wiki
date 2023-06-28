@@ -13,7 +13,7 @@
 - [**Cadastrar Pré-Cliente**](#Cadastrar-Pré-Cliente)
 - [**Excluir Vínculo do Cliente Com a Empresa**](#Excluir-Vínculo-do-Cliente-Com-a-Empresa)
 - [**Status Localização**](#Status-Localização)
-- [**Status Solicitação por Etapas**](#Status-Solicitacão)
+- [**Status Solicitação por Etapas**](#status-solicitação-por-etapas)
 - [**Consultar Valor Final Solicitacão**](#Consultar-Valor-Final-Solicitacão)
 - [**Consultar Configurações**](#Consultar-Configurações)
 - [**Avaliar Motorista**](#Avaliar-Motorista)
