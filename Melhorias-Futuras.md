@@ -1,4 +1,4 @@
-#Ícone de Melhorias Futuras 
+# Ícone de Melhorias Futuras 
 
 Através a plataforma, é possível acompanhar algumas das melhorias previstas que estão em andamento pela equipe de desenvolvimento.
 Basta clicar sobre o ícone que fica no canto superior direito da tela, com um símbolo de uma pequena lâmpada.  
