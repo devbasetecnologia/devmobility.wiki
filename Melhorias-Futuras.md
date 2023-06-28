@@ -11,8 +11,8 @@ Após clicar sobre o ícone, será apresentada uma aba lateral conforme a imagem
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/1600f876-203a-4f43-be47-9120771d66c7)  
 
 
-**Atualmente ela é dividida em duas partes para facilitar no entendimento:**
-- A primeira parte, mostra os novos itens que estão em desenvolvimento, e tem uma data prevista para ficarem disponíveis. A informação fica logo na parte superior.  
+### **Atualmente ela é dividida em duas partes para facilitar no entendimento:**
+- **A Primeira parte**, mostra os novos itens que estão em desenvolvimento, e tem uma data prevista para ficarem disponíveis. A informação fica logo na parte superior.  
 
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/0e8a700f-5e24-4a7a-9d81-dd8c2ae4f106)  
 
@@ -29,7 +29,7 @@ Após clicar sobre o ícone, será apresentada uma aba lateral conforme a imagem
 
 
 
-- A Segunda parte, mostra os itens que ainda estão em análise pela equipe de desenvolvimento (junto com a Diretoria), sem data prevista para implementação.  
+- **A Segunda parte**, mostra os itens que ainda estão em análise pela equipe de desenvolvimento (junto com a Diretoria), sem data prevista para implementação.  
 
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/0ce6ce0a-0a2a-436a-9250-56134b8c4104)  
 
