@@ -17,11 +17,13 @@ Após clicar sobre o ícone, será apresentada uma aba lateral conforme a imagem
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/0e8a700f-5e24-4a7a-9d81-dd8c2ae4f106)  
 
 1- **"Melhorias:"** Tratam-se dos "itens/funções/melhorias" que estão em desenvolvimento no momento.  
-2- **"Comentários:"** Clicando sobre esse ícone, é possível acrescentar um comentário ou sugestão, sobre o item em questão. Esse comentário será enviado para equipe responsável. Ele não ficará disponível para consulta ou para outros administradores, é apenas uma maneira de enviar uma informação diretamente para a equipe.  
+ 
+2- **"Comentários:"** Clicando sobre esse ícone, é possível acrescentar um comentário ou sugestão, sobre o item em questão. Esse comentário será enviado para equipe responsável.  
 
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/2897fa5e-27ed-440b-a930-ec8a4e2342e4)  
 
-Após digitar seu comentário, basta clicar em "Enviar"  
+**Após digitar seu comentário, basta clicar em "Enviar"**  
+**Atenção:** Seu comentário não ficará disponível para consulta, e nem visível para outros administradores, trata-se apenas uma maneira de enviar uma informação diretamente para a equipe, e de repente contribuir para a melhoria em questão. 
 
 
 
@@ -30,6 +32,8 @@ Após digitar seu comentário, basta clicar em "Enviar"
 - A Segunda parte, mostra os itens que ainda estão em análise pela equipe de desenvolvimento (junto com a Diretoria), sem data prevista para implementação.  
 
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/ba4f49fb-b94f-4752-8d9d-04cab93b1f0e)  
+
+
 
 
 
