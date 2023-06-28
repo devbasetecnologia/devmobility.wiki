@@ -31,7 +31,17 @@ Após clicar sobre o ícone, será apresentada uma aba lateral conforme a imagem
 
 - A Segunda parte, mostra os itens que ainda estão em análise pela equipe de desenvolvimento (junto com a Diretoria), sem data prevista para implementação.  
 
-![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/ba4f49fb-b94f-4752-8d9d-04cab93b1f0e)  
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/0ce6ce0a-0a2a-436a-9250-56134b8c4104)  
+
+1- **"Melhorias:"** Idem ao campo acima, tratam-se dos "itens/funções/melhorias", porém que ainda estão em análise/estudo pela equipe de desenvolvimento.  
+ 
+2- **"Comentários:"** Clicando sobre esse ícone, também é possível acrescentar um comentário ou sugestão, sobre o item em questão. Esse comentário será enviado para equipe responsável.  
+
+3- **"Votar:"** Nessa parte também é possível votar no item que mais será interessante ou útil para sua plataforma, ajudando assim na decisão da equipe responsável em priorizar (ou não) o item.  
+
+
+**Após digitar seu comentário, basta clicar em "Enviar"**  
+**Atenção:** Seu comentário não ficará disponível para consulta, e nem visível para outros administradores, trata-se apenas uma maneira de enviar uma informação diretamente para a equipe, e de repente contribuir para a melhoria em questão. 
 
 
 
