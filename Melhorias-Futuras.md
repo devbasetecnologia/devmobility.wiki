@@ -41,8 +41,12 @@ Após clicar sobre o ícone, será apresentada uma aba lateral conforme a imagem
 
 
 **Após digitar seu comentário, basta clicar em "Enviar"**  
-**Atenção:** Seu comentário não ficará disponível para consulta, e nem visível para outros administradores, trata-se apenas uma maneira de enviar uma informação diretamente para a equipe, e de repente contribuir para a melhoria em questão. 
+**Atenção:** Seu comentário não ficará disponível para consulta, e nem visível para outros administradores, trata-se apenas uma maneira de enviar uma informação diretamente para a equipe, e de repente contribuir para a melhoria em questão.  
+Sempre que for votar em algum item, escolha somente os que realmente tem mais prioridade/relevância para sua plataforma.  
+Dependendo do item e do caso, isso pode ajudar a priorizar a melhoria. Se votar em todos os itens, nenhum terá maior relevância (é como se estivesse "anulando" seu voto).
 
+
+Lembre-se, todas as sugestões que os administradores de plataforma enviam para os canais do suporte, são encaminhadas pela equipe técnica. Todas passam por uma análise e tem um potencial de serem desenvolvidas futuramente. Porém, a decisão é feita pela Diretoria (junto com equipe de desenvolvedores), e ela pode ou não entrar nessa lista de melhorias futuras.
 
 
 
