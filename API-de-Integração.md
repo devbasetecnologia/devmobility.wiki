@@ -13,6 +13,7 @@
 - [**Cadastrar Pré-Cliente**](#Cadastrar-Pré-Cliente)
 - [**Excluir Vínculo do Cliente Com a Empresa**](#Excluir-Vínculo-do-Cliente-Com-a-Empresa)
 - [**Status Localização**](#Status-Localização)
+- [**Status Solicitação por Etapas**](#Status-Solicitacão)
 - [**Consultar Valor Final Solicitacão**](#Consultar-Valor-Final-Solicitacão)
 - [**Consultar Configurações**](#Consultar-Configurações)
 - [**Avaliar Motorista**](#Avaliar-Motorista)
@@ -1104,6 +1105,151 @@ Ex. de retorno com erro:
             "mensagemErro": "SolicitacaoID informado não pertence à empresa."
         }
     }
+}
+```
+
+# **Status Solicitação por Etapas**
+
+URL: [https://webapiexterna-{NOMEAPP}.azurewebsites.net/api/External/EtapaSolicitacao?solicitacaoID={solicitacaoID}](https://webapiexterna-NOMEAPP.azurewebsites.net/api/External/EtapaSolicitacao)
+Método: GET
+## Parâmetros
+
+Propriedade	|	Tipo	|	Tamanho	|	Obrigatório	|	Descrição	
+|-----------|:-----------|:-----------|:-----------|:-----------|									
+solicitacaoID   |	Integer |		|	Sim 	|		
+
+Endpoint para consulta aos dados da solicitação em andamento. 
+
+model de retorno:
+
+    public class EtapaSolicitacao
+    {
+        int Etapa;
+        string StatusSolicitacao;
+        string NomePrestador;
+        string Veiculo;
+        string Cor;
+        string Placa;
+        string PrevisaoChegadaOrigem;
+        DateTime DataHoraChegouOrigem;
+        string PrevisaoChegadaDestino;
+        bool ViagemFinalizada;
+    }
+
+Ex. de consumo:
+
+Header: 
+```
+GET /api/External/EtapaSolicitacao?solicitacaoID=4102 HTTP/1.1
+Host: webapiexterna-cluber2.azurewebsites.net
+Authorization: Basic NCQhVnpMJnA0Wmo1OjVualBlJretc1QyYQ==
+```
+
+Ex. de retorno bem sucedido:
+## Status: <font color="green">200</font> OK
+```
+{
+    "EtapaSolicitacao": {
+        "Etapa": 2,
+        "StatusSolicitacao": "Seu motorista já está a caminho.",
+        "NomePrestador": "Ester Cilene Da Silva Fagundes",
+        "Veiculo": "VW - Gol",
+        "Cor": "Cinza",
+        "Placa": "ITU0E68",
+        "PrevisaoChegadaOrigem": "2 minutos",
+        "DataHoraChegouOrigem": null,
+        "PrevisaoChegadaDestino": "",
+        "ViagemFinalizada": false
+    }
+}
+```
+
+Outros exemplos dos possíveis retornos deste método:
+
+1 - localizando motorista:
+
+Etapa - 1
+StatusSolicitacao - "Localizando motorista."
+NomePrestador - null
+Veiculo - null
+Cor - null
+Placa - null
+PrevisaoChegadaOrigem - null
+DataHoraChegouOrigem - null
+PrevisaoChegadaDestino - null
+ViagemFinalizada - false
+
+2 - aceitou:
+
+Etapa - 2
+StatusSolicitacao - "Seu motorista já está a caminho."
+NomePrestador - "João"
+Veiculo - "Celta"
+Cor - "Vermelho"
+Placa - "DNU5060"
+PrevisaoChegadaOrigem - "5 minutos"
+DataHoraChegouOrigem - null
+PrevisaoChegadaDestino - null
+ViagemFinalizada - false
+
+--
+
+3 - chegou origem:
+
+Etapa - 3
+StatusSolicitacao - "O motorista chegou ao local de embarque."
+NomePrestador - "João"
+Veiculo - "Celta"
+Cor - "Vermelho"
+Placa - "DNU5060"
+PrevisaoChegadaOrigem - null
+DataHoraChegouOrigem - 15/09/2021 12:05:00
+PrevisaoChegadaDestino - null
+ViagemFinalizada - false
+
+--
+
+4 - Iniciou Viagem:
+
+Etapa - 4
+StatusSolicitacao - "Em viagem."
+NomePrestador - "João"
+Veiculo - "Celta"
+Cor - "Vermelho"
+Placa - "DNU5060"
+PrevisaoChegadaOrigem - null
+DataHoraChegouOrigem - null
+PrevisaoChegadaDestino - 15/09/2021 12:05:00
+ViagemFinalizada - false
+
+--
+
+5 - Finalizou:
+
+Etapa - 5
+StatusSolicitacao - "Viagem finalizada"
+NomePrestador - "João"
+Veiculo - "Celta"
+Cor - "Vermelho"
+Placa - "DNU5060"
+PrevisaoChegadaOrigem - null
+DataHoraChegouOrigem - null
+PrevisaoChegadaDestino - null
+ViagemFinalizada - true
+
+Ex. de retorno com erro:
+## Status: <font color="red">400</font> Bad Request
+```
+{
+    "errors": {
+        "solicitacaoID": [
+            "The value 'x' is not valid."
+        ]
+    },
+    "type": "https://tools.ietf.org/html/rfc7231#section-6.5.1",
+    "title": "One or more validation errors occurred.",
+    "status": 400,
+    "traceId": "00-6aa60e18f3760fa8aeb3d3e77bd52b4f-e5aae9442b7d5472-00"
 }
 ```
 	
