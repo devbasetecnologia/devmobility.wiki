@@ -47,6 +47,9 @@ Após clicar sobre o ícone, será apresentada uma aba lateral conforme a imagem
 Sempre que for votar em algum item, escolha somente os que realmente tem mais prioridade/relevância para sua plataforma.  
 Dependendo do item e do caso, isso pode ajudar a priorizar a melhoria. Se votar em todos os itens, nenhum terá maior relevância (é como se estivesse "anulando" seu voto).
 
+----------------------------------------------------
+
+** Informações **  
 - Itens que não serão desenvolvidos, ou que ainda não passaram por uma análise prévia da equipe, não serão adicionados nessa lista.  
 - Lembre-se, todas as sugestões que os administradores de plataforma enviam para os canais do suporte, são encaminhadas para equipe técnica.  
 Todas passam por uma análise e tem um potencial de serem desenvolvidas futuramente. Porém, ela não entrará de imediato nessa lista. A decisão é feita pela Diretoria (junto com equipe de desenvolvedores), caso optem desenvolvê-la, ela passará a aparecer na lista de melhorias futuras.  
