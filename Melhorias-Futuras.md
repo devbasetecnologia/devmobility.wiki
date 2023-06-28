@@ -26,7 +26,7 @@ Após clicar sobre o ícone, será apresentada uma aba lateral conforme a imagem
 **Atenção:** Seu comentário não ficará disponível para consulta, e nem visível para outros administradores, trata-se apenas uma maneira de enviar uma informação diretamente para a equipe, e de repente contribuir para a melhoria em questão. 
 
 
-
+------------------------------------------
 
 
 - **A Segunda parte**, mostra os itens que ainda estão em análise pela equipe de desenvolvimento (junto com a Diretoria), sem data prevista para implementação. Normalmente são os itens que vão demorar um pouco mais, mas que serão desenvolvidos em versões futuras.  
