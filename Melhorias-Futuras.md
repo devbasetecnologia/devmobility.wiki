@@ -49,7 +49,7 @@ Dependendo do item e do caso, isso pode ajudar a priorizar a melhoria. Se votar 
 
 ----------------------------------------------------
 
-** Informações **  
+**Informações**  
 - Itens que não serão desenvolvidos, ou que ainda não passaram por uma análise prévia da equipe, não serão adicionados nessa lista.  
 - Lembre-se, todas as sugestões que os administradores de plataforma enviam para os canais do suporte, são encaminhadas para equipe técnica.  
 Todas passam por uma análise e tem um potencial de serem desenvolvidas futuramente. Porém, ela não entrará de imediato nessa lista. A decisão é feita pela Diretoria (junto com equipe de desenvolvedores), caso optem desenvolvê-la, ela passará a aparecer na lista de melhorias futuras.  
