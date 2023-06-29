@@ -1,4 +1,4 @@
-- [Suporte Via Painel](#responsabilidades-do-cliente)
+- [Suporte Via Painel](#suporte-via-painel)
 - [Envio de Áudio pelo chat](#itens-necessários-para-customização)
 - [Suporte via Acesso Externo](#itens-necessários-para-customização)
 - [Atalho no celular](#itens-necessários-para-customização)
