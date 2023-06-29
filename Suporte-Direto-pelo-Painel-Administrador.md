@@ -82,12 +82,11 @@ Após solicitar a liberação, você receberá um aviso na tela (conforme imagem
  
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/00f368c1-d2ac-42ca-a8d3-6e69a278f5c8)
     
-
-![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/9bec42e1-ef4c-449d-bf20-06c630ed62f0)
+Após clicar sobre o Ícone de microfone, ele mudará para "vermelho", indicando que começou a gravar seu áudio. Atenção, pois não será exibido nenhuma outra informação dizendo que está sendo gravado (como por exemplo uma barra de progressão), ficará apenas o botão "em vermelho". Ao concluir seu o áudio, basta clicar novamente no botão, para que a gravação seja finalizada.  
 
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/1788237a-bf13-419a-989e-42d6573dbc38)  
 
-
+Note que ao tentar acessar pelo primeira vez essa função (microfone), o navegador pode solicitar uma permissão para utilizar seu microfone (conforme a imagem abaixo). Basta marcar a opção 
   
 
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/d3d9b77d-1f4d-4673-9716-e7e8a07bc7e7)
