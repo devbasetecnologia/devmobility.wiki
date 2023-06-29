@@ -166,6 +166,34 @@ Por fim, basta seguir as mesmas orientações para o envio de mensagem que comen
 
 
 
+## Criar Atalho no celular  
+
+Para facilitar, é possível criar um atalho ao link no celular, deixando ele como se fosse um app na tela do aparelho, e ganhando tempo sempre que precisar acionar o suporte.  
+
+Para fazer isso, após acessar o link pelo navegador do celular, entre nas opções do navegador, normalmente fica na parte superior.
+Dependendo do celular e do navegador, pode ser um pouco diferente, mas no exemplo abaixo, trata-se desses "3 pontinhos" que fica na barra superior.  
+
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/5ccd5809-d6f6-4965-88fa-37d2e76d229c)  
+
+Após, procure por uma opção "Adicionar à tela inicial" (ou algo do tipo):  
+
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/6e3471b0-af6a-49ea-ba15-85bd21462f21)  
+
+Em seguida, você poderá escolher o nome do atalho e clicar em "Adicionar":  
+
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/2704b579-b3ab-48ee-80e1-1858bd6b37f5)  
+
+Pronto, o atalho será criado na tela do seu celular, conforme o exemplo abaixo:  
+
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/0cc368c9-d794-458b-b8da-352391f59bbc)  
+
+
+
+
+
+
+
+
 
 
 
