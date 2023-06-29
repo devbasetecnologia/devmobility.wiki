@@ -73,8 +73,10 @@ Pronto! A imagem será enviada automaticamente para o chat. Note que nem todos o
 
 ## Envio de Áudio pelo chat  
 
-Pedimos sempre para evitar enviar áudios no chat, para conseguirmos manter um histório em texto das questões, porém, se estiver com dificuldades para explicar seu caso apenas por texto, é possível solicitar para o atendente do chat, a Liberação do envio de áudios na conversa.  
-Dessa forma, será apresentado um outro botão próximo da caixa de texto, onde o administrador da plataforma conseguirá relatar sua dúvida através de um envio por áudio.  
+Solicitamos gentilmente que evite enviar áudios no chat, a fim de mantermos um registro em formato de texto das questões.  
+No entanto, se estiver enfrentando dificuldades para expressar seu caso apenas por meio escrito, é possível solicitar ao atendente a liberação para enviar áudios durante a conversa.
+
+Nesse caso, será disponibilizado um botão adicional próximo à caixa de texto, permitindo que você relate sua dúvida através do envio de um áudio. Isso facilitará a comunicação e permitirá que o administrador da plataforma compreenda melhor a sua situação.  
 
  
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/00f368c1-d2ac-42ca-a8d3-6e69a278f5c8)
