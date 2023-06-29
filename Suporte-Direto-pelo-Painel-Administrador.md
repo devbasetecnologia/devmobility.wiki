@@ -78,7 +78,33 @@ Dessa forma, será apresentado um outro botão próximo da caixa de texto, onde 
 
  
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/00f368c1-d2ac-42ca-a8d3-6e69a278f5c8)
+    
+
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/9bec42e1-ef4c-449d-bf20-06c630ed62f0)
+
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/1788237a-bf13-419a-989e-42d6573dbc38)  
+
+
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/7a9a7070-5523-4aad-9b48-2bca13e865d7)
   
+
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/d3d9b77d-1f4d-4673-9716-e7e8a07bc7e7)
+   
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/4f42cd75-8cac-4ce0-a279-3e3a2206665a)
+  
+
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/db342e00-f134-4a1a-bdda-88857e59432b)
+  
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/e2663e9e-9d40-4d12-995f-316a13fb8935)
+  
+
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/a74562e2-ae23-4bf9-aadf-b028e1b750f3)
+
+
+
+
+
+
 
 
   
