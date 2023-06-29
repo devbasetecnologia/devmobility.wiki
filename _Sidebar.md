@@ -11,7 +11,7 @@
 [GPS - Calibrar](https://github.com/devbasetecnologia/devmobility/wiki/GPS-_-Melhorar-Sinal-e-Calibrar-B%C3%BAssola)  
 [Permissão para o app acessar o local do dispositivo](https://github.com/devbasetecnologia/devmobility/wiki/Permiss%C3%A3o-para-o-app-acessar-o-local-do-dispositivo)  
 [Contratação Modelo "SaaS"](https://github.com/devbasetecnologia/devmobility/wiki/Modelo-SaaS)  
-[MELHORIAS FUTURAS](https://github.com/devbasetecnologia/devmobility/wiki/Melhorias-Futuras)  
+[**MELHORIAS FUTURAS**](https://github.com/devbasetecnologia/devmobility/wiki/Melhorias-Futuras)  
 
 - [**Menu Emergência**](https://github.com/devbasetecnologia/devmobility/wiki/Menu-Emerg%C3%AAncia)  
 
