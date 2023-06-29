@@ -138,9 +138,20 @@ Após digitar o endereço correspondente a sua plataforma (conforme orientado ac
 
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/dbe8bf10-1c78-447f-adb7-561249b98316)  
 
-Basta informar seu email de administrador e a senha (lembre-se, são os mesmos que utiliza na plataforma administrativa).  
+Basta informar seu email de administrador e a senha (lembre-se, são os mesmos que utiliza na plataforma administrativa). Em seguida clicar em "Login".  
+Você será direcionado diretamente para tela de chat com o suporte (a mesma que usa dentro da plataforma).    
 
-![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/2c112a78-4c7e-46e3-b3ad-a97bd3bc0172)
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/2c112a78-4c7e-46e3-b3ad-a97bd3bc0172)  
+
+1- "**Texto**": Clique nesse botão para enviar a mensagem no campo abaixo (texto).  
+
+2- "**Anexar**":
+
+3- "**Anexar**":
+
+4- "**Anexar**":
+
+
 
 
 
