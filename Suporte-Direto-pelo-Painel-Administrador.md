@@ -78,6 +78,7 @@ No entanto, se estiver enfrentando dificuldades para expressar seu caso apenas p
 
 Nesse caso, será disponibilizado um botão adicional próximo à caixa de texto, permitindo que você relate sua dúvida através do envio de um áudio. Isso facilitará a comunicação e permitirá que o administrador da plataforma compreenda melhor a sua situação.  
 
+Após solicitar a liberação, você receberá um aviso na tela (conforme imagem abaixo), informando que "O envio de áudio está liberado", e que basta clicar no ícone do microfone para começar a gravar a mensagem.  
  
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/00f368c1-d2ac-42ca-a8d3-6e69a278f5c8)
     
