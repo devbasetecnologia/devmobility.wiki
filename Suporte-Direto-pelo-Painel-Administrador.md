@@ -151,6 +151,25 @@ Você será direcionado diretamente para tela de chat com o suporte (a mesma que
 
 4- "**Enviar**": Clique aqui para enviar seu texto ou arquivo/imagem.  
 
+Conforme orientado anteriormente, também é possível solicitar ao atendente a liberação para enviar áudios durante a conversa através do chat pelo celular.  
+Depois que for liberado, você receberá a mesma mensagem informando que foi liberado e com algumas orientações. Basta clicar sobre o ícone de "microfone" e seguir as mesmas orientações que passamos mais acima.  
+
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/d493e7c5-87f8-4d34-9527-84fe0299b985)  
+
+Após clicar no ícone do microfone, possivelmente o navegador do celular também solicite uma permissão para utilizar o microfone do aparelho. Basta clicar em permitir.
+
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/c6f2a96b-4ff2-4d58-9312-524ba98b428e)   
+
+Por fim, basta seguir as mesmas orientações para o envio de mensagem que comentamos mais acima, e clicar no botão de "Enviar".  
+
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/db0d3f36-9b4e-45b3-a234-237778eb350c)  
+
+
+
+
+
+
+
 
 
 
