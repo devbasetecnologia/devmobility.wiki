@@ -102,7 +102,16 @@ Assim que terminar de relatar seu caso, clique novamente sobre o ícone "vermelh
 
 Após isso, será apresentado o áudio que foi gravado no campo de comentário (conforme imagem abaixo).  
   
-![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/e2663e9e-9d40-4d12-995f-316a13fb8935)
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/e2663e9e-9d40-4d12-995f-316a13fb8935)  
+
+1- **"Escutar"**: Através desse botão, é possível ouvir o áudio que acabou de gravar, e assim verificar se ficou de fácil compreensão pelo atendente.
+
+2- **"Volume"**: Nesse botão é possível controlar o volume se desejar.  
+
+3- **"Excluir"**: Caso ache que o áudio não tenha ficado claro, é possível exclui-lo nesse botão, antes mesmo de enviar ao atendente.  
+
+4- **"Enviar"**: Clique nesse botão para que o áudio seja efetivamente enviado para o chat do suporte.  
+
   
 
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/a74562e2-ae23-4bf9-aadf-b028e1b750f3)
