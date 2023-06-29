@@ -91,14 +91,16 @@ Após clicar sobre o Ícone de microfone, ele mudará para "vermelho", indicando
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/d3d9b77d-1f4d-4673-9716-e7e8a07bc7e7)  
 
 - Dependendo do navegador, ou celular, essa mensagem pode ser um pouco diferente, mas de maneira geral basta permitir/liberar a utilização.
-- É importante lembrar, que é necessário que o microfone do aparelho que estiver utilizando, esteja em perfeito funcionamento.  
    
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/4f42cd75-8cac-4ce0-a279-3e3a2206665a)  
 
-
+- É importante lembrar, que é necessário que o microfone do aparelho que estiver utilizando, esteja em perfeito funcionamento. 
   
+Assim que terminar de relatar seu caso, clique novamente sobre o ícone "vermelho" para finalizar o áudio.  
 
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/db342e00-f134-4a1a-bdda-88857e59432b)
+
+Após isso, será apresentado o áudio que foi gravado no campo de comentário (conforme imagem abaixo).  
   
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/e2663e9e-9d40-4d12-995f-316a13fb8935)
   
