@@ -145,11 +145,13 @@ Você será direcionado diretamente para tela de chat com o suporte (a mesma que
 
 1- "**Texto**": Clique nesse botão para enviar a mensagem no campo abaixo (texto).  
 
-2- "**Anexar**":
+2- "**Anexar**": Utilize esse botão para ativar o envio de arquivos, como por exemplo prints de tela, imagens, ou outros tipos se necessário. Na Campo abaixo aparecerá outras informações para auxiliar a inserir o arquivo desejado.
 
-3- "**Anexar**":
+3- "**Campo de digitação**": Aqui é onde você conseguirá digitar o texto, ou inserir o arquivo, dependendo de qual função escolheu anteriormente.  
 
-4- "**Anexar**":
+4- "**Enviar**": Clique aqui para enviar seu texto ou arquivo/imagem.  
+
+
 
 
 
