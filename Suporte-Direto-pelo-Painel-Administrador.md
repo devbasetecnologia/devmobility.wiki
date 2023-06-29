@@ -1,5 +1,5 @@
 - [Suporte Via Painel](#suporte-via-painel)
-- [Envio de Áudio pelo chat](#itens-necessários-para-customização)
+- [Envio de Áudio pelo chat](#envio-de-áudio-pelo-chat)
 - [Suporte via Acesso Externo](#itens-necessários-para-customização)
 - [Atalho no celular](#itens-necessários-para-customização)
 
