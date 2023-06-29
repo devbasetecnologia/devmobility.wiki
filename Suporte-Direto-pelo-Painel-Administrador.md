@@ -86,12 +86,16 @@ Após clicar sobre o Ícone de microfone, ele mudará para "vermelho", indicando
 
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/1788237a-bf13-419a-989e-42d6573dbc38)  
 
-Note que ao tentar acessar pelo primeira vez essa função (microfone), o navegador pode solicitar uma permissão para utilizar seu microfone (conforme a imagem abaixo). Basta marcar a opção 
-  
+- Note que ao tentar acessar pelo primeira vez essa função (microfone), o navegador pode solicitar uma permissão para utilizar seu microfone (conforme a imagem abaixo). Basta marcar a opção "Memorizar esta decisão", e depois clicar em "Permitir":    
 
-![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/d3d9b77d-1f4d-4673-9716-e7e8a07bc7e7)
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/d3d9b77d-1f4d-4673-9716-e7e8a07bc7e7)  
+
+- Dependendo do navegador, ou celular, essa mensagem pode ser um pouco diferente, mas de maneira geral basta permitir/liberar a utilização.
+- É importante lembrar, que é necessário que o microfone do aparelho que estiver utilizando, esteja em perfeito funcionamento.  
    
-![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/4f42cd75-8cac-4ce0-a279-3e3a2206665a)
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/4f42cd75-8cac-4ce0-a279-3e3a2206665a)  
+
+
   
 
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/db342e00-f134-4a1a-bdda-88857e59432b)
