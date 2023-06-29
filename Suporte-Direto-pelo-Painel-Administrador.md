@@ -125,8 +125,8 @@ O link de acesso é:
 - **https://dvbchat.azurewebsites.net/ [NOME_DA_PLATAFORMA]**  
 
 Onde [NOME_DA_PLATAFORMA] deve ser substituído pelo nome da sua plataforma.  
-Apenas para exemplificar, se sua plataforma e apps chamam "Carro", você deve utilizar o caminho: ""https://dvbchat.azurewebsites.net/carro"".  
-Se chamar "Driver", você deve utilizar o caminho: "https://dvbchat.azurewebsites.net/driver", e assim por diante.  
+Apenas para exemplificar, se sua plataforma e apps chamam "Carro", você deve utilizar o caminho: `https://dvbchat.azurewebsites.net/carro`.  
+Se chamar "Driver", você deve utilizar o caminho: `https://dvbchat.azurewebsites.net/driver`, e assim por diante.  
 
 É possível acessar esse link tanto pelo navegador de computador, como por um navegador de celular. A diferença é que você não terá acesso a plataforma administrativa, apenas visualizará o chat com o suporte.
 
