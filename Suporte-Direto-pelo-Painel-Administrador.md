@@ -118,8 +118,19 @@ Assim que você enviar o áudio gravado para o chat, ele será exibido dentro da
 
 
 
+### Suporte via Acesso Externo
 
+Além do acesso ao suporte através da plataforma (conforme explicado acima), também é possível acessar o chat do suporte "por fora" da plataforma, ou seja, sem a necessidade de logar no painel admin.
+O link de acesso é:
+- **https://dvbchat.azurewebsites.net/[NOME DA PLATAFORMA]**  
 
+Onde [NOME DA PLATAFORMA] deve ser substituído pelo nome da sua plataforma.  
+Apenas para exemplificar, se sua plataforma e apps chamam "Carro", você deve utilizar o caminho: "https://dvbchat.azurewebsites.net/carro".  
+Se chamar "Driver", você deve utilizar o caminho: "https://dvbchat.azurewebsites.net/driver", e assim por diante.  
+
+É possível acessar esse link tanto pelo navegador de computador, como por um navegador de celular. A diferença é que você não terá acesso a plataforma administrativa, apenas visualizará o chat com o suporte.
+
+**Atenção: As regras são as mesmas do chat via painel, ou seja, somente o administrador com uma conta "MASTER" (Sem "filial" e sem "região" definidas no cadastro do adm), poderá chamar através desse canal.**  
 
 
 
