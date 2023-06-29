@@ -112,9 +112,11 @@ Após isso, será apresentado o áudio que foi gravado no campo de comentário (
 
 4- **"Enviar"**: Clique nesse botão para que o áudio seja efetivamente enviado para o chat do suporte.  
 
-  
+Assim que você enviar o áudio gravado para o chat, ele será exibido dentro da janela de conversa, conforme ilustrado na imagem abaixo. Caso seja necessário, o atendente também poderá responder à sua pergunta por meio de um áudio, que será apresentado na mesma caixa de conversa.
 
-![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/a74562e2-ae23-4bf9-aadf-b028e1b750f3)
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/a74562e2-ae23-4bf9-aadf-b028e1b750f3)  
+
+
 
 
 
