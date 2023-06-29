@@ -1,7 +1,7 @@
 - [Suporte Via Painel](#suporte-via-painel)
 - [Envio de Áudio pelo chat](#envio-de-áudio-pelo-chat)
 - [Suporte via Acesso Externo](#suporte-via-acesso-externo)
-- [Atalho no celular](#itens-necessários-para-customização)
+- [Atalho no celular](#criar-atalho-no-celular)
 
 ### Suporte via Painel
 
