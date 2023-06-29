@@ -85,7 +85,6 @@ Dessa forma, será apresentado um outro botão próximo da caixa de texto, onde 
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/1788237a-bf13-419a-989e-42d6573dbc38)  
 
 
-![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/7a9a7070-5523-4aad-9b48-2bca13e865d7)
   
 
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/d3d9b77d-1f4d-4673-9716-e7e8a07bc7e7)
