@@ -1,6 +1,6 @@
 - [Suporte Via Painel](#suporte-via-painel)
 - [Envio de Áudio pelo chat](#envio-de-áudio-pelo-chat)
-- [Suporte acesso Externo](#suporte-via-dvbchat)
+- [Suporte acesso Externo DvbChat](#suporte-via-dvbchat)
 - [Atalho no celular](#criar-atalho-no-celular)
 
 ### Suporte via Painel
