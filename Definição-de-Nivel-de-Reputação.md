@@ -97,8 +97,11 @@ Basta selecionar e clicar em "Grava", que fica mais abaixo nessa tela de cadastr
 **Quem deve definir qual será o nível do cliente ou prestador, e realizar esse controle, é o próprio administrador da plataforma.**  
 
 
+## Visualização no app do prestador  
 
+Dentro do menu do app, logo ao lado do nome (veja exemplo abaixo).  
 
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/16267da2-69ef-453c-b376-cb216f9130cd)
 
 
 
