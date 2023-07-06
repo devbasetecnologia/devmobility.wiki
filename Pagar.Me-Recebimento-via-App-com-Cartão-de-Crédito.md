@@ -33,6 +33,8 @@ https://bit.ly/Indicacao_Pagarme_DevBase
 ### **Atenção, abaixo segue informações importantes que devem ser avisadas para equipe da Pagar.me**:  
 (Caso contrário, a integração não funcionará em sua plataforma) 
   
+- A dashboard da conta na Pagar.me precisa estar na **versão "1.0"** ou na **versão "2.0"**, para que funcione corretamente com o sistema.  
+- Certifique-se que a conta foi criada com uma dessas versões e avise nossa equipe. Caso exista outras versões, não funcionará na sua plataforma.  
 - A conta, precisa ser criada com o **"Split" liberado** para ela.
 - Liberar a opção de "PIX" nas configurações também é necessário.
 
