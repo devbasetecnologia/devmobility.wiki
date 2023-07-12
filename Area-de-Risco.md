@@ -12,7 +12,7 @@ Isso permite que os motoristas sejam avisados quando uma viagem tiver origem ou 
 - A(s) Área(s) de risco, deve(m) ser **definida(s) manualmente pelo administrador** da plataforma. 
 - Essa área **NÃO é definida automaticamente pelo sistema.**  
 - As áreas configuradas são **somente informativas**, para que os motoristas tenham ciência sobre o endereço.
-- Caso tenha áreas de risco configuradas, elas **NÃO interferem no envio de chamadas**, e NEM nos valores aplicados na solicitação. São meramente informativas.  
+- Caso tenha áreas de risco configuradas, elas **NÃO interferem no envio de chamadas**, e **NEM nos valores aplicados na solicitação**. São meramente informativas.  
 
 ## Configuração na Plataforma    
 
