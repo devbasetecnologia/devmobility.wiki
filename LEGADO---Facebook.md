@@ -2,13 +2,13 @@
 **O LOGIN DO APP VIA FACEBOOK FOI DESCONTINUADO POR BUROCRACIAS DO PRÓPRIO FACEBOOK!**  
 **NÃO TEMOS MAIS SUPORTE PARA ESSE TIPO DE FUNÇÃO.**   
 
-Criar aplicativo no Facebook (login)
 
-Você vai querer oferecer a opção para Cadastro/login usando a conta do Facebook nos apps (para passageiros e motoristas)?
 
-Se sim, precisamos que seja criada e configurada uma conta site https://developers.facebook.com/ , e nos adicionem ao projeto como "Administrador" para que possamos fazer as configurações necessárias para integração com os aplicativos.
 
-Lembrando: Somente será possível realizar o procedimento abaixo, após iniciarmos a customização da sua plataforma, pois será necessário informar a URL da Política de Privacidade em um dos campos, e esse link somente estará disponível quando a customização for realizada/iniciada!
+
+
+
+
 
 Portanto, os passos são:
 
