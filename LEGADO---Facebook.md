@@ -1,14 +1,11 @@
 **ATENÇÃO: AS ORIENTAÇÕES ABAIXO SÃO PARA CRIAÇÃO DE CONTA DEVELOPER NO FACEBOOK.**  
 **O LOGIN DO APP VIA FACEBOOK FOI DESCONTINUADO POR BUROCRACIAS DO PRÓPRIO FACEBOOK!**  
-**NÃO TEMOS MAIS SUPORTE PARA ESSE TIPO DE FUNÇÃO.**   
+**NÃO DAMOS SUPORTE PARA ESSE TIPO DE FUNÇÃO.**   
 
 
 
-
-
-
-
-
+A Devbase NÃO faz esses procedimentos, e não temos como dar suporte referente a isso. Caso realmente precise, contrate alguma empresa responsável por Marketing no Facebook que eles podem ajudar melhor. (Não temos indicação e nem parceria com empresas de marketing)  
+As orientações abaixo são apenas para ajudar na criação da conta Developer no Facebook.  
 
 Portanto, os passos são:
 
