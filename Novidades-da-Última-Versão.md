@@ -37,6 +37,7 @@ Sugerimos verificar se já estão disponíveis na loja antes de utilizar essas n
   Aprovar um tipo de Pagamento para todos os prestadores;  
   Remover um tipo de Pagamento de todos os prestadores;  
 - Integração com a versão 7 da API Here;  
+- Alteração na exigência de versão mínima do iOS: versão mínima exigida agora é a "15";  
 
 
 # **-Versão 6.1.***
