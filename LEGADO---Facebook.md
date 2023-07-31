@@ -52,7 +52,7 @@ Nessa parte é necessário clicar em "Iniciar Verificação".
 
 ![image](https://user-images.githubusercontent.com/73498763/229538295-1d5d7ffb-43f4-4a98-8199-dcf58b09ae6a.png)  
 
-Após clicar no "Iniciar verificação", será necessário preencher as informações conforme forem sendo solicitadas na tela, para que o Facebook "libere" a utilização do app. 
+Após clicar no "Iniciar verificação", será necessário preencher as informações conforme forem sendo solicitadas na tela.  
 Essa "validação" do Facebook pode demorar alguns dias (não temos controle sobre isso).
 
 
