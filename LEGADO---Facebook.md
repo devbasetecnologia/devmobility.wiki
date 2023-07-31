@@ -55,25 +55,10 @@ Nessa parte é necessário clicar em "Iniciar Verificação".
 Após clicar no "Iniciar verificação", será necessário preencher as informações conforme forem sendo solicitadas na tela, para que o Facebook "libere" a utilização do app. 
 Essa "validação" do Facebook pode demorar alguns dias (não temos controle sobre isso).
 
-- **ATENÇÃO: Somente após o status da conta estar como "Verificada", siga com o processo de envio de convite para nosso Administrador**  
 
 ![image](https://user-images.githubusercontent.com/73498763/229542706-b50bdc88-c121-4e81-a015-0af0dd4fdcd0.png)  
 
 
-Para enviar o convite ao nosso "adm", clique em "Funções > Funções". 
 
-![image](https://user-images.githubusercontent.com/73498763/170336081-eb86c1cd-2414-4bcf-bc98-caef435f12b2.png)
-
-Será direcionada para a tela onde irá nos adicionar como administrador.
-
-![image](https://user-images.githubusercontent.com/73498763/170336440-bac82d93-f92f-4ed6-bca8-dcaadbeb099c.png)
-
-Basta pesquisar por "devbaseaplicativos" e selecionar a opção que será listada abaixo... após isso pode clicar em "Enviar", e o convite será enviado para a nossa equipe.
-
-![image](https://user-images.githubusercontent.com/73498763/170336684-e3b94c75-44c9-4607-ac8b-bc77d7254c7f.png)
-
-Após isso basta nos avisar que o convite foi enviado, para darmos continuidade. 
-
-![image](https://user-images.githubusercontent.com/73498763/170336848-d0302c32-0569-43bd-8d7c-f9794b79bc91.png)
 
 
