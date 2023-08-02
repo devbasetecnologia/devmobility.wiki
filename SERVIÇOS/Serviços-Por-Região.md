@@ -267,8 +267,7 @@ Caso o motorista cancele uma solicitação e esteja próximo do endereço de ori
 
 ## **Recálculo do Valor da Corrida**
 
-![image](https://user-images.githubusercontent.com/73498763/190656050-c4ffcecf-94e1-4cc5-bc90-0f715c77e15c.png)
-
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/514ce827-9502-4714-a1e3-7f7d0525fe66)
 
 1 - **Percentual Tolerância de Distância**: (ATENÇÃO: DEVE SER INFORMADO UM PERCENTUAL, Ex.: 10,00) Estabelece quanto "por cento" do KM estimado inicialmente pelo sistema a corrida deve ultrapassar, para que seja efetuado o recálculo do componente valor distância, no valor total da corrida. Ou seja, somente após ultrapassar o valor percentual informado, que será efetuado o recálculo. Se não for informado, o recálculo será efetuado normalmente.
 
