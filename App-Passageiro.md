@@ -1,3 +1,4 @@
+# Cancelamento no APP Cliente
 
 Quando o App do cliente esta localizando seu motorista para uma solicitação o cliente precisa aguardar o motorista aceitar a solicitação pois se o mesmo clicar no Botão de Voltar do Celular o App irá apresentar a mensagem abaixo, onde o procedimento irá cancelar a solicitação em andamento.  
 
