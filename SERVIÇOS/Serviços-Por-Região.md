@@ -270,11 +270,11 @@ Caso o motorista cancele uma solicitação e esteja próximo do endereço de ori
 ![image](https://user-images.githubusercontent.com/73498763/190656050-c4ffcecf-94e1-4cc5-bc90-0f715c77e15c.png)
 
 
-25.	**Percentual Tolerância de Distância**: (ATENÇÃO: DEVE SER INFORMADO UM PERCENTUAL, Ex.: 10,00) Estabelece quanto "por cento" do KM estimado inicialmente pelo sistema a corrida deve ultrapassar, para que seja efetuado o recálculo do componente valor distância, no valor total da corrida. Ou seja, somente após ultrapassar o valor percentual informado, que será efetuado o recálculo. Se não for informado, o recálculo será efetuado normalmente.
+1 - **Percentual Tolerância de Distância**: (ATENÇÃO: DEVE SER INFORMADO UM PERCENTUAL, Ex.: 10,00) Estabelece quanto "por cento" do KM estimado inicialmente pelo sistema a corrida deve ultrapassar, para que seja efetuado o recálculo do componente valor distância, no valor total da corrida. Ou seja, somente após ultrapassar o valor percentual informado, que será efetuado o recálculo. Se não for informado, o recálculo será efetuado normalmente.
 
-26.	**Percentual Tolerância de Tempo**: (ATENÇÃO: DEVE SER INFORMADO UM PERCENTUAL, Ex.: 10,00) Estabelece quanto "por cento" de minutos a corrida deve ultrapassar o tempo estimado inicialmente pelo sistema para que o seja efetuado o recálculo do componente valor tempo, no valor total da corrida. Ou seja, somente após ultrapassar o valor percentual informado, que será efetuado o recálculo. Se não for informado, o recálculo será efetuado normalmente.
+2 - **Percentual Tolerância de Tempo**: (ATENÇÃO: DEVE SER INFORMADO UM PERCENTUAL, Ex.: 10,00) Estabelece quanto "por cento" de minutos a corrida deve ultrapassar o tempo estimado inicialmente pelo sistema para que o seja efetuado o recálculo do componente valor tempo, no valor total da corrida. Ou seja, somente após ultrapassar o valor percentual informado, que será efetuado o recálculo. Se não for informado, o recálculo será efetuado normalmente.
 
-27.	**Valor Pré Calculado**: Se esse indicador for marcado, será cobrado do cliente sempre o valor que for exibido inicialmente no aplicativo. O valor jamais será recalculado, independentemente de qualquer outra configuração de tolerância ou afins, **porém existem algumas exceções, como alteração de rota, ou adicionar paradas durante a corrida**. *(veja exceções mais abaixo)*
+3 - **Valor Pré Calculado**: Se esse indicador for marcado, será cobrado do cliente sempre o valor que for exibido inicialmente no aplicativo. O valor jamais será recalculado, independentemente de qualquer outra configuração de tolerância ou afins, **porém existem algumas exceções, como alteração de rota, ou adicionar paradas durante a corrida**. *(veja exceções mais abaixo)*
 
 - **Atenção:** O "Valor pré calculado", **não pode ser usado quando a opção "informar o destino depois" esteja marcada**. Pois o serviço com "valor pré calculado", utilizará o valor que foi estimado, conforme o destino informado na hora que é feita a solicitação. Se o passageiro marcar "Informar destino depois", não haverá destino informado, e com isso o valor da distância ficará "0" (zero).
   **Resumindo**, para o funcionamento correto do sistema, o admin precisa escolher:
@@ -290,15 +290,21 @@ Caso o motorista cancele uma solicitação e esteja próximo do endereço de ori
 
 <img src="./.attachments/image-1cbb63d4-7288-4017-abf3-c62812f1a7a4.png">
 
-28.	**Recalcular para Valor Menor que o Estimado**: Se esse indicador for marcado, o sistema irá ignorar o Valor da corrida que foi estimado inicialmente na tela do app do passageiro, e recalculará "para baixo" caso a distancia e tempo "reais" da corrida, sejam menores do que foi estimado para o cliente.   
+4 - **Recalcular para Valor Menor que o Estimado**: Se esse indicador for marcado, o sistema irá ignorar o Valor da corrida que foi estimado inicialmente na tela do app do passageiro, e recalculará "para baixo" caso a distancia e tempo "reais" da corrida, sejam menores do que foi estimado para o cliente.   
 **O valor da tarifa mínima ainda será considerado**, ou seja, o valor da corrida nunca será menor que o valor definido no campo "tarifa mínima".
 - **ATENÇÃO**: Caso a solicitação tenha dado alguma falha no GPS, apresentando a imagem abaixo, como segurança a distancia que será considerada será a estimada.
 
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/78df9eeb-38d3-4367-8426-254ebd8acef2)
 
-### Exemplos:   
+**Exemplos:**
 - **Se o indicador estiver "Desmarcado"** - Caso seja estimado 10 Km e o passageiro percorrer apenas 5 Km, o sistema irá cobrar os 10 Km.  
 - **Se o indicador for "Marcado"** -  Caso seja estimado 10 Km e o passageiro percorrer apenas 5 Km, o sistema irá ignorar o valor estimado, e recalculará com a Kilometragem que foi efetivamente percorrida (nesse caso apenas 5 Km). Lembrando que o valor da tarifa mínima sempre será considerado, ou seja, se o valor real percorrido ficar com um valor "abaixo" da tarifa minima, o sistema irá considerar o valor da tarifa mínima (e não o realizado).
+
+5 - **Exibe o Valor Original ao Prestador**: Com esta flag ativa, caso a solicitação tenha sido recalculada, tanto para mais quanto para menos (caso esteja com a flag 'Recalcular para Valor Menor que o Estimado' ativa), será apresentado para o prestador o Valor Total da Solicitação e o Valor que foi Estimado inicialmente logo abaixo.
+- ***Em Destaque de Vermelho***: Valor Total da Solicitação, o valor final da solicitação após ter sido recalculado o valor.
+- ***Em Destaque de Azul***: Valor Estimado Inicialmente da Solicitação, o valor estimado da solicitação no momento que o cliente realizou a solicitação, sem considerar os recalculos (caso tenha tido).
+
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/dc92c073-ac16-4756-9fcc-6648dbfcda1e)
 
 
 ## **Outros Dados**
