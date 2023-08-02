@@ -30,13 +30,12 @@ Na tela de seleção de serviço, ainda é possivel editar o agendamento, ao cli
 
 ## **Cancelamento no APP Cliente**
 
-Quando o App do cliente esta localizando seu motorista para uma solicitação o cliente precisa aguardar o motorista aceitar a solicitação pois se o mesmo clicar no Botão de Voltar do Celular o App irá apresentar a mensagem abaixo, onde o procedimento irá cancelar a solicitação em andamento.  
+Caso seja necessário cancelar uma solicitação, ao clicar no botão, será preciso informar um motivo.
 
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/97d8b494-0795-4d4e-b7cb-45ab137199cd)
 
-
-
-
-![image](https://user-images.githubusercontent.com/73498763/127710353-0459a4fb-b530-4c16-86d0-a6c8b9d90dde.png)    
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/a1264f1b-2360-4d53-879d-69260f972b25)
+    
 
 
 # Tela Aguardando Prestador no APP Cliente
