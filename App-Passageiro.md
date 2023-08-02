@@ -2,7 +2,7 @@
 
 * [**Cancelamento no APP Cliente**](#Cancelamento-no-APP-Cliente)
 
-## Agendamento de solicitações pelo APP do passageiro.  
+## **Agendamento de solicitações pelo APP do passageiro.**  
 
 O Cliente pode facilmente realizar agendamentos através de seu aplicativo, acessando o Menu no canto superior esquerdo, no campo Viagem > Agendamento.
  
@@ -26,7 +26,7 @@ Na tela de seleção de serviço, ainda é possivel editar o agendamento, ao cli
 
 
 
-# Cancelamento no APP Cliente
+# **Cancelamento no APP Cliente**
 
 Quando o App do cliente esta localizando seu motorista para uma solicitação o cliente precisa aguardar o motorista aceitar a solicitação pois se o mesmo clicar no Botão de Voltar do Celular o App irá apresentar a mensagem abaixo, onde o procedimento irá cancelar a solicitação em andamento.  
 
