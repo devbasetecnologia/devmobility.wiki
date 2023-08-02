@@ -1,7 +1,26 @@
 
 ## Agendamento de solicitações pelo APP do passageiro.  
 
-**** acrescentar info aqui
+O Cliente pode facilmente realizar agendamentos através de seu aplicativo, acessando o Menu no canto superior esquerdo, no campo Viagem > Agendamento.
+ 
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/b0c21820-2ae9-4120-95d1-f276b5928e09)
+
+
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/12819eda-4a23-4d6a-8e0a-a1ad63119d30)
+
+
+Na próxima tela pode verificar os agendamentos já criado ou criar um novo.
+
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/63515cc4-31ef-4d88-9ee4-9720336c9cec)
+
+Após clicar no botão Nova Solicitação, informe a data, horário e endereço que deseja no agendamento.
+
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/8f95d177-a951-4e62-9c51-9bad43909bb1)
+
+Na tela de seleção de serviço, ainda é possivel editar o agendamento, ao clicar no icone de lápis, antes e confirmar. 
+
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/ecb085c2-8326-4bc7-8013-e413aa5e79f0)
+
 
 
 # Cancelamento no APP Cliente
