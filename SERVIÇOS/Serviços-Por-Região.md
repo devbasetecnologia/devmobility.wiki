@@ -303,7 +303,7 @@ Caso o motorista cancele uma solicitação e esteja próximo do endereço de ori
 - ***Em Destaque de Vermelho***: Valor Total da Solicitação, o valor final da solicitação após ter sido recalculado o valor.
 - ***Em Destaque de Azul***: Valor Estimado Inicialmente da Solicitação, o valor estimado da solicitação no momento que o cliente realizou a solicitação, sem considerar os recalculos (caso tenha tido).
 
-![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/dc92c073-ac16-4756-9fcc-6648dbfcda1e)
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/ca5d507b-e6d7-485a-b32c-55dea268a8a1)
 
 
 ## **Outros Dados**
