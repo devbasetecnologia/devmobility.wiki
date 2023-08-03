@@ -158,10 +158,11 @@ Nesse exemplo, clicamos sobre o botão "Gerar Código" no campo de "Indique para
 # Link de Indicação
 
 Após o Passageiro ou Motorista compartilharem o link, a pessoa indicada receberá uma mensagem com o código gerado e um link que será direcionado para o navegador padrão do dispositivo e será apresentado as opções de download que a mesma pode realizar, assim mostrando os aplicativos e as lojas para que possa ser escolhido o que deseja.
-Veja exemplo abaixo, de como será apresentado a tela após clicar no link:
+Veja exemplo abaixo, de como será apresentado o link e a tela após clicar:
+
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/05db2312-3485-4f51-b31e-19b4b5c041ab)
 
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/976401fc-76ce-40ff-b726-7a4378888fbb)
-
 
 
 # Histórico de Indicações  
