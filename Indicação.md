@@ -36,7 +36,7 @@ Para acessar essa tela, utilize o menu: **"Marketing > Indicação > Campanha"**
 
 Após acessar esse menu, será apresentado a seguinte tela, para criação de uma campanha de indicação:
 
-![image](https://user-images.githubusercontent.com/73498763/98388508-a04fc200-2031-11eb-9880-bdd4fa9e2786.png)  
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/b305c71f-5c62-4c60-8449-79ed3c70c656)  
 
 1- ***ID:** Identificação. Campo preenchido de forma automática pelo sistema após finalizar (gravar) a campanha.
 
