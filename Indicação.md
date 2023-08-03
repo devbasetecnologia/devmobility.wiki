@@ -170,7 +170,7 @@ Veja exemplo abaixo, de como será apresentado o link e a tela após clicar:
 É possível verificar o histórico de indicações que ocorreram no sistema (caso tenha alguma campanha configurada).
 Através do menu: "Marketing > Indicação > Histórico".
 
-![image](https://user-images.githubusercontent.com/73498763/104032080-6a9f9480-51ac-11eb-9ab6-f02097cbb3cb.png)  
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/a659c77b-175f-41a1-88ce-406071aa37f3)
 
 Nessa tela é possível verificar as indicações que foram criadas, seus detalhes, e até se foi utilizada ou não o código da indicação.
 
