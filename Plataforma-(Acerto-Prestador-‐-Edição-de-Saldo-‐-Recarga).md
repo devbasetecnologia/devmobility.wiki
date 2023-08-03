@@ -1,15 +1,15 @@
-- [**Introdução**] 
-- [**Acerto**]
-	* [**Acerto Prestador**]
-	* [**Acerto Cliente**]
-- [**Edição de Saldo**]
-	* [**Edição de Saldo Prestador**]
-	* [**Edição de Saldo Cliente**]
-- [**Edição de Pagamento Solicitação**]
-- [**Recargas**]
-	* [**Configuração de Tipo de Pagamento Acerto**]
-	* [**Valores Recargas**]
-	* [**Pagamentos Acerto**]
+- [**Introdução**](#introdução)
+- [**Acerto**](#acerto)
+	* [**Acerto Prestador**](#acerto-prestador)
+	* [**Acerto Cliente**](#acerto-cliente)
+- [**Edição de Saldo**](#edição-de-saldo)
+	* [**Edição de Saldo Prestador**](#edição-de-saldo-prestador)
+	* [**Edição de Saldo Cliente**](#edição-de-saldo-cliente)
+- [**Edição de Pagamento Solicitação**](#edição-de-pagamento-solicitação)
+- [**Recargas**](#recarga)
+	* [**Configuração de Tipo de Pagamento Acerto**](#configuração-de-tipo-de-pagamento-acerto)
+	* [**Valores Recargas**](#valores-recargas)
+	* [**Pagamentos Acerto**](#pagamentos-acerto)
 
 # **Introdução**
 Nesta wiki está localizado todas as explicações de funcionalidade e configurações de movimentações financeiras dentro da plataforma como "Acerto Total e Periodo de Prestadores", "Edição de Saldo" e "Recargas".
@@ -96,7 +96,7 @@ No menu "Cliente > Listar", localizando o cliente que desejar e clicando no bot�
 Para editar o pagamento, o administrador deve escolher a solicitação que deseja alterar através do menu "Solicitações > Viagem > Todas", clique em "Ações > Detalhe". Dentro dos detalhes é possivel localizar o campo "Pagamentos", basta expandir clicando no icone de "mais" "+" e em seguida no ícone de "lápis" localizado arrastando o campo para a direito. 
 Você verá três campos para alteração, coloque os valores desejados e clique no check verde, os novos valores serão gravados e os saldos do prestador e cliente serão alterados caso necessário.
 
-
+(VIDEO)
 
 # **Recarga**
 Para que clientes e prestadores realizem recargas direto pelo aplicativo, é necessário possuir um Gateway de pagamento, entre eles "Cielo", "Pagar.me ou "GetNet", além disso, dentro do sistema possui algumas configurações para definir quais os tipos de pagamento (Cartão de Credito ou Pix) o cliente ou o prestador poderão utilizar para realizar as recarga e os valores apresentados.
