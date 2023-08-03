@@ -72,10 +72,9 @@ No vídeo abaixo, encontra-se um exemplo da utilização desta tela:
 ![opera_V0q2DkUKN1](https://user-images.githubusercontent.com/73498763/232867842-2d3691d4-7a78-495c-8d33-d7f5ab72af0c.gif)
 
 
-
-
 # **Edição de Saldo**
-O administrador pode realizar a edição do saldo do prestador e do cliente diretamente através de seu cadastro, caso deseja alterar um valor especifico e de forma mais pratica e rapida.
+O administrador pode realizar a edição do saldo do prestador e do cliente diretamente através de seu cadastro, caso deseja alterar um valor especifico e de forma mais pratica e rápida.
+
 
 ## **Edição de Saldo Prestador**
 No menu "Prestador> Listar", selecione o prestador desejado, clique em "Ações > Aprovar/Detalhe". Dentro do perfil, basta clicar no icone de "Lápis" e informar o saldo desejado no campo Gravar.
