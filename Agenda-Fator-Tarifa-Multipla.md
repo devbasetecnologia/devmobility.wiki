@@ -25,11 +25,11 @@
 
 5 - **Horário Fim PM**: Neste local você pode informar o horário de fim da parte da TARDE/NOITE que deseja que o "Fator Multiplicado" seja desativado. Caso configurado neste campo 22:00 será desativado o fator multiplicador as 22hrs da Noite.
 
-6 - **Tarifa Mínima**: O valor informado neste local será o fator multiplicado dos parâmetros configurados na "Tarifa Mínima" do Serviço por Região. Por exemplo o valor da "Tarifa Mínima" configurado no serviço por região é de R$7,00 e for configurado neste campo o valor de 1,20 a Tarifa Mínima passará a ser considerado o valor de R$8,40. (R$7,00 x 1,20)
+6 - **Tarifa Mínima**: O valor informado neste local será o fator multiplicado dos parâmetros configurados na "Tarifa Mínima" do Serviço por Região. Por exemplo o valor da "Tarifa Mínima" configurado no serviço por região é de R$7,00 e for configurado neste campo o fator de 1,20 a Tarifa Mínima passará a ser considerado o valor de R$8,40. (R$7,00 x 1,20)
 
-7 - **Preço Base**: O valor informado neste local será o fator multiplicado dos parâmetros configurados na "Preço Base" do Serviço por Região. Por exemplo o valor do "Preço Base" configurado no serviço por região é de R$4,00 e for configurado neste campo o valor de 1,20 ao Preço Base passará a ser considerado o valor de R$5,20. (R$4,00 x 1,20)
+7 - **Preço Base**: O valor informado neste local será o fator multiplicado dos parâmetros configurados na "Preço Base" do Serviço por Região. Por exemplo o valor do "Preço Base" configurado no serviço por região é de R$4,00 e for configurado neste campo o fator de 1,20 ao Preço Base passará a ser considerado o valor de R$5,20. (R$4,00 x 1,20)
 
-8 - 
+8 - **Preço Distância**: O valor informado neste local será o fator multiplicado dos parâmetros configurados na "Preço por Km" do Serviço por Região. Por exemplo o valor do "Preço por Km" configurado no serviço por região é de R$1,50 e for configurado neste campo o fator de 1,20 ao Preço por Km passará a ser considerado o valor de R$2,70. (R$1,50 x 1,20)
 
 9 - 
 
