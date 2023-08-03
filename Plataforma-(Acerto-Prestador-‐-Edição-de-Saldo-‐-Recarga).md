@@ -80,7 +80,9 @@ O administrador pode realizar a edição do saldo do prestador e do cliente dire
 ## **Edição de Saldo Prestador**
 No menu "Prestador> Listar", selecione o prestador desejado, clique em "Ações > Aprovar/Detalhe". Dentro do perfil, basta clicar no icone de "Lápis" e informar o saldo desejado no campo Gravar.
 
-(FOTO)
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/b0652bf7-6716-4033-acff-8286c5201351)
+
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/951ea6b2-f027-4cbc-a3cd-22b24f99a42a)
 
 
 ## **Edição de Saldo Cliente**
