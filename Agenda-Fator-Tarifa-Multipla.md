@@ -33,7 +33,7 @@
 
 9 - **Preço Minuto**: O valor informado neste local será o fator multiplicado dos parâmetros configurados na "Preço por Minuto" do Serviço por Região. Por exemplo o valor do "Preço por Minuto" configurado no serviço por região é de R$0,30 e for configurado neste campo o fator de 1,20 ao Preço por Minuto passará a ser considerado o valor de R$0,36. (R$0,30 x 1,20)
 
-10 - 
+10 - **Adicional Faixa Preço Cidade**: 
 
 11 - 
 
