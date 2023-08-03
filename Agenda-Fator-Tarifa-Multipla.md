@@ -42,6 +42,8 @@
 13 - **Ativo**: Define se as configurações que realizou ficaram ativas ou não. Caso esteja marcado, será aplicado os fatores multiplicadores no serviço nos horários configurados. Caso esteja desmarcada, não será aplicado fator multiplicadores no serviço nos horários configurados. 
 
 - **OBS1**: Não é possivel sobrepor uma configuração de dinamica.
+(EM DESENVOLVIMENTO)
+
 
 ## **Funcionamento da Agenda**
 
