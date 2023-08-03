@@ -27,11 +27,11 @@
 
 6 - **Tarifa Mínima**: O valor informado neste local será o fator multiplicado dos parâmetros configurados na "Tarifa Mínima" do Serviço por Região. Por exemplo o valor da "Tarifa Mínima" configurado no serviço por região é de R$7,00 e for configurado neste campo o fator de 1,20 a Tarifa Mínima passará a ser considerado o valor de R$8,40. (R$7,00 x 1,20)
 
-7 - **Preço Base**: O valor informado neste local será o fator multiplicado dos parâmetros configurados na "Preço Base" do Serviço por Região. Por exemplo o valor do "Preço Base" configurado no serviço por região é de R$4,00 e for configurado neste campo o fator de 1,20 ao Preço Base passará a ser considerado o valor de R$5,20. (R$4,00 x 1,20)
+7 - **Preço Base**: O valor informado neste local será o fator multiplicado dos parâmetros configurados na "Preço Base" do Serviço por Região. Por exemplo o valor do "Preço Base" configurado no serviço por região é de R$4,00 e for configurado neste campo o fator de 1,20 ao Preço Base passará a ser considerado o valor de R$4,80. (R$4,00 x 1,20)
 
-8 - **Preço Distância**: O valor informado neste local será o fator multiplicado dos parâmetros configurados na "Preço por Km" do Serviço por Região. Por exemplo o valor do "Preço por Km" configurado no serviço por região é de R$1,50 e for configurado neste campo o fator de 1,20 ao Preço por Km passará a ser considerado o valor de R$2,70. (R$1,50 x 1,20)
+8 - **Preço Distância**: O valor informado neste local será o fator multiplicado dos parâmetros configurados na "Preço por Km" do Serviço por Região. Por exemplo o valor do "Preço por Km" configurado no serviço por região é de R$1,50 e for configurado neste campo o fator de 1,20 ao Preço por Km passará a ser considerado o valor de R$1,80. (R$1,50 x 1,20)
 
-9 - 
+9 - **Preço Minuto**: O valor informado neste local será o fator multiplicado dos parâmetros configurados na "Preço por Minuto" do Serviço por Região. Por exemplo o valor do "Preço por Minuto" configurado no serviço por região é de R$0,30 e for configurado neste campo o fator de 1,20 ao Preço por Minuto passará a ser considerado o valor de R$0,36. (R$0,30 x 1,20)
 
 10 - 
 
