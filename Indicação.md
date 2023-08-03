@@ -30,7 +30,7 @@ Trata-se da funcionalidade para possibilitar a indicação de novos usuários pa
 Após ativar a função na plataforma, é possível criar as campanhas com os benefícios para indicação.
 Para acessar essa tela, utilize o menu: **"Marketing > Indicação > Campanha"**
 
-![image](https://user-images.githubusercontent.com/73498763/98387709-81046500-2030-11eb-8898-107e62faf90e.png)
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/9d202b45-540b-4682-9081-c168b856afb4)
 
 ### Criando uma Campanha de Indicação
 
