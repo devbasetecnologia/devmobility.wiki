@@ -27,14 +27,13 @@ Na tela de seleção de serviço, ainda é possivel editar o agendamento, ao cli
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/ecb085c2-8326-4bc7-8013-e413aa5e79f0)
 
 
-
-## Agendamento de solicitações pelo APP do passageiro.  
-
 ## **Cancelamento no APP Cliente**
 
 Caso seja necessário cancelar uma solicitação, ao clicar no botão, será preciso informar um motivo.
 
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/97d8b494-0795-4d4e-b7cb-45ab137199cd)
+
+Escolha entre as opções disponiveis, a que mais atende o motivo de cancelar a solicitação.
 
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/a1264f1b-2360-4d53-879d-69260f972b25)
 
@@ -49,8 +48,6 @@ Em seguida é mostrado na tela os detalhes da solicitação, e o botão para pod
 Se no Serviço por Região estiver configurado o campo Cancelamento, vai exibir uma mensagem de alerta, notificando a multa que o cliente poderá pagar caso naquele momento, esteja nas regras escritas.
 
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/cd49525d-b028-4a20-8f66-797fea347f62)
-
-
 
 
 # Tela Aguardando Prestador no APP Cliente
