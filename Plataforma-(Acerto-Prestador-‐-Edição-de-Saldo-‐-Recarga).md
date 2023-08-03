@@ -155,5 +155,6 @@ Dentro do menu "Financeiro > Valores Recarga" você como administrador pode defi
 ## **Pagamentos Acerto**
 
 Dentro do menu "Financeiro > Pagamento Acerto" é possivel verificar todo o historico de "Recargas" e alterações realizadas manualmente pelo administrador. Sendo possivel verificar o status como esta e quem realizou a recarga (Cliente ou Prestador).
+Acessando o campo "Ações > Detalhes" é possível verificar os detalhes da recarga, sendo possivel analisar se foi realizado por um administrador ou feita através do Cartão de Credito ou Pix.
 
-(FOTO)
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/bfb41b32-8fb3-4eab-aa43-639be0c788b8)
