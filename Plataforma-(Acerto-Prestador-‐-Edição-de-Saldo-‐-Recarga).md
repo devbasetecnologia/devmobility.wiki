@@ -129,11 +129,11 @@ Veja como ficou os ícones abaixo alterados no App do Prestador:
 
 Dentro do menu "Financeiro > Valores Recarga" você como administrador pode definir os valores das Recargas que os Passageiros e Prestadores poderão realizar dentro do aplicativo, podendo incluir um "desconto" caso façam a recarga com um valor especifico e também podendo adicionar uma mensagem. Também é possivel definir se deseja que as recargas antes de cairem na conta do Passageiro ou Prestador sejam aprovadas pelo administrador, caindo assim no menu "Financeiro > Aprovação Pag. Acerto".
 
-(FOTO)
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/94d5899d-e7c5-4422-a5bb-ddd6e450ed94)
 
 É possivel tanto adicionar um novo Valor de Recarga, utilizando os campos em destaque acima, ou editar clicando no icone de "lapis" (1) no canto direito.
 
-(FOTO)
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/a97ed5cc-3481-4a66-8503-7a0bfe748f14)
 
 1 - **Entidade**: Definir se o Valor da Recarga é para Cliente ou Prestador.
 
