@@ -2,6 +2,7 @@
 - [**Aplicativo de Prestador**](#aplicativo-de-prestador)
   * [**Pagamento com saldo parcial (prestador)**](#pagamento-com-saldo-parcial-prestador)
   * [**App Prestador Modo Dia e Noite no Mapa**](#app-prestador-modo-dia-e-noite-no-mapa)
+  * [**Cancelamento**](#Cancelamento)
 
 # **Aplicativo de Prestador**
 
