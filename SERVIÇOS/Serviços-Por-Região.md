@@ -185,7 +185,8 @@ Valor final da corrida: 10,37
 
 ## **Retirada/Retorno**
 
-![image](https://user-images.githubusercontent.com/73498763/208125295-4a8bd6f3-fa0e-463d-ab65-764c68ca6923.png)  
+  
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/a5ce39e8-e8c9-4350-9cf4-ce7a12c619c1)
 
 1- **Distância Retirada Passageiro**: Define a partir de quantos km será cobrada uma taxa de retirada para o passageiro (que será adicionada ao valor estimado da corrida).
 
@@ -224,6 +225,9 @@ Caso o recalculo seja feito, ele NUNCA será feito para baixo, ou seja, nunca se
 
 <img src="./.attachments/image-63f7af09-6fa2-404a-b599-3f87f0b22019.png">
 
+8- **Avisa o passageiro ao recalcular a retirada**: Envia um aviso para o cliente sobre a alteração de valores por causa do recálculo da retirada, exibindo os novos valores e os valores anteriores
+
+9- **Libera a opção de cancelar no aviso de recálculo**: Permite que o cliente cancele a solicitação na própria mensagem que alerta sobre a alteração de valores
 
 
 ## **Cancelamento**
