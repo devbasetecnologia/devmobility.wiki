@@ -55,3 +55,7 @@ Se no Serviço por Região estiver configurado o campo Cancelamento, vai exibir 
 Quando o Cliente esta aguadando o Prestador e o Carrinho do Mapa não esta se mexendo é só clica no ícone que indicamos com a "seta" que o sistema vai realizar uma busca no App do Prestador para atualizar a localização da onde o mesmo se encontra.
 
 ![image](https://user-images.githubusercontent.com/73498763/129397630-0ff8539b-69ce-462d-8958-d219512abcec.png)
+
+# Notificação quando o cálculo de retirada sofrer alteração.
+Assim que um prestador aceita a solicitação, se ouve um recálculo de retirada, é apresentado imediatamente na tela uma mensagem  exibindo os novos valores e os valores anteriores.
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/341cc1ba-9669-4b3a-ad60-93371ecd90e1)
