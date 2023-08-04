@@ -41,10 +41,12 @@
 
 13 - **Ativo**: Define se as configurações que realizou ficaram ativas ou não. Caso esteja marcado, será aplicado os fatores multiplicadores no serviço nos horários configurados. Caso esteja desmarcada, não será aplicado fator multiplicadores no serviço nos horários configurados. 
 
-- **OBS1**: Não é possivel sobrepor uma configuração de dinamica.
-(EM DESENVOLVIMENTO)
+- **OBS 1**: Não é possivel sobrepor uma configuração de agenda fator tarifa, dessa forma não é possivel que seja configurado duas tarifas para o mesmo horário, é apenas considerado um fator para a data e hora que configurou. Exemplo: Se configurou para "Quinta-Feira" uma Agenda Tarifa Múltipla da seguinte forma "Inicio AM: 06:00" e " Fim AM: 10:00" não é possivel configurar uma nova agenda que esteja dentro deste horário e dia. Mas se desejar criar outra "Quinta-Feira" com as configurações de horário "Início AM: 10:01" e "Fim AM: 11:00" é possivel.
 
 
 ## **Funcionamento da Agenda**
 
-(EM DESENVOLVIMENTO)
+Quando chegar os horários que foram configurados as Tarifas da Agenda no aplicativo do Cliente será calculado com base nos novos valores. Segue abaixo de Exemplo dos Valores quando a Tarifa estiver desativada e ativa.
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/d0f7ae95-e56f-4384-b7fe-f9190533e31e)   
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/9e12fdd5-6cdd-453f-ad31-474356979a9a)
+
