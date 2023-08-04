@@ -49,3 +49,4 @@
 Quando chegar os horários que foram configurados as Tarifas da Agenda no aplicativo do Cliente será calculado com base nos novos valores. Segue abaixo de Exemplo dos Valores quando a Tarifa estiver desativada e ativa.
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/d0f7ae95-e56f-4384-b7fe-f9190533e31e)   ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/9e12fdd5-6cdd-453f-ad31-474356979a9a)
 
+***ATENÇÃO***: Caso o cliente realize a SIMULAÇÃO a solicitação antes do horário da agenda tarifa múltipla e realize a criação da solicitação após o horário, não irá aplicar o fator multiplicador.
