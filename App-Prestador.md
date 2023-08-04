@@ -38,3 +38,14 @@ Modo Noturno (Noite) na tela do mapa entre 18hs e 6hs. De acordo com a configura
 **Modo Noite:**  
 
 ![image](https://user-images.githubusercontent.com/73498763/129399999-b7cf5887-12d6-43a9-b0db-84ade1b0e06d.png)
+
+# **Cancelamento**
+Por algum motivo se o prestador precisar cancelar uma solicitação, deve clicar no ícone "i" no canto superior direito.
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/54ec6eee-12c9-47e3-98e4-c97a4d371876)
+
+Ao Abrir a tela de detalhes da solicitação poderá clicar no botão de cancelar.
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/31ab341b-904f-427f-94e1-b4119a6fb13a)
+
+Após confirmar o cancelamento será exibido alguns motivos para escolher a melhor situação que descreve o cancelamento.
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/fc12cf8f-1866-4a61-b629-e6dedbdb6678)
+
