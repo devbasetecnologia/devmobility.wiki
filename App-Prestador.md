@@ -50,3 +50,4 @@ Ao Abrir a tela de detalhes da solicitação poderá clicar no botão de cancela
 Após confirmar o cancelamento será exibido alguns motivos para escolher a melhor situação que descreve o cancelamento.
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/fc12cf8f-1866-4a61-b629-e6dedbdb6678)
 
+Para editar ou configurar novas frases verifique no tópico sobre [Motivos de Cancelamento](https://github.com/devbasetecnologia/devmobility/wiki/Motivos-de-Cancelamento#Motivos-de-Cancelamento)
