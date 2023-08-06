@@ -49,6 +49,9 @@ Se no Serviço por Região estiver configurado o campo Cancelamento, vai exibir 
 
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/cd49525d-b028-4a20-8f66-797fea347f62)
 
+Para editar ou configurar novas frases verifique no tópico sobre [Motivos de Cancelamento](https://github.com/devbasetecnologia/devmobility/wiki/Motivos-de-Cancelamento#Motivos-de-Cancelamento)
+
+
 
 # Tela Aguardando Prestador no APP Cliente
 
