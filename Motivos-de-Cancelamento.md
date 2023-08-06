@@ -1,2 +1,18 @@
 - [**Motivos de Cancelamento**](#Motivos-de-Cancelamento)
-# Motivos de Cancelamento
+
+* Acesso: Menu > Cadastro > Motivos de Cancelamento.
+
+# Motivos de Cancelamento.
+
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/75a5fffd-52b6-47d2-a84d-82c919b9aa8e)
+
+Tela destinado para criação de freases para o motivos de cancelanto. É possível alterar as frases já cadastrados, como também adicionar uma novas se necessário.
+
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/d92bc5a4-f5e8-4971-b198-136a5c51f52a)
+
+1. **Entidade:** Campo destinado para escolher qual entidade que a frase será refente.
+2. **Descrição:** Frase que descreva o motivo do cancelamento.
+3. **Sequência:** Define qual a ordem que a frase será mostrado na tela do aplicativo.
+4. **Viagem:** Ative essa flag para defenir que a frase apareça no cancelamento de tipo de solicitação Viagem.
+5. **Entrega:** Ative essa flag para defenir que a frase apareça no cancelamento de tipo de solicitação Entrega.
+6. **Ativo:** Quando selecionada esse flag ativa a frase para que apareca no aplicativo Prestado/Cliente.
