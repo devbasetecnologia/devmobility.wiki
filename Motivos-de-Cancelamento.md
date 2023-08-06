@@ -6,6 +6,8 @@
 
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/75a5fffd-52b6-47d2-a84d-82c919b9aa8e)
 
+### Dados do Motivo de Cancelamento
+
 Tela destinado para criação de freases para o motivos de cancelanto. É possível alterar as frases já cadastrados, como também adicionar uma novas se necessário.
 
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/d92bc5a4-f5e8-4971-b198-136a5c51f52a)
@@ -16,3 +18,9 @@ Tela destinado para criação de freases para o motivos de cancelanto. É possí
 4. **Viagem:** Ative essa flag para defenir que a frase apareça no cancelamento de tipo de solicitação Viagem.
 5. **Entrega:** Ative essa flag para defenir que a frase apareça no cancelamento de tipo de solicitação Entrega.
 6. **Ativo:** Quando selecionada esse flag ativa a frase para que apareca no aplicativo Prestado/Cliente.
+
+### Lista de Motivos do Cancelamento
+
+Por padrão, o sistema já contém uma lista de documentos mais importantes que são utilizados pelas plataformas.
+
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/d5ef43a8-dab2-41f1-a31a-052288503520)
