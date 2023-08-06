@@ -4,8 +4,7 @@
 
 Menu destinado aos Cadastros de diversos itens do sistema.
 
-![image](https://user-images.githubusercontent.com/73498763/182969667-cc65027b-ab2f-44a7-b761-83686d8bc43c.png)
-
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/2ffa309f-369c-4da9-941a-ed0114501d0f)
 
 Acesse o menu: "Cadastros", e escolha o submenu desejado.
 Verifique os tópicos referente a esse menu, no indice ao lado (esquerdo), conforme assunto desejado.
@@ -18,4 +17,4 @@ Verifique os tópicos referente a esse menu, no indice ao lado (esquerdo), confo
 - **Tipos de Documento:** veja tópico sobre [Tipos de Documentos](https://github.com/devbasetecnologia/devmobility/wiki/Tipos-de-Documentos)
 - **Veículos:** veja tópico sobre [Veículos](https://github.com/devbasetecnologia/devmobility/wiki/Veículos)
 - **Entregas:** veja tópico sobre [Entregas](https://github.com/devbasetecnologia/devmobility/wiki/Entregas)
-
+- **Motivos de Cancelamento** Veja tópico sobre [Motivos de Cancelamento](https://github.com/devbasetecnologia/devmobility/wiki/Motivos-de-Cancelamento#Motivos-de-Cancelamento)
