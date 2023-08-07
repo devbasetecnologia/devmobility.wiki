@@ -86,4 +86,12 @@ Para avisar o cliente quando ocorreu um recalculo de retirada, primeiramente é 
   
 Assim que um prestador aceitar a solicitação, se houver um recálculo de retirada, será apresentado imediatamente na tela uma mensagem exibindo os novos valores e os valores anteriores (conforme exemplo abaixo).
 
-![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/341cc1ba-9669-4b3a-ad60-93371ecd90e1)
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/341cc1ba-9669-4b3a-ad60-93371ecd90e1)  
+
+Além disso, também é possível permitir que o cliente consiga "cancelar" a solicitação, ele não concorde com a alteração do valor de retirada. Para liberar essa função, é necessário que o administrador da plataforma, marque a opção **"Libera a opção de cancelar no aviso de recálculo"** dentro da configuração do serviço por região (veja print abaixo), na parte de "Retirada / Retorno", ativando assim a função no app do cliente (passageiro).  
+
+
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/20b8d1e9-3175-48ef-8de1-2be8014d93e1)  
+
+
+
