@@ -67,6 +67,6 @@ Quando o Cliente esta aguadando o Prestador e o Carrinho do Mapa não esta se me
 
 # Notificação quando o cálculo de retirada sofrer alteração
 
-Assim que um prestador aceita a solicitação, se ouve um recálculo de retirada, é apresentado imediatamente na tela uma mensagem  exibindo os novos valores e os valores anteriores.
+Assim que um prestador aceita a solicitação, se houve um recálculo de retirada, é apresentado imediatamente na tela uma mensagem  exibindo os novos valores e os valores anteriores.
 
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/341cc1ba-9669-4b3a-ad60-93371ecd90e1)
