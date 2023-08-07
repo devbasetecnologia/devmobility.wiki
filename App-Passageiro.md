@@ -77,6 +77,12 @@ Quando o Cliente estiver aguardando o Prestador, caso o "Carrinho" do Mapa não 
 
 # Notificação quando o cálculo de retirada sofrer alteração  
 
+- **Atenção**: Para que as configurações explicadas logo abaixo ("notificação de recalculo" e "cancelamento") funcionem, é necessário primeiramente que os campos de "Cobrar retirada do passageiro" e "Recalcular retirada do passageiro", estejam marcados (ativos), assim como a "distância" e o "valor" devem estar preenchidos. Conforme exemplo do print abaixo:      
+
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/1fe6cdef-2fbf-415d-96e4-174754694464)  
+
+
+
 Para avisar o cliente quando ocorreu um recalculo de retirada, primeiramente é necessário que o administrador da plataforma, marque a opção **"Avisa o passageiro ao recalcular a retirada"** dentro da configuração do serviço por região (veja print abaixo), na parte de "Retirada / Retorno", ativando assim a função no app do cliente (passageiro).  
 
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/333d566f-9006-417b-a111-ed0f52898706)  
