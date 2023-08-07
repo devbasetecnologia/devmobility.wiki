@@ -95,6 +95,11 @@ Além disso, também é possível permitir que o cliente consiga "cancelar" a so
 
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/6c8e4471-ec39-4c3a-8c4b-926e99c0ee2a)  
 
+Com essa opção ativa nas configurações, o cliente terá a opção de cancelar, conforme a imagem abaixo:  
+
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/3f30ae09-df9d-4581-b94f-915c74af9d87)  
+
+
 
 
 
