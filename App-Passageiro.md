@@ -1,7 +1,7 @@
 - [**App Passageiro**](#**App-Passageiro**)
   * [**Agendamento de solicitações pelo APP do passageiro**](#Agendamento-de-solicitações-pelo-APP-do-passageiro)
   * [**Cancelamento no APP Cliente**](#Cancelamento-no-APP-Cliente)
-  * [**Cancelamento**](#Cancelamento)
+  * [**Aguardando Prestador**](#tela-aguardando-prestador-no-app-cliente))
 
 
 
