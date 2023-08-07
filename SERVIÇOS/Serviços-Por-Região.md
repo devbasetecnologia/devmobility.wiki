@@ -115,55 +115,28 @@ Quando o parâmetro estiver marcado, o aplicativo do prestador apresentará um b
 A seguir, será apresentada uma descrição detalhada de cada um dos parâmetros constantes no cadastro de Serviços por Região.
 
 ## **Parâmetros para Cálculo do Valor da Corrida**
+  
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/1f2d40da-f161-43e7-a485-2669efeb3e77)  
 
-![image](https://user-images.githubusercontent.com/73498763/189979845-fbae4c9a-00eb-40f1-8e27-59196b8989d4.png)
 
 1- **Tarifa Mínima**: valor mínimo a ser cobrado do cliente em uma corrida. Caso o valor calculado pelo sistema seja inferior ao valor definido nesse parâmetro, será cobrado, ao invés disso, o valor da Tarifa Mínima. Essa tarifa não leva em consideração KMs rodados e nem KMs "mínimos" para ser aplicada, é apenas um valor mínimo para cobrar como "garantia". 
 - **Atenção:** a Tarifa Mínima é sempre a última verificação na hora do cálculo de uma solicitação. Ou seja, se a somatória da distância, tempo, parada adicional, retirada, etc, ficarem ABAIXO da tarifa mínima, o sistema cobrará o valor dela (Tarifa minima).  
 - Lembre-se, os valores de Parada Adicional, Multa por tempo de Espera e Retirada, nunca são "somados" a tarifa mínima.  
 - **OBS:** Caso na solicitação o prestador tenha colocado a corrida "Em Espera" (conforme configurações descritas mais abaixo) o valor do "Tempo Em Espera" é "SOMADO" a tarifa minima, ou seja, é realizado a soma de distancia, tempo, parada adicional etc, caso esta soma estiver abaixo da tarifa minima, será cobrado junto ao "Tempo em Espera" o valor da Tarifa Minima. (Tarifa Minima + Tempo em Espera)
 
-2- **Tarifa 2 Sobre Tarifa Mínima**: Fator multiplicador a ser aplicado sobre a tarifa mínima em horário noturno. Por ex, um fator de 1,15 aumentará a tarifa mínima em 15%
+2- **Preço Base**: É o valor-base, inicial, que é cobrado em toda corrida.
 
-3- **Preço Base**: É o valor-base, inicial, que é cobrado em toda corrida.
+3- **Preço por km**: valor por km rodado pelo motorista.
 
-4- **Tarifa 2 Sobre Preço Base**: Fator multiplicador a ser aplicado sobre o preço base em horário noturno. Por ex, um fator de 1,13 aumentará o preço base em 13%
+4- **Preço por Minuto**: valor por minuto decorrido desde o início da viagem até o momento da finalização por parte do motorista.
 
-5- **Preço por km**: valor por km rodado pelo motorista.
-
-6- **Tarifa 2 Sobre Preço por km**: Fator multiplicador a ser aplicado sobre o preço por km em horário noturno. Por ex, um fator de 1,25 aumentará o preço por km em 25%
-
-7- **Preço por Minuto**: valor por minuto decorrido desde o início da viagem até o momento da finalização por parte do motorista.
-
-8- **Tarifa 2 Sobre Preço por Minuto**: Fator multiplicador a ser aplicado sobre o preço por minuto em horário noturno. Por ex, um fator de 1,04 aumentará o preço por minuto em 4%.
-
-- Em um exemplo de configuração, temos os seguintes parâmetros:
-
-Preço Mínimo: 12,00  
-Preço Base: 4,00  
-Preço por km: 1,05  
-Preço por Minuto: 0,75  
-
-- Com base nesses parâmetros, o valor da viagem seria:
-
-**Viagem 1: 4,5 km, 11 minutos**.  
-Valor calculado pelo sistema: (4,00) + (4,5 * 1,05) + (11 * 0,75) = 16,975  
-Valor final da corrida: 16,97
-
-**Viagem 2: 2,5 km, 5 minutos**.  
-Valor calculado pelo sistema: (4,00) + (2,5 * 1,05) + (5 * 0,75) = 10,375  
-Valor final da corrida: 10,37  
-
-9- **Preço por Parada Adicional**: Define o valor a ser somado ao total da viagem para cada parada adicional além da primeira.
+5- **Preço por Parada Adicional**: Define o valor a ser somado ao total da viagem para cada parada adicional além da primeira.
 - **Atenção:** o preço da parada adicional entra na somatória de distância, tempo, e demais itens. Ou seja, se essa somatória, ficar abaixo da tarifa mínima, o sistema cobrará o valor da tarifa minima. A parada adicional não será cobrada "a mais" se o valor da solicitação ficar abaixo da tarifa mínima.
 
-10- **Taxa Fixa**: Valor definido aqui também será adicionado ao valor total no cálculo do valor da viagem. Útil para adicionar valores como impostos, que será adicionado ao valor final do corrida, e consequentemente somado ao repasse da plataforma (se houver repasse configurado). O valor informado nesse campo será repassado totalmente para a plataforma, ou seja, não entrará no cálculo do valor do prestador.
+6- **Taxa Fixa**: Valor definido aqui também será adicionado ao valor total no cálculo do valor da viagem. Útil para adicionar valores como impostos, que será adicionado ao valor final do corrida, e consequentemente somado ao repasse da plataforma (se houver repasse configurado). O valor informado nesse campo será repassado totalmente para a plataforma, ou seja, não entrará no cálculo do valor do prestador.
 
-11- **Taxa Percentual**: Semelhante à Taxa Fixa, porém é um percentual a ser aplicado em cima do valor total da viagem (gerando um novo valor total) que será adicionado ao valor final do corrida, e consequentemente somado ao repasse da plataforma (se houver repasse configurado). O valor informado nesse campo será repassado totalmente para a plataforma, ou seja, não entrará no cálculo do valor do prestador.
+7- **Taxa Percentual**: Semelhante à Taxa Fixa, porém é um percentual a ser aplicado em cima do valor total da viagem (gerando um novo valor total) que será adicionado ao valor final do corrida, e consequentemente somado ao repasse da plataforma (se houver repasse configurado). O valor informado nesse campo será repassado totalmente para a plataforma, ou seja, não entrará no cálculo do valor do prestador.
 
-12- **Fator Valor Fixo Faixa de Preço Cidade**: Funciona como a Tarifa 2 sobre o valor fixo da Faixa de preço cidade. Fator multiplicador a ser aplicado sobre o "Valor Fixo Faixa de Preço Cidade" em horário noturno. Por ex, um fator de 1,13 aumentará esse valor fixo em 13%.
-
-13- **Fator Valor Adicional Faixa de Preço Cidade**: Funciona como a Tarifa 2 sobre o valor adicional da Faixa de preço cidade. Fator multiplicador a ser aplicado sobre o "Valor Adicional Faixa de Preço Cidade" em horário noturno. Por ex, um fator de 1,15 aumentará esse valor adicional em 15%.
   
 ## **Regras Para Aplicar Repasse dos Valores**
 
