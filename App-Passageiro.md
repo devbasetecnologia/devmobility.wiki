@@ -79,6 +79,9 @@ Quando o Cliente estiver aguardando o Prestador, caso o "Carrinho" do Mapa não 
 Para avisar o cliente quando ocorreu um recalculo de retirada, primeiramente é necessário que o administrador da plataforma, marque a opção **"Avisa o passageiro ao recalcular a retirada"** dentro da configuração do serviço por região (veja print abaixo), na parte de "Retirada / Retorno", ativando assim a função no app do cliente (passageiro).  
 
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/333d566f-9006-417b-a111-ed0f52898706)  
+
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/797c1c5c-f3ef-48e9-b730-3f3a8f882986)  
+ 
   
 Assim que um prestador aceitar a solicitação, se houver um recálculo de retirada, será apresentado imediatamente na tela uma mensagem exibindo os novos valores e os valores anteriores (conforme exemplo abaixo).
 
