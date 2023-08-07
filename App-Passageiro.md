@@ -2,6 +2,7 @@
   * [**Agendamento de solicitações pelo APP do passageiro**](#Agendamento-de-solicitações-pelo-APP-do-passageiro)
   * [**Cancelamento no APP Cliente**](#Cancelamento-no-APP-Cliente)
   * [**Aguardando Prestador**](#tela-aguardando-prestador-no-app-cliente)
+  * [**Notificação de recálculo de retirada**](#notificação-quando-o-cálculo-de-retirada-sofrer-alteração)  
 
 
 
