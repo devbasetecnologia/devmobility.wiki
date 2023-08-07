@@ -1,3 +1,4 @@
+- [**-Versão 7.1.***](#-versão-71)
 - [**-Versão 7.0.***](#-versão-70)
 - [**-Versão 6.1.***](#-versão-61)
 - [**-Versão 6.0.***](#-versão-60)
@@ -9,6 +10,23 @@
 - [**-Versão 4.3.2***](#-versão-432)
 - [**-Versão 4.3.1***](#-versão-431)
 - [**-Versão 4.3.***](#-versão-43)
+
+# **-Versão 7.1.***     
+
+**Atenção:**  
+***Algumas funções abaixo apenas funcionarão após os apps estarem atualizados com a última versão na loja.***    
+Os apps precisam estar com a versão 7.1 em diante.  
+Sugerimos verificar se já estão disponíveis na loja antes de utilizar essas novas funções.  
+
+### **Novidades nesta versão - App prestador, App cliente e Painel Web:**
+- Correções gerais e Melhorias de performance;
+- Notificar cliente quando retirada for recalculada; ([Veja mais orientações aqui]())
+- Agendamento pelo APP; ([Veja mais orientações aqui]())
+- Novo sistema de Tarifas múltiplas; ([Veja mais orientações aqui]())
+- Apresentar KM da corrida para o cliente/passageiro;
+- Abrir um link de indicação onde o usuário possa escolher a loja; ([Veja mais orientações aqui]())
+- No APP do motorista, exibir valor estimado ao lado do valor final após finalização;
+- Opção para motoristas e passageiros escolherem o motivo do cancelamento; ([Veja mais orientações aqui]())
 
 
 # **-Versão 7.0.***     
