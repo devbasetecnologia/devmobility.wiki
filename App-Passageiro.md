@@ -12,7 +12,12 @@
 
 ## **Agendamento de solicitações pelo APP do passageiro**  
 
-O Cliente pode facilmente realizar agendamentos através de seu aplicativo, acessando o Menu no canto superior esquerdo, no campo Viagem > Agendamento.
+É possível utilizar o agendamento de solicitações diretamente pelo APP do cliente. Para isso, primeiramente é necessário que o administrador da plataforma, marque a opção **"Agendamento pelo Aplicativo"** no menu "Configurações > Sistema", que fica na parte inferior da tela, nos "Checks Diversos", ativando assim a função no app do cliente (passageiro).  
+ 
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/0bbd4ded-5384-444f-a907-33c94f30e6f8)  
+
+
+Com essa função ativa, o Cliente pode facilmente realizar agendamentos através de seu aplicativo, acessando o Menu no canto superior esquerdo, no campo Viagem > Agendamento.
  
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/b0c21820-2ae9-4120-95d1-f276b5928e09)
 
