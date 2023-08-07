@@ -20,7 +20,7 @@ Sugerimos verificar se já estão disponíveis na loja antes de utilizar essas n
 
 ### **Novidades nesta versão - App prestador, App cliente e Painel Web:**
 - Correções gerais e Melhorias de performance;
-- Notificar cliente quando retirada for recalculada; ([Veja mais orientações aqui]())
+- Notificar cliente quando retirada for recalculada; ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/App-Passageiro#notifica%C3%A7%C3%A3o-quando-o-c%C3%A1lculo-de-retirada-sofrer-altera%C3%A7%C3%A3o))
 - Agendamento pelo APP; ([Veja mais orientações aqui]())
 - Novo sistema de Tarifas múltiplas; ([Veja mais orientações aqui]())
 - Apresentar KM da corrida para o cliente/passageiro;
