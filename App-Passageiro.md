@@ -70,12 +70,16 @@ Para editar ou configurar novas frases verifique no tópico sobre [Motivos de Ca
 
 # Tela Aguardando Prestador no APP Cliente
 
-Quando o Cliente esta aguadando o Prestador e o Carrinho do Mapa não esta se mexendo é só clica no ícone que indicamos com a "seta" que o sistema vai realizar uma busca no App do Prestador para atualizar a localização da onde o mesmo se encontra.
+Quando o Cliente estiver aguardando o Prestador, caso o "Carrinho" do Mapa não estiver se movendo, o cliente pode clicar no ícone que representa uma "seta" (veja print abaixo). Dessa forma o sistema irá tentar coletar novamente a informação no App do Prestador, e assim atualizar a localização da onde o mesmo se encontra.
 
 ![image](https://user-images.githubusercontent.com/73498763/129397630-0ff8539b-69ce-462d-8958-d219512abcec.png)
 
-# Notificação quando o cálculo de retirada sofrer alteração
+# Notificação quando o cálculo de retirada sofrer alteração  
 
-Assim que um prestador aceita a solicitação, se houve um recálculo de retirada, é apresentado imediatamente na tela uma mensagem  exibindo os novos valores e os valores anteriores.
+Para avisar o cliente quando ocorreu um recalculo de retirada, primeiramente é necessário que o administrador da plataforma, marque a opção **"Avisa o passageiro ao recalcular a retirada"** dentro da configuração do serviço por região (veja print abaixo), na parte de "Retirada / Retorno", ativando assim a função no app do cliente (passageiro).  
+
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/333d566f-9006-417b-a111-ed0f52898706)  
+  
+Assim que um prestador aceitar a solicitação, se houver um recálculo de retirada, será apresentado imediatamente na tela uma mensagem exibindo os novos valores e os valores anteriores (conforme exemplo abaixo).
 
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/341cc1ba-9669-4b3a-ad60-93371ecd90e1)
