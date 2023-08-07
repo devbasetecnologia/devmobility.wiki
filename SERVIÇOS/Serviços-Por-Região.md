@@ -145,7 +145,7 @@ O sistema permite que seja configurado tarifas diferentes para cada dia da seman
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/ee38cb8d-19dd-42c1-ab8f-d5d9e4949a75)  
 
 
-Veja a wiki sobre "Agenda Fator Tarifa" para ter toda orientação necessária sobre o funcionamento desses campos. [Clique aqui para ser redirecionado] (https://github.com/devbasetecnologia/devmobility/wiki/Agenda-Fator-Tarifa-Multipla)  
+Veja a wiki sobre "Agenda Fator Tarifa" para ter toda orientação necessária sobre o funcionamento desses campos. [Clique aqui para ser redirecionado](https://github.com/devbasetecnologia/devmobility/wiki/Agenda-Fator-Tarifa-Multipla)    
   
 ## **Regras Para Aplicar Repasse dos Valores**
 
