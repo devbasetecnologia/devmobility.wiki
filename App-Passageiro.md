@@ -1,7 +1,5 @@
 - [**App Passageiro**](#**App-Passageiro**)
-
   * [**Agendamento de solicitações pelo APP do passageiro**](#Agendamento-de-solicitações-pelo-APP-do-passageiro)
-
   * [**Cancelamento no APP Cliente**](#Cancelamento-no-APP-Cliente)
   * [**Cancelamento**](#Cancelamento)
 
@@ -38,25 +36,31 @@ Na tela de seleção de serviço, ainda é possivel editar o agendamento, ao cli
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/ecb085c2-8326-4bc7-8013-e413aa5e79f0)
 
 
-## **Cancelamento no APP Cliente**
+## **Cancelamento no APP Cliente**  
 
-Caso seja necessário cancelar uma solicitação, ao clicar no botão, será preciso informar um motivo.
+O sistema permite que um cliente (ou prestador) informe o motivo do cancelamento de uma solicitação. Para ativar essa opção, primeiramente é necessário que o administrador da plataforma, marque a opção **"Cliente informa motivo de cancelamento"** e/ou **"Prestador informa motivo de cancelamento"** no menu "Configurações > Sistema", que fica na parte inferior da tela, nos "Checks Diversos", ativando assim as funções tanto no app do cliente (passageiro) como também no app prestador (se desejar).  
+
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/2c4f0f81-77cc-4df3-8d13-17f4f3511d25)  
+
+
+
+Com essa opção marcada, caso o cliente precise cancelar uma solicitação, ao clicar no botão específico para isso, será preciso informar um motivo. Veja prints abaixo:  
 
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/97d8b494-0795-4d4e-b7cb-45ab137199cd)
 
-Escolha entre as opções disponiveis, a que mais atende o motivo de cancelar a solicitação.
+O cliente escolherá entre as opções disponíveis, a que mais atende o motivo de cancelar a solicitação.
 
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/a1264f1b-2360-4d53-879d-69260f972b25)
 
-Também é possível cancelar uma solicitação depois que um prestador aceitou, ao clicar no campo onde tem as informações do prestador enquanto aguarda.
+Também é possível cancelar uma solicitação depois que um prestador aceitou, ao clicar no campo onde tem as informações do prestador enquanto está aguardando a chegada dele até a origem da solicitação.  
 
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/391a7724-d177-46a1-a839-08b382322f5a)
 
-Em seguida é mostrado na tela os detalhes da solicitação, e o botão para poder cancelar.
+Em seguida é mostrado na tela os detalhes da solicitação, e o botão para cancelar.
 
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/c9b71f7c-acbf-4ddb-ab16-f414de6f7ff4)
 
-Se no Serviço por Região estiver configurado o campo Cancelamento, vai exibir uma mensagem de alerta, notificando a multa que o cliente poderá pagar caso naquele momento, esteja nas regras escritas.
+Se no Serviço por Região estiver configurado o campo "Cancelamento", será exibido uma mensagem de alerta, notificando sobre uma possível multa que o cliente receberá conforme definido nas configurações.  
 
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/cd49525d-b028-4a20-8f66-797fea347f62)
 
