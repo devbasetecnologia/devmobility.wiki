@@ -1,10 +1,16 @@
-- [**App Passageiro**](#App-Passageiro)
-  * [**Agendamento de solicitações pelo APP do passageiro.**](#Agendamento-de-solicitações-pelo-APP-do-passageir-.)
+- [**App Passageiro**](#**App-Passageiro**)
+
+  * [**Agendamento de solicitações pelo APP do passageiro**](#Agendamento-de-solicitações-pelo-APP-do-passageiro)
+
   * [**Cancelamento no APP Cliente**](#Cancelamento-no-APP-Cliente)
+  * [**Cancelamento**](#Cancelamento)
+
+
+
 
 # **App Passageiro**
 
-## **Agendamento de solicitações pelo APP do passageiro.**  
+## **Agendamento de solicitações pelo APP do passageiro**  
 
 O Cliente pode facilmente realizar agendamentos através de seu aplicativo, acessando o Menu no canto superior esquerdo, no campo Viagem > Agendamento.
  
@@ -59,7 +65,7 @@ Quando o Cliente esta aguadando o Prestador e o Carrinho do Mapa não esta se me
 
 ![image](https://user-images.githubusercontent.com/73498763/129397630-0ff8539b-69ce-462d-8958-d219512abcec.png)
 
-# Notificação quando o cálculo de retirada sofrer alteração.
+# Notificação quando o cálculo de retirada sofrer alteração
 
 Assim que um prestador aceita a solicitação, se ouve um recálculo de retirada, é apresentado imediatamente na tela uma mensagem  exibindo os novos valores e os valores anteriores.
 
