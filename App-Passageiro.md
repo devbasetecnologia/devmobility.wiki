@@ -93,5 +93,10 @@ Além disso, também é possível permitir que o cliente consiga "cancelar" a so
 
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/20b8d1e9-3175-48ef-8de1-2be8014d93e1)  
 
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/6c8e4471-ec39-4c3a-8c4b-926e99c0ee2a)  
+
+
+
+
 
 
