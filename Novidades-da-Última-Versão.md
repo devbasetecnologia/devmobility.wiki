@@ -21,12 +21,12 @@ Sugerimos verificar se já estão disponíveis na loja antes de utilizar essas n
 ### **Novidades nesta versão - App prestador, App cliente e Painel Web:**
 - Correções gerais e Melhorias de performance;
 - Notificar cliente quando retirada for recalculada; ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/App-Passageiro#notifica%C3%A7%C3%A3o-quando-o-c%C3%A1lculo-de-retirada-sofrer-altera%C3%A7%C3%A3o))
-- Agendamento pelo APP; ([Veja mais orientações aqui]())
-- Novo sistema de Tarifas múltiplas; ([Veja mais orientações aqui]())
+- Agendamento pelo APP; ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/App-Passageiro#agendamento-de-solicita%C3%A7%C3%B5es-pelo-app-do-passageiro))
+- Novo sistema de Tarifas múltiplas; ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Agenda-Fator-Tarifa-Multipla))
 - Apresentar KM da corrida para o cliente/passageiro;
-- Abrir um link de indicação onde o usuário possa escolher a loja; ([Veja mais orientações aqui]())
+- Abrir um link de indicação onde o usuário possa escolher a loja; ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Indica%C3%A7%C3%A3o#link-de-indica%C3%A7%C3%A3o))
 - No APP do motorista, exibir valor estimado ao lado do valor final após finalização;
-- Opção para motoristas e passageiros escolherem o motivo do cancelamento; ([Veja mais orientações aqui]())
+- Opção para motoristas e passageiros escolherem o motivo do cancelamento; ([Veja mais orientações aqui referente ao app prestador](https://github.com/devbasetecnologia/devmobility/wiki/App-Prestador#cancelamento)), ([OU aqui para app do passageiro](https://github.com/devbasetecnologia/devmobility/wiki/App-Passageiro#cancelamento-no-app-cliente))
 
 
 # **-Versão 7.0.***     
