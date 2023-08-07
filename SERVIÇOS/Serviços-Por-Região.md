@@ -137,6 +137,15 @@ A seguir, será apresentada uma descrição detalhada de cada um dos parâmetros
 
 7- **Taxa Percentual**: Semelhante à Taxa Fixa, porém é um percentual a ser aplicado em cima do valor total da viagem (gerando um novo valor total) que será adicionado ao valor final do corrida, e consequentemente somado ao repasse da plataforma (se houver repasse configurado). O valor informado nesse campo será repassado totalmente para a plataforma, ou seja, não entrará no cálculo do valor do prestador.
 
+
+## Agenda Fator Tarifa  
+
+O sistema permite que seja configurado tarifas diferentes para cada dia da semana e horário, conforme uma tarifa noturna, porém é possível configurar mais de uma por dia se deseja. Trata-se de fatores multiplicadores que serão aplicados no dia e horários que informar nos campos dos "Parâmetros para Cálculo do Valor da Corrida", conforme explicado mais acima.
+
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/ee38cb8d-19dd-42c1-ab8f-d5d9e4949a75)  
+
+
+Veja a wiki sobre "Agenda Fator Tarifa" para ter toda orientação necessária sobre o funcionamento desses campos. [Clique aqui para ser redirecionado] (https://github.com/devbasetecnologia/devmobility/wiki/Agenda-Fator-Tarifa-Multipla)  
   
 ## **Regras Para Aplicar Repasse dos Valores**
 
