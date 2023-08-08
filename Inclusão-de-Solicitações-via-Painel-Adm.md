@@ -15,7 +15,7 @@ Apenas usuários com os seguintes perfis tem acesso a essa funcionalidade: <b>Ma
 
 Para incluir uma solicitação, o caminho é:
 
-<B>Solicitações > Viagens > "Nova viagem" </b>
+<B>Solicitações > Viagens > "Novo pedido" </b>
 
 ![image](https://user-images.githubusercontent.com/73498763/148397737-f7d90797-3721-4777-b242-1c49a8d06bc2.png)
 
