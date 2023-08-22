@@ -128,6 +128,7 @@ Após o prestador ter atingido a meta da campanha e recebido o alerta, ele pode 
 - A **premiação de cada campanha** é feita apenas **UMA vez por prestador**.  
   **Caso ele seja premiado, ele não participará mais dessa campanha.**
 -  Solicitações realizada com a função **"Corrida Prestador"** (maçaneta), **NÃO são contabilizadas** nas campanhas de premiação.
+-  Solicitações de **Entrega**, **NÃO são contabilizadas** nas campanhas de premiação.
 
 ## **Verificar Prestadores que foram Premiados**
 
