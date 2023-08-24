@@ -1,7 +1,7 @@
 - [**Motivos de Cancelamento**](#Motivos-de-Cancelamento)
 - [**Dados do Motivo de Cancelamento**](#Dados-do-Motivo-de-Cancelamento)
 - [**Lista de Motivos do Cancelamento**](#Lista-de-Motivos-do-Cancelamento)
-
+- [**Outras informações sobre Motivos do Cancelamento**](#Outras-informações-sobre-Motivos-do-Cancelamento)
 
 * Acesso: Menu > Cadastro > Motivos de Cancelamento.
 
@@ -27,3 +27,7 @@ Nesse campo é onde pode ser criado as frases para os motivos de cancelamento qu
 
 Nesse campo é onde exibe a lista de motivo que foram criados na plataforma, caso seja preciso pode utilizar os botões de altera ou apagar um motivo. 
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/d5ef43a8-dab2-41f1-a31a-052288503520)
+
+### Outras informações sobre Motivos do Cancelamento
+
+- **Cancelamento App Cliente:** veja tópico sobre [Cancelamento App Cliente](https://github.com/devbasetecnologia/devmobility/wiki/App-Passageiro#cancelamento-no-app-cliente)
