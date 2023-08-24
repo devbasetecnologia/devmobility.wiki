@@ -3,10 +3,12 @@
 - [**Lista de Motivos do Cancelamento**](#Lista-de-Motivos-do-Cancelamento)
 - [**Outras informações sobre Motivos do Cancelamento**](#Outras-informações-sobre-Motivos-do-Cancelamento)
 
-* Acesso: Menu > Cadastro > Motivos de Cancelamento.
+
 
 # Motivos de Cancelamento.
 Quando é necessário ser cancelado uma solicitação, o usuario do aplicativo pode escolher entre uma lista de opção um motivo que mas se descreve a situação que levou ao cancelamento.
+
+* Acesso: Menu > Cadastro > Motivos de Cancelamento.
 
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/75a5fffd-52b6-47d2-a84d-82c919b9aa8e)
 
