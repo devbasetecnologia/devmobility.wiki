@@ -8,7 +8,7 @@
 
 ### Dados do Motivo de Cancelamento
 
-Tela destinado para criação de frases para o motivos de cancelamento. É possível alterar as frases já cadastrados, como também adicionar uma novas se necessário.
+Nesse campo é onde pode ser criado as frases para os motivos de cancelamento que será apresentado no aplicativo.
 
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/d92bc5a4-f5e8-4971-b198-136a5c51f52a)
 
@@ -22,6 +22,5 @@ Tela destinado para criação de frases para o motivos de cancelamento. É poss�
 
 ### Lista de Motivos do Cancelamento
 
-Por padrão, o sistema já contém uma lista de documentos mais importantes que são utilizados pelas plataformas.
-
+Nesse campo é onde exibe a lista de motivo que foram criados na plataforma, caso seja preciso pode utilizar os botões de altera ou apagar um motivo. 
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/d5ef43a8-dab2-41f1-a31a-052288503520)
