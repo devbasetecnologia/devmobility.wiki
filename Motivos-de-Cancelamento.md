@@ -1,4 +1,5 @@
 - [**Motivos de Cancelamento**](#Motivos-de-Cancelamento)
+- [**Lista de Motivos do Cancelamento**](#Lista-de-Motivos-do-Cancelamento)
 
 * Acesso: Menu > Cadastro > Motivos de Cancelamento.
 
