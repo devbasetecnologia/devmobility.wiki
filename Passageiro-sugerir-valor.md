@@ -21,3 +21,14 @@ Ao clicar em "Ofereça seu Valor" será apresentado uma tela onde o cliente pode
 Depois de 'Confirmar' o valor que desejar, será apresentado no local onde estava "Ofereça seu Valor" o novo valor da corrida. Em seguida basta o cliente selecionar o tipo de pagamento e confirmar a criação da solicitação.
 
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/438f8ea4-62e4-4481-bd1e-9efad085c58c)
+
+
+## Aplicativo de Motorista
+
+No aplicativo de motorista será apresentado no momento do aceite da solicitação no campo "Valor da Viagem" será possivel verificar um valor adicional na corrida. Este valor será o "Adicional" que o passageiro sugeriu.
+Por Exemplo:
+- Caso o calculo da solicitação tenha dado R$17,55 (1) e o passageiro sugerir um valor de R$25,00 terá um adicional de R$7,45. Dessa forma no aplicativo do motorista no campo "Valor Da Viagem" será apresentado o valor de R$17,55 e um adicional de +R$7,45 (2). 
+- Caso tenha repasse configurado, no campo de "Valor Motorista" já estará sendo realizado o calculo do valor total de R$25,00 menos o Repasse. No caso do print abaixo 10% de repasse (-R$2,50) totalizando R$22,50 (3) ao motorista.
+
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/6fdee343-a9bc-4acc-9545-c1476d4acc4d)
+
