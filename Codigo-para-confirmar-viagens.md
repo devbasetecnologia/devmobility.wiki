@@ -10,10 +10,10 @@ Pode ser selecionado entre dois modos de utilização ou desabilitado.
 
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/9728fc46-00fc-4ba7-ae66-fab4af2a5a34)
 
-## [1] Desabilitado.
+## Desabilitado [1].
 Nesse modo a viagem prossegue sem a necessidade do Cliente informar o código, nem do prestador digitar.
 
-## [2] Habilitar.
+## Habilitar [2].
 
 Ao escolher o modo "Habilitar" quando o prestador chegar no local de embarque o cliente deve informar um codigo gerado no aplicativo. Somente após o prestador inserir o codigo será possivel iniciar a solicitação.
 
@@ -29,6 +29,8 @@ Somente após digitar o código, o prestador conseguirá prosseguir com a Viagem
 
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/50d7719f-3fd5-44c4-adec-ed05b0ef206e)
  
+## Habilitar com Sugestão [3]
+
 Ao escolher o modo "Habilitar com Sugestão" quando o prestador chegar no local de embarque e tenta inicia a viagem, surge um Pop-up com algumas sugestões de códigos, se o prestador escolhe a sequência correta consegue prosseguir com a viagem. Mas se o prestador escolhe a sugestão errada surge um novo Pou-up para digitar o codigo correto.
 
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/6820414d-4504-4e02-910e-227ec0fb6efd)
