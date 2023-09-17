@@ -11,7 +11,7 @@ Pode ser selecionado entre dois modos de utilização ou desabilitado.
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/9728fc46-00fc-4ba7-ae66-fab4af2a5a34)
 
 ## Desabilitado [1].
-Nesse modo a viagem prossegue sem a necessidade do Cliente informar o código, nem do prestador digitar.
+Nesse modo a viagem prossegue sem a necessidade do cliente informar, nem do prestador digitar o código de verificação.
 
 ## Habilitar [2].
 
@@ -34,4 +34,6 @@ Somente após digitar o código, o prestador conseguirá prosseguir com a Viagem
 Ao escolher o modo "Habilitar com Sugestão" quando o prestador chegar no local de embarque e tenta inicia a viagem, surge um Pop-up com algumas sugestões de códigos, se o prestador escolhe a sequência correta consegue prosseguir com a viagem. Mas se o prestador escolhe a sugestão errada surge um novo Pou-up para digitar o codigo correto.
 
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/6820414d-4504-4e02-910e-227ec0fb6efd)
+
+OBS: Não há um limite de tentativas de inserir o codigo, mas o presador somente conseguirá iniciar a viagem após informar codigo corretamente.
   
