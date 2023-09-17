@@ -6,9 +6,14 @@ Para utilizar esse códigos é necessário habilitar no detalhes do Serviço por
 
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/c74e7d73-0f9d-4e1c-8908-7773dfc78cde)
 
-Pode ser selecionado entre dois modos de utilização ou desativado.
+Pode ser selecionado entre dois modos de utilização ou desabilitado.
 
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/9728fc46-00fc-4ba7-ae66-fab4af2a5a34)
+
+## [1] Desabilitado.
+Nesse modo a viagem prossegue sem a necessidade do Cliente informar o código, nem do prestador digitar.
+
+## [2] Habilitar.
 
 Ao escolher o modo "Habilitar" quando o prestador chegar no local de embarque o cliente deve informar um codigo gerado no aplicativo. Somente após o prestador inserir o codigo será possivel iniciar a solicitação.
 
