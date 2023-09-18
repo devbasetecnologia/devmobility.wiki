@@ -32,3 +32,7 @@ Por Exemplo:
 
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/6fdee343-a9bc-4acc-9545-c1476d4acc4d)
 
+## Plataforma
+
+Na plataforma é possível verificar nos detalhes da solicitação que as solicitações que foram "Sugeridas" o valor pelo cliente, irão aparecer com a informação de "Valor Combinado". Nos detalhes de "Pagamento" e "Pagamento - Histórico".
+- OBS 1: Caso o cliente altere o Destino da solicitação, o
