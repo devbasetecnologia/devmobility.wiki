@@ -12,7 +12,7 @@ Pode ser selecionado entre dois modos de utilização ou desabilitar.
 
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/9728fc46-00fc-4ba7-ae66-fab4af2a5a34)
 
-## Desabilitar[1].
+## Desabilitar [1].
 Nesse modo a viagem prossegue sem a necessidade do cliente informar, nem do prestador digitar o código de verificação.
 
 ## Habilitar [2].
