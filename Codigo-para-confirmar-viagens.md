@@ -2,7 +2,7 @@
 
  Com o objetivo de proteger os usuários tanto os prestadores quanto os clientes, o código de verificação é uma ferramenta simples, mas eficaz, para garantir a sua segurança e a qualidade dos usuários do aplicativos. Você já deve ter usado algum aplicativo que pede um código de verificação para confirmar a sua identidade, esse código é uma sequência de números, que serve para garantir a segurança.
 
-Para utilizar esse códigos é necessário habilitar no detalhes do Serviço por Região no campo "Dados do Serviço por Região" a opção "Exige Código Verificador "
+Para utilizar esse códigos é necessário habilitar nos detalhes do Serviço por Região no campo "Dados do Serviço por Região" a opção "Exige Código Verificador "
 
 O caminho para acessar esse cadastro é: **Configurações > Serviços > Serviços por Região**
 
@@ -37,4 +37,4 @@ Ao escolher o modo "Habilitar com Sugestão" quando o prestador chegar no local 
 
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/6820414d-4504-4e02-910e-227ec0fb6efd)
 
-OBS: Não há um limite de tentativas de inserir o codigo, mas o prestador somente conseguirá iniciar a viagem após informar código corretamente.  
+OBS: Não há um limite de tentativas de inserir o código, mas o prestador somente conseguirá iniciar a viagem após informar código corretamente.  
