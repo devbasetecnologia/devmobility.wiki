@@ -10,7 +10,7 @@
 # **<center>Perguntas Frequentes - Prestadores</center>**
 
 ## **Quais são os requisitos mínimos de sistema para o aplicativo do Prestador?**
-R: A versão mínima do sistema Android é a 4.4.
+R: A versão mínima do sistema Android é a 5.0.
 
 Qualquer aparelho Android operacional que esteja nesta versão do sistema ou superior deve ser capaz de executar o aplicativo corretamente, só é necessário que sejam concedidas as permissões que o app solicita, e o GPS do aparelho deve estar configurado com o modo de alta precisão e capaz de detectar a localização do aparelho corretamente.
 
