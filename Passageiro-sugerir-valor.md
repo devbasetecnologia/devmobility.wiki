@@ -9,7 +9,7 @@ Para isso, é necessário ativar primeiramente no menu "Configurações > Sistem
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/4b8682ef-b507-43e9-93d9-9b326cb2f5bd)
 
 Após ativar a flag no Serviço por Região em questão, quando o passageiro for realizar a criação da solicitação, será apresentado no serviço a opção de "Ofereça seu Valor" podendo assim sugerir um valor para a corrida.
- - **ATENÇÃO**: É apenas permitido AUMENTAR o valor da solicitação, não é possivel o cliente informar um valor menor que o estimado pelo sistema
+ - **ATENÇÃO**: É apenas permitido AUMENTAR o valor da solicitação, não é possivel o cliente informar um valor menor que o estimado pelo sistema.
 
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/933843ae-8789-4506-bc41-499692bd20f0)
 
