@@ -45,7 +45,7 @@ Ao editar a periodicidade você poderá alterar as informações do periodo corr
 
 - ***ATENÇÃO***: Nas configurações de "Dia da Semana", caso esteja configurado para que o vencimento do periodo seja toda Quinta-Feira, porem o mesmo realiza o pagamento na "Terça-Feira" o prestador terá apenas 2 dias com o aplicativo disponível, antes que seja bloqueado novamente. E nas configurações de "Dia do Mês", caso esteja configurado para que o vencimento do periodo seja todo dia 30 do mês, porem o mesmo realiza o pagamento no dia 19 o prestador terá apenas 11 dias com o aplicativo disponível, antes que seja bloqueado novamente. Porem vale ressaltar que é possivel o administrador alterar as datas de vencimento no perfil do prestador "Prestador > Listar" conforme explicado mais abaixo.
 
-3 - **Quantidade Dias**: É definido os dias que o prestador poderá ter acesso ao aplicativo ao realizar o pagamento. Após estes dias será suspenso, tendo que realizar o pagamento novamente.
+3 - **Quantidade Dias**: É definido os dias que o prestador poderá ter acesso ao aplicativo ao realizar o pagamento. Após estes dias será suspenso, tendo que realizar o pagamento novamente. OBS: Este campo irá alterar com base na configuração de "TIPO" que o administrador informar.
 
 4 - **Valor**: É definido o valor que o prestador terá que pagar para ser ativo novamente na plataforma.
 
