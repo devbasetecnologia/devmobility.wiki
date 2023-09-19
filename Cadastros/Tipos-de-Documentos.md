@@ -13,8 +13,8 @@ Tela destinada aos tipos de documentos que é solicitado do prestador ao se cada
 Por padrão, o sistema já contém uma lista de documentos mais importantes que são utilizados pelas plataformas.
 
 <!-- GRAVAR TIPO DE DOCUMENTO -->
-![image](https://user-images.githubusercontent.com/73498763/183313543-157b771f-261c-444a-a929-3bfd64d377c6.png)
-<!--<img src="./.attachments/image-3480d373-0b37-4305-b4fa-e81033ef6423.png">-->
+
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/4fdf79aa-3134-4cd9-aa53-8d041f8d0083)
 
 1- **Descrição:** Campo para informar (ou alterar) a descrição do documento.
 
@@ -22,14 +22,18 @@ Por padrão, o sistema já contém uma lista de documentos mais importantes que 
 
 3- **Documento Veicular:** Informe aqui se o documento em questão é "veicular" (marcado) ou não (desmarcado).
 
-4- **Gravar:** Após alterar um tipo de documento, ou cadastrar um novo, clique nesse botão para "salvar" as informações.
+4- **Filial:** Informe aqui caso desejar que o documento seja especifico para uma Filial.
 
-5- **Cancelar:** Botão para apagar e sair sem salvar as informações.(Alteração)
+5- **Região:** Informe aqui caso desejar que além do filtro da filial o documento seja especifico para uma Região.
 
-6- **Lista de Tipos de Documento:** Esse campo mostra todos os tipos de documentos já cadastrados na plataforma.
+6- **Gravar:** Após alterar um tipo de documento, ou cadastrar um novo, clique nesse botão para "salvar" as informações.
 
-7- **Editar:** Caso queira alterar um tipo de documento já cadastrado, clique nesse ícone que representa uma "pequena caneta", na linha do documento desejado.
+7- **Cancelar:** Botão para apagar e sair sem salvar as informações.(Alteração)
 
-8- **Excluir:** Caso queira excluir um tipo de documento já cadastrado, clique nesse ícone que representa uma "lixeira", na linha do documento desejado.
+8- **Lista de Tipos de Documento:** Esse campo mostra todos os tipos de documentos já cadastrados na plataforma.
+
+9- **Editar:** Caso queira alterar um tipo de documento já cadastrado, clique nesse ícone que representa uma "pequena caneta", na linha do documento desejado.
+
+10- **Excluir:** Caso queira excluir um tipo de documento já cadastrado, clique nesse ícone que representa uma "lixeira", na linha do documento desejado.
 
 
