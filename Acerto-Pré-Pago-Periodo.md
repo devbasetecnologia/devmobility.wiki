@@ -37,6 +37,10 @@ Ao editar a periodicidade você poderá alterar as informações do periodo corr
 
 2 - **Tipo**: É possivel definir 3 tipos diferentes de "Acerto Pré-Pago Periodo" dentre eles "Quantidade Dias", "Dia da Semana" e "Dia do Mês", com estas configurações você pode definir que dia ou quanto tempo o prestador poderá ter acesso ao aplicativo após pagar a periodicidade.
 
+- **Quantidade Dias**: Com esta configuração o administrador poderá configurar quantos dias o prestador poderá ter acesso ao aplicativo, caso configure 14, o prestador, após pagar, ficará 14 dias com o acesso ao aplicativo, no dia seguinte será bloqueado.
+
+- **Dia da Semana**:
+
 3 - **Quantidade Dias**: É definido os dias que o prestador poderá ter acesso ao aplicativo ao realizar o pagamento. Após estes dias será suspenso, tendo que realizar o pagamento novamente.
 
 4 - **Valor**: É definido o valor que o prestador terá que pagar para ser ativo novamente na plataforma.
