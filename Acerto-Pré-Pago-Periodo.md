@@ -39,7 +39,11 @@ Ao editar a periodicidade você poderá alterar as informações do periodo corr
 
 - **Quantidade Dias**: Com esta configuração o administrador poderá configurar quantos dias o prestador poderá ter acesso ao aplicativo, caso configure 14, o prestador, após pagar, ficará 14 dias com o acesso ao aplicativo, no dia seguinte será bloqueado.
 
-- **Dia da Semana**:
+- **Dia da Semana**: Com esta configuração o administrador poderá configurar qual dia da semana o prestador terá que realizar o pagamento do período novamente, caso configure 5, o prestador, terá que realizar o pagamento do Acerto Pré-Pago Periodo toda Quinta-Feira, assim ficando com acesso até a próxima Quinta-Feira.
+
+- **Dia d0 Mês**: Com esta configuração o administrador poderá configurar qual dia da semana o prestador terá que realizar o pagamento do período novamente, caso configure 5, o prestador, terá que realizar o pagamento do Acerto Pré-Pago Periodo toda Quinta-Feira, assim ficando com acesso até a próxima Quinta-Feira
+
+- ***ATENÇÃO***: Nas configurações de "Dia da Semana", caso esteja configurado para que o vencimento do periodo seja toda Quinta-Feira, porem o mesmo realiza o pagamento na "Terça-Feira" o prestador terá apenas 2 dias com o aplicativo disponível, antes que seja bloqueado novamente. E nas configurações de "Dia do Mês", caso esteja configurado para que o vencimento do periodo seja todo dia 30 do mês, porem o mesmo realiza o pagamento no dia 19 o prestador terá apenas 11 dias com o aplicativo disponível, antes que seja bloqueado novamente. Porem vale ressaltar que é possivel o administrador alterar as datas de vencimento no perfil do prestador "Prestador > Listar" conforme explicado mais abaixo.
 
 3 - **Quantidade Dias**: É definido os dias que o prestador poderá ter acesso ao aplicativo ao realizar o pagamento. Após estes dias será suspenso, tendo que realizar o pagamento novamente.
 
