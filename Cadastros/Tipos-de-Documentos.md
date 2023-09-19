@@ -37,3 +37,4 @@ Por padrão, o sistema já contém uma lista de documentos mais importantes que 
 10- **Excluir:** Caso queira excluir um tipo de documento já cadastrado, clique nesse ícone que representa uma "lixeira", na linha do documento desejado.
 
 
+OBS: Caso adicionado o filtro de Filial ou Região no documento, apenas prestadores que possuem configurado a Filial/Região em questão ficarão com o tipo de documento pendente para ser adicionado.
