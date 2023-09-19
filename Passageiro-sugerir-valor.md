@@ -35,4 +35,5 @@ Por Exemplo:
 ## Plataforma
 
 Na plataforma é possível verificar nos detalhes da solicitação que as solicitações que foram "Sugeridas" o valor pelo cliente, irão aparecer com a informação de "Valor Combinado". Nos detalhes de "Pagamento" e "Pagamento - Histórico".
-- OBS 1: Caso o cliente altere o Destino da solicitação, o
+
+- **ATENÇÃO**: Caso o cliente altere o Destino da solicitação, o valor da corrida será alterado com base no que o prestador realmente percorrer, não será mais considerado o valor sugerido pelo cliente. Podendo ser um valor "MAIOR" ou "MENOR" dependendo do calculo dos paramentros do serviço por região (distancia, tempo, retirada passageiro, retorno prestador etc).
