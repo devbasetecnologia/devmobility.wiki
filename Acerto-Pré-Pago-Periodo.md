@@ -33,13 +33,16 @@ Ao editar a periodicidade você poderá alterar as informações do periodo corr
 
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/4b016ea7-f1e5-4c9f-9a90-0ce3221e78a7)
 
-- **Descrição** (1): A descrição do Periodo, para identificação do administrador.
+1 - **Descrição**: A descrição do Periodo, para identificação do administrador.
 
-- **Quantidade Dias** (2): É definido os dias que o prestador poderá ter acesso ao aplicativo ao realizar o pagamento. Após estes dias será suspenso, tendo que realizar o pagamento novamente.
+2 - **Quantidade Dias**: É definido os dias que o prestador poderá ter acesso ao aplicativo ao realizar o pagamento. Após estes dias será suspenso, tendo que realizar o pagamento novamente.
 
-- **Valor** (3): É definido o valor que o prestador terá que pagar para ser ativo novamente na plataforma.
+3 - **Tipo**: É possivel definir 3 tipos diferentes de "Acerto Pré-Pago Periodo" dentre eles "Quantidade Dias", "Dia da Semana" e "Dia do Mês", com estas configurações você pode definir que dia ou quanto tempo o prestador poderá ter acesso ao aplicativo após pagar a periodicidade.
 
-- **Ativo** (4): Caso marcado este periodo será apresentado no perfil do prestador ao definir o tipo de acerto.
+
+4 - **Valor**: É definido o valor que o prestador terá que pagar para ser ativo novamente na plataforma.
+
+5 - **Ativo**: Caso marcado este periodo será apresentado no perfil do prestador ao definir o tipo de acerto.
 
 # **Funcionamento no aplicativo do Prestador**  
 
