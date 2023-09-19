@@ -31,7 +31,7 @@ Neste local você pode verificar todas as periodicidades e suas definições. Po
 3º **Editar Periodicidade**:
 Ao editar a periodicidade você poderá alterar as informações do periodo correspondente.
 
-![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/4b016ea7-f1e5-4c9f-9a90-0ce3221e78a7)
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/02d6c721-a0f8-4417-9238-931ccd482016)
 
 1 - **Descrição**: A descrição do Periodo, para identificação do administrador.
 
