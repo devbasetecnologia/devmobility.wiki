@@ -26,7 +26,7 @@ Neste menu você pode configurar os dias que deseja que cada periodo disponibili
 2º **Lista de Periodicidade**:
 Neste local você pode verificar todas as periodicidades e suas definições. Pode editar cada uma delas conforme desejar, alterando a descrição, dias e valores
 
-![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/5b591884-82aa-484d-991b-76c8bf11a6bd)
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/945dd3fd-5200-4515-9e3c-a6b8f4e1563b)
 
 3º **Editar Periodicidade**:
 Ao editar a periodicidade você poderá alterar as informações do periodo correspondente.
