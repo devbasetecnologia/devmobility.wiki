@@ -14,9 +14,19 @@ https://developer.apple.com/enroll/duns-lookup/#!/search
 Após isso faça o login utilizando suas credenciais
 
 
+## Orientações sobre o DUNS  
 
-Este é oficialmente o primeiro passo para conseguir
-seu número D-U-N-S.
-Comece preenchendo com atenção as informações
-da sua empresa
+Atualmente, tanto a Google quanto a Apple exigem a obtenção de um número DUNS para a criação de uma conta de desenvolvedor do tipo "empresarial". Essa categoria de conta é essencial para a publicação de aplicativos para Android e iOS.  
 
+O número DUNS é um requisito obrigatório para concluir o processo de criação da sua conta de desenvolvedor nas plataformas Google e Apple.   
+
+## O que é esse número DUNS?    
+
+"D-U-N-S" (que representa Data Universal Numbering System) é um sistema utilizado para manter informações atualizadas sobre mais de 280 milhões de empresas em todo o mundo. Este sistema proprietário foi desenvolvido e é regulamentado pela Dun & Bradstreet (D&B).  
+Ele atribui a cada empresa um identificador numérico exclusivo, conhecido como número DUNS. Podemos compará-lo ao CNPJ brasileiro, mas em escala global.  
+
+## É necessário obter um número DUNS?  
+
+Tanto a Google quanto a Apple têm políticas rigorosas de verificação para todas as empresas que desejam criar uma conta de desenvolvedor. Para facilitar e acelerar esse processo de verificação, ambas as plataformas estão exigindo que todas as empresas forneçam seu número DUNS.  
+  
+É importante ressaltar que, atualmente, a obtenção de um número DUNS é completamente GRATUITA. Portanto, se você ainda não possui um número DUNS, não tem certeza se já possui um ou se esqueceu o seu número, você pode seguir os passos a seguir para solicitar um novo número DUNS.  
