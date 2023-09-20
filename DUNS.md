@@ -7,13 +7,12 @@ Segue abaixo um link desse representante "CIAL Dun & Bradstreet":
 
 https://www.cialdnb.com/pt-br/numero-d-u-n-s/
 
-Conta Apple tem 2 tipos (Individual e Empresarial), nesse caso só tem DUNS quem criou conta como Empresarial
+Conforme informado mais acima, para a conta Apple também tem 2 tipos (Individual e Empresarial), nesse caso somente terá acesso ao DUNS, as contas criadas como "Empresarial".
 
+Se o seu Apple ID já foi criado, você pode acessar o link:   
+https://developer.apple.com/enroll/duns-lookup/#!/search  
+Após isso faça o login utilizando suas credenciais
 
-
-Se o seu Apple ID já foi criado, acesse o link: 
-https://developer.apple.com/enroll/duns-lookup/#!/search
-e faça o login utilizando suas credenciais 
 
 
 Este é oficialmente o primeiro passo para conseguir
