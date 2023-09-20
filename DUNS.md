@@ -1,5 +1,6 @@
 
-
+- **Atenção: somente contas empresarias conseguem ter o número DUNS.**  
+- Caso você tenha a loja própria Google, mas não é uma "empresa" (e sim pessoa física), você ficará sem o número DUNS, e provavelmente quando o Google quiser validar a sua conta, será através dos dados de pessoa física (e não do DUNS).
 
 O número "DUNS" pode ser obtido através da Apple ou pelo representante CIAL Dun & Bradstreet no Brasil
 Segue abaixo um link desse representante "CIAL Dun & Bradstreet":
