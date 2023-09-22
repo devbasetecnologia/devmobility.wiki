@@ -20,7 +20,14 @@ Conforme informado mais acima, para a conta Apple também tem 2 tipos (Individua
 
 Se o seu Apple ID já foi criado, você pode acessar o link:   
 https://developer.apple.com/enroll/duns-lookup/#!/search  
-Após isso faça o login utilizando suas credenciais
+Após isso faça o login utilizando suas credenciais  
+
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/92177d11-2bb4-4dee-8986-701c170a12a4)  
+
+
+
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/5725dafd-2d0b-45d1-bcf1-7a80fc044ab1)  
+
 
 
 ## Orientações sobre o DUNS  
