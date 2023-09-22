@@ -1,6 +1,6 @@
 
-**Atenção: As informações abaixo são somente para clientes que possuem loja própria da Google (Android).** 
-- Caso seus aplicativos estejam publicados em nossa loja (DevBase), podem desconsiderar as orientações abaixo.
+**Atenção: As informações abaixo são somente para clientes que possuem loja própria da Google (Android).**  
+Caso seus aplicativos estejam publicados em nossa loja (DevBase), podem desconsiderar as orientações abaixo.
 
 A partir de outubro, a Google exigirá que as contas de desenvolvedor, do tipo EMPRESARIAL, estejam associadas a um número DUNS, um identificador global de empresas.   
 Para obter o DUNS, é necessário seguir alguns passos, que você pode verificar mais abaixo.  
