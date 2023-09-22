@@ -6,9 +6,11 @@ A partir de outubro, a Google exigirá que as contas de desenvolvedor, do tipo E
 Para obter o DUNS, é necessário seguir alguns passos, que você pode verificar mais abaixo.  
 Clientes que possuem uma conta de desenvolvedor do tipo EMPRESARIAL da Apple já têm o código DUNS gerado, e podem acessar a conta Apple para saber qual é esse número.  
 
-**Importante**  - Somente contas do tipo empresarial precisam obter o número DUNS.  
+**Informações importante**  
+- Somente contas do tipo empresarial precisam obter o número DUNS.  
 - Caso você tenha a loja própria Google, como pessoa física, você não precisará obter o número DUNS, e provavelmente o Google validará a sua conta através dos dados de pessoa física.  
 
+## Como obter o DUNS
 O número "DUNS" pode ser obtido através da Apple ou pelo representante CIAL Dun & Bradstreet no Brasil
 Segue abaixo um link desse representante "CIAL Dun & Bradstreet":
 
