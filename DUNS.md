@@ -38,6 +38,8 @@ No final de tela, será necessário marcar a "caixa de seleção" e clicar em "S
 
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/5725dafd-2d0b-45d1-bcf1-7a80fc044ab1)  
 
+Após feito isso, será feito uma análise pela Apple (que pode levar alguns dias), e você receberá um email contendo a informação referente ao DUNS.  
+
 
 
 ## Orientações sobre o DUNS  
