@@ -28,12 +28,13 @@ Após isso faça o login utilizando suas credenciais e preencha todos os dados s
 
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/92177d11-2bb4-4dee-8986-701c170a12a4)  
 
-Caso os dados informados ....
+Após ter informado todos os dados corretamente, basta clicar em "Continue" no final da página. Caso o número DUNS já exista, será apresentado no tela seguinte.  
+Caso os DUNS ainda não exista, será apresentada a informação conforme print abaixo:
 
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/a8e8b8f1-8e14-4925-a9b5-8e76842ac15b)
   
 
-Clique na caixa ...
+No final de tela, será necessário marcar a "caixa de seleção" e clicar em "Submit".
 
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/5725dafd-2d0b-45d1-bcf1-7a80fc044ab1)  
 
