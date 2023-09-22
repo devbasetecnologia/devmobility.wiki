@@ -11,12 +11,13 @@ Clientes que possuem uma conta de desenvolvedor do tipo EMPRESARIAL da Apple já
 - Caso você tenha a loja própria Google, como pessoa física, você não precisará obter o número DUNS, e provavelmente o Google validará a sua conta através dos dados de pessoa física.  
 
 ## Como obter o DUNS
-O número "DUNS" pode ser obtido através da Apple ou pelo representante CIAL Dun & Bradstreet no Brasil
+O número "DUNS" pode ser obtido através da Apple ou pelo representante CIAL Dun & Bradstreet no Brasil.  
 Segue abaixo um link desse representante "CIAL Dun & Bradstreet":
 
 https://www.cialdnb.com/pt-br/numero-d-u-n-s/
 
-**Verificar o DUNS direto pela loja Apple.**  
+**Verificar o DUNS direto pela loja Apple.**
+  
 Conforme informado mais acima, para a conta Apple também tem 2 tipos (Individual e Empresarial), nesse caso somente terá acesso ao DUNS as contas criadas como "Empresarial".
 
 Se o seu Apple ID já foi criado, você pode acessar o link:  
