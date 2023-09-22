@@ -16,7 +16,7 @@ Segue abaixo um link desse representante "CIAL Dun & Bradstreet":
 
 https://www.cialdnb.com/pt-br/numero-d-u-n-s/
 
-### Verificar o DUNS direto pela loja Apple.
+#### Verificar o DUNS direto pela loja Apple.
   
 Conforme informado mais acima, para a conta Apple também tem 2 tipos (Individual e Empresarial), nesse caso somente terá acesso ao DUNS as contas criadas como "Empresarial".
 
