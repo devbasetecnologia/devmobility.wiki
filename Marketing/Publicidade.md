@@ -71,7 +71,7 @@ Menu: "Marketing > Publicidade > Anuncios"
 16. Campo para definir o saldo para exibição do anúncio, este saldo serve para que sistema faça uma validação com a soma dos valores dos cliques e visualizações e não ultrapasse o saldo definido. Assim que atingido este saldo o anuncio deixará de ser exibido.
 17. **(obrigatório)** O tipo de tela que será exibido o anúncio se rodapé ou tela cheia.  
 - Após preenchido o sistema exibe informações de tamanho e proporção da imagem, para que fique da melhor forma possível no aplicativo.  
-- **ATENÇÃO AS MEDIDAS INFORMADAS SÃO EM PIXELS!** Ex.: 800 X 1600 px.
+- **ATENÇÃO AS MEDIDAS INFORMADAS SÃO EM PIXELS!** Exemplo Tela Cheia: Recomendamos as medidas 800 X 1600 px. Exemplo Rodapé: Recomendamos as medidas 350 X 70 px.
 
 <img src="./.attachments/image-2841eb61-4a47-41b7-9c42-5531194e958b.png">
 <img src="./.attachments/image-6a4c920e-f3a0-4818-937a-c491d5d47032.png">  
