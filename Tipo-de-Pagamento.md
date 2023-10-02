@@ -37,7 +37,8 @@ Dessa forma a plataforma "deixará" de receber esse valor (no caso receberá "a 
 10- **Entrega:** Marque essa opção se esse tipo de pagamento será utilizado para solicitações do tipo "Entrega" (coleta x entrega). 
 - **Atenção:** se o tipo de pagamento for utilizado para entrega, ele não poderá utilizar a "Taxa Fixa", somente a "Taxa Percentual" (caso queira).  
 
-11- **Calcular retorno para pagamento:**  
+11- **Calcular retorno para pagamento:**  Utilizado para serviços do tipo "Entrega". Quando essa opção estiver Marcada, ela levará em consideração os valores que forem informados dentro do serviço por região no campo "Preço para o Retorno do Pagamento". Ou seja, caso esse tipo de pagamento estiver com a opção marcada, as solicitações do tipo ENTREGA que utilizarem esse tipo de pagamento, será feito o calculo para retorno do pagamento.
+Exemplo: pode ser utilizado para que o prestador (motoboy por exemplo), volte com o pagamento até o estabelecimento que ele fez a coleta.  
 
 12- **Exibir Valor:** Exibe o Valor total da solicitação para o prestador na tela de aceite da solicitação.
 
