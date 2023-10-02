@@ -457,4 +457,19 @@ No aplicativo do cliente ao realizar um solicitação, antes de escolher o servi
 
 ![image](https://user-images.githubusercontent.com/73498763/207698770-8c54e6ae-d6e1-409e-8c84-781d36b51d4a.png)
 
+## **Preço para o Retorno do Pagamento**  
+
+Defina nesses campos um preço para o retorno do pagamento utilizado em solicitações do tipo "Coleta/Entrega" (não é usado para mobilidade).
+Esses campos, somente serão considerados nas solicitações, se no tipo de pagamento utilizado estiver **marcada** a opção **"Calcular retorno para pagamento"** (veja a wiki sobre "Tipo de Pagamento").  
+
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/ce4bef2f-51ef-4856-8cc4-28edd814cba3)
+
+
+1-  
+
+2-  
+
+- Exemplo prático: Esses campos podem ser utilizados para que seja feito um calculo quando um prestador (motoboy por exemplo), precise retornar com  o pagamento do cliente (na entrega), até o estabelecimento que ele fez a coleta, como Dinheiro ou a "Máquina de cartão" do estabelecimento.
+
 .
+
