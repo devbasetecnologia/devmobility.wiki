@@ -1,7 +1,7 @@
 - [**Cálculos da Tabela Dinâmica**](#cálculos-da-tabela-dinâmica)
   * [**Exemplo de como criar um Cálculo para Tabela Dinâmica**](#exemplo-de-como-criar-um-cálculo-para-tabela-dinâmica)
 
-- **Atenção:** Para utilizar e consultar essa tela, primeiramente é necessário ter criado uma "Tabela de Tarifa Dinâmica", através da opção cadastrar. Consulte o tópico [**Tabela   Tarifa Dinâmica**](/Configurações/Tabela-Dinâmica-%2D-Cadastrar-Tarifa) para mais informações.
+- **Atenção:** Para utilizar e consultar essa tela, primeiramente é necessário ter criado uma "Tabela de Tarifa Dinâmica", através da opção cadastrar. Consulte o tópico [**Tabela   Tarifa Dinâmica**](https://github.com/devbasetecnologia/devmobility/wiki/Tabela-Din%C3%A2mica-(-Cadastrar-Tarifa-)) para mais informações.
 
 # **Cálculos da Tabela Dinâmica**
 
