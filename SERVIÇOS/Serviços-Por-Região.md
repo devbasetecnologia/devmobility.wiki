@@ -11,6 +11,7 @@
   * [**Faixa Preço Cidade**](#faixa-preço-cidade)
   * [**Parametros para Cálculo de Espera**](#parametros-para-cálculo-de-espera)
   * [**CashBack**](#cashback)
+  * [**Preço Retorno Pagamento**](#pre%C3%A7o-para-o-retorno-do-pagamento)  
 
 # **Serviços Por Região**
 
