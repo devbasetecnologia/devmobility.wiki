@@ -466,9 +466,9 @@ Esses campos, somente serão considerados nas solicitações, se no tipo de paga
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/ce4bef2f-51ef-4856-8cc4-28edd814cba3)
 
 
-1-  
+1- **Preço KM do Retorno do Pagamento:** Defina aqui um preço por KM será cobrado nas solicitações que tiverem retorno de pagamento. O cálculo será entre o local de entrega até o local que foi coletado o item. Ou seja, o caminho "de volta" para o prestador entregar o pagamento ao estabelecimento.   
 
-2-  
+2- **Valor Fixo do Retorno do Pagamento:** Defina aqui um valor Fixo que será cobrado nas solicitações que tiverem retorno de pagamento. Esse campo é para um valor "único" (não considera KMs e nem tempo).   
 
 - Exemplo prático: Esses campos podem ser utilizados para que seja feito um calculo quando um prestador (motoboy por exemplo), precise retornar com  o pagamento do cliente (na entrega), até o estabelecimento que ele fez a coleta, como Dinheiro ou a "Máquina de cartão" do estabelecimento.
 
