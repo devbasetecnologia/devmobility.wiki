@@ -38,4 +38,5 @@ Na plataforma é possível verificar nos detalhes da solicitação que as solici
 
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/a8536685-b247-4301-b540-946317b6f590)
 
-- **ATENÇÃO**: Caso o cliente altere o Destino da solicitação, e o calculo da solicitação seja MAIOR que o sugerido inicialmente, o valor da corrida será alterado com base no que o prestador realmente percorrer, não será mais considerado o valor sugerido pelo cliente. Podendo ser APENAS, caso o valor "MAIOR", considerando o calculo dos paramentros do serviço por região (distancia, tempo, retirada passageiro, retorno prestador etc).
+- **ATENÇÃO 1**: Caso o cliente altere o Destino da solicitação, e o calculo da solicitação seja MAIOR que o sugerido inicialmente, o valor da corrida será alterado com base no que o prestador realmente percorrer, não será mais considerado o valor sugerido pelo cliente. Podendo ser APENAS, caso o valor "MAIOR", considerando o calculo dos paramentros do serviço por região (distancia, tempo, retirada passageiro, retorno prestador etc).
+- **ATENÇÃO 2**: Não é possivel utilizar cupom de desconto em solicitações que tiveram o valor sugerido pelo cliente.
