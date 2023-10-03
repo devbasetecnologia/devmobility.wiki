@@ -12,8 +12,8 @@
 # **-Versão 7.2.***     
 
 **Atenção:**  
-***Algumas funções abaixo apenas funcionarão após os apps estarem atualizados com a última versão na loja.***    
-Os apps precisam estar com a versão 7.2 em diante.  
+**Algumas funções abaixo apenas funcionarão após os apps estarem atualizados com a última versão na loja.**    
+Os apps precisam estar com a **versão 7.2 em diante**.  
 Sugerimos verificar se já estão disponíveis na loja antes de utilizar essas novas funções.  
 
 ### **Novidades nesta versão - App prestador, App cliente e Painel Web:**
