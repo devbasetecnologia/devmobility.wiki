@@ -56,7 +56,7 @@ R: **SIM!**. Caso tenha um tabela dinâmica ATIVA configurada na região, e cons
 Raio onde a verificação de demanda ou quantidade deverá pesquisar para aplicar as regras da tabela em questão;
 
 ## 3 - Tempo de Verificação e Tempo de Duração: 
-Atenção: Os tempos definidos nesses campos são em MINUTOS.
+Atenção: Os tempos definidos nesses campos são em MINUTOS. Os valores máximos nesses campos são de 30 minutos.
 - Tempo de verificação: Defina aqui "de quanto em quanto" tempo será feito a verificação do raio de atendimento para novos cálculos.  
 - Tempo de Duração: Trata-se do tempo de duração que a tarifa dinâmica ficará aplicada, após realizar os cálculos de verificação. Esse tempo de duração é considerado para cada fator que tenha sido configurado mais abaixo (caso tenho mais de um).  
 
