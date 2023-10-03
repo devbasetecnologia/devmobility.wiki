@@ -27,7 +27,7 @@ Após acessar esse menu, o sistema apresentará a tela de "Gravar Tabela Dinâmi
 
 4- **Raio de Verificação**: Raio onde a verificação de demanda ou quantidade deverá pesquisar para aplicar as regras da tabela em questão. Se estiver apenas consultando um calculo já existente, esse campo apresentará qual raio foi utilizado nesse cálculo.
 
-5- **Tempo de Verificação**: Tempo de verificação (em minutos) que esse cálculo ficará ativo, após o horário e dia informados no campo "Data/Hora". Se estiver apenas consultando um calculo já existente, esse campo apresentará qual tempo ele ficou ativo, baseado na "Data/hora", que foi utilizado nesse cálculo. **Atenção:** o tempo informado nesse campo deve somente ser **informado em minutos.**. Caso esteja preenchido com valor "0" (zero), o fator ficará sendo aplicado para sempre (a partir da data definida), até que seja excluído definitivamente. 
+5- **Tempo de Duração**: Tempo de Duração (em minutos) que esse cálculo ficará ativo, após o horário e dia informados no campo "Data/Hora". Se estiver apenas consultando um calculo já existente, esse campo apresentará qual tempo ele ficou ativo, baseado na "Data/hora", que foi utilizado nesse cálculo. **Atenção:** o tempo informado nesse campo deve somente ser **informado em minutos.**. Caso esteja preenchido com valor "0" (zero), o fator ficará sendo aplicado para sempre (a partir da data definida), até que seja excluído definitivamente. 
 
 6- **Fator**: Trata-se do fator que será aplicado em cima dos valores já definidos dentro de cada serviço por região. Se estiver apenas consultando um calculo já existente, esse campo apresentará o fator que foi utilizado nesse cálculo.
 
