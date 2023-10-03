@@ -3,7 +3,7 @@
 - [**Configuração**](#2-configuração)
   * [1 - Região para qual a tabela dinâmica valerá:](#1---região-para-qual-a-tabela-dinâmica-valerá)
   * [2 - Raio de Verificação em quilômetros:](#2---raio-de-verificação-em-quilômetros)
-  * [3 - Tempo de Verificação em minutos:](#3---tempo-de-verificação-em-minutos)
+  * [3 - Tempo de Verificação e Duração:](#3---tempo-de-verificação-em-minutos)
   * [4 - Raio em quilômetros onde o aplicativo do prestador irá pesquisar se há precificação dinâmica em vigor:](#4---raio-em-quilômetros-onde-o-aplicativo-do-prestador-irá-pesquisar-se-há-precificação-dinâmica-em-vigor)
   * [5 - Quantidade de solicitações base para a ativação da dinâmica:](#5---quantidade-de-solicitações-base-para-a-ativação-da-dinâmica)
   * [6 - Demanda versus Oferta:](#6---demanda-versus-oferta)
