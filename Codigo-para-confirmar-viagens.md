@@ -1,5 +1,7 @@
  ## Opção: Utilizar código para confirmar viagens
 
+**Atenção: Essa função somente funcionará se ambos os apps de passageiro e prestador estiverem acima da versão 7.2**. Caso um dos apps esteja abaixa dessa versão, não será apresentada a tela de código para ambos apps (mesmo que tenha sido configurada no serviço por região).  
+
  Com o objetivo de proteger os usuários tanto os prestadores quanto os clientes, o código de verificação é uma ferramenta simples, mas eficaz, para garantir a sua segurança e a qualidade dos usuários do aplicativos. Você já deve ter usado algum aplicativo que pede um código de verificação para confirmar a sua identidade, esse código é uma sequência de números, que serve para garantir a segurança.
 
 Para utilizar esse códigos é necessário habilitar nos detalhes do Serviço por Região no campo "Dados do Serviço por Região" a opção "Exige Código Verificador "
