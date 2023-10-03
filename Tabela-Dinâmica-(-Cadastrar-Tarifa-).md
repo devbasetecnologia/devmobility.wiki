@@ -176,15 +176,14 @@ As explicações de cada campo encontram-se mais acima, nesta mesma página.
 A quantidade de Solicitações Base está definida como "zero", pois assim o sistema tomará como base os valores informados na tabela abaixo, ou seja, nesse caso a partir de 5 solicitações, o sistema aplicará o fator "1,10" em cima dos valores das próximas corridas que ocorrerem nessa região informada (conforme definido no Raio de Verificação).
 
 A partir de 7 solicitações, o fator será "1,30". E assim por diante conforme informado na tabela.
-
-<img src="./.attachments/image-fc43e492-102b-4df7-9be8-ffc9ff26f31a.png">
-
-<img src="./.attachments/image-79f8e06a-75f1-471c-ad82-67b732ac5aa6.png" width="550">
+  
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/1c5a5e5a-85d5-482d-b68f-db8928a4bf9c)
 
 
 
 
--É possível adicionar uma dinâmica em toda a cidade?
+
+- **É possível adicionar uma dinâmica em toda a cidade?**
 
 Sim... você pode cadastrar uma Tarifa Dinâmica nessa região e não definir nenhum fator, após isso você vai para a tela de CALCULOS e escolhe um endereço "no centro da cidade" e um "raio" que abranja praticamente toda a cidade. 
 
