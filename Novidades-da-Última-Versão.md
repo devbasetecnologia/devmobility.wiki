@@ -23,7 +23,7 @@ Sugerimos verificar se já estão disponíveis na loja antes de utilizar essas n
 - Acerto Período Pré-pago permite definir início e fim dos períodos; ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Acerto-Pr%C3%A9-Pago-Periodo))    
 - Utilizar código para confirmar viagens; ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Codigo-para-confirmar-viagens))   
 - Criação e exigência de Tipo de Documento "por região"; ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Tipos-de-Documentos))  
-- Exibir o deslocamento do prestador depois do aceite (dentro do detalhe da solicitação, através do botão "Analisar rota no mapa").  
+- Exibir o deslocamento do prestador depois do aceite (dentro do detalhe da solicitação, através do botão "Analisar rota no mapa" ou "Simulação").  
 
 
 
