@@ -7,10 +7,6 @@
 - [**-Versão 5.2.***](#-versão-52)
 - [**-Versão 5.1.***](#-versão-51)
 - [**-Versão 5.0.***](#-versão-50)
-- [**-Versão 4.4.***](#-versão-440)
-- [**-Versão 4.3.2***](#-versão-432)
-- [**-Versão 4.3.1***](#-versão-431)
-- [**-Versão 4.3.***](#-versão-43)
 
 
 # **-Versão 7.2.***     
@@ -24,7 +20,7 @@ Sugerimos verificar se já estão disponíveis na loja antes de utilizar essas n
 
 - Correções gerais e Melhorias de performance;
 - Opção para permitir ao passageiro sugerir o preço das corridas; ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Passageiro-sugerir-valor))  
-- Criar no modelo de acerto Período Pré-pago uma forma para definir início e fim dos períodos  
+- Acerto Período Pré-pago permite definir início e fim dos períodos; ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Acerto-Pr%C3%A9-Pago-Periodo))    
 - Utilizar código para confirmar viagens; ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Codigo-para-confirmar-viagens))   
 - Criação e exigência de Tipo de Documento "por região"; ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Tipos-de-Documentos))  
 - Exibir o deslocamento do prestador depois do aceite (dentro do detalhe da solicitação, através do botão "Analisar rota no mapa").  
