@@ -185,7 +185,8 @@ A partir de 7 solicitações, o fator será "1,30". E assim por diante conforme 
 
 - **É possível adicionar uma dinâmica em toda a cidade?**
 
-Sim... você pode cadastrar uma Tarifa Dinâmica nessa região e não definir nenhum fator, após isso você vai para a tela de CALCULOS e escolhe um endereço "no centro da cidade" e um "raio" que abranja praticamente toda a cidade. 
+Sim! Você pode cadastrar uma Tarifa Dinâmica na região da cidade deseja, e NÃO definir (cadastrar) fatores, apenas deixar cadastrada uma tabela na região (sem fatores), e após isso ir para a outra tela de CÁLCULOS da dinâmica. Escolha um endereço "no centro da cidade" (por exemplo) e um "raio" que abranja praticamente toda a cidade. 
+Veja mais orientações sobre essa tela na wiki de ([Tabela Dinâmica ( CÁLCULOS ), ou clique aqui para ser redirecionado](https://github.com/devbasetecnologia/devmobility/wiki/Tabela-Din%C3%A2mica-(-C%C3%81LCULOS-)))
 
 
 
