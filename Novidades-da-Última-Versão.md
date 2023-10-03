@@ -1,3 +1,4 @@
+- [**-Versão 7.2.***](#-versão-72)
 - [**-Versão 7.1.***](#-versão-71)
 - [**-Versão 7.0.***](#-versão-70)
 - [**-Versão 6.1.***](#-versão-61)
@@ -11,12 +12,26 @@
 - [**-Versão 4.3.1***](#-versão-431)
 - [**-Versão 4.3.***](#-versão-43)
 
-# **-Versão 7.1.***     
+
+# **-Versão 7.2.***     
 
 **Atenção:**  
 ***Algumas funções abaixo apenas funcionarão após os apps estarem atualizados com a última versão na loja.***    
-Os apps precisam estar com a versão 7.1 em diante.  
+Os apps precisam estar com a versão 7.2 em diante.  
 Sugerimos verificar se já estão disponíveis na loja antes de utilizar essas novas funções.  
+
+### **Novidades nesta versão - App prestador, App cliente e Painel Web:**
+
+- Correções gerais e Melhorias de performance;
+- Permitir ao passageiro sugerir o preço das corridas   
+- Criar no modelo de acerto Período Pré-pago uma forma para definir início e fim dos períodos  
+- Utilizar código para confirmar viagens  
+- Possibilitar a criação e exigência de Tipo de Documento por região  
+- Mostrar o deslocamento do prestador depois do aceite  
+
+
+
+# **-Versão 7.1.***     
 
 ### **Novidades nesta versão - App prestador, App cliente e Painel Web:**
 - Correções gerais e Melhorias de performance;
