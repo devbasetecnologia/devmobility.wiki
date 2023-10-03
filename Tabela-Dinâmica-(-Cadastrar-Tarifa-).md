@@ -57,8 +57,8 @@ Raio onde a verificação de demanda ou quantidade deverá pesquisar para aplica
 
 ## 3 - Tempo de Verificação e Tempo de Duração: 
 Atenção: Os tempos definidos nesses campos são em MINUTOS. Os valores máximos nesses campos são de 30 minutos.
-- Tempo de verificação: Defina aqui "de quanto em quanto" tempo será feito a verificação do raio de atendimento para novos cálculos.  
-- Tempo de Duração: Trata-se do tempo de duração que a tarifa dinâmica ficará aplicada, após realizar os cálculos de verificação. Esse tempo de duração é considerado para cada fator que tenha sido configurado mais abaixo (caso tenho mais de um).  
+- **Tempo de verificação:** Defina aqui "de quanto em quanto" tempo será feito a verificação do raio de atendimento para novos cálculos.  
+- **Tempo de Duração:** Trata-se do tempo de duração que a tarifa dinâmica ficará aplicada, após realizar os cálculos de verificação. Esse tempo de duração é considerado para cada fator que tenha sido configurado mais abaixo (caso tenho mais de um).  
 
 ## 4 - Raio de visão em quilômetros onde o aplicativo do prestador irá pesquisar se há precificação dinâmica em vigor:
 E exibirá um círculo com o fator de multiplicação, para que o prestador possa se deslocar até o local para receber solicitações com os valores multiplicados pelo fator exibido;
