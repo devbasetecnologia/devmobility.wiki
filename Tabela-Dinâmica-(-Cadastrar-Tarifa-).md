@@ -34,7 +34,8 @@ A configuração da **Dinâmica** é feita através da tela: **Configurações >
 
 Nesta tela deverão ser definidas as regras e fatores de multiplicação que serão aplicadas nas localizações onde a precificação deverá ser alterada dinamicamente:
 
-<img src="./.attachments/image-1412304c-e94b-4edb-9594-88d6ce25634c.png">
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/2386d40f-cddc-4171-a2df-972a62e82ec4)  
+
 
 ## 1 - Região para qual a tabela dinâmica valerá:
 Uma tabela dinâmica pertencerá a uma região inteira, que pode conter uma ou mais cidades. Ex: Central São Paulo, Central Jundiaí. Em outras palavras, esta mesma configuração valerá para todos os serviços dentro desta região, como **X**, **Select**, **Black** e etc... E para que as regras de precificação desta tabela sejam aplicadas aos [Serviços por Região](/SERVIÇOS/Serviços-Por-Região), uma configuração dentro do serviço por região deverá ser marcada, como na imagem abaixo:
