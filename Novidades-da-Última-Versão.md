@@ -23,11 +23,11 @@ Sugerimos verificar se já estão disponíveis na loja antes de utilizar essas n
 ### **Novidades nesta versão - App prestador, App cliente e Painel Web:**
 
 - Correções gerais e Melhorias de performance;
-- Permitir ao passageiro sugerir o preço das corridas   
+- Opção para permitir ao passageiro sugerir o preço das corridas; ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Passageiro-sugerir-valor))  
 - Criar no modelo de acerto Período Pré-pago uma forma para definir início e fim dos períodos  
 - Utilizar código para confirmar viagens  
-- Possibilitar a criação e exigência de Tipo de Documento por região  
-- Mostrar o deslocamento do prestador depois do aceite  
+- Criação e exigência de Tipo de Documento "por região"; ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Tipos-de-Documentos))  
+- Exibir o deslocamento do prestador depois do aceite (dentro do detalhe da solicitação, através do botão "Analisar rota no mapa").  
 
 
 
