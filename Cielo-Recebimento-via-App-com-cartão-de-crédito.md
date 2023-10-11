@@ -35,9 +35,9 @@ R: Através do link:   https://www.cielo.com.br/e-commerce/api/
 - O tipo de conta necessária para a integração é: **"API Cielo e-Commerce NEW COMMERCE"** (veja imagem mais abaixo).  
 - Para que a integração funcione corretamente, é necessário que a conta da Cielo esteja com o "WebHook" ativado nela.  
 Para isso é importante orientar a equipe da Cielo a liberação do PIX na API ecommerce, para que o sistema receba um WebHook (notificação) de quando o PIX (Transferência Eletrônica) foi pago.  
-Caso eles solicitem uma URL, precisa seguir conforme o padrão abaixo.  
-- URL do webhook:  https://webapi-common13.azurewebsites.net/[nome]/api/integracoes/Cielo_Wh  
-**(Lembrando que é necessário substituir o "[nome]" para o nome de sua plataforma)**  
+Caso eles solicitem uma URL, será necessário informar a eles o link correto correspondente a sua plataforma.  
+- Exemplo de URL do webhook:  https://webapi-common**.azurewebsites.net/[nome]/api/integracoes/Cielo_Wh  
+**(O link acima é apenas um exemplo, solicite a nossa equipe de suporte o link completo de sua plataforma quanto for criar a conta)**  
 
 
 ## **Após criar a conta o que devo fazer?**
