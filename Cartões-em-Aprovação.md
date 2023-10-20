@@ -5,6 +5,7 @@
 # **Cartão em Aprovação**
 
 - Para acessar essa tela, vá em "Menu Cliente > Cartões em Aprovação".
+
 ![image](https://user-images.githubusercontent.com/73498763/198859349-9394c96f-2e87-4b81-ac3c-b5980dd1e39f.png)
 
 
