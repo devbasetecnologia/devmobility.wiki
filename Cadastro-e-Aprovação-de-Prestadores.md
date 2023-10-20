@@ -79,7 +79,8 @@ Com os passos a cima, um novo quadro de **Serviços por Região** aparecerá na 
 
 ## 5 - Formas de Pagamento
 Após gravar os serviços, um novo quadro de Tipos de Pagamento aparecerá. Os registros que tem a caixa de seleção desabilitados, não tem dependência com o prestador (clique [**aqui**](https://dev.azure.com/devbasetecnologia/cluber/_wiki/wikis/cluber.wiki/56/Menu-Financeiro?anchor=tipo-pagamento) para mais detalhes) e estarão automaticamente disponíveis para todos. Caso o prestador que esteja sendo avaliado tenha condições de atender solicitações com algum tipo de pagamento que tenha dependência do prestador, selecione-o e clique em **Gravar Tipo Pagamento**
-<img src="./.attachments/image-d5dff2c6-c00f-4c30-a6da-fd08150ff9bb.png  =500x)
+
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/818f633d-c35d-4e6c-9348-b2b59a896a47)
 
 ## 6 - Acerto
 Escolha se o prestador é **Pós-Pago** ou **Pré-Pago**, se ele for **Pré-Pago**, o campo **Limite Negativo** aparecerá e poderá ser alterado caso o administrador julgue necessário para aquele motorista. Se for **Pós-Pago**, selecione uma **Periodicidade**.
