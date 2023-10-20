@@ -39,7 +39,7 @@ Marcar formas de pagamento, caso tenha alguma que não esteja marcada (em cinza 
 _Os registros que tem a caixa de seleção desabilitados, não tem dependência com o prestador (clique [**aqui**](https://github.com/devbasetecnologia/devmobility/wiki/Tipo-de-Pagamento) para mais detalhes) e estarão automaticamente disponíveis para todos._
 
 <!--                                   TIPO DE PAGAMENTO DO PRESTADOR            -->
-![vivaldi_PeHFH02z2i](https://user-images.githubusercontent.com/73498763/202077261-96fa1495-9072-4265-82e4-09277f09a573.gif)
+![opera_ZVDz7UvuZo](https://github.com/devbasetecnologia/devmobility/assets/73498763/cb642ea8-66e6-4279-b18b-66bc292c60a3)
 
 
 ## 5 - Escolhe tipo de Acerto
