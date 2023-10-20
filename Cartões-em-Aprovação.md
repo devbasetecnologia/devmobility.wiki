@@ -20,4 +20,4 @@ Uma tela onde mostra os clientes que estão com o cartão de credito em aprovaç
 <!--                      Histórico Alteração Suspeita                -->
 No menu 'Clientes > Listar' dentro de cada perfil de cliente é possivel verificar todos os cadastros de Cadastros de Cartão de Crédito suspeitos realizados pelo cliente, dessa forma, caso o cartão tenha passado pela aprovação do administrador, ainda sim será possivel verificar os motivos suspeitos.
 
-![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/ada7cb12-3fa7-4129-8f40-10ab4b175935)
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/05addd11-be1f-470f-82a2-b109c859510c)
