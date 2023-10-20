@@ -32,7 +32,7 @@ Clicar em **Ações** e escolha a opção **Aprovar**,**Atenção:** utilize a b
 
 ## 3 - Definir Filial, Região e Serviço.
 <!--                              FILIA REGIÃO E SERVIÇOS                   -->           
-![vivaldi_nxd32LqpT9](https://user-images.githubusercontent.com/73498763/202016327-14bdeeec-1c92-451d-b098-28e62582cacd.gif)
+![opera_RYVeouUaiJ](https://github.com/devbasetecnologia/devmobility/assets/73498763/fa7636a1-06a1-424b-a5cd-d522078bc8e2)
 
 ## 4 - Escolher Formas de Pagamento
 Marcar formas de pagamento, caso tenha alguma que não esteja marcada (em cinza ex.: máquina de cartão) e clique em **Gravar** 
