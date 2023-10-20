@@ -7,8 +7,9 @@
   * [4 - Serviços Atendidos](#4---serviços-atendidos)
   * [5 - Formas de Pagamento](#5---formas-de-pagamento)
   * [6 - Acerto](#6---acerto)
-    + [6.1 - Pré-Pago](#61---pré-pago)
+    + [6.1 - Pré-Pago Crédito](#61---pré-pago-crédito)
     + [6.2 - Pós-Pago](#62---pós-pago)
+    + [6.3 - Pré-Pago Período](#63---pré-pago-período)
   * [7 - Conclusão da Aprovação](#7---conclusão-da-aprovação)
 - [SPLIT](#split)
 
@@ -83,14 +84,21 @@ Após gravar os serviços, um novo quadro de Tipos de Pagamento aparecerá. Os r
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/818f633d-c35d-4e6c-9348-b2b59a896a47)
 
 ## 6 - Acerto
-Escolha se o prestador é **Pós-Pago** ou **Pré-Pago**, se ele for **Pré-Pago**, o campo **Limite Negativo** aparecerá e poderá ser alterado caso o administrador julgue necessário para aquele motorista. Se for **Pós-Pago**, selecione uma **Periodicidade**.
+Escolha se o prestador é **Pós-Pago**, **Pré-Pago Crédito** e *Pré-Pago Período**, se ele for **Pré-Pago Crédito**, o campo **Limite Negativo** aparecerá e poderá ser alterado caso o administrador julgue necessário para aquele motorista. Se for **Pós-Pago**, selecione uma **Periodicidade**. Se for **Pré-Pago Período**, selecione uma periodicidade ao prestador, essa periodicidade do prestador está relacionado ao tempo que o mesmo poderá utilizar o aplicativo, semelhante a "mensalidade".
+
 <img src="./.attachments/image-ae39878a-8a20-4708-8bd8-52e415415ccf.png">
-### 6.1 - Pré-Pago
+
+### 6.1 - Pré-Pago Crédito
 O prestador **Pré-Pago**, é o prestador que deve primeiro colocar saldo através da **[Recarga](https://dev.azure.com/devbasetecnologia/cluber/_wiki/wikis/cluber.wiki/45/Recarga-Prestador)** para depois atender as solicitações. É possível configurar o **Limite Negativo** para este prestador, para que ele possa continuar atendendo chamadas mesmo que seu saldo acabe até atingir este limite. Quando o limite for atingido, o prestador deverá obrigatóriamente efetuar uma recarga para continuar recebendo chamadas em que o dinheiro fique em **[Posse do Prestador](https://dev.azure.com/devbasetecnologia/cluber/_wiki/wikis/cluber.wiki/56/Menu-Financeiro?anchor=tipo-pagamento)**.
 - **Exemplo:** Um prestador sem saldo faz uma recarga de **R$50,00**, o saldo dele fica positivo em **R$50,00**. Cada solicitação atendida em que o dinheiro fique em sua posse (dinheiro, maquininha de cartão, etc..) o valor do repasse da plataforma é descontado de seu saldo (para mais detalhes dos motivos em que o saldo do prestador é descontado, **[clique aqui](https://dev.azure.com/devbasetecnologia/cluber/_wiki/wikis/cluber.wiki/36/Hist%C3%B3rico-de-Saldo?anchor=d%C3%A9bito---prestador)**). Se o **Limite Negativo** for de **-R$50,00**, ele continuará recebendo qualquer chamada até que seu saldo chegue neste limite. Quando atingir o limite negativo, ele receberá apenas chamadas em que o dinheiro fique em **posse da plataforma** até que ele faça uma nova recarga.
+
 ### 6.2 - Pós-Pago
 O prestador **Pós-Pago** é prestador que realiza o acerto após um período atendendo solicitações. Para este prestador é possível configurar a **periodicidade** em que este acerto é realizado. Essa periodicidade pode ser **semanal**, **quinzenal** ou **mensal**. O dia em que o acerto é realizado para cada periodicidade é configurado na tela **[Configurar Acertos](https://github.com/devbasetecnologia/devmobility/wiki/Menu-Financeiro#configurar-acertos)**. 
 - **Exemplo:** Um prestador **Pós-Pago** com periodicidade mensal, na data de acerto tem um saldo de **-R$300,00**. Nesta data ele devera realizar o pagamento deste valor para a plataforma para que possa continuar atendendo solicitações. Caso o pagamento não seja feito, ele será marcado como inadimplente até a realização deste acerto e não receberá novas solicitações enquanto estiver nesse status.
+
+### 6.3 - Pré-Pago Período
+Com este tipo de acerto os prestadores poderão pagar um valor para poder utilizar o aplicativo durante o periodo que esta configurado. Cada periodo terá uma quantidade de dias e valor necessário a ser pago, de acordo com a configuração.
+Para mais orientações, acessa a wiki referente a este tipo de acerto. [Acerto Pré Pago Periodo, ou clique aqui.](https://github.com/devbasetecnologia/devmobility/wiki/Acerto-Pré-Pago-Periodo)
 
 ## 7 - Conclusão da Aprovação
 Com tudo validado, mude o status para **Aprovado** clique em **Gravar** e o prestador estará aprovado.
