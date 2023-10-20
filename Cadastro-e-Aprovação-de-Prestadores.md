@@ -73,8 +73,9 @@ Verifique se o prestador tem um veículo e se as informações do veículo estã
 <img src="./.attachments/image-88737ce8-6adb-4b6f-a8cd-891385a63190.png">
 
 ## 4 - Serviços Atendidos
-Com os passos a cima, um novo quadro de **Serviços por Região** aparecerá na tela. Escolha os serviços que o prestador está apto a atender e clique em **Gravar Serviços** 
-<img src="./.attachments/image-12a0f8cc-f7ac-4cb9-a3fa-94c5ff00989a.png" width="500">
+Com os passos a cima, um novo quadro de **Serviços por Região** aparecerá na tela. Escolha os serviços que o prestador está apto a atender e clique em **Gravar** 
+
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/29dd39ec-aaaa-4668-86c9-18e62881d814)
 
 ## 5 - Formas de Pagamento
 Após gravar os serviços, um novo quadro de Tipos de Pagamento aparecerá. Os registros que tem a caixa de seleção desabilitados, não tem dependência com o prestador (clique [**aqui**](https://dev.azure.com/devbasetecnologia/cluber/_wiki/wikis/cluber.wiki/56/Menu-Financeiro?anchor=tipo-pagamento) para mais detalhes) e estarão automaticamente disponíveis para todos. Caso o prestador que esteja sendo avaliado tenha condições de atender solicitações com algum tipo de pagamento que tenha dependência do prestador, selecione-o e clique em **Gravar Tipo Pagamento**
