@@ -32,7 +32,8 @@ Clicar em **Ações** e escolha a opção **Aprovar**,**Atenção:** utilize a b
 
 ## 3 - Definir Filial, Região e Serviço.
 <!--                              FILIA REGIÃO E SERVIÇOS                   -->       
-Após selecionar a Filial e Região, escolha os serviços que o prestador está apto a atender e clique em Gravar.    
+Após selecionar a Filial e Região, escolha os serviços que o prestador está apto a atender e clique em Gravar.
+    
 ![opera_RYVeouUaiJ](https://github.com/devbasetecnologia/devmobility/assets/73498763/fa7636a1-06a1-424b-a5cd-d522078bc8e2)
 
 ## 4 - Escolher Formas de Pagamento
