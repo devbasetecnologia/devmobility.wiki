@@ -51,7 +51,7 @@ Agora para o "Directions" temos mais opções para ajudar na otimização dessa 
 6- **Tempo Serviço Places**: Tempo em segundos que o app espera após o cliente digitar para consultar a Places API. Dessa forma economiza a quantidade de "requests" feitas ao digitar um endereço. Se informado "0", a consulta será a cada letra digitada. 
 Isso é **DESCONSIDERADO** para Places API Google, devido a cobrança deles ser por sessão do local pesquisado e selecionado. Recomendamos deixar pelo menos o valor "1" nesse campo.
 
-7- **Modo Directions Rota**: Defina aqui o tipo de rota que deseja utilizar: Rápida, Curta, ou Balanceada, se você estiver utilizando a API do "HERE" no "Directions". **Atenção: Essa função é considerada SOMENTE para a utilização do directions com a API do "HERE". As outras API não possuem essa função.**
+7- **Modo Directions Rota**: Defina aqui o tipo de rota que deseja utilizar: Rápida, Curta, ou Balanceada, se você estiver utilizando a API do "HERE" no "Directions". **Atenção: Essa função é considerada para a utilização do directions com a API do "HERE" e "GOOGLE". As outras API, como MapBox não possue essa função.**
 
 8- **Modo Previsão Viagem**: Calculo de atualização do tempo estimado de chegada do motorista durante a viagem. Deve estar preenchido com o valor "F" para que funcione corretamente. Alteraremos esse valor se necessário.
 
