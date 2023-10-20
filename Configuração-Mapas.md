@@ -82,20 +82,20 @@ Ex: em uma corrida de 10 minutos, o sistema fará uma contagem regressiva, sem u
 Ao clicar no ícone correspondente a linha da Google, será necessário informar os campos "WebserviceKey" e "WebserviceKeyHttp", com as chaves que foram geradas no projeto pela equipe DevBase. Após informar é necessário clicar em "Gravar" para salvar as informações dos campos que foram alterados/cadastrados. 
 
 
-<img src="./.attachments/image-8a586908-da8e-44ef-877d-72adcc65309f.png">
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/5b324c29-e13f-4594-955f-7d015763db3f)
 
 
 - **Mapbox:**
 Ao clicar no ícone correspondente a linha da Mapbox, será necessário informar somente o campo "WebserviceKey", com a chave que foi gerada ao criar a conta no site da MapBox pelo proprio administrador da plataforma. Após informar é necessário clicar em "Gravar" para salvar as informações dos campos que foram alterados/cadastrados. 
 
 
-<img src="./.attachments/image-6d463d65-6bfa-45f7-8683-2d1484d35300.png">
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/7dbd6722-40cb-4b64-9f37-16009d035fd1)
 
 
 - **HERE:**
 Ao clicar no ícone correspondente a linha da "api" HERE, será necessário informar os campos "WebserviceKey", "AppID" e "AppCode" (Appcode não é obrigatório), com as chaves que foram geradas ao criar a conta no site da HERE pelo proprio administrador da plataforma. Após informar é necessário clicar em "Gravar" para salvar as informações dos campos que foram alterados/cadastrados. 
 
-<img src="./.attachments/image-56184651-962a-4162-93ab-edf596a780b1.png">  
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/2d7b76d0-52f7-4a84-92d1-2ec055a82b38)
 
 - Além das 3 APIs pagas (HERE, Mapbox, e Google), está disponível também uma opção de Mapas Gratuito (o Devbase).   
 Esse mapa teve boa precisão nos nossos testes, o detalhe é apenas em relação ao tempo que é estimado. As APIs pagas são mais precisas, pois levam em consideração uma série de outros fatores (tempo, transito, obras, até acidentes na pista dependendo).  
