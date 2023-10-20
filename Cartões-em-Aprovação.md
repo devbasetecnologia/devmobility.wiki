@@ -15,3 +15,9 @@ Uma tela onde mostra os clientes que estão com o cartão de credito em aprovaç
 **1 - Analisar:** Análise do Cartão de Crédito do Cliente para verificar a possibilidade de Aprovação e Reprovação do mesmo.  
 **2 - Aprovar:** Após a análise do administrador da plataforma o mesmo pode Aprovar caso o cartão de crédito do Cliente.  
 **3 - Rejeitar:** Após a análise do administrador da plataforma o mesmo pode Rejeitar caso encontre dados suspeitos deste Cliente.
+
+
+<!--                      Histórico Alteração Suspeita                -->
+No menu 'Clientes > Listar' dentro de cada perfil de cliente é possivel verificar todos os cadastros de Cadastros de Cartão de Crédito suspeitos realizados pelo cliente, dessa forma, caso o cartão tenha passado pela aprovação do administrador, ainda sim será possivel verificar os motivos suspeitos.
+
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/ada7cb12-3fa7-4129-8f40-10ab4b175935)
