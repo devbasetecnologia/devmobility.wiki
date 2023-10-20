@@ -41,7 +41,7 @@ Recomendamos nunca excluir um serviço por região, pois ele pode ter criado vin
 
 ## **Gravar Serviço por Região**
 
-![image](https://user-images.githubusercontent.com/73498763/207410135-7fd79ad1-5c59-46e4-8cb6-e060e87446d3.png)  
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/c6dc5c29-0216-4105-87c9-28062d2c43c6)
 
 
 - **Lembrando novamente:** Quando um novo serviço é criado, o sistema já **"replica"** esses serviços para cada região **automaticamente**, ou seja, o sistema cria os "Serviços por região", bastando apenas acessar essa tela e configurá-los conforme sua necessidade (através do icone de "editar"). 
@@ -67,6 +67,8 @@ Para incluir um novo registro, caso ele tenha sido excluído conforme explicado 
 8- **Raio Atendimento**: Permite definir a distância do raio de atendimento em KMs. Esse raio é baseado na origem da solicitação (passageiro). Sempre que é feita uma solicitação, o sistema procura os motoristas on-line disponíveis no raio de atendimento definido nesse campo. Caso não encontre, o status da solicitação ficará como "Fora do raio de atendimento". Esse raio é medido em linha reta em relação a origem.
 
 9- **Distância para Finalizar Solicitações**: É a distância (em metros) que o prestador deve estar do endereço de destino para poder finalizar a solicitação, caso não esteja na distancia configurada, o prestador NÃO conseguirá finalizar a solicitação. (Caso esteja com "0,00" neste campo, ele será ignorado).
+
+10 - **Exibe Código Verificador**: Responsável por solicitar o código de confirmação para o cliente informar o prestador e ser iniciada a solicitação. Para mais detalhes acesse [Codigo para confirmar viagens, ou clique aqui.](https://github.com/devbasetecnologia/devmobility/wiki/Codigo-para-confirmar-viagens) 
 
 10- **Exibe Cliente**: Mostra o nome do cliente para o prestador, na tela de aceitação de corrida.
 
