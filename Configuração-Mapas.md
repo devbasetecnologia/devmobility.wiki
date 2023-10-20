@@ -25,7 +25,7 @@ Após acessar esse menu, será apresentada a tela de "Configuração do Sistema 
 2- **Directions**: Função responsável por fornecer as rotas. É o serviço que calcula o tempo, a distância e as direções entre as localizações. Recomendamos utilizar nesse campo o "HERE". 
 
 **Configuração Recomendada**
-![image](https://user-images.githubusercontent.com/73498763/135912595-79960edf-731b-4c29-83fa-a4c07634fe98.png) 
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/1fa3ec7b-e330-498f-9d8e-e6d4e6a69ee3)
 
 **Novo**  
 Agora para o "Directions" temos mais opções para ajudar na otimização dessa API, permitindo especificar e utilizar outros mapas (se desejar) para cada uma das opções. De maneira geral, orientamos a utilizar o "HERE" nessas opções, para evitar custos maiores. 
@@ -71,7 +71,7 @@ Ex: em uma corrida de 10 minutos, o sistema fará uma contagem regressiva, sem u
 
 17- **GeoCode Mapa Nativo iOS**: Marque essa opção, para que o app utilize o mapa nativo do iOS (iphone) para utilização do GeoCode, caso o iphone em questão tenha um nativo.  
 
-![image](https://user-images.githubusercontent.com/73498763/135920738-eb3c4705-9785-48d4-a4cf-9488bbb810a2.png)   
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/d44f25a3-ffc9-40a0-aad3-889c052c1f48)  
 
 
 18- **Tipos de WebservicesKey:** Aqui são apresentadas as 3 APIs que o sistema utiliza para mapas (Here, Mapbox e Google), além da api gratuita de mapas "Devbase". São nesses campos que as chaves de cada "api" são informadas. Dependendo da "api" é necessário informar além da chave, também o AppID e o AppCode (como é o caso do HERE).
