@@ -1,6 +1,6 @@
 - [**Cartão em Aprovação**](#cartão-em-aprovação)
   * [**Tela de Aprovação**](#tela-de-aprovação)
-  * [**Histórico Alteração Suspeita**](#detalhamento-dos-parâmetros)
+  * [**Histórico Alteração Suspeita**](#histórico-alteração-suspeita)
 
 # **Cartão em Aprovação**
 
