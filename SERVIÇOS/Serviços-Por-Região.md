@@ -113,6 +113,10 @@ Dessa forma será adicionado o saldo direto no saldo do prestador.
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/2d1585bb-cc88-4e7a-9bb4-d0f12d0c91be)
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/07075503-af1c-4bb9-bfa9-3388f8706970)
 
+- ***ATENÇÃO***: Após o prestador ser aprovado, caso a opção de "Permite Prestador Desabilitar" estiver ATIVA, se ele desabilitar, a Coluna "Habilitado Prestador" poderá estar desativada. Conforme print abaixo.
+
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/84341203-450c-43b8-aef9-b900923e8aee)
+
 17- **Exibe Endereço**: Mostra os endereços da corrida para o prestador, na tela de aceitação de corrida.
 
 18- **Corrida Prestador** (Maçaneta): Esse parâmetro permite ao prestador iniciar uma corrida, mesmo sem que um cliente realize uma solicitação (conhecido também como "maçaneta"). 
