@@ -14,14 +14,11 @@ Abaixo segue um resumo do que cada função faz, e para que serve.
 
 Para acessar a tela de configuração dos mapas da sua plataforma, utilize o menu "Configurações > APIs/Integrações > Configurações Maps".
 
-<img src="./.attachments/image-af9a3c25-62ad-4e26-8243-c63874b5a305.png" width="200">
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/4afab6a5-23f5-431c-bedb-920fdf134d65)
 
 Após acessar esse menu, será apresentada a tela de "Configuração do Sistema dos Mapas", conforme abaixo:
 
-![image](https://user-images.githubusercontent.com/73498763/206188971-b36a4413-fd09-4640-98cd-79cf20b257de.png)
-  
-
-
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/820c5010-0521-4791-8bca-59223425645c)
 
 1- **Configurações da Filial:** Selecione aqui a filial que deseja configurar. Por padrão, o sistema sempre apresentará a Matriz assim que acessar a tela (ou seja, a primeira filial que foi criada).
 
@@ -63,6 +60,8 @@ Isso é **DESCONSIDERADO** para Places API Google, devido a cobrança deles ser 
 
 12- **Consulta Directions Viagem Final**: Realiza uma nova consulta no Directions para atualizar a previsão exibida no aplicativo do cliente no último mínuto da viagem. 
 Ex: em uma corrida de 10 minutos, o sistema fará uma contagem regressiva, sem utilizar a reconsulta e no último minuto fará uma consulta de directions, para atualizar a previsão e oferecer uma informação mais realista para o cliente. Caso desmarcada esta opção, o sistema utiliza cálculos matemáticos pra dar a previsão. A previsão matemática pode não ser realista em alguns casos, porém gera uma economia considerável.
+
+13- **Consulta PlacesDevBase**: Com esta opção ativa, caso possua endereços configurados no menu "Cadastros > Places" e o cliente realize a busca por um endereço que esteja cadastrado neste menu será apresentado para ele. Este menu é utilizado como forma do administrador economizar nas consultas, pois assim o endereço será direcionado a um cadastrado, não utilizando a API de Places configurada. Ou também para corrigir um endereço que esteja direcionado para um local errado.
 
 14- **GeoCode Google Contigência**: Marque essa opção para que utilize a API de GeoCode do Google, caso a API GeoCode que foi informada acima fique indisponível por algum motivo fora de nosso controle. Trata-se apenas para casos de contingência.
 
