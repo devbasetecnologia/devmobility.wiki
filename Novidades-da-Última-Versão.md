@@ -1,3 +1,4 @@
+- [**-Versão 7.3.***](#-versão-73)
 - [**-Versão 7.2.***](#-versão-72)
 - [**-Versão 7.1.***](#-versão-71)
 - [**-Versão 7.0.***](#-versão-70)
@@ -9,12 +10,30 @@
 - [**-Versão 5.0.***](#-versão-50)
 
 
-# **-Versão 7.2.***     
+# **-Versão 7.3.***
 
 **Atenção:**  
 **Algumas funções abaixo apenas funcionarão após os apps estarem atualizados com a última versão na loja.**    
-Os apps precisam estar com a **versão 7.2 em diante**.  
+Os apps precisam estar com a **versão 7.3 em diante**.  
 Sugerimos verificar se já estão disponíveis na loja antes de utilizar essas novas funções.  
+
+### **Novidades nesta versão - App prestador, App cliente e Painel Web:**  
+
+- Permitir prestador definir serviços  
+- Tela para registrar/consultar as solicitações de SAQUES  
+- Viagem para terceiros  
+- Melhorias para cupons  
+    - Colocar campo nos cupons, para selecionar em qual serviço ele será aplicado.  
+    - Incluir Campo "Região" no Menu Movimentações Financeiras | Motorista e Cliente  
+- No relatório Analise Solicitações, incluir botão "Ações" para facilitar o acesso à tela de Detalhe.  
+- Incluir data de validade na tela de consulta de documentos  
+- Incluir coluna "Campanha" no relatório "Solicitações Com Cupom"  
+- Incluir quadro de alterações suspeitas de cartão, no cadastro de cliente  
+- Incluir opção para agendar corrida na tela de endereços (parametrizável)  
+- Verificar a possibilidade de implantar a configuração de ROTA mais curta utilizando API Google.  
+
+
+# **-Versão 7.2.***     
 
 ### **Novidades nesta versão - App prestador, App cliente e Painel Web:**
 
