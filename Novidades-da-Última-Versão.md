@@ -24,7 +24,7 @@ Sugerimos verificar se já estão disponíveis na loja antes de utilizar essas n
 - Viagem para terceiros  
 - Melhorias para cupons  
     - Colocar campo nos cupons, para selecionar em qual serviço ele será aplicado.  
-    - Incluir Campo "Região" no Menu Movimentações Financeiras | Motorista e Cliente  
+- Incluir Campo "Região" no Menu Movimentações Financeiras | Motorista e Cliente  
 - No relatório Analise Solicitações, incluir botão "Ações" para facilitar o acesso à tela de Detalhe.  
 - Incluir data de validade na tela de consulta de documentos  
 - Incluir coluna "Campanha" no relatório "Solicitações Com Cupom"  
