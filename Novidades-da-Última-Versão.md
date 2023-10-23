@@ -27,7 +27,9 @@ Sugerimos verificar se já estão disponíveis na loja antes de utilizar essas n
 - Adicionado Campo "Data de validade" na tela de consulta de documentos dos prestadores;  
 - Adicionado Campo "Campanha" no relatório "Solicitações Com Cupom";    
 - Adicionado quadro de alterações suspeitas de cartão, no cadastro de cliente;    
-- Adicionado opção para agendar corrida na tela de endereços (após clicar em "Para onde" no app passageiro);    
+- Adicionado opção para agendar corrida na tela de endereços (após clicar em "Para onde" no app passageiro);  
+- Criado campo de data/hora de alteração do pagamento para exibir no detalhe da solicitação; 
+- Melhoria nas regras de suspensão em casos de reincidência;    
 - Configuração de ROTA mais curta utilizando API Google (nas configurações de mapa).  
 
 
