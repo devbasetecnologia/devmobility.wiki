@@ -1,4 +1,4 @@
-... passo a passo...
+.
 
 
 URL: https://developer.here.com
