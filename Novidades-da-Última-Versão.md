@@ -24,10 +24,10 @@ Sugerimos verificar se já estão disponíveis na loja antes de utilizar essas n
     - Agora é possível definir outros filtros para os cupons: Serviço por região, gênero, valor máximo e mínimo, considerar (ou não) solicitações canceladas na contagem de cupons, Definir para uso apenas com novos cadastros;  
 - Adicionado Campo "Filial e Região" no Menu Movimentações Financeiras | Motorista e Cliente;  
 - Adicionado botão "Ações" no relatório "Analise Solicitações", para facilitar o acesso à tela de Detalhe;  
--  data de validade na tela de consulta de documentos  
--  coluna "Campanha" no relatório "Solicitações Com Cupom"  
--  quadro de alterações suspeitas de cartão, no cadastro de cliente  
--  opção para agendar corrida na tela de endereços (parametrizável)  
+- Adicionado Campo "Data de validade" na tela de consulta de documentos dos prestadores;  
+- Adicionado Campo "Campanha" no relatório "Solicitações Com Cupom";    
+- Adicionado quadro de alterações suspeitas de cartão, no cadastro de cliente;    
+- Adicionado opção para agendar corrida na tela de endereços (após clicar em "Para onde" no app passageiro);    
 - Configuração de ROTA mais curta utilizando API Google (nas configurações de mapa).  
 
 
