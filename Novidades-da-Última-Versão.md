@@ -17,18 +17,18 @@ Sugerimos verificar se já estão disponíveis na loja antes de utilizar essas n
 
 ### **Novidades nesta versão - App prestador, App cliente e Painel Web:**  
 
-- Permitir prestador definir serviços  
-- Tela para registrar/consultar as solicitações de SAQUES  
-- Viagem para terceiros  
+- Permitir prestador definir serviços direto pelo app;  
+- Tela para registrar/consultar as solicitações de SAQUES;   
+- Viagem para terceiros no app do Passageiro;    
 - Melhorias para cupons  
-    - Colocar campo nos cupons, para selecionar em qual serviço ele será aplicado.  
-- Incluir Campo "Região" no Menu Movimentações Financeiras | Motorista e Cliente  
-- No relatório Analise Solicitações, incluir botão "Ações" para facilitar o acesso à tela de Detalhe.  
-- Incluir data de validade na tela de consulta de documentos  
-- Incluir coluna "Campanha" no relatório "Solicitações Com Cupom"  
-- Incluir quadro de alterações suspeitas de cartão, no cadastro de cliente  
-- Incluir opção para agendar corrida na tela de endereços (parametrizável)  
-- Verificar a possibilidade de implantar a configuração de ROTA mais curta utilizando API Google.  
+    - Agora é possível definir outros filtros para os cupons: Serviço por região, gênero, valor máximo e mínimo, considerar (ou não) solicitações canceladas na contagem de cupons, Definir para uso apenas com novos cadastros;  
+- Adicionado Campo "Filial e Região" no Menu Movimentações Financeiras | Motorista e Cliente;  
+- Adicionado botão "Ações" no relatório "Analise Solicitações", para facilitar o acesso à tela de Detalhe;  
+-  data de validade na tela de consulta de documentos  
+-  coluna "Campanha" no relatório "Solicitações Com Cupom"  
+-  quadro de alterações suspeitas de cartão, no cadastro de cliente  
+-  opção para agendar corrida na tela de endereços (parametrizável)  
+- Configuração de ROTA mais curta utilizando API Google (nas configurações de mapa).  
 
 
 # **-Versão 7.2.***     
