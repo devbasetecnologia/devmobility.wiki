@@ -1,5 +1,6 @@
 - [**App Passageiro**](#**App-Passageiro**)
   * [**Agendamento de solicitações pelo APP do passageiro**](#Agendamento-de-solicitações-pelo-APP-do-passageiro)
+  * [**Agendamento utilizado o botão "Para Onde?"**](#Agendamento-utilizado-o-botão-"Para Onde?")
   * [**Cancelamento no APP Cliente**](#Cancelamento-no-APP-Cliente)
   * [**Aguardando Prestador**](#tela-aguardando-prestador-no-app-cliente)
   * [**Notificação de recálculo de retirada**](#notificação-quando-o-cálculo-de-retirada-sofrer-alteração)  
@@ -35,6 +36,24 @@ Após clicar no botão Nova Solicitação, informe a data, horário e endereço 
 Na tela de seleção de serviço, ainda é possivel editar o agendamento, ao clicar no icone de lápis, antes e confirmar. 
 
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/ecb085c2-8326-4bc7-8013-e413aa5e79f0)
+
+### **Agendamento utilizado o botão "Para Onde?"**
+
+Outro método de realizar o agendamento é no momento que for criar uma nova solicitação clicar no icone de lupa no campos "Para Onde?".
+
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/16647509-17da-45ff-bd94-25aef17e9341)
+
+Logo em seguida adicionar os endereços da solicitação e clicar no botão "Corrida agendada".
+
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/85131f56-e100-43b6-85dd-3a5e20e88646)
+
+Após adicionar endereços e informar a data, horário, clique no botão de "Confirmar Local" para dar seguimento.
+
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/bc352f55-cc84-44a2-b177-976b74bd93d7)
+
+Na sequência os procedimento são os mesmo citados logo acima, escolha o Serviço desejado e o Tipo de Pagamento, depois confirme para criar o Agendamento.
+
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/881b368c-7800-4409-8e54-db25f69449e8)
 
 
 ## **Cancelamento no APP Cliente**  
