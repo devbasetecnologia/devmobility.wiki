@@ -39,6 +39,12 @@ Na tela de seleção de serviço, ainda é possivel editar o agendamento, ao cli
 
 ### **Agendamento utilizado o botão "Para Onde?"**
 
+Também é necessário que o administrador da plataforma, marque a opção "Permite realizar agendamento na tela principal" no menu "Configurações > Sistema", que fica na parte inferior da tela, nos "Checks Diversos", ativando assim a função no app do cliente (passageiro).
+
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/c1bf996e-bfe1-4021-a3f7-768215fe8f45)
+
+
+
 Outro método de realizar o agendamento é no momento que for criar uma nova solicitação clicar no icone de lupa no campos "Para Onde?".
 
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/16647509-17da-45ff-bd94-25aef17e9341)
