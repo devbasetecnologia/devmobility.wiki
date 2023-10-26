@@ -58,13 +58,22 @@ Para acessar a tela de cadastro de promoção, menu "Marketing > Promoções.
 **Obs: OS campos de vigência definem o intervalo de tempo de inicio e fim durante AQUELE dia ao qual poderá ser aplicado o cupom.   
 Ex: No cupom cadastrado na imagem se fosse utilizar o cupom hoje ele só seria valido se eu o utiliza-se após as 8 horas da manha até as 18 horas, fora este horário o cupom não seria mais valido. (Esta vigência somente é valida dentro das datas e horários de validade do cupom.)** Ou seja, considerando a data de início e a data de validade (fim), o cupom estará disponível para utilização todos os dias, mas somente das 8 hrs até as 18 hrs. 
 
-
-
-
-
-?????? **CPF/CNPJ**: Campo para filtrar um cliente pelo CPF/CNPJ, ao preencher esta campo ele irá filtrar o campo de selecionar cliente mostrando somente os clientes que possuírem aquele documento. Caso não saiba o documento poderá ser selecionado diretamente o campo de cliente. **Obs: Campo somente para filtrar o cliente ele não afeta o uso do cupom.**  
-
+17- **Campanha**: Campo para informar em forma de texto uma descrição para uma campanha, campo informativo e só é necessário informar na geração em lote exemplificado abaixo nesta documentação.  
+  
 18- **Cliente**: Campo para definir um cliente especifico para uso do cupom criado. **Caso informado um cliente o cupom só será aplicado aquele cliente respeitando demais regras de uso.**  
+Através do campo cliente também é possível pesquisar o cliente desejado pelo CPF/CNPJ dele. Ao digitar o número (ou parte dele) será apresentado o nome do cliente (ou dos clientes caso tenha usado apenas parte da numeração) que está cadastrado com aquele documento. Caso não saiba o documento poderá ser selecionado diretamente o nome do cliente.   
+
+19- **Valor Mínimo da Solicitação**:  
+
+20- **Valor Máximo da Solicitação**:  
+
+21- **Gênero**:  
+
+22- **Vincular Serviço por Região e Cupons**: 
+
+23- **Botão "Incluir"**:  
+
+
 
 
 
@@ -99,32 +108,16 @@ Ex: No cupom cadastrado na imagem se fosse utilizar o cupom hoje ele só seria v
 **Não Marcado "Ignorar tarifa mínima ao aplicar desconto na solicitação":**
 - **Seria cobrado R$ 5,00 do cliente e no detalhe iria mostrar um desconto aplicado de R$ 1,50;**
 
-6- **Campanha**: Campo para informar em forma de texto uma descrição para uma campanha, campo informativo e só é necessário informar na geração em lote exemplificado abaixo nesta documentação.  
 
 
 7- **"Listar Cupom No APP"**: Marque esse campo, para que quando alguem for tentar utilizar um cupom, ele aparecerá na tela de cupom do app como disponivel para utilização. Bastando apenas clicar no cupom (sem precisar digitar). Isso desde que o cupom esteja apto para o cliente (região, horario, etc).  
 
 Veja exemplo:  
   
-<img src="https://user-images.githubusercontent.com/73498763/99678300-6c28c800-2a59-11eb-9fab-7d8c84781e05.png" width="350">
+<img src="https://user-images.githubusercontent.com/73498763/99678300-6c28c800-2a59-11eb-9fab-7d8c84781e05.png" width="350">  
   
-
-
-
  
 
-
-Exemplo Uso do filtro de cliente:
-
-Após informado o documento ele irá carregar somente aquele cliente que possuir o documento informado, conforme abaixo na imagem.
-
-<img src="./.attachments/image-aed9f85f-6239-4ede-a6d8-83985d524a52.png">
-
-Se não informado CPF/CNPJ ele mostrará todos os clientes cadastrados no sistema, conforme imagem abaixo.
-
-<img src="./.attachments/image-90be9446-865f-48c4-a4e6-b5e48251fa22.png">
-
-<br></br>
 
 ## **<center>Geração cupom em lote</center>**
 
