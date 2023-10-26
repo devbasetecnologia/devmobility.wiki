@@ -21,7 +21,8 @@ Para acessar a tela de cadastro de promoção, menu "Marketing > Promoções.
 
 **Detalhamento dos Campos**
 
-<img src="./.attachments/image-8f1b1ef5-7cb7-41a1-8970-e1b66c62f92f.png">
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/9d65e354-1790-4310-a00e-401b61c4f9bb)
+  
 
 1- **ID**: Código do Registro preenchido pelo sistema;  
 
