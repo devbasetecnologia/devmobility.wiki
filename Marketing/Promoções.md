@@ -73,29 +73,16 @@ Através do campo cliente também é possível pesquisar o cliente desejado pelo
 
 23- **Botão "Incluir"**:  
 
+### Campos Extras  
+
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/a463a023-5c78-4e06-97df-b2f2e5e47a60)  
 
 
+24- **Permitir que o cupom seja reutilizado pelo mesmo cliente**: Se marcado este campo e ter uma quantidade de uso preenchido o cupom poderá ser utilizado novamente pelo mesmo cliente respeitando a quantidade de uso.  
 
+25- ** Inclui solicitações canceladas na contagem de uso**:
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-4- **Permitir que o cupom seja reutilizado pelo mesmo cliente**: Se marcado este campo e ter uma quantidade de uso preenchido o cupom poderá ser utilizado novamente pelo mesmo cliente respeitando a quantidade de uso.  
-
-5- **Ignorar tarifa mínima ao aplicar desconto na solicitação**: Se o campo for marcado na criação do cupom, ao calcular o desconto sobre o valor da solicitação e este valor for menor que o definido na **"Tarifa Mínima"** na tela de configuração de [Serviços Por Região](https://github.com/devbasetecnologia/devmobility/wiki/Servi%C3%A7os-Por-Regi%C3%A3o) o sistema ira ignorar a tarifa minima configurada e cobrará o valor que foi calculado com desconto. Se não for marcado ele cobrará a tarifa minima definida.  
+26- **Ignorar tarifa mínima ao aplicar desconto na solicitação**: Se o campo for marcado na criação do cupom, ao calcular o desconto sobre o valor da solicitação e este valor for menor que o definido na **"Tarifa Mínima"** na tela de configuração de [Serviços Por Região](https://github.com/devbasetecnologia/devmobility/wiki/Servi%C3%A7os-Por-Regi%C3%A3o) o sistema ira ignorar a tarifa minima configurada e cobrará o valor que foi calculado com desconto. Se não for marcado ele cobrará a tarifa minima definida.  
 **Exemplo**
 
 - **Tarifa Minima: 5** 
@@ -109,14 +96,21 @@ Através do campo cliente também é possível pesquisar o cliente desejado pelo
 - **Seria cobrado R$ 5,00 do cliente e no detalhe iria mostrar um desconto aplicado de R$ 1,50;**
 
 
-
-7- **"Listar Cupom No APP"**: Marque esse campo, para que quando alguem for tentar utilizar um cupom, ele aparecerá na tela de cupom do app como disponivel para utilização. Bastando apenas clicar no cupom (sem precisar digitar). Isso desde que o cupom esteja apto para o cliente (região, horario, etc).  
+27- **"Listar Cupom No APP"**: Marque esse campo, para que quando alguem for tentar utilizar um cupom, ele aparecerá na tela de cupom do app como disponivel para utilização. Bastando apenas clicar no cupom (sem precisar digitar). Isso desde que o cupom esteja apto para o cliente (região, horario, etc).  
 
 Veja exemplo:  
   
 <img src="https://user-images.githubusercontent.com/73498763/99678300-6c28c800-2a59-11eb-9fab-7d8c84781e05.png" width="350">  
   
- 
+28- **Cupom para novos cadastros**:  
+
+29- **Notifica por email novos cadastros**:  
+
+30- **Gravar**:  
+
+31- **Geração Campanha em Lote**:  Veja orientações mais abaixo!
+
+32- **Cancelar**: 
 
 
 ## **<center>Geração cupom em lote</center>**
