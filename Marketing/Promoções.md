@@ -67,11 +67,11 @@ Através do campo cliente também é possível pesquisar o cliente desejado pelo
 
 20- **Valor Máximo da Solicitação**:  
 
-21- **Gênero**:  
+21- **Gênero**: (Não obrigatório) Defina nesse campo se o cupom deve ser utilizado por apenas um Gênero específico (Feminino, Masculino, Outros). Caso não seja definido, será permitido ser utilizado por qualquer gênero.  
 
-22- **Vincular Serviço por Região e Cupons**: 
+22- **Vincular Serviço por Região e Cupons**: Através desse campo, é possível escolher um (ou mais) serviço por região específico em que o cupom possa ser utilizado. Caso não seja definido um serviço nesse campo, o cupom poderá ser utilizado em qualquer serviço, desde que atenda os outros critérios informados nos demais campos do cupom.   
 
-23- **Botão "Incluir"**:  
+23- **Botão "Incluir"**: Utilize esse botão caso queira incluir mais serviços por região vinculados ao cupom. 
 
 ### Campos Extras  
 
