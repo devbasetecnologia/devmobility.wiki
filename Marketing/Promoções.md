@@ -102,15 +102,15 @@ Veja exemplo:
   
 <img src="https://user-images.githubusercontent.com/73498763/99678300-6c28c800-2a59-11eb-9fab-7d8c84781e05.png" width="350">  
   
-28- **Cupom para novos cadastros**:  
+28- **Cupom para novos cadastros**: Com esse campo marcado, permite que o cupom criado seja utilizado apenas para novos cadastros. O sistema leva em consideração a data de início do cupom e só apresenta para cadastros realizados após essa data. Os outros campos ainda são considerados, a única diferença é a data do cadastro do cliente. Caso ele tenha se cadastrado após a data de início do cupom, o cliente poderá utilizar o cupom no momento que desejar (desde que o cupom ainda esteja na validade, conforme Data e Hora FIM).   
 
 29- **Notifica por email novos cadastros**:  
 
-30- **Gravar**:  
+30- **Gravar**: Botão para gravar o cupom depois de incluído/alterado todas as informações necessárias nos campos acima.  
 
-31- **Geração Campanha em Lote**:  Veja orientações mais abaixo!
+31- **Geração Campanha em Lote**: Botão para Gerar um Lote de cupons (cuidado ao utilizar) ***Veja orientações sobre isso mais abaixo!***
 
-32- **Cancelar**: 
+32- **Cancelar**: Botão para Cancelar (desfazer) as alterações realizadas no cupom.   
 
 
 ## **<center>Geração cupom em lote</center>**
