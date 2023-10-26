@@ -42,16 +42,47 @@ Para acessar a tela de cadastro de promoção, menu "Marketing > Promoções.
 
 9- **Hora do Fim**: Horário de validade de uso do cupom, após a data e este horário não poderá mais ser aplicado o cupom.  
 
+10- **Filial**: Campo para definir o filtro de filial para aplicação do cupom. **Se campo for selecionado o cupom só será aplicado para clientes nesta filial**;  
 
-<img src="./.attachments/image-6f8dc2f5-36c5-4860-b67d-ce39946f16b3.png">
+11- **Região**: Campo para definir o filtro de região para aplicação do cupom, **caso selecionado o cupom só será aplicado para clientes nesta região**. Para selecionar região necessário que campo de filial tenha sido selecionado anteriormente;  
 
-1- **Quantidade de Uso**: Campo para definir quantidade de vezes que o cupom gerado poderá ser utilizado. Caso este campo seja informado o mesmo cupom poderá ser utilizado a quantidade de vezes informado neste campo.  
+12- **Cidade**: Campo para definir o filtro de cidade para aplicação do cupom, **caso selecionado o cupom só será aplicado para clientes nesta cidade**. Para selecionar uma cidade necessário que campo de região tenha sido selecionado anteriormente;  
 
-2- **Hora Inicio Vigência**: Horário de inicio da vigência do uso do cupom. Este horário define a partir de que hora do "dia" que aquele cupom poderá ser aplicado.  
+13- **Tipo de pagamento**: Campo para definir um tipo de pagamento para aplicação do cupom. Ex: Se selecionado dinheiro o cupom só será aplicado se ao iniciar uma solicitação o cliente escolher a forma de pagamento dinheiro, caso contrário ira dar mensagem informando cliente que não poderá usar o cupom para aquele tipo de pagamento no aplicativo.  
 
-3- **Hora Fim Vigência**: Horário do fim da vigência do uso do cupom. Este horário define até que hora do "dia" que aquele cupom poderá ser aplicado.
+14- **Quantidade de Uso**: Campo para definir quantidade de vezes que o cupom gerado poderá ser utilizado. Caso este campo seja informado o mesmo cupom poderá ser utilizado a quantidade de vezes informado neste campo.  
+
+15- **Hora Inicio Vigência**: Horário de inicio da vigência do uso do cupom. Este horário define a partir de que hora do "dia" que aquele cupom poderá ser aplicado.  
+
+16- **Hora Fim Vigência**: Horário do fim da vigência do uso do cupom. Este horário define até que hora do "dia" que aquele cupom poderá ser aplicado.
 **Obs: OS campos de vigência definem o intervalo de tempo de inicio e fim durante AQUELE dia ao qual poderá ser aplicado o cupom.   
 Ex: No cupom cadastrado na imagem se fosse utilizar o cupom hoje ele só seria valido se eu o utiliza-se após as 8 horas da manha até as 18 horas, fora este horário o cupom não seria mais valido. (Esta vigência somente é valida dentro das datas e horários de validade do cupom.)** Ou seja, considerando a data de início e a data de validade (fim), o cupom estará disponível para utilização todos os dias, mas somente das 8 hrs até as 18 hrs. 
+
+
+
+
+
+?????? **CPF/CNPJ**: Campo para filtrar um cliente pelo CPF/CNPJ, ao preencher esta campo ele irá filtrar o campo de selecionar cliente mostrando somente os clientes que possuírem aquele documento. Caso não saiba o documento poderá ser selecionado diretamente o campo de cliente. **Obs: Campo somente para filtrar o cliente ele não afeta o uso do cupom.**  
+
+18- **Cliente**: Campo para definir um cliente especifico para uso do cupom criado. **Caso informado um cliente o cupom só será aplicado aquele cliente respeitando demais regras de uso.**  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 4- **Permitir que o cupom seja reutilizado pelo mesmo cliente**: Se marcado este campo e ter uma quantidade de uso preenchido o cupom poderá ser utilizado novamente pelo mesmo cliente respeitando a quantidade de uso.  
 
@@ -78,22 +109,9 @@ Veja exemplo:
 <img src="https://user-images.githubusercontent.com/73498763/99678300-6c28c800-2a59-11eb-9fab-7d8c84781e05.png" width="350">
   
 
-<br></br>
 
-## **<center>Detalhamento dos Filtros</center>**
-<img src="./.attachments/image-c670825d-2a65-4e12-bc89-2048a18c93c1.png">
 
-1- **Filial**: Campo para definir o filtro de filial para aplicação do cupom. **Se campo for selecionado o cupom só será aplicado para clientes nesta filial**;  
-
-2- **Região**: Campo para definir o filtro de região para aplicação do cupom, **caso selecionado o cupom só será aplicado para clientes nesta região**. Para selecionar região necessário que campo de filial tenha sido selecionado anteriormente;  
-
-3- **Cidade**: Campo para definir o filtro de cidade para aplicação do cupom, **caso selecionado o cupom só será aplicado para clientes nesta cidade**. Para selecionar uma cidade necessário que campo de região tenha sido selecionado anteriormente;  
-
-4- **Tipo de pagamento**: Campo para definir um tipo de pagamento para aplicação do cupom. Ex: Se selecionado dinheiro o cupom só será aplicado se ao iniciar uma solicitação o cliente escolher a forma de pagamento dinheiro, caso contrário ira dar mensagem informando cliente que não poderá usar o cupom para aquele tipo de pagamento no aplicativo.  
-
-5- **CPF/CNPJ**: Campo para filtrar um cliente pelo CPF/CNPJ, ao preencher esta campo ele irá filtrar o campo de selecionar cliente mostrando somente os clientes que possuírem aquele documento. Caso não saiba o documento poderá ser selecionado diretamente o campo de cliente. **Obs: Campo somente para filtrar o cliente ele não afeta o uso do cupom.**  
-
-6- **Cliente**: Campo para definir um cliente especifico para uso do cupom criado. **Caso informado um cliente o cupom só será aplicado aquele cliente respeitando demais regras de uso.**  
+ 
 
 
 Exemplo Uso do filtro de cliente:
