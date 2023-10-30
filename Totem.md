@@ -49,6 +49,7 @@ Sempre que precisar instalar em algum celular/tablet, o cliente precisa nos info
 - Conexão com a internet (3g/4g/wi-fi).
 
 
+
 Após contratar:
 Além do(s) totem(s) que você contratou, também será cadastrado um totem em sua plataforma para **DevBase**, com nossos dados, para realizarmos os testes necessários.  
 **Esse totem não será cobrado!**
