@@ -27,6 +27,8 @@ Autorizo e aceito a cobrança da taxa de customização de R$ 399,00 uma única 
 * Não disponibilizamos o móvel;  
 * Não disponibilizamos o tablet;  
 * Não fazemos instalação no local;  
+* Existem centenas de modelos e marcas de Tablet, não temos como garantir que todos consigam executar o app de totem.
+* Antes de adquirir o tablet (e o totem), sugerimos se atentar às especificações mínimas. E se possível, realizar um teste com nosso app do Devmobility (versão para testes de clientes).  
 
 
 ## **Informações sobre o Totem:**
