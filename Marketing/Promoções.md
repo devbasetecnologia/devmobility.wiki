@@ -80,12 +80,12 @@ Através do campo cliente também é possível pesquisar o cliente desejado pelo
 
 24- **Permitir que o cupom seja reutilizado pelo mesmo cliente**: Se marcado este campo e ter uma quantidade de uso preenchido o cupom poderá ser utilizado novamente pelo mesmo cliente respeitando a quantidade de uso.  
 
-25- **Inclui solicitações canceladas na contagem de uso**:
+25- **Inclui solicitações canceladas na contagem de uso**: Marque esse campo, caso queira que a solicitações que utilizaram cupom, e foram CANCELADAS, sejam consideradas para contagem de uso. Por exemplo, se for definido que o cupom possa ser usado por 5 vezes, e ocorrer uma solicitação com esse cupom, e ela tenha sido cancelada, esse cupom já será considerado como utilizado, e apenas restará mais 4 cupons disponíveis nesse caso. Caso o campo NÃO esteja marcado, NÃO será considerado o cupom nessa solicitação do exemplo.  
 
-26- **Ignorar tarifa mínima ao aplicar desconto na solicitação**: Se o campo for marcado na criação do cupom, ao calcular o desconto sobre o valor da solicitação e este valor for menor que o definido na **"Tarifa Mínima"** na tela de configuração de [Serviços Por Região](https://github.com/devbasetecnologia/devmobility/wiki/Servi%C3%A7os-Por-Regi%C3%A3o) o sistema ira ignorar a tarifa minima configurada e cobrará o valor que foi calculado com desconto. Se não for marcado ele cobrará a tarifa minima definida.  
+26- **Ignorar tarifa mínima ao aplicar desconto na solicitação**: Se o campo for marcado na criação do cupom, ao calcular o desconto sobre o valor da solicitação e este valor for menor que o definido na **"Tarifa Mínima"** na tela de configuração de [Serviços Por Região](https://github.com/devbasetecnologia/devmobility/wiki/Servi%C3%A7os-Por-Regi%C3%A3o) o sistema ira ignorar a tarifa mínima configurada e cobrará o valor que foi calculado com desconto. Se não for marcado ele cobrará a tarifa mínima definida.  
 **Exemplo**
 
-- **Tarifa Minima: 5** 
+- **Tarifa Mínima: 5** 
 - **Desconto fixo de R$ 2,00** 
 - **Valor da solicitação R$ 6,50**
 
