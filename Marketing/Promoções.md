@@ -56,7 +56,7 @@ Para acessar a tela de cadastro de promoção, menu "Marketing > Promoções.
 
 16- **Hora Fim Vigência**: Horário do fim da vigência do uso do cupom. Este horário define até que hora do "dia" que aquele cupom poderá ser aplicado.
 **Obs: OS campos de vigência definem o intervalo de tempo de inicio e fim durante AQUELE dia ao qual poderá ser aplicado o cupom.**     
-Ex: No cupom cadastrado na imagem abaixo, se fosse utilizar o cupom hoje ele só seria valido se usado após as 8 horas da manha e até as 18 horas, fora este horário o cupom não seria mais valido. (Esta vigência somente é valida dentro das datas e horários de validade do cupom).  
+- Exemplo: No cupom cadastrado na imagem abaixo, se fosse utilizar o cupom hoje ele só seria válido se usado após as 8 horas da manha e até as 18 horas, fora este horário o cupom não seria mais válido. (Esta vigência somente é válida dentro das datas e horários de validade do cupom).  
 Ou seja, considerando a data de início e a data de validade (fim), o cupom estará disponível para utilização todos os dias, mas somente das 8 hrs até as 18 hrs.  
 
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/841c68c9-41dd-456b-bc2f-064e33f32230)
@@ -101,13 +101,13 @@ Através do campo cliente também é possível pesquisar o cliente desejado pelo
 - **Seria cobrado R$ 5,00 do cliente e no detalhe iria mostrar um desconto aplicado de R$ 1,50;**
 
 
-27- **"Listar Cupom No APP"**: Marque esse campo, para que quando alguem for tentar utilizar um cupom, ele aparecerá na tela de cupom do app como disponivel para utilização. Bastando apenas clicar no cupom (sem precisar digitar). Isso desde que o cupom esteja apto para o cliente (região, horario, etc).  
+27- **"Listar Cupom No APP"**: Marque esse campo, para que quando alguém for tentar utilizar um cupom, ele aparecerá na tela de cupom do app como disponível para utilização. Bastando apenas clicar no cupom (sem precisar digitar). Isso desde que o cupom esteja apto para o cliente (região, horário, etc).  
 
 Veja exemplo:  
   
 <img src="https://user-images.githubusercontent.com/73498763/99678300-6c28c800-2a59-11eb-9fab-7d8c84781e05.png" width="350">  
   
-28- **Cupom para novos cadastros**: Com esse campo marcado, permite que o cupom criado seja utilizado apenas para novos cadastros. O sistema leva em consideração a data de início do cupom e só apresenta para cadastros realizados após essa data. Os outros campos ainda são considerados, a única diferença é a data do cadastro do cliente. Caso ele tenha se cadastrado após a data de início do cupom, o cliente poderá utilizar o cupom no momento que desejar (desde que o cupom ainda esteja na validade, conforme Data e Hora FIM).   
+28- **Cupom para novos cadastros**: Com esse campo marcado, permite que o cupom criado seja utilizado apenas para novos cadastros. O sistema leva em consideração a data de início do cupom e só aparecerá para cadastros realizados após essa data. Os outros campos ainda são considerados, a única diferença é a data do cadastro do cliente. Caso ele tenha se cadastrado após a data de início do cupom, o cliente poderá utilizar o cupom no momento que desejar (desde que o cupom ainda esteja na validade, conforme Data e Hora FIM).   
 
 29- **Notifica por email novos cadastros**: Marque esse campo, caso deseje que o sistema verifique novos cadastrados que ocorrerem durante a vigência desse cupom, e avise esses clientes por email (e alerta via app) referente a utilização do cupom em questão. Atenção: O aviso só ocorre após a finalização do cadastro do cliente, e somente se esse cadastro tenha sido realizado durante o período definido de início e fim do cupom.    
 
