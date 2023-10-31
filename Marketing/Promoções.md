@@ -109,7 +109,7 @@ Veja exemplo:
   
 28- **Cupom para novos cadastros**: Com esse campo marcado, permite que o cupom criado seja utilizado apenas para novos cadastros. O sistema leva em consideração a data de início do cupom e só apresenta para cadastros realizados após essa data. Os outros campos ainda são considerados, a única diferença é a data do cadastro do cliente. Caso ele tenha se cadastrado após a data de início do cupom, o cliente poderá utilizar o cupom no momento que desejar (desde que o cupom ainda esteja na validade, conforme Data e Hora FIM).   
 
-29- **Notifica por email novos cadastros**:  
+29- **Notifica por email novos cadastros**: Marque esse campo, caso deseje que o sistema verifique novos cadastrados que ocorrerem durante a vigência desse cupom, e avise esses clientes por email (e alerta via app) referente a utilização do cupom em questão. Atenção: O aviso só ocorre após a finalização do cadastro do cliente, e somente se esse cadastro tenha sido realizado durante o período definido de início e fim do cupom.    
 
 30- **Gravar**: Botão para gravar o cupom depois de incluído/alterado todas as informações necessárias nos campos acima.  
 
