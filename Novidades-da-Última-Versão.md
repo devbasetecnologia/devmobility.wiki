@@ -18,7 +18,7 @@ Sugerimos verificar se já estão disponíveis na loja antes de utilizar essas n
 ### **Novidades nesta versão - App prestador, App cliente e Painel Web:**  
 
 - Permitir prestador definir serviços direto pelo app;  
-- Tela para registrar/consultar as solicitações de SAQUES (Menu "Financeiro > Pedidos de Saque");   
+- Tela para registrar/consultar as solicitações de SAQUES (Menu "Financeiro > Pedidos de Saque" [Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Pedidos-de-Saques));   
 - Viagem para terceiros no app do Passageiro ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Viagem-para-Terceiros));    
 - Melhorias para cupons ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Promo%C3%A7%C3%B5es));    
     - Agora é possível definir outros filtros para os cupons: Serviço por região, gênero, valor máximo e mínimo, considerar (ou não) solicitações canceladas na contagem de cupons, Definir para uso apenas com novos cadastros;  
