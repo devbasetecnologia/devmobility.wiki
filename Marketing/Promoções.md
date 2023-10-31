@@ -63,9 +63,9 @@ Ex: No cupom cadastrado na imagem se fosse utilizar o cupom hoje ele só seria v
 18- **Cliente**: Campo para definir um cliente especifico para uso do cupom criado. **Caso informado um cliente o cupom só será aplicado aquele cliente respeitando demais regras de uso.**  
 Através do campo cliente também é possível pesquisar o cliente desejado pelo CPF/CNPJ dele. Ao digitar o número (ou parte dele) será apresentado o nome do cliente (ou dos clientes caso tenha usado apenas parte da numeração) que está cadastrado com aquele documento. Caso não saiba o documento poderá ser selecionado diretamente o nome do cliente.   
 
-19- **Valor Mínimo da Solicitação**:  
+19- **Valor Mínimo da Solicitação**: Defina aqui o valor mínimo que a simulação de viagem deve ter para que o cupom possa ser utilizado.  
 
-20- **Valor Máximo da Solicitação**:  
+20- **Valor Máximo da Solicitação**: Defina aqui o valor máximo que a simulação de viagem deve ter para que o cupom possa ser utilizado.  
 
 21- **Gênero**: (Não obrigatório) Defina nesse campo se o cupom deve ser utilizado por apenas um Gênero específico (Feminino, Masculino, Outros). Caso não seja definido, será permitido ser utilizado por qualquer gênero.  
 
