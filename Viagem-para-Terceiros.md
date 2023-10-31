@@ -23,6 +23,7 @@ Após acessar a tela "Para outra pessoa", o cliente pode incluir uma observaçã
 1- O cliente deverá informar o nome da pessoa que irá realizar a corrida;  
 2- Necessário informar um número celular para registro dessa pessoa;  
 3- Nesse campo é possível adicionar uma observação para auxiliar o motorista que receberá a corrida.  
+Por fim basta clicar em "confirmar". Veja exemplo no print abaixo.
 
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/f460c10b-ffd8-4d8d-a78a-ea3acf47f927)
   
