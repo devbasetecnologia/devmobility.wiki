@@ -37,6 +37,8 @@ Após isso será apresentado o nome de quem fará a viagem, e os campos para sel
 
 3- Trata-se dos campos de endereço de origem e destino. É possível incluir paradas adicionais exatamente como uma corrida normal.  
 
+Logo em seguida, será apresentada a rota sugerida no mapa, assim como os serviços disponíveis e valores (caso haja motorista disponível para atender a solicitação em questão). Veja print de exemplo abaixo:  
+
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/1fbde7a6-be23-4142-b859-78b9d33553b7)
   
 
