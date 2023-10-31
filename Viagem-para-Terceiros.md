@@ -2,7 +2,9 @@
 
 Através do app de passageiro, é possível que o cliente solicite uma viagem para outra pessoa. Basta acessar o menu do app, e escolher a **opção "Para outra Pessoa"**, conforme o print abaixo:  
 
-![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/07b08d81-278e-4b4c-9330-20aa98cca149)
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/07b08d81-278e-4b4c-9330-20aa98cca149)  
+
+Após acessar a tela "Para outra pessoa", o cliente pode incluir uma observação, pesquisar por um contato já cadastrado no aparelho, ou mesmo incluir um novo contato.
   
 
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/72e70bbe-51af-47ee-ae3f-e45eb368b6bd)
