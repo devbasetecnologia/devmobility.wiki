@@ -31,8 +31,11 @@ Após isso será apresentado o nome de quem fará a viagem, e os campos para sel
 
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/89c9ec5c-baf2-4b2b-a823-fc57645dd954)  
   
-1-
-2-
+1- Mostra o nome da pessoa que fará a corrida. É possível alterar clicando sobre o ícone ao lado (caneta);  
+ 
+2- Corrida agendada?: Permite que crie a solicitação agendada para determinado dia e horário;  
+
+3- Trata-se dos campos de endereço de origem e destino. É possível incluir paradas adicionais exatamente como uma corrida normal.  
 
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/1fbde7a6-be23-4142-b859-78b9d33553b7)
   
