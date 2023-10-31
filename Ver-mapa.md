@@ -6,7 +6,7 @@ Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/m7
 # **Introdução - Mapa**
 
 Trata-se da tela onde é possível verificar o mapa de suas regiões que estão com motoristas trabalhando. Além de apresentar os motoristas, é possível também ver seus status (online ou offline), verificar se estão em solicitações ou disponíveis, e também utilizar filtros para ajudar na identificação e localização.
-**Atenção: esse menu estará disponível SOMENTE se a conta de faturamento do Google estiver vinculado ao projeto.** ([Veja "CONFIGURAR O CARTÃO NA CONTA GOOGLE" na wiki dos "Entregáveis para Customização.](/Entregáveis-Para-Customização))
+**Atenção: esse menu estará disponível SOMENTE se a conta de faturamento do Google estiver vinculado ao projeto.** ([Veja "CONFIGURAR O CARTÃO NA CONTA GOOGLE" na wiki dos "Entregáveis para Customização.](https://github.com/devbasetecnologia/devmobility/wiki/2.-Entreg%C3%A1veis-Para-Customiza%C3%A7%C3%A3o#configurar-o-cart%C3%A3o-na-conta-google-mandatorio))
 
 
 ## **Menu "Ver mapa"**
