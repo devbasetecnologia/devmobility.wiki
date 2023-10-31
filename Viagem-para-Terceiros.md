@@ -41,6 +41,7 @@ Logo em seguida, será apresentada a rota sugerida no mapa, assim como os servi�
 
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/1fbde7a6-be23-4142-b859-78b9d33553b7)
   
+Basta escolhe o serviço desejado, tipo de pagamento, e confirmar.
 
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/f902fa82-8e78-43fd-b4a3-af23f133760e)
   
