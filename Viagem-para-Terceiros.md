@@ -9,13 +9,13 @@ Após acessar a tela "Para outra pessoa", o cliente pode incluir uma observaçã
 
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/72e70bbe-51af-47ee-ae3f-e45eb368b6bd)  
 
-1- **Incluir uma observação:**
+1- **Incluir uma observação:** Marcando esse item, será aberto um campo abaixo, onde o cliente pode inserir uma observação para ajudar o motorista;  
 
-2- **Campo Observação:**
+2- **Campo Observação:** Será apresentado após marcar a opção acima;
 
-3- **Pesquisar um nome ou número:**  
+3- **Pesquisar um nome ou número:** O cliente pode usar esse campo para pesquisar o nome ou número da pessoa que ele está gerando a solicitação (corrida), desde que essa pessoa faça parte dos contatos dele no aparelho celular;  
 
-4- **Informar outra pessoa:**
+4- **Informar outra pessoa:** Clicando nessa opção, o cliente poderá informar uma nova pessoa (que ainda não esteja cadastrada no celular dele). Será apresentado os campos conforme imagem abaixo:
   
 
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/1126e7be-af95-4a55-b691-e6aac2a86059)
