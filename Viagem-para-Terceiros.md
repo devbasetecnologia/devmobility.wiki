@@ -1,3 +1,8 @@
+Primeiramente, para que o serviço de viagem para outra pessoa funcione, é necessário ativar a função na plataforma através do menu **"Configurações > Sistema"**, opção "Permite criar solicitação para terceiros", conforme print abaixo:   
+
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/22606af0-3188-4944-b9ef-6bc224c1beff)  
+
+
 # Viagem para Terceiros via APP do Passageiro  
 
 Através do app de passageiro, é possível que o cliente solicite uma viagem para outra pessoa. Basta acessar o menu do app, e escolher a **opção "Para outra Pessoa"**, conforme o print abaixo:  
