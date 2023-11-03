@@ -2,6 +2,10 @@ Primeiramente, para que o serviço de viagem para outra pessoa funcione, é nece
 
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/22606af0-3188-4944-b9ef-6bc224c1beff)  
 
+A opção "Altera passageiro na tela principal", também pode ser marcada para esse tipo de função.  
+Ela apenas permite que o cliente que estiver abrindo a solicitação, possa alterar para um terceiro na tela em que ele informa os endereços:  
+
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/762e7ed2-85e5-4ab9-bdb8-4a9e306d72c1)  
 
 # Viagem para Terceiros via APP do Passageiro  
 
