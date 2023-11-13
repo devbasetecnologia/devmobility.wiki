@@ -26,6 +26,7 @@ Nesta tela é possível ver o valor necessário a pagar de cada Prestador, confo
 
 7- **Histórico do Saldo:** Campo onde verificamos as Movimentações Financeiras do Profissional.
 
+***ATENÇÃO***
 
 **Saldo a Liberar:** Valor que o prestador possui, mas que ainda será liberado pela pagar.me.
 
