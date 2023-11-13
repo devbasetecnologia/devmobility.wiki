@@ -28,9 +28,9 @@ Nesta tela é possível ver o valor necessário a pagar de cada Prestador, confo
 
 ***ATENÇÃO***
 
-**Saldo a Liberar:** Valor que o prestador possui, mas que ainda será liberado pela pagar.me.
+- **Saldo a Liberar:** Valor que o prestador possui, mas que ainda será liberado pela pagar.me.
 
-**Saldo Disponivel:** Após a liberação do valor, o saldo fica disponivel, este valor é o que o administrador pode liberar para realizar a transferencia para o prestador.
+- **Saldo Disponivel:** Após a liberação do valor, o saldo fica disponivel, este valor é o que o administrador pode liberar para realizar a transferencia para o prestador.
 
 
 
