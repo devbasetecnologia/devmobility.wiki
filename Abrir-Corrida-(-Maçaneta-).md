@@ -36,6 +36,8 @@ Pelo botão **Valor combinado**, a solicitação ignora as regras de recálculo,
 
 **Os pedidos gerados por esta funcionalidade são gravados com o cliente padrão configurado no sistema, geralmente Central {nome do app}.**  
 
+***ATENÇÃO***: As solicitações realizadas com a Corrida Maçaneta, caso o prestador esteja localizado em outra Região/Cidade de sua configuração, os valores continuaram sendo cobrados conforme a região que o prestador esta configurado. NÃO é cobrado com base na tarifa que o prestador está no local e SIM a que ele esta configurado no menu "Prestadores > Listar".
+
 
 
 
