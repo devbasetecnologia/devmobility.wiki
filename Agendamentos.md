@@ -16,7 +16,12 @@ Apenas administradores que possuam a permissão de "Novo Pedido" no perfil podem
 
 Ao acessar o menu "Solicitações > Viagens > Novo Pedido" possuem alguns campos para serem preenchidos, segue abaixo um print do menu e os campos:
 
-(Imagem 1)
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/a7aa4189-04b8-4007-8a5b-9a3d5fc89570)
+
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/c15a873b-66f8-469f-99c5-ffd9632f418d)
+
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/e288dbba-2f2d-46a8-88c2-f3ff21270a66)
+
 
 1 - **Empresa**: Neste campo é possivel incluir a Empresa que deseja vincular a solicitação, caso seja um perfil de administrador será necessário incluir a empresa, caso seja o perfil de empresa, este campo ao solicitação a corrida estará preenchido.
 
