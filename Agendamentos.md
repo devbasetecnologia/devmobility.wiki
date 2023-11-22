@@ -1,6 +1,6 @@
 - [**Solicitação Via Painel Admin**](#solicitação-via-painel-admin)
 	+ [**Menu de Solicitação Web**](#menu-de-solicitação-web)
-	+ [**Criando uma solicitação**](#criando-uma-solicitação-web)
+	+ [**Criando uma Solicitação**](#criando-uma-solicitação-web)
 
 - [**Agendamento de Solicitação Via Painel Admin**](#introdução)
 
@@ -55,7 +55,7 @@ Ao acessar o menu "Solicitações > Viagens > Novo Pedido" possuem alguns campos
 
 
 
-## **Criando uma solicitação Web**
+## **Criando uma Solicitação Web**
 
 Para que seja possivel realizar a criação de solicitação é necessário que possua alguns campos preenchidos.
 
@@ -85,7 +85,7 @@ Para que seja possivel realizar a criação de solicitação é necessário que 
 (Building...)
 =================================================================
 
-# **Introdução**
+# **Agendamento de Solicitação Via Painel Admin**
 
 Existe uma modalidade especial de solicitação, que pode ser criada através da funcionalidade de [Inclusão de Solicitações - Painel Adm](https://github.com/devbasetecnologia/devmobility/wiki/Inclus%C3%A3o-de-Solicita%C3%A7%C3%B5es-via-Painel-Adm): **Agendamentos**.
 
