@@ -15,11 +15,7 @@ Apenas administradores que possuam a permissão de "Novo Pedido" no perfil podem
 
 Ao acessar o menu "Solicitações > Viagens > Novo Pedido" possuem alguns campos para serem preenchidos, segue abaixo um print do menu e os campos:
 
-![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/e87b6c1c-e2d9-41d2-97f0-339661e807e1)
-
-![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/0bd1f2bf-8dba-423d-9c06-dff7466c4c74)
-
-![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/73c58402-0a28-46da-8e08-f1e384ea726b)
+(Imagem 1)
 
 1 - **Empresa**: Neste campo é possivel incluir a Empresa que deseja vincular a solicitação, caso seja um perfil de administrador será necessário incluir a empresa, caso seja o perfil de empresa, este campo ao solicitação a corrida estará preenchido.
 
@@ -41,9 +37,9 @@ Ao acessar o menu "Solicitações > Viagens > Novo Pedido" possuem alguns campos
 
 10 - **Serviços**: Neste local o administrador pode selecionar o tipo de serviço que deseja criar nesta solicitação, é possivel navegar pelos diferentes serviços disponiveis com base no prestador mais proximo. OBS: Caso não possua prestadores proximos aptos para receber a solicitação, será apresentado a informação de que não possui prestadores disponiveis.
 
-11 - **Fixar Valor**: Caso o administrador deseje incluir um valor especifico na solicitação, assim sendo cobrado este valor. Com esta flag ativa, nos detalhes da solicitação será possivel verificar a opção "Valor Combinado" no campo de "Pagamento" marcada como "Sim".
+11 - **Fixar Valor**: (Não Obrigatório) Caso o administrador deseje incluir um valor especifico na solicitação, assim sendo cobrado este valor. Com esta flag ativa, nos detalhes da solicitação será possivel verificar a opção "Valor Combinado" no campo de "Pagamento" marcada como "Sim".
 
-12 - **Agendar**: Ao marcar este campo será possivel criar uma solicitação Agendada para o cliente. (Para mais informações sobre o agendamento é possivel verificar nesta wiki mais abaixo).
+12 - **Agendar**: (Não Obrigatório) Ao marcar este campo será possivel criar uma solicitação Agendada para o cliente. (Para mais informações sobre o agendamento é possivel verificar nesta wiki mais abaixo).
 
 13 - **Forma de Pagamento**: Neste campo é informado o Tipo de Pagamento desta solicitação.
 
@@ -51,10 +47,32 @@ Ao acessar o menu "Solicitações > Viagens > Novo Pedido" possuem alguns campos
 
 15 - **Criar Solicitação**: Botão que irá aparecer após preenchimento das informações, após clicar nele será gerada a solicitação.
 
-
 ## **Criando uma solicitação Web**
 
-Ao acessar o menu "Solicitações > Viagens > Novo Pedido" será possivel verificar alguns campos necessários o preenchimento para a geração de solicitação.
+Para que seja possivel realizar a criação de solicitação é necessário que possua alguns campos preenchidos.
+
+1º - É necessário possui um cliente vinculado a solicitação, tanto um Cliente Padrão, quanto um cliente que já esteja cadastrado na plataforma, quanto um Pré-Cliente.
+
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/b01d0a0d-4045-4bd2-a158-3989018f263b)
+
+2º - É necessário incluir o Endereço de Origem da solicitação e o Endereço de Destino. (Caso esteja com a flag "Informar Destino Depois" não é necessário preencher o Endereço de Destino).
+
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/98ddebee-c809-437e-8e73-f39eee7cc76e)
+
+3º - Após incluir os endereços, caso possua prestadores aptos a receber a solicitação dentro do raio de atendimento do endereço de Origem, irá apresentar os serviços disponiveis para serem solicitados, é necessário selecionar o serviço que deseja.
+
+***ATENÇÃO***: Caso selecione PRIMEIRO o Serviço e em seguida selecione "Agendamento" é necessário selecionar novamente o Serviço, pois foi alterado para uma "Solicitação Agendada" e precisa selecionar o serviço após estas alterações.
+
+![opera_5fJeZKkIEU](https://github.com/devbasetecnologia/devmobility/assets/73498763/4bdd5dc4-e1b2-4cdd-93ae-36b3bcf7ce07)
+
+4º - Assim que selecionar o serviço é necessário escolher o Tipo de Pagamento da solicitação. (Dinheiro / Maquininha de Cartão etc.)
+
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/56b699db-3b8d-49e9-b48a-7373ab98f18e)
+
+
+5º - Após selecionar todas as opções obrigatórias para a criação de uma solicitação, no canto superior da pagina, ao lado dos Endereços de Origem e Destino será apresentado um botão para a criação da solicitação, e após criar, será possivel verificar o ID da solicitação gerada.
+
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/b297c9a3-4efd-4407-8b2f-5441df117688)
 
 (Building...)
 =================================================================
