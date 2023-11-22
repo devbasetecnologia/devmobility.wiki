@@ -82,29 +82,22 @@ Para que seja possivel realizar a criação de solicitação é necessário que 
 
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/b297c9a3-4efd-4407-8b2f-5441df117688)
 
-(Building...)
-=================================================================
+# **Agendamento de Solicitação Via Web**
 
-# **Agendamento de Solicitação Via Painel Admin**
+É possivel criar solicitações Agendadas via Web pelo painel Admin. 
 
-Existe uma modalidade especial de solicitação, que pode ser criada através da funcionalidade de [Inclusão de Solicitações - Painel Adm](https://github.com/devbasetecnologia/devmobility/wiki/Inclus%C3%A3o-de-Solicita%C3%A7%C3%B5es-via-Painel-Adm): **Agendamentos**.
+1º - Para que a solicitação vire uma solicitação "AGENDADA" é necessário clicar na flag "Agendar" dentro da criação da solicitação.
 
-# **Data/hora**
+2º - Após clicar em "Agendar" é necessário selecionar o Tipo de Serviço que deseja criar a solicitação.
 
-O que define que uma solicitação será um agendamento é a ação do usuário clicar no botão **Agendamento** durante a inclusão da solicitação (e de forma análoga, clicar denovo no botão fará a solicitação "voltar a ser" uma solicitação comum, chamada imediatamente)
+3º - Em seguida você pode incluir o horario da solicitação que desejar, por padrão é apresentado 10 minutos a mais do horario atual.
 
-Após o usuário clicar nesse botão, serão revelados na tela os campos de **Data e Hora** do agendamento:
+- **OBS**: Qualquer alteração de horario/minutos será desmarcado o tipo de serviço selecionado, será necessário selecionar o serviço novamente.
 
-<img src="./.attachments/image-04302b4f-7d4a-4601-a3d8-403649675fa9.png">
+![opera_T4lriK1vVJ](https://github.com/devbasetecnologia/devmobility/assets/73498763/ba0a9597-cb5c-40ab-86f3-8d33e2cf933b)
 
-# **Definir Prestadores**
+4º - (Opcional) É possivel direcionar uma solicitação agendada diretamente para um prestador, vinculando ele a corrida, dessa forma o prestador já fica como se estivesse "assumido" a solicitação.
 
-Após a escolha do serviços, será apresentada uma tela em que é possível ao usuário definir um ou mais prestadores para atender a solicitação. 
+- **OBS**: O administrador pode definir se o mesmo irá receber um Alerta no aplicativo ou não, caso esteja com a Flag ao lado do nome "desmarcado", significa que ele não receberá o alerta, caso esteja com a Flag ao lado do nome "marcada", significa que ele receberá o alerta no aplicativo.
 
-Caso sejam definidos, o sistema irá enviar o chamado da corridar respeitando a ordem que for cadastrada aqui, começando pelo primeiro da lista, depois o segundo, etc..
-
-<img src="./.attachments/image-6288a403-b05a-4d30-a83a-f0ecbe64ca76.png">
-
-# **Conclusão**
-
-São somente estes os dados necessários para um agendamento. O restante do processo é o mesmo descrito em [Inclusão de Solicitações - Painel Adm](https://github.com/devbasetecnologia/devmobility/wiki/Inclus%C3%A3o-de-Solicita%C3%A7%C3%B5es-via-Painel-Adm).
+![opera_o7AswmTzhF](https://github.com/devbasetecnologia/devmobility/assets/73498763/7d0acb23-dcc2-4bed-b2d1-840891ff67ed)
