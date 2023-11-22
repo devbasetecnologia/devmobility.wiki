@@ -11,6 +11,7 @@
 Apenas administradores que possuam a permissão de "Novo Pedido" no perfil podem criar solicitações. Os perfis pré-definido Master e Empresa já possuem esta permissão.
 
 
+
 ## **Menu de Solicitação Web**
 
 Ao acessar o menu "Solicitações > Viagens > Novo Pedido" possuem alguns campos para serem preenchidos, segue abaixo um print do menu e os campos:
@@ -46,6 +47,8 @@ Ao acessar o menu "Solicitações > Viagens > Novo Pedido" possuem alguns campos
 14 - **Mapa**: O mapa onde é apresentado os pontos de Endereço de Origem, Endereço de Destino e caso possua Parada Adicional é apresentada os pontos com o pin em vermelho.
 
 15 - **Criar Solicitação**: Botão que irá aparecer após preenchimento das informações, após clicar nele será gerada a solicitação.
+
+
 
 ## **Criando uma solicitação Web**
 
