@@ -6,6 +6,8 @@ Provavelmente, logo na primeira tela (após acessar a conta da loja), vai ter a 
 
 Precisa seguir o que for orientado na tela, definir a data que deseja que seja feita a verificação (dentre as que vão aparecer disponíveis) e preencher os campos que eles forem solicitando com as informações que você possui.
 
+No link abaixo, tem mais orientações do Google sobre o assunto:  
+https://support.google.com/googleplay/android-developer/answer/14177239
 
 
 
