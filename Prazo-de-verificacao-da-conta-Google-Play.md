@@ -1,4 +1,12 @@
-Orientações sobre o Prazo de verificação da conta Google Play
+##Orientações sobre o Prazo de verificação da conta Google Play  
+
+Donos de contas de loja Google play, receberão um email informando sobre esse prazo. Caso não recebam o email, basta acessar a sua conta da loja Google Play, e verificar as orientações.
+
+Provavelmente, logo na primeira tela (após acessar a conta da loja), vai ter a informação necessária e uma opção de "Vamos começar".
+
+Precisa seguir o que for orientado na tela, definir a data que deseja que seja feita a verificação (dentre as que vão aparecer disponíveis) e preencher os campos que eles forem solicitando com as informações que você possui.
+
+
 
 
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/f02f6f7e-340b-48ae-88e2-e5a4d95f41ee)
