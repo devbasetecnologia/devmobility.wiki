@@ -160,8 +160,10 @@ O administrador poderá alterar a forma que será apresentado a avaliação no a
 Para mais detalhes verifique na wiki de "Avaliações" ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Avaliações#alterar-exibição-no-aplicativo-do-prestadorcliente));
 
 ## **Checks diversos**
+  
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/accf27fc-3e59-4431-bc55-94df5d88da1d)
+  
 
-<img src="./.attachments/image-a95973f6-7379-4e41-8bbd-c2cf4ccf1a97.png">
 
 1- **Serviço Feminino:** Informa que o sistema possui serviço feminino para o aplicativo do prestador com gênero feminino ter a opção de atender somente serviços femininos ou não (ver documentação mais detalhada em [Serviço Feminino](/SERVIÇOS/Serviço-Feminino));
 - **Atenção:** Deixar essa opção **desmarcada**, NÃO afeta os serviços femininos (Ex.: Pink, Mulheres, etc). Somente não será apresentado na tela das prestadoras, a opção de atender "Apenas mulheres", conforme imagem abaixo.
