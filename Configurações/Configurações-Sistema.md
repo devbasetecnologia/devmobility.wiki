@@ -174,9 +174,14 @@ Para mais detalhes verifique na wiki de "Avaliações" ([Veja mais orientações
 
 <img src="./.attachments/image-289b6366-9062-45d9-96a1-5cdb6d1a2016.png" width="250">
 
+3- **Valor Visível:** Valor total da solicitação visível para o prestador na tela de chamada (veja abaixo);
+
+<img src="./.attachments/image-f69fe379-79f0-4972-9eff-5d8050faaeae.png" width="250">  
 
 
-2- **Tela Encontrar passageiro:** No app do motorista, isso decide se mostra os botões "Encontrar o passageiro" e "Cheguei no local de origem" antes do botão "Iniciar viagem";
+
+
+5- **Tela Encontrar passageiro:** No app do motorista, isso decide se mostra os botões "Encontrar o passageiro" e "Cheguei no local de origem" antes do botão "Iniciar viagem";
 
 3- **Foto do cliente Obrigatória:** No aplicativo do cliente, durante o cadastro é obrigatório informar uma imagem para o perfil para completar o cadastro;
 
@@ -217,9 +222,7 @@ A validação é feita por empresa terceira (NewDbase), mas a contratação é d
 10- **Utiliza Validação por SMS:** Validação de número de celular através do envio de um código de validação por SMS.
 Obs: Antes de ativar essa validação, verifique se o cadastro no serviço Marktel está correto e se existe pacote de créditos SMS, ativar a validação sem a satisfação destes pré-requisitos irá causar problemas no funcionamento do aplicativo!
 
-11- **Valor Visível:** Valor total da solicitação visível para o prestador na tela de chamada (veja abaixo);
 
-<img src="./.attachments/image-f69fe379-79f0-4972-9eff-5d8050faaeae.png" width="250">
  
 12- **Exibe botão rota:** Exibe o botão redondo para abrir app de mapa ou janela para escolher entre eles (de acordo com config do aparelho);
 
