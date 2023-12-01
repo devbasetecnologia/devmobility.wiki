@@ -170,6 +170,12 @@ Para mais detalhes verifique na wiki de "Avaliações" ([Veja mais orientações
 
 <img src="./.attachments/image-2ebf8207-7e39-4f61-a7f5-2c52c132702e.png" width="250">
 
+2- **Valor Prestador Visível:** Exibe o valor que o prestador terá direito ou irá ganhar na solicitação na tela de chamada (veja abaixo);
+
+<img src="./.attachments/image-289b6366-9062-45d9-96a1-5cdb6d1a2016.png" width="250">
+
+
+
 2- **Tela Encontrar passageiro:** No app do motorista, isso decide se mostra os botões "Encontrar o passageiro" e "Cheguei no local de origem" antes do botão "Iniciar viagem";
 
 3- **Foto do cliente Obrigatória:** No aplicativo do cliente, durante o cadastro é obrigatório informar uma imagem para o perfil para completar o cadastro;
@@ -191,9 +197,6 @@ Se o passageiro marcar "Informar destino depois", não haverá destino informado
 - **Obs:** Antes de ativar essa validação, é necessário que seja contratado o serviço de Validação de CPF na receita. Não ative antes de efetivar a contratação.  
 A validação é feita por empresa terceira (NewDbase), mas a contratação é diretamente com nossa equipe DevBase. Veja o [tópico dos "itens entregáveis"](https://github.com/devbasetecnologia/devmobility/wiki/2.-Entreg%C3%A1veis-Para-Customiza%C3%A7%C3%A3o#valida%C3%A7%C3%A3o-de-cpf-opcional). 
 
-6- **Valor Prestador Visível:** Exibe o valor que o prestador terá direito ou irá ganhar na solicitação na tela de chamada (veja abaixo);
-
-<img src="./.attachments/image-289b6366-9062-45d9-96a1-5cdb6d1a2016.png" width="250">
 
 7- **Abrir rota automático:** Quando aperta no botão "Iniciar corrida" ou de chegou ao destino de parada, abre o app de mapa direto ou janela para escolher entre eles (de acordo com config do aparelho). Se não tiver marcado, não faz nada;
 
