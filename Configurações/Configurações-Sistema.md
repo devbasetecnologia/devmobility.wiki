@@ -178,10 +178,20 @@ Para mais detalhes verifique na wiki de "Avaliações" ([Veja mais orientações
 
 <img src="./.attachments/image-f69fe379-79f0-4972-9eff-5d8050faaeae.png" width="250">  
 
-
-
+4- **Avaliação Obrigatória:** Exige avaliação obrigatória após o término de uma solicitação. Esta opção está interligada e também utiliza a configuração "8" (***Qtde dias avaliação obrigatória***) dos [campos diversos](https://github.com/devbasetecnologia/devmobility/wiki/Configura%C3%A7%C3%B5es-Sistema#campos-diversos), veja mais acima;
 
 5- **Tela Encontrar passageiro:** No app do motorista, isso decide se mostra os botões "Encontrar o passageiro" e "Cheguei no local de origem" antes do botão "Iniciar viagem";
+
+6- **Abrir rota automático:** Quando aperta no botão "Iniciar corrida" ou de chegou ao destino de parada, abre o app de mapa direto ou janela para escolher entre eles (de acordo com config do aparelho). Se não tiver marcado, não faz nada;
+
+7- **Exibe botão rota:** Exibe o botão redondo para abrir app de mapa ou janela para escolher entre eles (de acordo com config do aparelho);
+
+8- **Exibe celular do cliente:** Durante uma chamada, através do detalhe da solicitação em andamento, permite ao motorista ter acesso ao número de telefone do passageiro (veja abaixo);
+
+
+
+
+
 
 3- **Foto do cliente Obrigatória:** No aplicativo do cliente, durante o cadastro é obrigatório informar uma imagem para o perfil para completar o cadastro;
 
@@ -203,7 +213,6 @@ Se o passageiro marcar "Informar destino depois", não haverá destino informado
 A validação é feita por empresa terceira (NewDbase), mas a contratação é diretamente com nossa equipe DevBase. Veja o [tópico dos "itens entregáveis"](https://github.com/devbasetecnologia/devmobility/wiki/2.-Entreg%C3%A1veis-Para-Customiza%C3%A7%C3%A3o#valida%C3%A7%C3%A3o-de-cpf-opcional). 
 
 
-7- **Abrir rota automático:** Quando aperta no botão "Iniciar corrida" ou de chegou ao destino de parada, abre o app de mapa direto ou janela para escolher entre eles (de acordo com config do aparelho). Se não tiver marcado, não faz nada;
 
 8- **Conta bancária obrigatória:** Exige o preenchimento da conta bancária do prestador durante o cadastro pelo aplicativo;
 
@@ -224,7 +233,7 @@ Obs: Antes de ativar essa validação, verifique se o cadastro no serviço Markt
 
 
  
-12- **Exibe botão rota:** Exibe o botão redondo para abrir app de mapa ou janela para escolher entre eles (de acordo com config do aparelho);
+
 
 13- **Endereço prestador obrigatório:** Exige o preenchimento do endereço do prestador durante o cadastro pelo aplicativo;
 
@@ -238,9 +247,9 @@ Obs: Antes de ativar essa validação, verifique se o cadastro no serviço Markt
 
 <img src="./.attachments/image-0c7bc219-a57a-4413-b8d0-00be7f55b677.png" width="250">
  
-16- **Avaliação Obrigatória:** Exige avaliação obrigatória após o término de uma solicitação. Esta opção está interligada e também utiliza a configuração "13" (***Qtde dias avaliação obrigatória***) dos [campos diversos](https://github.com/devbasetecnologia/devmobility/wiki/Configura%C3%A7%C3%B5es-Sistema#campos-diversos), veja mais acima;
 
-17- **Exibe celular do cliente:** Durante uma chamada, através do detalhe da solicitação em andamento, permite ao motorista ter acesso ao número de telefone do passageiro (veja abaixo);
+
+
 
 <img src="./.attachments/image-d57f62a3-a56a-49b1-a214-691b666ffe9c.png" width="250">.... <img src="./.attachments/image-52bd4141-a373-4c29-bba6-183609be3dc8.png" width="250">
 
