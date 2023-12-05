@@ -188,14 +188,15 @@ Para mais detalhes verifique na wiki de "Avaliações" ([Veja mais orientações
 
 8- **Exibe celular do cliente:** Durante uma chamada, através do detalhe da solicitação em andamento, permite ao motorista ter acesso ao número de telefone do passageiro (veja abaixo);
 
+9- **Foto do cliente Obrigatória:** No aplicativo do cliente, durante o cadastro é obrigatório informar uma imagem para o perfil para completar o cadastro;
 
+10- **Conta bancária obrigatória:** Exige o preenchimento da conta bancária do prestador durante o cadastro pelo aplicativo;
 
+11- **Endereço prestador obrigatório:** Exige o preenchimento do endereço do prestador durante o cadastro pelo aplicativo;
 
+12- **Documento prestador obrigatório:** Exige o envio dos documentos do prestador durante o cadastro pelo aplicativo;
 
-
-3- **Foto do cliente Obrigatória:** No aplicativo do cliente, durante o cadastro é obrigatório informar uma imagem para o perfil para completar o cadastro;
-
-4- **Permite informar destino depois:** No aplicativo do passageiro, exibe a opção de informar o destino depois. Nesse caso, clicando nessa opção é possível iniciar uma solicitação sem informar o endereço de destino. (Veja imagem abaixo)
+13- **Permite informar destino depois:** No aplicativo do passageiro, exibe a opção de informar o destino depois. Nesse caso, clicando nessa opção é possível iniciar uma solicitação sem informar o endereço de destino. (Veja imagem abaixo)
 
 - **Atenção:** Esse campo **não pode ser usado quando a opção "Valor Pré calculado" esteja marcada** dentro do Serviço por Região. Pois o serviço com "valor pré calculado", utilizará o valor que foi estimado, conforme o destino informado na hora que é feita a solicitação. 
 Se o passageiro marcar "Informar destino depois", não haverá destino informado, e com isso o valor da distância ficará "0" (zero).
@@ -207,17 +208,7 @@ Se o passageiro marcar "Informar destino depois", não haverá destino informado
 
 <img src="./.attachments/image-76565ecf-f959-49a3-a360-fdb56271a578.png" width="250">
 
-5- **Valida CPF na Receita:** Valida o CPF do cliente e do prestador na receita federal.
-
-- **Obs:** Antes de ativar essa validação, é necessário que seja contratado o serviço de Validação de CPF na receita. Não ative antes de efetivar a contratação.  
-A validação é feita por empresa terceira (NewDbase), mas a contratação é diretamente com nossa equipe DevBase. Veja o [tópico dos "itens entregáveis"](https://github.com/devbasetecnologia/devmobility/wiki/2.-Entreg%C3%A1veis-Para-Customiza%C3%A7%C3%A3o#valida%C3%A7%C3%A3o-de-cpf-opcional). 
-
-
-
-8- **Conta bancária obrigatória:** Exige o preenchimento da conta bancária do prestador durante o cadastro pelo aplicativo;
-
-9- **Exibir tipo serviço horizontal:** Exibe as categorias horizontalmente, criando uma scroll bar caso ultrapasse os limites da tela. Caso não esteja marcado, todas as categorias são exibidas de forma empilhadas na tela, com no máximo 3 serviços por linha;
-
+14- **Exibir tipo serviço horizontal:** Exibe as categorias horizontalmente, criando uma scroll bar caso ultrapasse os limites da tela. Caso não esteja marcado, todas as categorias são exibidas de forma empilhadas na tela, com no máximo 3 serviços por linha;
 
 - **Exibir Tipo Serviço Horizontal: Marcado**
 
@@ -227,39 +218,45 @@ A validação é feita por empresa terceira (NewDbase), mas a contratação é d
 
 <img src="./.attachments/image-e674a0dc-1449-40ae-bec4-47a7da2b54ce.png" width="250">
 
+15- **Exibe Chat**: Exibe botão de chat para prestador e cliente durante a solicitação;
 
-10- **Utiliza Validação por SMS:** Validação de número de celular através do envio de um código de validação por SMS.
+16- **Exibe Tipo de pagamento**:
+
+17- **Utiliza Validação por SMS:** Validação de número de celular através do envio de um código de validação por SMS.
 Obs: Antes de ativar essa validação, verifique se o cadastro no serviço Marktel está correto e se existe pacote de créditos SMS, ativar a validação sem a satisfação destes pré-requisitos irá causar problemas no funcionamento do aplicativo!
 
+18- **Utiliza Login por Facebook no app** (DESCONTINUADO por burocracias do Facebook): Define se o botão de login por Facebook, estará disponível nos apps do cliente e do prestador. (Obs: Antes de ativar essa funcionalidade, verifique se os dados necessários já foram fornecidos e devidamente configurados na plataforma; ativar sem a satisfação destes pré-requisitos irá causar problemas no funcionamento do aplicativo!)
 
- 
-
-
-13- **Endereço prestador obrigatório:** Exige o preenchimento do endereço do prestador durante o cadastro pelo aplicativo;
-
-14- **Exibe Chat**: Exibe botão de chat para prestador e cliente durante a solicitação;
-
-15- **Utiliza Login por Facebook no app**  Define se o botão de login por Facebook, estará disponível nos apps do cliente e do prestador. (Obs: Antes de ativar essa funcionalidade, verifique se os dados necessários já foram fornecidos e devidamente configurados na plataforma; ativar sem a satisfação destes pré-requisitos irá causar problemas no funcionamento do aplicativo!)
- 
-20- **Utiliza Login pelo Google no app:** Define se o botão de login pelo Google, estará disponível nos apps do cliente e do prestador. (Obs: Antes de ativar essa funcionalidade, verifique se os dados necessários já foram fornecidos e devidamente configurados na plataforma; ativar sem a satisfação destes pré-requisitos irá causar problemas no funcionamento do aplicativo!)
+19- **Utiliza Login pelo Google no app:** Define se o botão de login pelo Google, estará disponível nos apps do cliente e do prestador. (Obs: Antes de ativar essa funcionalidade, verifique se os dados necessários já foram fornecidos e devidamente configurados na plataforma; ativar sem a satisfação destes pré-requisitos irá causar problemas no funcionamento do aplicativo!)
 
 - Tela com as opções de login Facebook e Google:
 
 <img src="./.attachments/image-0c7bc219-a57a-4413-b8d0-00be7f55b677.png" width="250">
- 
 
+20- **Utiliza Parcerias:**  
 
+21- **Valida CPF na Receita:** Valida o CPF do cliente e do prestador na receita federal.
+
+- **Obs:** Antes de ativar essa validação, é necessário que seja contratado o serviço de Validação de CPF na receita. Não ative antes de efetivar a contratação.  
+A validação é feita por empresa terceira (NewDbase), mas a contratação é diretamente com nossa equipe DevBase. Veja o [tópico dos "itens entregáveis"](https://github.com/devbasetecnologia/devmobility/wiki/2.-Entreg%C3%A1veis-Para-Customiza%C3%A7%C3%A3o#valida%C3%A7%C3%A3o-de-cpf-opcional). 
 
 
 <img src="./.attachments/image-d57f62a3-a56a-49b1-a214-691b666ffe9c.png" width="250">.... <img src="./.attachments/image-52bd4141-a373-4c29-bba6-183609be3dc8.png" width="250">
 
-18- **Documento prestador obrigatório:** Exige o envio dos documentos do prestador durante o cadastro pelo aplicativo;
+22- **Lista serviço comum para cliente conveniado:** Um cliente conveniado a uma empresa por padrão não tem acesso a visualizar e fazer pedidos para outros serviços (categoria). Quando esta opção está marcada, o cliente vinculado a uma empresa conveniada terá acesso aos serviços comuns, como **X**, **Select** e **Black**;  
 
-19- **Lista serviço comum para cliente conveniado:** Um cliente conveniado a uma empresa por padrão não tem acesso a visualizar e fazer pedidos para outros serviços (categoria). Quando esta opção está marcada, o cliente vinculado a uma empresa conveniada terá acesso aos serviços comuns, como **X**, **Select** e **Black**;  
 
-??- **Utiliza Validação por Email:** Ao ativar essa opção, o sistema exigirá a validação do e-mail para novos cadastros de clientes via aplicativo. Será enviado para o cliente um e-mail com link de verificação, para que o cadastro seja possível.
+
+
+
+
+35- **Utiliza Validação por Email:** Ao ativar essa opção, o sistema exigirá a validação do e-mail para novos cadastros de clientes via aplicativo. Será enviado para o cliente um e-mail com link de verificação, para que o cadastro seja possível.
 
 **OBS**: Limite de 3 envios por dia por cliente/prestador.
+
+
+
+
 
 ### **Fluxo de consulta na abertura dos aplicativos (Splash)**
 
