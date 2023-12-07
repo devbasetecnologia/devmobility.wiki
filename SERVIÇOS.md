@@ -46,6 +46,7 @@ O caminho para acessar essa tela é: **Configurações > Serviços > Serviços**
 11- **Venda de Produtos**: Marque essa opção se esse serviço será do tipo "Venda de Produtos". Trata-se do tipo de serviço utilizado para Vendas de itens, exemplo "Água e Gás". Para mais informações, consulte [Serviços de Vendas, clicando aqui](https://github.com/devbasetecnologia/devmobility/wiki/Servi%C3%A7os-de-venda-(Exemplo-%C3%81gua-e-G%C3%A1s)).
 
 12- **Devolução de Objetos**: Marque essa opção se esse serviço será do tipo "Devolução de itens". Trata-se dos "Itens perdidos", em que o cliente esquece ou perde algum item no veículo durante uma corrida. Com esse tipo de serviço, o cliente consegue solicitar a devolução do item, diretamente através do histórico de corridas dentro do app do passageiro, basta consultar a corrida, solicitar a devolução do item (preencher um pequeno formulário).
+OBS: No aplicativo de Cliente somente irá aparecer as solicitações até 5 dias atrás, caso seja o quinto dia, se for um horario ANTES do atual, não vai aparecer. Exemplo, solicitação foi efetuada dia 02 as 12:00, se o cliente acessar o aplicativo dia 07 as 13:00 a solicitação não será mais possivel solicitar Devolução de Itens.
 
 13- **Serviço Conveniado**: Marque essa opção se esse serviço será do tipo "Conveniado".
 Serviços conveniados são uma categoria especial de serviços, que possibilitam o uso de funcionalidades normalmente não disponíveis para os tipos de serviços convencionais.
