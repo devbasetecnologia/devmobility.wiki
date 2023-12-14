@@ -103,7 +103,8 @@ Dessa forma será adicionado o saldo direto no saldo do prestador.
 ![image](https://user-images.githubusercontent.com/73498763/207423073-41804355-57de-4bf2-a14a-8d8511a9d457.png)  
 
 16- **Permite Prestador Desabilitar**: Faz com que o prestador possa habilitar ou desabilitar um Serviço no aplicativo, assim ele não recebendo solicitações dos que foram desabilitados. Dentro do Aplicativo no menu "Categorias", o prestador poderá verificar os Serviços disponiveis para ele atender.
-- **AVISO:** NÃO É POSSIVEL DESABILITAR O MENU "CATEGORIAS". Se o prestador não tiver com nenhum serviço configurado aparece uma mensagem de "Não possui categorias". Se tiver com os serviços ativos mas o prestador não puder desativar, vai aparecer os serviços mas com a setinha em cinza que ele não pode clicar
+
+**AVISO:** NÃO É POSSIVEL DESABILITAR O MENU "CATEGORIAS". Se o prestador não tiver com nenhum serviço configurado aparece uma mensagem de "Não possui categorias". Se tiver com os serviços ativos mas o prestador não puder desativar, vai aparecer os serviços mas com a setinha em cinza que ele não pode clicar
 
 - **OBS 1:** Caso esteja com o icone "certo" em CINZA, o serviço esta ATIVO, e o prestador NÃO poderá desmarcar, ou seja a opção "Permite Prestador Desabilitar" dentro do Serviço Região em questão não esta marcada.
 
