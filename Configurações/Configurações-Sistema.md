@@ -223,7 +223,7 @@ Se o passageiro marcar "Informar destino depois", não haverá destino informado
 
 15- **Exibe Chat**: Exibe botão de chat para prestador e cliente durante a solicitação;
 
-16- **Exibe Tipo de pagamento**:
+16- **Exibe Tipo de pagamento**: Marque essa opção para exibir o tipo de pagamento na tela de aceite da corrida para o prestador. Caso a opção esteja desmarcada, o tipo de pagamento que o cliente escolheu na hora de realizar a solicitação não aparecerá na tela de aceite, somente no final da corrida, quando o prestador for encerrar a solicitação.  
 
 17- **Utiliza Validação por SMS:** Validação de número de celular através do envio de um código de validação por SMS.
 Obs: Antes de ativar essa validação, verifique se o cadastro no serviço Marktel está correto e se existe pacote de créditos SMS, ativar a validação sem a satisfação destes pré-requisitos irá causar problemas no funcionamento do aplicativo!
