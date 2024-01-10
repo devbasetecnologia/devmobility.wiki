@@ -1,5 +1,14 @@
 ## Orientações sobre a Validação de CPF   
 
+O sistema está integrado com a plataforma da empresa "Exato Digital" para realizar essa consulta e validação de CPF na receita.   
+A contratação deve ser feita diretamente com a DevBase. Trata-se de uma empresa terceira, que realiza a consulta de CPF e nome, diretamente com a Receita Federal. Nós mesmos fazemos o contato e configuração com eles para te facilitar.
+O valor atual é de R$ 0,23 centavos por consulta, mas esse valor pode ser reajustado pelo fornecedor.
+Caso faça a contratação, esse valor será adicionado na mensalidade da sua plataforma, conforme quantidade de utilização (consultas).
+
+Após contratado, e ativado no sistema, o app irá consultar se o CPF é válido no momento do cadastro. Para Passageiros e Prestadores.
+
+A contratação desse serviço, ainda permite utilizar as funções de Antifraude (somente para passageiros nesse caso). Você pode verificar mais sobre o Antifraude [nesse tópico, clique aqui](https://github.com/devbasetecnologia/devmobility/wiki/Antifraude).
+
 - **"Valida CPF na Receita"** = que apenas validará se o CPF informado no momento do cadastro é válido (e nada mais).  
 
 - **"Valida Nome"** (precisa estar com a opção "Valida CPF" ativada para funcionar) = VALIDARÁ, além do CPF, o NOME que foi informado no momento do cadastro.  
