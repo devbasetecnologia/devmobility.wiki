@@ -2,7 +2,7 @@
 
 - **"Valida CPF na Receita"** = que apenas validará se o CPF informado no momento do cadastro é válido (e nada mais).  
 
-- "Valida Nome" (precisa estar com a opção "Valida CPF" ativada para funcionar) = VALIDARÁ, além do CPF, o NOME que foi informado no momento do cadastro.  
+- **"Valida Nome"** (precisa estar com a opção "Valida CPF" ativada para funcionar) = VALIDARÁ, além do CPF, o NOME que foi informado no momento do cadastro.  
 
 Lembrando que NÃO é obrigatório usar o "Valida Nome" se for utilizar a "Validação de CPF".  
   
