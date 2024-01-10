@@ -7,10 +7,10 @@ Essas informações são consultadas no momento em que um cliente realiza o cada
 
 Atenção: O Antifraude trata-se de uma função opcional. Para ativar, é necessário a contratação e configuração de um serviço de validação de CPF.
 
-- A contratação deve ser feita diretamente com a DevBase. Nesse caso, utilizamos os serviços da empresa **"NewDbase"**.     
+- A contratação deve ser feita diretamente com a DevBase. Nesse caso, utilizamos os serviços da empresa **"Exato Digital"**.     
 Caso faça a contratação, o valor das consultas será adicionado na mensalidade da sua plataforma, conforme quantidade de utilização (consultas).
 
-Após contratado o serviço e configurado na plataforma, será possivel escolher entre uma validação "livre", "média" ou "Severa" 
+Após contratado o serviço e configurado na plataforma, será possível escolher entre uma validação "livre", "média" ou "Severa" 
 
 A diferença entre os tipos de validações, é apenas no funcionamento, pois o valor por consulta não é alterado.
 Se necessário, é possível alterar o tipo validação sempre que desejar, pela tela de "Configurações > Sistema".
