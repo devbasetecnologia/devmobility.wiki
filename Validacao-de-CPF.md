@@ -4,8 +4,9 @@
 
 - "Valida Nome" (precisa estar com a opção "Valida CPF" ativada para funcionar) = VALIDARÁ, além do CPF, o NOME que foi informado no momento do cadastro.  
 
-Lembrando que NÃO é obrigatório usar o "Valida Nome" se for utilizar a "Validação de CPF".    
-Resumo do funcionamento:  
+Lembrando que NÃO é obrigatório usar o "Valida Nome" se for utilizar a "Validação de CPF".  
+  
+## Resumo do funcionamento:  
 - Ignora o assento, elimina pontos, precisa coincidir o primeiro nome, e pelo menos um dos nomes seguintes (segundo nome, ou sobrenome).   
 
 - Exemplos:  
