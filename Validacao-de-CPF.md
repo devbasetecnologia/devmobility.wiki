@@ -16,5 +16,5 @@ José C. Oliveira = Jose C Oliveira
 
 **Essas 4 opções seriam aceitas pela validação de nome.**
 
-- Atenção: o formato abaixo será recusado:
+- Atenção: o formato abaixo será recusado:  
 **José C.Oliveira** = pois seria considerado "Jose **COliveira**"
