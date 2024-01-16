@@ -219,7 +219,9 @@ Caso o recalculo seja feito, ele NUNCA será feito para baixo, ou seja, nunca se
 **Atenção:** A cobrança da retirada é realizada somente se a distância do prestador, que estiver mais próximo no momento em que o cliente faz a solicitação, ultrapasse a distância definida para a retirada.
 - ***Exemplificando:*** se o primeiro prestador a ser acionado, estiver a uma distância menor que a distância configurada para a cobrança de retirada, a estimativa que é passada para o cliente não levará em consideração o valor de retirada.
 
-- **OBS:** Solicitação AGENDADA não é cobrado a retirada do Passageiro, independente da localização do prestador até o passageiro.
+- **OBS 1:** A retirada do passageiro NÃO recalcula para MENOS, ou seja, caso um prestador que tenha aceito a solicitação esteja em uma distancia que cobrou um valor de R$10,00 se ele cancelar e outro prestador aceitar e este estiver mais proximo do passageiro onde deveria cobrar R$5,00 NÃO será recalculado, o valor final cobrado de Retirada do Passageiro será de R$10,00.
+
+- **OBS 2:** Solicitação AGENDADA não é cobrado a retirada do Passageiro, independente da localização do prestador até o passageiro.
 
 - Dentro do **Detalhe da solicitação**, é possivel visualizar a distância para retirada que foi considerada e também o prestador utilizado para esse cálculo, através do botão do **"Cód. Simulação"**. Fica acima do "Analisar rota no mapa". Veja imagem abaixo:
 
