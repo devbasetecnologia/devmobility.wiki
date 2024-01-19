@@ -247,17 +247,41 @@ A validação é feita por empresa terceira (NewDbase), mas a contratação é d
 
 22- **Lista serviço comum para cliente conveniado:** Um cliente conveniado a uma empresa por padrão não tem acesso a visualizar e fazer pedidos para outros serviços (categoria). Quando esta opção está marcada, o cliente vinculado a uma empresa conveniada terá acesso aos serviços comuns, como **X**, **Select** e **Black**;  
 
+23- **Exibe chat admin no app:**  
 
+24- **Utiliza Tarifa Dinâmica:**  
 
+25- **Janela Tarifa Dinâmica:**  
 
+26- **Tarifa Dinâmica na tela de aceitar:**  
 
+27- **Utiliza Itens Perdidos:**  
+
+28- **Exibe retirar saldo (Prestador):**  
+
+29- **Utiliza Viagem:**  
+
+30- **Utiliza Entrega:**  
+
+31- **Exibe chat Entrega:**  
+
+32- **Exibe chat Admin Entrega no APP:**  
+
+33- **Utiliza Suspensão:**  
+
+34- **Utiliza Blacklist:**  
 
 35- **Utiliza Validação por Email:** Ao ativar essa opção, o sistema exigirá a validação do e-mail para novos cadastros de clientes via aplicativo. Será enviado para o cliente um e-mail com link de verificação, para que o cadastro seja possível.
 
 **OBS**: Limite de 3 envios por dia por cliente/prestador.
 
+36- **Utiliza Indicação:**  
 
+37- **Utiliza Serviço de Venda:**  
 
+38- **Utiliza Método de finalizar Off-line:**  
+
+39-
 
 
 ### **Fluxo de consulta na abertura dos aplicativos (Splash)**
