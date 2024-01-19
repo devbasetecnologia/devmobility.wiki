@@ -236,7 +236,7 @@ Obs: Antes de ativar essa validação, verifique se o cadastro no serviço Markt
 
 <img src="./.attachments/image-0c7bc219-a57a-4413-b8d0-00be7f55b677.png" width="250">
 
-20- **Utiliza Parcerias:**  
+20- **Utiliza Parcerias:** Marque esse campo para utilizar o menu de Parcerias nos APPs (cliente e prestador). Veja mais sobre o assunto na wiki referente a ["Parcerias"](https://github.com/devbasetecnologia/devmobility/wiki/Parcerias).  
 
 21- **Valida CPF na Receita:** Valida o CPF do cliente e do prestador na receita federal.
 
