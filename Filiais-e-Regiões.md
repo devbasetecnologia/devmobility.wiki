@@ -40,9 +40,9 @@ Para cadastrar uma filial basta preencher os campos da imagem abaixo:
 
 8- **Telefone de Contato Whatsapp**: Número do telefone para contato com o serviço de atendimento ao cliente da plataforma, que será disponibilizado na opção Fale Conosco na opção de "Enviar Mensagem Whatsapp" neste menu;
 
-6- **Gravar**: Grava a filial com os dados informado.
+9- **Gravar**: Grava a filial com os dados informado.
 
-7- **Cancelar**: Apaga os dados dos campos ou sai sem salvar quando estiver editando um filial.
+10- **Cancelar**: Apaga os dados dos campos ou sai sem salvar quando estiver editando um filial.
 
 ## **Região**
 
