@@ -274,9 +274,9 @@ A validação é feita por empresa terceira (NewDbase), mas a contratação é d
 30- **Exibe retirar saldo (Prestador):**  O prestador consegue solicitar a retirada de saldo caso possua um valor positivo, no menu do aplicativo "Financeiro". Para mais informações consulte a wiki sobre [Solicitar Retirada de Saldo](https://github.com/devbasetecnologia/devmobility/wiki/Recarga-e-Retirada-de-Saldo-(-Prestador-)#prestador-solicitar-retirada-de-saldo-através-do-app)
 
 
-31- **Utiliza Viagem:**  Com está flag ativa será configurar um serviço de "Viagem" e os clientes utilizarem o serviço de "Viagem" no aplicativo. E no painel administrativo terá acesso ao menu "Solicitações > Viagem".
+31- **Utiliza Viagem:**  Com está flag ativa será possível configurar um serviço de "Viagem" e os clientes utilizarem o serviço de "Viagem" no aplicativo. E no painel administrativo terá acesso ao menu "Solicitações > Viagem".
 
-32- **Utiliza Entrega:**  Com está flag ativa será configurar um serviço de "Entrega" e os clientes utilizarem o serviço de "Entrega" no aplicativo. E no painel administrativo terá acesso ao menu "Solicitações > Entrega".
+32- **Utiliza Entrega:**  Com está flag ativa será possível configurar um serviço de "Entrega" e os clientes utilizarem o serviço de "Entrega" no aplicativo. E no painel administrativo terá acesso ao menu "Solicitações > Entrega". Para mais informações consulte a wiki sobre [Serviço de Entrega](https://github.com/devbasetecnologia/devmobility/wiki/Serviço-de-Entregas)
 
 33- **Exibe chat Entrega:**  
 
@@ -290,13 +290,13 @@ A validação é feita por empresa terceira (NewDbase), mas a contratação é d
 
 **OBS**: Limite de 3 envios por dia por cliente/prestador.
 
-38- **Utiliza Indicação:**  EM PROGRESSO.
+38- **Utiliza Indicação:**  Trata-se da funcionalidade para possibilitar a indicação de novos usuários para os aplicativos, permitindo oferecer incentivos em forma de benefícios/prêmios para os envolvidos, tanto para quem indicou, quanto para quem foi indicado. Para mais informações consulte a wiki sobre [Indicação](https://github.com/devbasetecnologia/devmobility/wiki/Indicação)
 
-39- **Utiliza Serviço de Venda:**  EM PROGRESSO.
+39- **Utiliza Serviço de Venda:**  Com está flag ativa será possível configurar um serviço de "Venda" e os clientes utilizarem o serviço de "Produtos e Serviços" no aplicativo. E no painel administrativo terá acesso ao menu "Solicitações > Vendas". Para mais informações consulte a wiki sobre [Serviço de Vendas](https://github.com/devbasetecnologia/devmobility/wiki/Serviços-de-venda-(Exemplo-Água-e-Gás))
 
-40- **Utiliza Método de finalizar Off-line:**  EM PROGRESSO.
+40- **Utiliza Método de finalizar Off-line:** Com esta opção ativa será possível os prestadores finalizarem as solicitações mesmo com a internet desligada. Para mais informações consulte a wiki sobre [Finalizar em Modo Off-Line](https://github.com/devbasetecnologia/devmobility/wiki/Finalizar-corridas-em-modo-off-line)
 
-41- **Exige Selfie:** EM PROGRESSO.
+41- **Exige Selfie:** Exige uma foto do rosto do cliente/motorista tirada no momento do cadastro. Caso está flag estiver desativada, os clientes/motoristas poderão utilizar uma foto da galeria (mesmo que não seja do rosto). Para mais informações consulte a wiki sobre [Exige Self](https://github.com/devbasetecnologia/devmobility/wiki/Obrigar-foto-no-cadastro---Exigir-Selfie)
 
 42- **Ocorrêcia Valor Não Pago:** EM PROGRESSO.
 
