@@ -259,11 +259,15 @@ A validação é feita por empresa terceira (NewDbase), mas a contratação é d
 
 25- **Exibe chat admin no app:**  
 
-26- **Utiliza Tarifa Dinâmica:**  EM PROGRESSO.
+26- **Utiliza Tarifa Dinâmica:**  Para poder utilizar Tabela Dinamica é necessário estar com esta opção ativa, caso esteja desativada qualquer configuração de tabela dinamica realizado não será levado em consideração.
 
-27- **Janela Tarifa Dinâmica:**  EM PROGRESSO.
+27- **Janela Tarifa Dinâmica:**  Com a opção marcada, será apresentada para o cliente um aviso referente ao fator da dinamica que será aplicado.
 
-28- **Tarifa Dinâmica na tela de aceitar:**  EM PROGRESSO.
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/ab068fa1-a428-4d18-998b-b7881eb72cc8)
+
+28- **Tarifa Dinâmica na tela de aceitar:**  Com a opção marcada, a tela de aceite de solicitação do prestador será exibida conforme a imagem abaixo:
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/35fbc457-3fbc-49e0-8164-4e4487d3be2e)
+
 
 29- **Utiliza Itens Perdidos:**  EM PROGRESSO.
 
