@@ -12,6 +12,7 @@
   * [**Parametros para Cálculo de Espera**](#parametros-para-cálculo-de-espera)
   * [**CashBack**](#cashback)
   * [**Preço Retorno Pagamento**](#pre%C3%A7o-para-o-retorno-do-pagamento)  
+  * [**Transbordo de Serviço**](#transbordo-de-serviço)  
 
 # **Serviços Por Região**
 
