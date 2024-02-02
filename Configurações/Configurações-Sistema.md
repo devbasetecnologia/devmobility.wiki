@@ -266,16 +266,16 @@ A validação é feita por empresa terceira (NewDbase), mas a contratação é d
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/ab068fa1-a428-4d18-998b-b7881eb72cc8)
 
 28- **Tarifa Dinâmica na tela de aceitar:**  Com a opção marcada, a tela de aceite de solicitação do prestador será exibida conforme a imagem abaixo:
+
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/35fbc457-3fbc-49e0-8164-4e4487d3be2e)
 
+29- **Utiliza Itens Perdidos:**  Com está flag ativa será possivel os clientes utilizarem o serviço de "Itens Perdidos".
 
-29- **Utiliza Itens Perdidos:**  EM PROGRESSO.
+30- **Exibe retirar saldo (Prestador):**  O prestador consegue solicitar a retirada de saldo caso possua um valor positivo, no menu do aplicativo "Financeiro".
 
-30- **Exibe retirar saldo (Prestador):**  EM PROGRESSO.
+31- **Utiliza Viagem:**  Com está flag ativa será configurar um serviço de "Viagem" e os clientes utilizarem o serviço de "Viagem" no aplicativo. E no painel administrativo terá acesso ao menu "Solicitações > Viagem".
 
-31- **Utiliza Viagem:**  EM PROGRESSO.
-
-32- **Utiliza Entrega:**  EM PROGRESSO.
+32- **Utiliza Entrega:**  Com está flag ativa será configurar um serviço de "Entrega" e os clientes utilizarem o serviço de "Entrega" no aplicativo. E no painel administrativo terá acesso ao menu "Solicitações > Entrega".
 
 33- **Exibe chat Entrega:**  
 
