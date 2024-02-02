@@ -519,5 +519,21 @@ Esses campos, somente serão considerados nas solicitações, se no tipo de paga
 
 - Exemplo prático: Esses campos podem ser utilizados para que seja feito um calculo quando um prestador (motoboy por exemplo), precise retornar com  o pagamento do cliente (na entrega), até o estabelecimento que ele fez a coleta, como Dinheiro ou a "Máquina de cartão" do estabelecimento.
 
-.
+
+## **Transbordo de Serviço**
+
+Neste campo é possível configurar para quais serviços será possível realizar o Transbordo no caso de não localizar nenhum prestador no serviço atual selecionado (Status = Excedeu Tentativas). 
+Para que seja possível realizar o Transbordo de Serviço, é necessário que esteja com a flag "Utiliza Transbordo de Serviço" no menu "Configurações > Sistemas" ativo.
+
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/64ce225f-d20e-4159-b8d9-e9ce58a309a6)
+
+1 - Neste local você pode informar os serviços por região que será possivel realizar o Transbordo do serviço atual para outro. 
+
+2 - Para incluir o serviço selecionado é necessário clicar neste campo.
+
+3 - **Gravar Transbordo de Serviço**: Para confirmar a configuração realizada no Transbordo é necessário salvar as informações clicando neste campo.
+
+- **Exemplo de Funcionamento**: Caso o cliente tenha selecionado o Serviço por Região X para realizar a solicitação porém ocorreu de este serviço nenhum prestador atender e dar "TimeOut" o sistema irá perguntar ao cliente se o mesmo deseja selecionar outro serviço. SOMENTE irá aparecer os serviços que forma incluídos para o Transbordo e os serviços que possuem prestadores disponiveis para realizar. Assim gerando uma nova solicitação com este outro serviço.
+
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/0b610a12-d4a7-4b61-b7a3-4a7db3d4504b)
 
