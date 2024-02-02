@@ -281,7 +281,7 @@ A validação é feita por empresa terceira (NewDbase), mas a contratação é d
 
 34- **Exibe chat Admin Entrega no APP:**  
 
-35- **Utiliza Suspensão:**  EM PROGRESSO.
+35- **Utiliza Suspensão:**  Responsável por ativar a configuração/Menu de "Punição" dos prestadores, no menu "Prestadores > Punição". Para mais informações consulte a wiki sobre [Punição](https://github.com/devbasetecnologia/devmobility/wiki/Punição)
 
 36- **Utiliza Blacklist:**  EM PROGRESSO.
 
