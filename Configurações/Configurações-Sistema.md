@@ -178,9 +178,9 @@ Para mais detalhes verifique na wiki de "Avaliações" ([Veja mais orientações
 
 <img src="./.attachments/image-f69fe379-79f0-4972-9eff-5d8050faaeae.png" width="250">  
 
-4- **Valor Prestador Visível Andamento**: Com está flag ativa é possivel o prestador verificar o Valor do Motorista da solicitação nos detalhes durante a corrida.
+4- **Valor Prestador Visível Andamento**: Com está flag ativa é possivel o prestador verificar o Valor do Motorista da solicitação nos detalhes durante a corrida. Caso esteja desativado não irá aparecer o valor do prestador nos detalhes da solicitação.
 
-5- **Valor Visível Andamento**: Com está flag ativa é possivel o prestador verificar o Valor Total da solicitação nos detalhes durante a corrida. Com esta flag ativa também irá aparecer quando prestador iniciar a solicitação logo acima do campo "finalizar viagem".
+5- **Valor Visível Andamento**: Com está flag ativa é possivel o prestador verificar o Valor Total da solicitação nos detalhes durante a corrida. Com esta flag ativa também irá aparecer quando prestador iniciar a solicitação logo acima do campo "finalizar viagem". Caso esteja desativado não irá aparecer o Valor Total nos detalhes da solicitação e nem na parte superior durante a viagem.
 
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/69c449cf-b31c-456a-923a-6cede2ed1b6b)
 
