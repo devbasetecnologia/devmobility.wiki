@@ -310,9 +310,9 @@ A validação é feita por empresa terceira (NewDbase), mas a contratação é d
 
 47- **Exibe Ao Prestador Dispositivo de Origem da Solicitação:** Com está opção ativa é possível identificar se a solicitação está sendo via web ou app. Para mais informações consulte a wiki sobre [Dispositivo de Origem](https://github.com/devbasetecnologia/devmobility/wiki/Dispositivo-de-Origem-da-Solicitação-no-App-Prestador)
 
-48- **Utiliza Audio no Chat:** EM PROGRESSO.
+48- **Utiliza Audio no Chat:** Com está opção ativa é possivel os clientes e motoristas enviarem mensagem de Áudio no Chat da solicitação. Para mais informações consulte a wiki sobre [Áudio no Chat](https://github.com/devbasetecnologia/devmobility/wiki/Áudio-no-chat)
 
-49- **Utiliza Saldo Parcial:** EM PROGRESSO.
+49- **Utiliza Saldo Parcial:** Disponibiliza a utilização do Saldo Parcial nas solicitações. Para mais informações consulte a wiki sobre [Saldo Parcial](https://github.com/devbasetecnologia/devmobility/wiki/Pagamento-com-saldo-parcial)
 
 50- **CashBack Master:** EM PROGRESSO.
 
