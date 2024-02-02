@@ -328,9 +328,9 @@ A validação é feita por empresa terceira (NewDbase), mas a contratação é d
 
 56- **Altera passageiro na tela principal:** Com está flag ativa, o cliente pode realizar uma solicitação para terceiro direto pela tela inicial do aplicativo, não sendo necessário acessar pelo menu "Para outra Pessoa" do aplicativo.
 
-57- **Exibe Recebíveis GatewayApp:** EM PROGRESSO.
+57- **Exibe Recebíveis GatewayApp:** Exibe no aplicativo do prestador os dados referente as unidades recebíveis, um dado controlado pelo gateway para clientes que trabalham com SPLIT de pagamento. 
 
-58- **Utiliza Transbordo de Serviço:** EM PROGRESSO.
+58- **Utiliza Transbordo de Serviço:** Com está flag ativa disponibiliza a funcionalidade de Trasbordo de Serviço, configurada no menu "Configurações > Serviços > Serviço por Região". Para mais informações consulte a wiki sobre [Transbordo de Serviço](https://github.com/devbasetecnologia/devmobility/wiki/Serviços-Por-Região#transbordo-de-serviço)
 
 
 
