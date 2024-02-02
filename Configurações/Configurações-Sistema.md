@@ -161,7 +161,7 @@ Para mais detalhes verifique na wiki de "Avaliações" ([Veja mais orientações
 
 ## **Checks diversos**
   
-![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/accf27fc-3e59-4431-bc55-94df5d88da1d)
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/460ba552-2ce6-46a7-b1a2-a5a667779502)
   
 
 
