@@ -298,17 +298,17 @@ A validação é feita por empresa terceira (NewDbase), mas a contratação é d
 
 41- **Exige Selfie:** Exige uma foto do rosto do cliente/motorista tirada no momento do cadastro. Caso está flag estiver desativada, os clientes/motoristas poderão utilizar uma foto da galeria (mesmo que não seja do rosto). Para mais informações consulte a wiki sobre [Exige Self](https://github.com/devbasetecnologia/devmobility/wiki/Obrigar-foto-no-cadastro---Exigir-Selfie)
 
-42- **Ocorrêcia Valor Não Pago:** EM PROGRESSO.
+42- **Ocorrêcia Valor Não Pago:** Com a opção ativada nas configurações, ao finalizar a viagem, motorista pode abrir ocorrência informando que não recebeu ou recebeu parcialmente o pagamento da solicitação. Nesses casos, ao verificar a ocorrência o administrador pode alterar as informações de pagamento, fazendo com que o sistema altere as movimentações financeiras e inclua o valor faltante como saldo negativo para o cliente - função disponibilizada através do botão "Cliente Não Pagou Corretamente" na tela de detalhe da solicitação. Para mais informações consulte a wiki sobre [Cliente não pagou corretamente](https://github.com/devbasetecnologia/devmobility/wiki/Cliente-não-pagou-corretamente)
 
-43- **Permite utilizar PIX:** EM PROGRESSO.
+43- **Permite utilizar PIX:**
 
-44- **Chave PIX Obrigatória:** EM PROGRESSO.
+44- **Chave PIX Obrigatória:** Torna obrigatório o preenchimento dos dados de pix pelo prestador.
 
-45- **Permite cadastro com CNPJ para Clientes:** EM PROGRESSO.
+45- **Permite cadastro com CNPJ para Clientes:**
 
-46- **Permite cadastro com CNPJ para Prestadores:** EM PROGRESSO.
+46- **Permite cadastro com CNPJ para Prestadores:**
 
-47- **Exibe Ao Prestador Dispositivo de Origem da Solicitação:** EM PROGRESSO.
+47- **Exibe Ao Prestador Dispositivo de Origem da Solicitação:** Com está opção ativa é possível identificar se a solicitação está sendo via web ou app. Para mais informações consulte a wiki sobre [Dispositivo de Origem](https://github.com/devbasetecnologia/devmobility/wiki/Dispositivo-de-Origem-da-Solicitação-no-App-Prestador)
 
 48- **Utiliza Audio no Chat:** EM PROGRESSO.
 
