@@ -42,9 +42,9 @@ Para cadastrar uma filial basta preencher os campos da imagem abaixo:
 
 9- **Outras Informações**: Nesse campo pode escrever alguma informação adicional referente a filial.
 
-9- **Gravar**: Grava a filial com os dados informado.
+10- **Gravar**: Grava a filial com os dados informado.
 
-10- **Cancelar**: Apaga os dados dos campos ou sai sem salvar quando estiver editando um filial.
+11- **Cancelar**: Apaga os dados dos campos ou sai sem salvar quando estiver editando um filial.
 
 ## **Região**
 
