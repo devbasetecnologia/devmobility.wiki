@@ -314,13 +314,13 @@ A validação é feita por empresa terceira (NewDbase), mas a contratação é d
 
 49- **Utiliza Saldo Parcial:** Disponibiliza a utilização do Saldo Parcial nas solicitações. Para mais informações consulte a wiki sobre [Saldo Parcial](https://github.com/devbasetecnologia/devmobility/wiki/Pagamento-com-saldo-parcial)
 
-50- **CashBack Master:** EM PROGRESSO.
+50- **CashBack Master:** Com esse campo marcado, no serviço por região apenas mostrará os demais campos de configuração de cashback para os "admin" com perfil master e sem filial e região. Ou seja, se estiver marcado, perfis que tenham filtro de Filial/Região não poderão alterar.
 
-51- **Cliente informa motivo de cancelamento:** EM PROGRESSO.
+51- **Cliente informa motivo de cancelamento:** O sistema permite que o cliente informe o motivo do cancelamento após cancelar uma solicitação. Para mais informações consulte a wiki sobre [Motivo Cancelamento](https://github.com/devbasetecnologia/devmobility/wiki/Motivos-de-Cancelamento)
 
-52- **Prestador informa motivo de cancelamento:** EM PROGRESSO.
+52- **Prestador informa motivo de cancelamento:** O sistema permite que o prestador informe o motivo do cancelamento após cancelar uma solicitação. Para mais informações consulte a wiki sobre [Motivo Cancelamento](https://github.com/devbasetecnologia/devmobility/wiki/Motivos-de-Cancelamento)
 
-53- **Agendamento pelo Aplicativo:** EM PROGRESSO.
+53- **Agendamento pelo Aplicativo:** Permite o Cliente realizar o agendamento de uma solicitação pelo aplicativo. Para mais informações consulte a wiki sobre [Agendamento App Cliente](https://github.com/devbasetecnologia/devmobility/wiki/App-Passageiro#agendamento-de-solicitações-pelo-app-do-passageiro)
 
 54- **Permite realizar agendamento na tela principal:** EM PROGRESSO.
 
