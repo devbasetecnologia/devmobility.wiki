@@ -138,9 +138,19 @@ Quando o parâmetro estiver marcado, o aplicativo do prestador apresentará um b
 
 22- **Permitir Cliente Sugerir Valor**: Com esta flag ativa permite que o Passageiro sugira um preço maior na corrida. Para mais detalhes verifique na wiki [Passageiro sugerir valor, ou clique aqui.](https://github.com/devbasetecnologia/devmobility/wiki/Passageiro-sugerir-valor) 
 
-23- **Permitir Cliente Sugerir Valor**:
+23- **Corrida Prestador Exclusivo Região**: Caso está flag esteja ativa, apenas prestadores localizados na Região deste Serviço (Região X por exemplo) poderão realizar "Corrida Prestador" (Abrir Corrida Maçaneta) neste serviço que possuir a flag ativa. Desta forma, prestadores localizados em outra Região (Região Y por exemplo) caso venham para a Região X NÃO poderão realizar solicitações em "Corrida Prestador" deste serviço. Caso esteja com a flag desativada, todos os prestadores mesmo que localizados em outra região poderão realizar corridas maçanetas.
 
-24- **Permitir Cliente Sugerir Valor**:
+
+24- **Permite Enviar Troco On-Line**: Com está flag ativa o sistema irá permitir que o Prestador possa enviar um troco Online para o cliente no caso de uma solicitação em "Dinheiro", APENAS é possivel o prestador enviar troco online caso o prestador possua SALDO POSITIVO na plataforma e também que o valor do Saldo Positivo seja de acordo com o troco necessário. Ao informar que irá enviar troco online irá perguntar o "VALOR PAGO PELO CLIENTE", após Confirmar o valor do troco será direcionado para o Saldo do cliente.
+- **EXEMPLO:** A solicitação deu R$30,00 e o cliente somente possui uma nota de R$50,00 mas o prestador não possui troco no momento, dessa forma ele poderá enviar o troco pelo aplicativo caso possua R$20,00 de saldo positivo na plataforma.
+
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/eea5ba83-a116-43eb-850b-7f939a84121d)
+
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/82e51ee6-675c-41e0-8abc-33bcb28766f0)
+
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/783cda54-b609-485a-8bba-a4a018e9aee6)
+
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/cabfe2fe-f275-43d6-96fc-27b4c790eb60)
 
 
 ## **Detalhamento dos Parâmetros**
