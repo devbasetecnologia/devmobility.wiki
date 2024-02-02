@@ -322,11 +322,11 @@ A validação é feita por empresa terceira (NewDbase), mas a contratação é d
 
 53- **Agendamento pelo Aplicativo:** Permite o Cliente realizar o agendamento de uma solicitação pelo aplicativo. Para mais informações consulte a wiki sobre [Agendamento App Cliente](https://github.com/devbasetecnologia/devmobility/wiki/App-Passageiro#agendamento-de-solicitações-pelo-app-do-passageiro)
 
-54- **Permite realizar agendamento na tela principal:** EM PROGRESSO.
+54- **Permite realizar agendamento na tela principal:** Com está flag ativa, o cliente pode realizar um agendamento direto pela tela inicial do aplicativo, não sendo necessário acessar pelo menu "Agendamento" do aplicativo.
 
-55- **Permite criar solicitação para terceiros:** EM PROGRESSO.
+55- **Permite criar solicitação para terceiros:** Possibilita a criação de uma solicitação para uma pessoa terceira. Para mais informações consulte a wiki sobre [Viagem para Terceiros](https://github.com/devbasetecnologia/devmobility/wiki/Viagem-para-Terceiros)
 
-56- **Altera passageiro na tela principal:** EM PROGRESSO.
+56- **Altera passageiro na tela principal:** Com está flag ativa, o cliente pode realizar uma solicitação para terceiro direto pela tela inicial do aplicativo, não sendo necessário acessar pelo menu "Para outra Pessoa" do aplicativo.
 
 57- **Exibe Recebíveis GatewayApp:** EM PROGRESSO.
 
