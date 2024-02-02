@@ -148,8 +148,10 @@ Quando o parâmetro estiver marcado, o aplicativo do prestador apresentará um b
 
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/644be58c-366f-4881-b432-4619d7c49467)
 
+Movimentação do Saldo Motorista:
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/783cda54-b609-485a-8bba-a4a018e9aee6)
 
+Movimentação do Saldo Cliente:
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/cabfe2fe-f275-43d6-96fc-27b4c790eb60)
 
 
