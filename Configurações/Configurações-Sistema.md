@@ -178,9 +178,13 @@ Para mais detalhes verifique na wiki de "Avaliações" ([Veja mais orientações
 
 <img src="./.attachments/image-f69fe379-79f0-4972-9eff-5d8050faaeae.png" width="250">  
 
-4- **Valor Prestador Visível Andamento**: EM PROGRESSO.
+4- **Valor Prestador Visível Andamento**: Com está flag ativa é possivel o prestador verificar o Valor do Motorista da solicitação nos detalhes durante a corrida.
 
-5- **Valor Visível Andamento**: EM PROGRESSO.
+5- **Valor Visível Andamento**: Com está flag ativa é possivel o prestador verificar o Valor Total da solicitação nos detalhes durante a corrida. Com esta flag ativa também irá aparecer quando prestador iniciar a solicitação logo acima do campo "finalizar viagem".
+
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/69c449cf-b31c-456a-923a-6cede2ed1b6b)
+
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/7113dd78-afed-40f5-9ac4-851ef292c6b5)
 
 6- **Avaliação Obrigatória:** Exige avaliação obrigatória após o término de uma solicitação. Esta opção está interligada e também utiliza a configuração "8" (***Qtde dias avaliação obrigatória***) dos [campos diversos](https://github.com/devbasetecnologia/devmobility/wiki/Configura%C3%A7%C3%B5es-Sistema#campos-diversos), veja mais acima;
 
