@@ -271,7 +271,7 @@ A validação é feita por empresa terceira (NewDbase), mas a contratação é d
 
 29- **Utiliza Itens Perdidos:**  Com está flag ativa será possivel os clientes utilizarem o serviço de "Itens Perdidos".
 
-30- **Exibe retirar saldo (Prestador):**  O prestador consegue solicitar a retirada de saldo caso possua um valor positivo, no menu do aplicativo "Financeiro". Para mais informações consulte a wiki sobre [Punição](https://github.com/devbasetecnologia/devmobility/wiki/Recarga-e-Retirada-de-Saldo-(-Prestador-)#prestador-solicitar-retirada-de-saldo-através-do-app)
+30- **Exibe retirar saldo (Prestador):**  O prestador consegue solicitar a retirada de saldo caso possua um valor positivo, no menu do aplicativo "Financeiro". Para mais informações consulte a wiki sobre [Solicitar Retirada de Saldo](https://github.com/devbasetecnologia/devmobility/wiki/Recarga-e-Retirada-de-Saldo-(-Prestador-)#prestador-solicitar-retirada-de-saldo-através-do-app)
 
 
 31- **Utiliza Viagem:**  Com está flag ativa será configurar um serviço de "Viagem" e os clientes utilizarem o serviço de "Viagem" no aplicativo. E no painel administrativo terá acesso ao menu "Solicitações > Viagem".
