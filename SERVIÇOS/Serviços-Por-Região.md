@@ -41,7 +41,7 @@ Recomendamos nunca excluir um serviço por região, pois ele pode ter criado vin
 
 ## **Gravar Serviço por Região**
 
-![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/c6dc5c29-0216-4105-87c9-28062d2c43c6)
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/586d085f-210a-4100-b51d-7280457acb97)
 
 
 - **Lembrando novamente:** Quando um novo serviço é criado, o sistema já **"replica"** esses serviços para cada região **automaticamente**, ou seja, o sistema cria os "Serviços por região", bastando apenas acessar essa tela e configurá-los conforme sua necessidade (através do icone de "editar"). 
@@ -69,6 +69,8 @@ Para incluir um novo registro, caso ele tenha sido excluído conforme explicado 
 9- **Distância para Finalizar Solicitações**: É a distância (em metros) que o prestador deve estar do endereço de destino para poder finalizar a solicitação, caso não esteja na distancia configurada, o prestador NÃO conseguirá finalizar a solicitação. (Caso esteja com "0,00" neste campo, ele será ignorado).
 
 10 - **Exibe Código Verificador**: Responsável por solicitar o código de confirmação para o cliente informar o prestador e ser iniciada a solicitação. Para mais detalhes acesse [Codigo para confirmar viagens, ou clique aqui.](https://github.com/devbasetecnologia/devmobility/wiki/Codigo-para-confirmar-viagens) 
+
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/6986e8eb-11bd-4b8b-80cd-be9edea5d627)
 
 11- **Exibe Cliente**: Mostra o nome do cliente para o prestador, na tela de aceitação de corrida.
 
@@ -119,18 +121,27 @@ Dessa forma será adicionado o saldo direto no saldo do prestador.
 
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/84341203-450c-43b8-aef9-b900923e8aee)
 
-17- **Exibe Endereço**: Mostra os endereços da corrida para o prestador, na tela de aceitação de corrida.
+17 - **Reenviar por Time-Out**: Está opção SOMENTE é valida caso no menu "Configurações > Sistemas" esteja com a opção de "Chamada Multipla" ativa. Com está opção caso o prestador tenha ficado com o status de "TimeOut" no "Histórico de Chamadas da solicitação" o sistema irá tentar enviar para o prestador novamente.
 
-18- **Corrida Prestador** (Maçaneta): Esse parâmetro permite ao prestador iniciar uma corrida, mesmo sem que um cliente realize uma solicitação (conhecido também como "maçaneta"). 
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/ed6da58b-b6bf-4f05-ae84-5d06e208f23f)
+
+18- **Exibe Endereço**: Mostra os endereços da corrida para o prestador, na tela de aceitação de corrida.
+
+19- **Corrida Prestador** (Maçaneta): Esse parâmetro permite ao prestador iniciar uma corrida, mesmo sem que um cliente realize uma solicitação (conhecido também como "maçaneta"). 
 Quando o parâmetro estiver marcado, o aplicativo do prestador apresentará um botão "Abrir Corrida".
 
 <img src="./.attachments/image-6be89fe1-ff10-47ff-b8e7-10d09410d8f2.png" width="300">
 
-19- **Utiliza Tabela Dinâmica**: Marque essa opção, caso tenha configurado uma Tarifa dinâmica para essa região, e queira ativá-la nesse serviço por região. Trata-se das regras de precificação que podem ser cadastradas. Para mais informações, consulte as orientações sobre [Tabela Dinâmica, ou clique aqui.](https://github.com/devbasetecnologia/devmobility/wiki/Tabela-Din%C3%A2mica-(-Cadastrar-Tarifa-))  
+20- **Utiliza Tabela Dinâmica**: Marque essa opção, caso tenha configurado uma Tarifa dinâmica para essa região, e queira ativá-la nesse serviço por região. Trata-se das regras de precificação que podem ser cadastradas. Para mais informações, consulte as orientações sobre [Tabela Dinâmica, ou clique aqui.](https://github.com/devbasetecnologia/devmobility/wiki/Tabela-Din%C3%A2mica-(-Cadastrar-Tarifa-))  
 
-20- **Calcular Faixa Segmento**: Marque essa opção, caso desejar definir se nas solicitações que possuam mais de um destino, calcule o valor da Faixa de Preço (se tiver configurada) para cada um desses destinos.
+21- **Calcular Faixa Segmento**: Marque essa opção, caso desejar definir se nas solicitações que possuam mais de um destino, calcule o valor da Faixa de Preço (se tiver configurada) para cada um desses destinos.
 
-21- **Permitir Cliente Sugerir Valor**: Com esta flag ativa permite que o Passageiro sugira um preço maior na corrida. Para mais detalhes verifique na wiki [Passageiro sugerir valor, ou clique aqui.](https://github.com/devbasetecnologia/devmobility/wiki/Passageiro-sugerir-valor) 
+22- **Permitir Cliente Sugerir Valor**: Com esta flag ativa permite que o Passageiro sugira um preço maior na corrida. Para mais detalhes verifique na wiki [Passageiro sugerir valor, ou clique aqui.](https://github.com/devbasetecnologia/devmobility/wiki/Passageiro-sugerir-valor) 
+
+23- **Permitir Cliente Sugerir Valor**:
+
+24- **Permitir Cliente Sugerir Valor**:
+
 
 ## **Detalhamento dos Parâmetros**
 
