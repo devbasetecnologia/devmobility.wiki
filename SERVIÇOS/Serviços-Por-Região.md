@@ -146,7 +146,7 @@ Quando o parâmetro estiver marcado, o aplicativo do prestador apresentará um b
 
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/eea5ba83-a116-43eb-850b-7f939a84121d)
 
-![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/82e51ee6-675c-41e0-8abc-33bcb28766f0)
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/644be58c-366f-4881-b432-4619d7c49467)
 
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/783cda54-b609-485a-8bba-a4a018e9aee6)
 
