@@ -289,39 +289,39 @@ A validação é feita por empresa terceira (NewDbase), mas a contratação é d
 
 41- **Exige Selfie:** EM PROGRESSO.
 
-42- **Exige:** EM PROGRESSO.
+42- **Ocorrêcia Valor Não Pago:** EM PROGRESSO.
 
-43- **Exige:** EM PROGRESSO.
+43- **Permite utilizar PIX:** EM PROGRESSO.
 
-44- **Exige:** EM PROGRESSO.
+44- **Chave PIX Obrigatória:** EM PROGRESSO.
 
-45- **Exige:** EM PROGRESSO.
+45- **Permite cadastro com CNPJ para Clientes:** EM PROGRESSO.
 
-46- **Exige:** EM PROGRESSO.
+46- **Permite cadastro com CNPJ para Prestadores:** EM PROGRESSO.
 
-47- **Exige:** EM PROGRESSO.
+47- **Exibe Ao Prestador Dispositivo de Origem da Solicitação:** EM PROGRESSO.
 
-48- **Exige:** EM PROGRESSO.
+48- **Utiliza Audio no Chat:** EM PROGRESSO.
 
-49- **Exige:** EM PROGRESSO.
+49- **Utiliza Saldo Parcial:** EM PROGRESSO.
 
-50- **Exige:** EM PROGRESSO.
+50- **CashBack Master:** EM PROGRESSO.
 
-51- **Exige:** EM PROGRESSO.
+51- **Cliente informa motivo de cancelamento:** EM PROGRESSO.
 
-52- **Exige:** EM PROGRESSO.
+52- **Prestador informa motivo de cancelamento:** EM PROGRESSO.
 
-53- **Exige:** EM PROGRESSO.
+53- **Agendamento pelo Aplicativo:** EM PROGRESSO.
 
-54- **Exige:** EM PROGRESSO.
+54- **Permite realizar agendamento na tela principal:** EM PROGRESSO.
 
-55- **Exige:** EM PROGRESSO.
+55- **Permite criar solicitação para terceiros:** EM PROGRESSO.
 
-56- **Exige:** EM PROGRESSO.
+56- **Altera passageiro na tela principal:** EM PROGRESSO.
 
-57- **Exige:** EM PROGRESSO.
+57- **Exibe Recebíveis GatewayApp:** EM PROGRESSO.
 
-58- **Exige:** EM PROGRESSO.
+58- **Utiliza Transbordo de Serviço:** EM PROGRESSO.
 
 
 
