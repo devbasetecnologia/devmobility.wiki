@@ -17,7 +17,7 @@ Acesse o menu: "Cadastros > Filiais".
 <!-- Menu Filiais -->
 ![image](https://user-images.githubusercontent.com/73498763/183254586-e90d6504-a630-494b-b2de-e74c7ec2d0eb.png)
 
-<!--<img src="./.attachments/image-d240c558-0de8-46c6-ae80-4c46f7442545.png" width="200">-->
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/7e6164de-e370-4ec5-84e0-823f70e7d6de)
 
 Para cadastrar uma filial basta preencher os campos da imagem abaixo:
 
