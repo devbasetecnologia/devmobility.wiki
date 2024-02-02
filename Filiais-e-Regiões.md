@@ -36,9 +36,9 @@ Para cadastrar uma filial basta preencher os campos da imagem abaixo:
 
 6- **E-mail SAC**: Informa o e-mail relacionado a filial que vem o SAC. ( Vai exibir o contato da filial em que o cliente se encontra)
 
-7- **Telefone de Contato**: Número do telefone para contato com o serviço de atendimento ao cliente da plataforma, que será disponibilizado na opção Fale Conosco
+7- **Telefone de Contato**: Número do telefone para contato com o serviço de atendimento ao cliente da plataforma, que será disponibilizado na opção Fale Conosco.
 
-8- **Telefone de Contato Whatsapp**: Número do telefone para contato com o serviço de atendimento ao cliente da plataforma, que será disponibilizado na opção Fale Conosco na opção de "Enviar Mensagem Whatsapp" neste menu;
+8- **Telefone de Contato Whatsapp**: Número do telefone para contato com o serviço de atendimento ao cliente da plataforma, que será disponibilizado na opção Fale Conosco na opção de "Enviar Mensagem Whatsapp" neste menu.
 
 9- **Gravar**: Grava a filial com os dados informado.
 
