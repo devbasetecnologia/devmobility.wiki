@@ -178,30 +178,36 @@ Para mais detalhes verifique na wiki de "Avaliações" ([Veja mais orientações
 
 <img src="./.attachments/image-f69fe379-79f0-4972-9eff-5d8050faaeae.png" width="250">  
 
-4- **Avaliação Obrigatória:** Exige avaliação obrigatória após o término de uma solicitação. Esta opção está interligada e também utiliza a configuração "8" (***Qtde dias avaliação obrigatória***) dos [campos diversos](https://github.com/devbasetecnologia/devmobility/wiki/Configura%C3%A7%C3%B5es-Sistema#campos-diversos), veja mais acima;
+4- **Valor Prestador Visível Andamento**: EM PROGRESSO.
 
-5- **Tela Encontrar passageiro:** No app do motorista, isso decide se mostra os botões "Encontrar o passageiro" e "Cheguei no local de origem" antes do botão "Iniciar viagem";
+5- **Valor Visível Andamento**: EM PROGRESSO.
 
-6- **Abrir rota automático:** Quando aperta no botão "Iniciar corrida" ou de chegou ao destino de parada, abre o app de mapa direto ou janela para escolher entre eles (de acordo com config do aparelho). Se não tiver marcado, não faz nada;
+6- **Avaliação Obrigatória:** Exige avaliação obrigatória após o término de uma solicitação. Esta opção está interligada e também utiliza a configuração "8" (***Qtde dias avaliação obrigatória***) dos [campos diversos](https://github.com/devbasetecnologia/devmobility/wiki/Configura%C3%A7%C3%B5es-Sistema#campos-diversos), veja mais acima;
 
-7- **Exibe botão rota:** Exibe o botão redondo para abrir app de mapa ou janela para escolher entre eles (de acordo com config do aparelho);
+7- **Tela Encontrar passageiro:** No app do motorista, isso decide se mostra os botões "Encontrar o passageiro" e "Cheguei no local de origem" antes do botão "Iniciar viagem";
 
-8- **Exibe celular do cliente:** Durante uma chamada, através do detalhe da solicitação em andamento, permite ao motorista ter acesso ao número de telefone do passageiro (veja abaixo);
+8- **Abrir rota automático:** Quando aperta no botão "Iniciar corrida" ou de chegou ao destino de parada, abre o app de mapa direto ou janela para escolher entre eles (de acordo com config do aparelho). Se não tiver marcado, não faz nada;
+
+9- **Exibe botão rota:** Exibe o botão redondo para abrir app de mapa ou janela para escolher entre eles (de acordo com config do aparelho);
+
+10- **Exibe celular do cliente:** Durante uma chamada, através do detalhe da solicitação em andamento, permite ao motorista ter acesso ao número de telefone do passageiro (veja abaixo);
 
 <img src="./.attachments/image-d57f62a3-a56a-49b1-a214-691b666ffe9c.png" width="250">.... <img src="./.attachments/image-52bd4141-a373-4c29-bba6-183609be3dc8.png" width="250">  
 
 
-9- **Foto do cliente Obrigatória:** No aplicativo do cliente, durante o cadastro é obrigatório informar uma imagem para o perfil para completar o cadastro;
+11- **Foto do cliente Obrigatória:** No aplicativo do cliente, durante o cadastro é obrigatório informar uma imagem para o perfil para completar o cadastro;
 
-10- **Conta bancária obrigatória:** Exige o preenchimento da conta bancária do prestador durante o cadastro pelo aplicativo;
+12- **Conta bancária obrigatória:** Exige o preenchimento da conta bancária do prestador durante o cadastro pelo aplicativo;
 
-11- **Endereço prestador obrigatório:** Exige o preenchimento do endereço do prestador durante o cadastro pelo aplicativo;
+13- **Endereço prestador obrigatório:** Exige o preenchimento do endereço do prestador durante o cadastro pelo aplicativo;
 
-12- **Documento prestador obrigatório:** Exige o envio dos documentos do prestador durante o cadastro pelo aplicativo;
+14- **Documento prestador obrigatório:** Exige o envio dos documentos do prestador durante o cadastro pelo aplicativo;
 
-13- **Permite informar destino depois:** No aplicativo do passageiro, exibe a opção de informar o destino depois. Nesse caso, clicando nessa opção é possível iniciar uma solicitação sem informar o endereço de destino. (Veja imagem abaixo)
+15- **Permite informar destino depois:** No aplicativo do passageiro, exibe a opção de informar o destino depois. Nesse caso, clicando nessa opção é possível iniciar uma solicitação sem informar o endereço de destino. (Veja imagem abaixo)
 
-- **Atenção:** Esse campo **não pode ser usado quando a opção "Valor Pré calculado" esteja marcada** dentro do Serviço por Região. Pois o serviço com "valor pré calculado", utilizará o valor que foi estimado, conforme o destino informado na hora que é feita a solicitação. 
+- **Atenção 1:** Caso este campo esteja DESATIVADO e o campo de informar destino depois configurado no menu "Cadastros > Regiões" da região estiver ATIVO, não irá funcionar, é necessário que este campo esteja ATIVO para que o da Região funcione corretamente.
+
+- **Atenção 2:** Esse campo **não pode ser usado quando a opção "Valor Pré calculado" esteja marcada** dentro do Serviço por Região. Pois o serviço com "valor pré calculado", utilizará o valor que foi estimado, conforme o destino informado na hora que é feita a solicitação. 
 Se o passageiro marcar "Informar destino depois", não haverá destino informado, e com isso o valor da distância ficará "0" (zero).
   **Resumindo**, para o funcionamento correto do sistema, o admin precisa escolher:
 => Deixar como "NÃO pre-calculado" (Opção "Valor pré calculado" DESMARCADA), ou;
@@ -211,7 +217,7 @@ Se o passageiro marcar "Informar destino depois", não haverá destino informado
 
 <img src="./.attachments/image-76565ecf-f959-49a3-a360-fdb56271a578.png" width="250">
 
-14- **Exibir tipo serviço horizontal:** Exibe as categorias horizontalmente, criando uma scroll bar caso ultrapasse os limites da tela. Caso não esteja marcado, todas as categorias são exibidas de forma empilhadas na tela, com no máximo 3 serviços por linha;
+16- **Exibir tipo serviço horizontal:** Exibe as categorias horizontalmente, criando uma scroll bar caso ultrapasse os limites da tela. Caso não esteja marcado, todas as categorias são exibidas de forma empilhadas na tela, com no máximo 3 serviços por linha;
 
 - **Exibir Tipo Serviço Horizontal: Marcado**
 
@@ -221,67 +227,102 @@ Se o passageiro marcar "Informar destino depois", não haverá destino informado
 
 <img src="./.attachments/image-e674a0dc-1449-40ae-bec4-47a7da2b54ce.png" width="250">
 
-15- **Exibe Chat**: Exibe botão de chat para prestador e cliente durante a solicitação;
+17- **Exibe Chat**: Exibe botão de chat para prestador e cliente durante a solicitação;
 
-16- **Exibe Tipo de pagamento**: Marque essa opção para exibir o tipo de pagamento na tela de aceite da corrida para o prestador. Caso a opção esteja desmarcada, o tipo de pagamento que o cliente escolheu na hora de realizar a solicitação não aparecerá na tela de aceite, somente no final da corrida, quando o prestador for encerrar a solicitação.  
+18- **Exibe Tipo de pagamento**: Marque essa opção para exibir o tipo de pagamento na tela de aceite da corrida para o prestador. Caso a opção esteja desmarcada, o tipo de pagamento que o cliente escolheu na hora de realizar a solicitação não aparecerá na tela de aceite, somente no final da corrida, quando o prestador for encerrar a solicitação.  
 
-17- **Utiliza Validação por SMS:** Validação de número de celular através do envio de um código de validação por SMS.
+19- **Utiliza Validação por SMS:** Validação de número de celular através do envio de um código de validação por SMS.
 Obs: Antes de ativar essa validação, verifique se o cadastro no serviço Marktel está correto e se existe pacote de créditos SMS, ativar a validação sem a satisfação destes pré-requisitos irá causar problemas no funcionamento do aplicativo!
 
-18- **Utiliza Login por Facebook no app** (DESCONTINUADO por burocracias do Facebook): Define se o botão de login por Facebook, estará disponível nos apps do cliente e do prestador. (Obs: Antes de ativar essa funcionalidade, verifique se os dados necessários já foram fornecidos e devidamente configurados na plataforma; ativar sem a satisfação destes pré-requisitos irá causar problemas no funcionamento do aplicativo!)
+20- **Utiliza Login por Facebook no app** (DESCONTINUADO por burocracias do Facebook): Define se o botão de login por Facebook, estará disponível nos apps do cliente e do prestador. (Obs: Antes de ativar essa funcionalidade, verifique se os dados necessários já foram fornecidos e devidamente configurados na plataforma; ativar sem a satisfação destes pré-requisitos irá causar problemas no funcionamento do aplicativo!)
 
-19- **Utiliza Login pelo Google no app:** Define se o botão de login pelo Google, estará disponível nos apps do cliente e do prestador. (Obs: Antes de ativar essa funcionalidade, verifique se os dados necessários já foram fornecidos e devidamente configurados na plataforma; ativar sem a satisfação destes pré-requisitos irá causar problemas no funcionamento do aplicativo!)
+21- **Utiliza Login pelo Google no app:** Define se o botão de login pelo Google, estará disponível nos apps do cliente e do prestador. (Obs: Antes de ativar essa funcionalidade, verifique se os dados necessários já foram fornecidos e devidamente configurados na plataforma; ativar sem a satisfação destes pré-requisitos irá causar problemas no funcionamento do aplicativo!)
 
 - Tela com as opções de login Facebook e Google:
 
 <img src="./.attachments/image-0c7bc219-a57a-4413-b8d0-00be7f55b677.png" width="250">
 
-20- **Utiliza Parcerias:** Marque esse campo para utilizar o menu de Parcerias nos APPs (cliente e prestador). Veja mais sobre o assunto na wiki referente a ["Parcerias"](https://github.com/devbasetecnologia/devmobility/wiki/Parcerias).  
+22- **Utiliza Parcerias:** Marque esse campo para utilizar o menu de Parcerias nos APPs (cliente e prestador). Veja mais sobre o assunto na wiki referente a ["Parcerias"](https://github.com/devbasetecnologia/devmobility/wiki/Parcerias).  
 
-21- **Valida CPF na Receita:** Valida o CPF do cliente e do prestador na receita federal.
+23- **Valida CPF na Receita:** Valida o CPF do cliente e do prestador na receita federal.
 
 - **Obs:** Antes de ativar essa validação, é necessário que seja contratado o serviço de Validação de CPF na receita. Não ative antes de efetivar a contratação.  
 A validação é feita por empresa terceira (NewDbase), mas a contratação é diretamente com nossa equipe DevBase. Veja o [tópico dos "itens entregáveis"](https://github.com/devbasetecnologia/devmobility/wiki/2.-Entreg%C3%A1veis-Para-Customiza%C3%A7%C3%A3o#valida%C3%A7%C3%A3o-de-cpf-opcional). 
 
 
 
-22- **Lista serviço comum para cliente conveniado:** Um cliente conveniado a uma empresa por padrão não tem acesso a visualizar e fazer pedidos para outros serviços (categoria). Quando esta opção está marcada, o cliente vinculado a uma empresa conveniada terá acesso aos serviços comuns, como **X**, **Select** e **Black**;  
+24- **Lista serviço comum para cliente conveniado:** Um cliente conveniado a uma empresa por padrão não tem acesso a visualizar e fazer pedidos para outros serviços (categoria). Quando esta opção está marcada, o cliente vinculado a uma empresa conveniada terá acesso aos serviços comuns, como **X**, **Select** e **Black**;  
 
-23- **Exibe chat admin no app:**  
+25- **Exibe chat admin no app:**  
 
-24- **Utiliza Tarifa Dinâmica:**  
+26- **Utiliza Tarifa Dinâmica:**  EM PROGRESSO.
 
-25- **Janela Tarifa Dinâmica:**  
+27- **Janela Tarifa Dinâmica:**  EM PROGRESSO.
 
-26- **Tarifa Dinâmica na tela de aceitar:**  
+28- **Tarifa Dinâmica na tela de aceitar:**  EM PROGRESSO.
 
-27- **Utiliza Itens Perdidos:**  
+29- **Utiliza Itens Perdidos:**  EM PROGRESSO.
 
-28- **Exibe retirar saldo (Prestador):**  
+30- **Exibe retirar saldo (Prestador):**  EM PROGRESSO.
 
-29- **Utiliza Viagem:**  
+31- **Utiliza Viagem:**  EM PROGRESSO.
 
-30- **Utiliza Entrega:**  
+32- **Utiliza Entrega:**  EM PROGRESSO.
 
-31- **Exibe chat Entrega:**  
+33- **Exibe chat Entrega:**  
 
-32- **Exibe chat Admin Entrega no APP:**  
+34- **Exibe chat Admin Entrega no APP:**  
 
-33- **Utiliza Suspensão:**  
+35- **Utiliza Suspensão:**  EM PROGRESSO.
 
-34- **Utiliza Blacklist:**  
+36- **Utiliza Blacklist:**  EM PROGRESSO.
 
-35- **Utiliza Validação por Email:** Ao ativar essa opção, o sistema exigirá a validação do e-mail para novos cadastros de clientes via aplicativo. Será enviado para o cliente um e-mail com link de verificação, para que o cadastro seja possível.
+37- **Utiliza Validação por Email:** Ao ativar essa opção, o sistema exigirá a validação do e-mail para novos cadastros de clientes via aplicativo. Será enviado para o cliente um e-mail com link de verificação, para que o cadastro seja possível.
 
 **OBS**: Limite de 3 envios por dia por cliente/prestador.
 
-36- **Utiliza Indicação:**  
+38- **Utiliza Indicação:**  EM PROGRESSO.
 
-37- **Utiliza Serviço de Venda:**  
+39- **Utiliza Serviço de Venda:**  EM PROGRESSO.
 
-38- **Utiliza Método de finalizar Off-line:**  
+40- **Utiliza Método de finalizar Off-line:**  EM PROGRESSO.
 
-39-
+41- **Exige Selfie:** EM PROGRESSO.
+
+42- **Exige:** EM PROGRESSO.
+
+43- **Exige:** EM PROGRESSO.
+
+44- **Exige:** EM PROGRESSO.
+
+45- **Exige:** EM PROGRESSO.
+
+46- **Exige:** EM PROGRESSO.
+
+47- **Exige:** EM PROGRESSO.
+
+48- **Exige:** EM PROGRESSO.
+
+49- **Exige:** EM PROGRESSO.
+
+50- **Exige:** EM PROGRESSO.
+
+51- **Exige:** EM PROGRESSO.
+
+52- **Exige:** EM PROGRESSO.
+
+53- **Exige:** EM PROGRESSO.
+
+54- **Exige:** EM PROGRESSO.
+
+55- **Exige:** EM PROGRESSO.
+
+56- **Exige:** EM PROGRESSO.
+
+57- **Exige:** EM PROGRESSO.
+
+58- **Exige:** EM PROGRESSO.
+
 
 
 ### **Fluxo de consulta na abertura dos aplicativos (Splash)**
