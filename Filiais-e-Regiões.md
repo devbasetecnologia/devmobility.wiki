@@ -101,7 +101,7 @@ Nesse caso, o ideal é o administrador colocar ao menos um prestador online na r
 
 ## **Opções relacionadas a Coleta e Entrega**
 
-![image](https://user-images.githubusercontent.com/73498763/183265783-34a07245-5fc6-41d4-8dd9-a5ad7d40c09e.png)  
+!![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/983a449d-ca39-4356-ae22-f6d9035d72df)  
 
 1- **Coleta**: Marque essa opção se essa região atenderá serviços do tipo de Entrega. Essa opção define apenas que ela estará disponível para "Coletas". Caso queira que ela atenda também para "Entrega", o campo ao lado também deve ser marcado. Veja explicação abaixo.
 
@@ -113,7 +113,7 @@ Nesse caso, o ideal é o administrador colocar ao menos um prestador online na r
 Caso habilitado, se uma solicitação de entrega for feita nessa região de coleta, a entrega da solicitação poderá ser feita em qualquer endereço (sem validação da região de entrega).  
     Se a opção NÃO estiver marcada, só será possível fazer entregas para cidades que estejam associadas a essa região, desde que a opção "Entrega" esteja marcada.
 
-![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/225b333e-fb8c-42e1-a33b-e65276176322)
+!![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/aff6e9b7-7ac8-4b45-9bfa-4035d9c18df8)
 
 4- **Permite informar destino depois:** No aplicativo do passageiro, exibe a opção de informar o destino depois. Nesse caso, clicando nessa opção é possível iniciar uma solicitação sem informar o endereço de destino.
 - **Atenção 1:** Caso este campo esteja ATIVADO e o campo de informar destino depois configurado no menu "Configurações > Sistema" estiver DESATIVADO, não irá funcionar, é necessário que este campo esteja ATIVO para que o da Região funcione corretamente. Veja o tópico [Configurações Sistema]
