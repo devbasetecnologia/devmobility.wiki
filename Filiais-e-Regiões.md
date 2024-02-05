@@ -97,7 +97,14 @@ Com esta opção marcada, quando houver uma solicitação em uma cidade da regi�
 Nesse caso, o ideal é o administrador colocar ao menos um prestador online na região para conseguir atender ela.
 
 **Permite informar destino depois:** No aplicativo do passageiro, exibe a opção de informar o destino depois. Nesse caso, clicando nessa opção é possível iniciar uma solicitação sem informar o endereço de destino.
+- **Atenção 1:** Caso este campo esteja ATIVADO e o campo de informar destino depois configurado no menu "Configurações > Sistema" estiver DESATIVADO, não irá funcionar, é necessário que este campo esteja ATIVO para que o da Região funcione corretamente. Veja o tópico [Configurações Sistema]
+- **Atenção 2:** Esse campo **não pode ser usado quando a opção "Valor Pré calculado" esteja marcada** dentro do Serviço por Região. Pois o serviço com "valor pré calculado", utilizará o valor que foi estimado, conforme o destino informado na hora que é feita a solicitação. 
+Se o passageiro marcar "Informar destino depois", não haverá destino informado, e com isso o valor da distância ficará "0" (zero).
+  **Resumindo**, para o funcionamento correto do sistema, o admin precisa escolher:
+=> Deixar como "NÃO pre-calculado" (Opção "Valor pré calculado" DESMARCADA), ou;
+=> NÃO informar destino depois (Opção "Permite informar destino depois" DESMARCADO).
 
+- A opção **"Valor pré calculado"** fica em "Configurações > Serviços > Serviços por Região", dentro de cada serviço. Veja o tópico [Serviços por Região](/SERVIÇOS/Serviços-Por-Região).
 
 
 ## **Opções relacionadas a Coleta e Entrega**
