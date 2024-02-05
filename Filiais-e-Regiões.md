@@ -69,7 +69,7 @@ Para criar uma região é necessário seguir os seguintes passos:
  - 10 - Nesse Poup defina quais serviço que deseja replicar na região.
 
 <!--Gravar Região-->
-![image](https://user-images.githubusercontent.com/73498763/183263439-f949e0dd-95cb-4df9-8b20-4093282d995d.png)
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/5c9a8076-1237-458c-8735-be8c0050aea6)
 <!--Vincular Região/Cidade-->
 ![image](https://user-images.githubusercontent.com/73498763/183263483-10f9c2d7-45ad-470c-812d-24f0c0b2c0af.png)
 <!--Serviço na Região-->
@@ -95,6 +95,8 @@ Com esta opção marcada, quando houver uma solicitação em uma cidade da regi�
 - **Atenção:** Com esta opção DESMARCADA, quando houver uma solicitação em uma cidade da região, E tenha prestadores de OUTRAS REGIÕES atendendo nessa região, o sistema irá chamar esse prestador caso ele seja o mais próximo da origem. Porém, somente tocará para prestadores de outras regiões, caso tenha ao menos UM prestador que pertença a essa região em questão, e ele precisará estar "ONLine" e disponível para atendimento, pois somente assim o sistema conseguirá aplicar os valores da região em questão, mesmo que tenha prestadores de outras regiões no raio de atendimento da solicitação.
 - Caso **não tenha nenhum prestador OnLine que pertença a essa região** o sistema não enviará a solicitação para demais prestadores de outras regiões.  
 Nesse caso, o ideal é o administrador colocar ao menos um prestador online na região para conseguir atender ela.
+
+**Permite informar destino depois:** No aplicativo do passageiro, exibe a opção de informar o destino depois. Nesse caso, clicando nessa opção é possível iniciar uma solicitação sem informar o endereço de destino.
 
 
 
