@@ -96,15 +96,7 @@ Com esta opção marcada, quando houver uma solicitação em uma cidade da regi�
 - Caso **não tenha nenhum prestador OnLine que pertença a essa região** o sistema não enviará a solicitação para demais prestadores de outras regiões.  
 Nesse caso, o ideal é o administrador colocar ao menos um prestador online na região para conseguir atender ela.
 
-**Permite informar destino depois:** No aplicativo do passageiro, exibe a opção de informar o destino depois. Nesse caso, clicando nessa opção é possível iniciar uma solicitação sem informar o endereço de destino.
-- **Atenção 1:** Caso este campo esteja ATIVADO e o campo de informar destino depois configurado no menu "Configurações > Sistema" estiver DESATIVADO, não irá funcionar, é necessário que este campo esteja ATIVO para que o da Região funcione corretamente. Veja o tópico [Configurações Sistema]
-- **Atenção 2:** Esse campo **não pode ser usado quando a opção "Valor Pré calculado" esteja marcada** dentro do Serviço por Região. Pois o serviço com "valor pré calculado", utilizará o valor que foi estimado, conforme o destino informado na hora que é feita a solicitação. 
-Se o passageiro marcar "Informar destino depois", não haverá destino informado, e com isso o valor da distância ficará "0" (zero).
-  **Resumindo**, para o funcionamento correto do sistema, o admin precisa escolher:
-=> Deixar como "NÃO pre-calculado" (Opção "Valor pré calculado" DESMARCADA), ou;
-=> NÃO informar destino depois (Opção "Permite informar destino depois" DESMARCADO).
 
-- A opção **"Valor pré calculado"** fica em "Configurações > Serviços > Serviços por Região", dentro de cada serviço. Veja o tópico [Serviços por Região](/SERVIÇOS/Serviços-Por-Região).
 
 
 ## **Opções relacionadas a Coleta e Entrega**
@@ -121,7 +113,17 @@ Se o passageiro marcar "Informar destino depois", não haverá destino informado
 Caso habilitado, se uma solicitação de entrega for feita nessa região de coleta, a entrega da solicitação poderá ser feita em qualquer endereço (sem validação da região de entrega).  
     Se a opção NÃO estiver marcada, só será possível fazer entregas para cidades que estejam associadas a essa região, desde que a opção "Entrega" esteja marcada.
 
-![image](https://user-images.githubusercontent.com/73498763/183265981-639ea644-3360-4e1c-9a3e-7a6580156214.png)
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/225b333e-fb8c-42e1-a33b-e65276176322)
+
+4- **Permite informar destino depois:** No aplicativo do passageiro, exibe a opção de informar o destino depois. Nesse caso, clicando nessa opção é possível iniciar uma solicitação sem informar o endereço de destino.
+- **Atenção 1:** Caso este campo esteja ATIVADO e o campo de informar destino depois configurado no menu "Configurações > Sistema" estiver DESATIVADO, não irá funcionar, é necessário que este campo esteja ATIVO para que o da Região funcione corretamente. Veja o tópico [Configurações Sistema]
+- **Atenção 2:** Esse campo **não pode ser usado quando a opção "Valor Pré calculado" esteja marcada** dentro do Serviço por Região. Pois o serviço com "valor pré calculado", utilizará o valor que foi estimado, conforme o destino informado na hora que é feita a solicitação. 
+Se o passageiro marcar "Informar destino depois", não haverá destino informado, e com isso o valor da distância ficará "0" (zero).
+  **Resumindo**, para o funcionamento correto do sistema, o admin precisa escolher:
+=> Deixar como "NÃO pre-calculado" (Opção "Valor pré calculado" DESMARCADA), ou;
+=> NÃO informar destino depois (Opção "Permite informar destino depois" DESMARCADO).
+
+- A opção **"Valor pré calculado"** fica em "Configurações > Serviços > Serviços por Região", dentro de cada serviço. Veja o tópico [Serviços por Região](/SERVIÇOS/Serviços-Por-Região).
 
 # **Replicação de Serviços**
 Quando uma região é criada, o sistema permite que escolha quais ou todos os serviços atuais sejam replicado para esta nova região, para facilitar o cadastro, bastando apenas a configuração dos valores e condições, sem necessidade de criar os registros "do zero".
