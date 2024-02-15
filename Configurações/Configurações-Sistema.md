@@ -182,7 +182,7 @@ Para mais detalhes verifique na wiki de "Avaliações" ([Veja mais orientações
 
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/7b2c9125-47a6-43e3-ab0d-308136a123c4)
 
-![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/7113dd78-afed-40f5-9ac4-851ef292c6b5)
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/64342b4f-fd62-4b9a-b9cb-6329b6764380)
 
 6- **Avaliação Obrigatória:** Exige avaliação obrigatória após o término de uma solicitação. Esta opção está interligada e também utiliza a configuração "8" (***Qtde dias avaliação obrigatória***) dos [campos diversos](https://github.com/devbasetecnologia/devmobility/wiki/Configura%C3%A7%C3%B5es-Sistema#campos-diversos), veja mais acima;
 
