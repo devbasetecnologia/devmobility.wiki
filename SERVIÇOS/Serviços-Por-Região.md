@@ -523,7 +523,7 @@ Esses campos, somente serão considerados nas solicitações, se no tipo de paga
 
 ## **Transbordo de Serviço**
 
-Neste campo é possível configurar para quais serviços será possível realizar o Transbordo no caso de não localizar nenhum prestador no serviço atual selecionado (Status = Excedeu Tentativas). 
+Neste campo é possível configurar para quais serviços será possível realizar o Transbordo no caso de não localizar nenhum prestador no serviço atual selecionado (Status = Excedeu Tentativas e Excedeu Raio de Atendimento). 
 Para que seja possível realizar o Transbordo de Serviço, é necessário que esteja com a flag "Utiliza Transbordo de Serviço" no menu "Configurações > Sistemas" ativo.
 
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/64ce225f-d20e-4159-b8d9-e9ce58a309a6)
