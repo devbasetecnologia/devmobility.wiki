@@ -7,13 +7,26 @@
 - [**-Versão 5.3.***](#-versão-53)
 - [**-Versão 5.2.***](#-versão-52)
 
+# **-Versão 7.4.***
+
+**Atenção:**  
+**Algumas funções abaixo apenas funcionarão após os apps estarem atualizados com a última versão na loja.**    
+Os apps precisam estar com a **versão 7.4 em diante**. Tanto passageiro, como também prestador. 
+Sugerimos verificar se já estão disponíveis na loja antes de configurar/utilizar essas novas funções.  
+
+### **Novidades nesta versão - App prestador, App cliente e Painel Web:**  
+
+- Criado um parâmetro para ligar e desligar a opção de "Informar destino depois" por região (configurações de Região);  
+
+- Separação de notificações de alerta (sininho do painel) por filiais e regiões;  
+
+
+
 
 # **-Versão 7.3.***
 
 **Atenção:**  
-**Algumas funções abaixo apenas funcionarão após os apps estarem atualizados com a última versão na loja.**    
-Os apps precisam estar com a **versão 7.3 em diante**.  
-Sugerimos verificar se já estão disponíveis na loja antes de utilizar essas novas funções.  
+**As funções abaixo apenas funcionam em apps com a **versão 7.3 em diante**.
 
 ### **Novidades nesta versão - App prestador, App cliente e Painel Web:**  
 
