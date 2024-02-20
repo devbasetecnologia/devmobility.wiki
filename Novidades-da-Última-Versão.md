@@ -7,18 +7,31 @@
 - [**-Versão 5.3.***](#-versão-53)
 - [**-Versão 5.2.***](#-versão-52)
 
-# **-Versão 7.4.***
+# **-Versão 7.4.***  
+(previsto para dia 21/02/24)  
 
 **Atenção:**  
 **Algumas funções abaixo apenas funcionarão após os apps estarem atualizados com a última versão na loja.**    
-Os apps precisam estar com a **versão 7.4 em diante**. Tanto passageiro, como também prestador. 
+Os apps precisam estar com a **versão 7.4 em diante**. Tanto passageiro, como também prestador.   
 Sugerimos verificar se já estão disponíveis na loja antes de configurar/utilizar essas novas funções.  
+A atualização dos apps está prevista para as próximas semanas (sem data definida), agradecemos a compreensão.  
 
 ### **Novidades nesta versão - App prestador, App cliente e Painel Web:**  
 
+- Correções gerais e Melhorias de performance;  
 - Criado um parâmetro para ligar e desligar a opção de "Informar destino depois" por região (configurações de Região);  
-
 - Separação de notificações de alerta (sininho do painel) por filiais e regiões;  
+- Incluído um parâmetro no serviço por região, para "permitir ou não" que um motorista de outra região possa criar solicitação Maçaneta (Abrir Corrida) nessa região (que ele não pertence);  
+- Foi separado os Campos de contatos SAC por filiais (campo obrigatório). Agora se encontra dentro do menu de cadastro da filial (antes era único no sistema). Para o cliente será exibido o contato da filial em que o cliente se encontra;  
+- Criado um parâmetro na configuração do serviço por região, para permitir reenviar as solicitações para prestadores, caso a primeira vez que tenha tocado para ele fique com status "timeout" (ou seja, nem aceitou e nem recusou);  
+- Exibir o valor estimado da solicitação durante a corrida (rota) no app do motorista (tela de detalhe e tela do mapa). Caso tenha recalculo, somente aparecerá ao finalizar (como é atualmente);  
+- Adicionado uma coluna pra indicar se a corrida é maçaneta ou não, no Menu: "Relatórios > Solicitações";  
+- Criado a funcionalidade de troco ON-Line para o app do prestador (somente depois de atualizado com a 7.4);  
+- Transbordo para outro serviço;  
+- Incluído coluna de valor na planilha de importação de solicitações;  
+- Integração com outro Gateway de pagamento (Mercado Pago).  
+
+
 
 
 
