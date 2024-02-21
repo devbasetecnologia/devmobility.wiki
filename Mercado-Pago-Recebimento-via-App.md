@@ -1,8 +1,15 @@
-**ATENÇÃO: Abaixo segue orientação para clientes que utilizam o gateway de pagamento MERCADO PAGO, nos recebimentos via App com cartão de crédito e pix.**
+**ATENÇÃO:**  
+Abaixo segue orientação SOMENTE para clientes que utilizam o gateway de pagamento MERCADO PAGO.**
 
-# **Introdução**
+# **Introdução**  
 
-- **Atenção: A utilização de pagamento via PIX (tanto para "recarga" como para pagamento direto para a plataforma nas solicitações), depende de liberação das funcionalidades direto com o Gateway (Mercado Pago) para funcionar corretamente. Entre em contato com eles, ou acesse seu paniel, e verifique sobre a liberação caso queira utilizar.**  
+Antes de mais nada, precisamos deixar claro que o Gateway do Mercado Pago é um dos mais exigentes com as informações dos cartões que eles recebem.  
+Ou seja, quando um cliente cadastra seu cartão de crédito no app, TODA informação é enviada diretamente para o Mercado Pago. Eles são extremamente rigorosos com essas informações, e tem um sistema de Antifraude bastante SEVERO. Caso qualquer dado seja informado errado, a chance de bloqueio desse usuário é bem alta.  
+Qualquer dúvida que o Mercado Pago tiver com as informações (ex. informar dados inválidos), ou qualquer atitude suspeita (ex. cadastrar muitas vezes o cartão nesse gateway) que o cliente faça (mesmo que sem intenção), terá uma grande chance de ser barrado pelo ANTIFRAUDE deles, e consequentemente esse cliente não conseguirá cadastrar novamente os mesmos dados.  
+**NÃO há como mudar isso.** É uma exigência e regra do próprio Mercado Pago. **Não temos como interferir em nada nessa questão.**  
+Portanto, esteja ciente que bloqueios podem ocorrer, e não há como mudar nada pela plataforma.
+
+- **Atenção: A utilização de pagamento via PIX (tanto para "recarga" como para pagamento direto para a plataforma nas solicitações), depende de liberação das funcionalidades direto com o Gateway (Mercado Pago) para funcionar corretamente. Entre em contato com eles, ou acesse seu painel, e verifique sobre a liberação caso queira utilizar.**  
 - Caso queira utilizar pagamentos via Pix (direto para a plataforma), é necessário estar ciente de todas as **particularidades e exigências dessa funcionalidade**.  
 Verifique a wiki sobre **"Pagamento via Pix para viagens"** com as [orientações necessárias para utilização da função](https://github.com/devbasetecnologia/devmobility/wiki/Pagamento-via-PIX-para-viagens).  
 
