@@ -21,6 +21,7 @@ O menu "Financeiro Prestadores" é separado pelo tipo de acerto dos prestadores,
 - **Financeiro Prestadores - Pré-Pago Período:** Apenas presente os prestadores que estão configurados com o Acerto "Pré-Pago Período".
 
 - ***ATENÇÃO:*** Caso for realizado alguma EDIÇÃO DE SALDO do prestador, presente no menu "Prestadores > Listar" ao editar o valor no icone de "Lápis" será apresentado uma mensagem informando que TODAS as movimentações anteriores serão marcadas como CONFIRMADAS, isto impedirá a visualização de saldo acumulado em um período anterior, assim no menu "Prestadores > Financeiro Prestadores" irá apresentar apenas o valor incluído na edição. Caso desejar verificar a informação do saldo anterior no período será necessário verificar no menu "Financeiro > Histórico Saldo Motorista".
+
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/c22efa1f-c91e-475a-80bd-e0d531d28781)
 
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/6cb12af5-02ac-4826-a180-881070b38efa)
