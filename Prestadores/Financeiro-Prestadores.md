@@ -4,7 +4,6 @@
 
 # **Financeiro Prestadores**
 
-O menu Financeiro Prestadores é separado pelo tipo de acerto dos prestadores, sendo eles "Pós-Pago", "Pré-Pago Credito" e "Pré-Pago Período".
 Nesta tela é possível ver o valor necessário a pagar ou receber de cada motorista, conforme filtrado no período selecionado.
 Para acessar esta tela basta ir em **Prestadores > Financeiro **.
 
@@ -12,6 +11,14 @@ Para acessar esta tela basta ir em **Prestadores > Financeiro **.
 
 <!--MENU FINANCEIRO PRESTADORES-->
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/7c78f450-13bf-49c7-b704-0749994aff57)
+
+O menu "Financeiro Prestadores" é separado pelo tipo de acerto dos prestadores, sendo eles "Pós-Pago", "Pré-Pago Credito" e "Pré-Pago Período".
+
+- **Financeiro Prestadores - Pós-Pago:** Apenas presente os prestadores que estão configurados com o Acerto "Pós-Pago".
+
+- **Financeiro Prestadores - Pré-Pago Crédito:** Apenas presente os prestadores que estão configurados com o Acerto "Pós-Pago".
+
+- **Financeiro Prestadores - Pré-Pago Período:** Apenas presente os prestadores que estão configurados com o Acerto "Pós-Pago".
 
 # **Funcionalidades**
 
