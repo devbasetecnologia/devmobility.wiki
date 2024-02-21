@@ -19,7 +19,7 @@ A atualização dos apps está prevista para as próximas semanas (sem data defi
 ### **Novidades nesta versão - App prestador, App cliente e Painel Web:**  
 
 - Correções gerais e Melhorias de performance;  
-- Criado um parâmetro para ligar e desligar a opção de "Informar destino depois" por região (configurações de Região) _(somente depois de atualizado com a 7.4)_;  
+- Criado um parâmetro para ligar e desligar a opção de "Informar destino depois" por região (configurações de Região) _(somente depois de atualizado com a 7.4)_;([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Filiais-e-Regi%C3%B5es#regi%C3%A3o))  
 - Separação de notificações de alerta (sininho do painel) por filiais e regiões;  
 - Incluído um parâmetro no serviço por região, para "permitir ou não" que um motorista de outra região possa criar solicitação Maçaneta (Abrir Corrida) nessa região (que ele não pertence) _(somente depois de atualizado com a 7.4)_;  
 - Foi separado os Campos de contatos SAC por filiais (campo obrigatório). Agora se encontra dentro do menu de cadastro da filial (antes era único no sistema). Para o cliente será exibido o contato da filial em que o cliente se encontra _(somente depois de atualizado com a 7.4)_;  
