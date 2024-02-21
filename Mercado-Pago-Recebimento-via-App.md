@@ -22,8 +22,8 @@ Você pode verificar a taxa diretamente no site da Mercado Pago, ou com a equipe
 R: Através do link:  
 https://www.mercadopago.com.br/  
 Opção: **"Abrir conta grátis"**  
-**ATENÇÃO:** 
-- O tipo de conta necessária para a integração deve ser verificado diretamente no site deles, no momento que estiver informando os dados que eles solicitarem. 
+
+**ATENÇÃO:** - O tipo de conta necessária para a integração deve ser verificado diretamente no site deles, no momento que estiver informando os dados que eles solicitarem. 
  
 ## **Após criar a conta o que devo fazer?**
 R: O Mercado Pago pode levar alguns dias para aprovar sua conta. Quando aprovada você pode nos enviar seu Login e Senha dessa conta para coletarmos os dados necessários e assim configurar em sua plataforma. Envie direto para nosso email suporte@devbase.com.br
