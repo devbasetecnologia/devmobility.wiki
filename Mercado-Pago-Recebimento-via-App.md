@@ -33,24 +33,7 @@ R: O Mercado Pago pode levar alguns dias para aprovar sua conta. Quando aprovada
 
 Ao receber o e-mail, a equipe da DevBase fará a configuração dessas chaves da conta no sistema (plataforma), e ele passará a aceitar pagamento em cartão de crédito via App E pix caso tenha liberado.
 
-## **Como faço para calcular o saldo do prestador levando em consideração recebimentos em cartão e dinheiro?**
-R: Você não precisa calcular o saldo, o sistema faz este cálculo. O prestador poderá verificar o seu saldo no menu do aplicativo **Menu > Finaceiro > Saldo**. 
 
-**Saldo** = Diferença entre os valores para receber da plataforma e os valores para repassar para a plataforma
-
-O relatório financeiro do painel adm apresenta o saldo utilizando o mesmo conceito.
-
-
-E como administrador você poderá encontrar este mesmo saldo no painel administrativo pela tela **Menu > Prestadores > Financeiro Prestadores**:
-
-<img src="./.attachments/image-974bdd2d-9597-4ca6-9d1b-4d8ef6af3495.png">
-
-Este relatório calcula o saldo de acordo com o filtro exibido na tela (todos os campos). Ex: se o período **DE** dia 01/09 **ATÉ** 25/09 for selecionado, o valor do saldo por prestador será somente deste período.
-
-Obs: o saldo negativo significa que o prestador deve repasses à plataforma (por corridas feitas em dinheiro ou outro meio de pagamento que ficou sob os cuidados do prestador). O saldo positivo significa que a plataforma deve repasses ao prestador (por corridas feitas em cartão de crédito via APP ou Faturado).
-
-Para efetuar uma baixa do saldo, selecione o período que deseja acertar, o motorista ou qualquer outro filtro que desejar e pressione o botão **Efetuar Baixa/Acerto** localizado abaixo da Grid nesta mesma tela (canto inferior esquerdo):
-<img src="./.attachments/image-eb22d8bf-41aa-4c25-ba04-54e529454c42.png">
 
 
 ## **Mensagem "Credenciais Inválidas" ao usar pagamento Cartão de Crédito**
