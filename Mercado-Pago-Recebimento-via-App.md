@@ -5,7 +5,7 @@ Abaixo segue orientação SOMENTE para clientes que utilizam o gateway de pagame
 
 Antes de mais nada, precisamos deixar claro que o Gateway do Mercado Pago é um dos mais exigentes com as informações dos cartões que eles recebem.  
 Ou seja, quando um cliente cadastra seu cartão de crédito no app, TODA informação é enviada diretamente para o Mercado Pago. Eles são extremamente rigorosos com essas informações, e tem um sistema de Antifraude bastante SEVERO. Caso qualquer dado seja informado errado, a chance de bloqueio desse usuário é bem alta.  
-Qualquer dúvida que o Mercado Pago tiver com as informações (ex. informar dados inválidos), ou qualquer atitude suspeita (ex. cadastrar muitas vezes o cartão nesse gateway) que o cliente faça (mesmo que sem intenção), terá uma grande chance de ser barrado pelo ANTIFRAUDE deles, e consequentemente esse cliente não conseguirá cadastrar novamente os mesmos dados.  
+Qualquer dúvida que o Mercado Pago tiver com as informações (ex. informar dado inválido ou incompleto), ou qualquer atitude suspeita (ex. cadastrar muitas vezes o cartão nesse gateway) que o cliente faça (mesmo que sem intenção), terá uma grande chance de ser barrado pelo ANTIFRAUDE deles, e consequentemente esse cliente não conseguirá cadastrar novamente os mesmos dados.  
 **NÃO há como mudar isso.** É uma exigência e regra do próprio Mercado Pago. **Não temos como interferir em nada nessa questão.**  
 Portanto, esteja ciente que bloqueios podem ocorrer, e não há como mudar nada pela plataforma.
 
