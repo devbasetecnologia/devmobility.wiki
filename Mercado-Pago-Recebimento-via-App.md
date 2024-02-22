@@ -1,5 +1,5 @@
 **ATENÇÃO:**  
-Abaixo segue orientação SOMENTE para clientes que utilizam o gateway de pagamento MERCADO PAGO.**
+Abaixo segue orientação SOMENTE para clientes que utilizam o gateway de pagamento MERCADO PAGO.
 
 # **Introdução**  
 
@@ -28,7 +28,8 @@ Opção: **"Abrir conta grátis"**
 - Caso tenha alguma dúvida, é possível contactar a equipe do Mercado Pago pelo Whatsapp. Provavelmente eles conseguirão auxiliar.  
 Abaixo tem um print de como conversar com eles:  
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/59ec0173-88b6-4458-b145-f09a4047a454)  
- 
+   
+
  
 ## **Após criar a conta o que devo fazer?**
 R: O Mercado Pago pode levar alguns dias para aprovar sua conta. Quando aprovada você pode nos enviar seu Login e Senha dessa conta para coletarmos os dados necessários e assim configurar em sua plataforma. Envie direto para nosso email suporte@devbase.com.br
