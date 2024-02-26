@@ -29,7 +29,7 @@ A atualização dos apps está prevista para as próximas semanas (sem data defi
 - Criado a funcionalidade de troco ON-Line para o app do prestador _(somente depois de atualizado com a 7.4)_ ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Servi%C3%A7os-Por-Regi%C3%A3o));  
 - Transbordo para outro serviço _(somente depois de atualizado com a 7.4 app passageiro)_ ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Servi%C3%A7os-Por-Regi%C3%A3o#transbordo-de-servi%C3%A7o));  
 - Incluído coluna de valor na planilha de importação de solicitações;  
-- Integração com outro Gateway de pagamento (Mercado Pago) _(em breve teremos mais orientações aqui)_.  
+- Integração com outro Gateway de pagamento (Mercado Pago) ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Mercado-Pago-Recebimento-via-App)).  
 
 
 
