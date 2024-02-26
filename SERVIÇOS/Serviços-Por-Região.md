@@ -122,7 +122,8 @@ Dessa forma será adicionado o saldo direto no saldo do prestador.
 
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/84341203-450c-43b8-aef9-b900923e8aee)
 
-17 - **Reenviar por Time-Out**: Está opção SOMENTE é valida caso no menu "Configurações > Sistemas" esteja com a opção de "Chamada Multipla" ativa. Com está opção caso o prestador tenha ficado com o status de "TimeOut" no "Histórico de Chamadas da solicitação" o sistema irá tentar enviar para o prestador novamente.
+17 - **Reenviar por Time-Out**: Está opção SOMENTE é valida caso no menu "Configurações > Sistemas" esteja com a opção de "Chamada Multipla" ativa. Com está opção caso o prestador tenha ficado com o status de "TimeOut" no "Histórico de Chamadas da solicitação" o sistema irá tentar enviar para o prestador novamente.   
+**OBS:** Esta função somente tocará para o prestador novamente após a segunda tentativa. Ou seja, se tocou para o prestador na PRIMEIRA tentativa e o mesmo ficou com o status TimeOut, na SEGUNDA tentativa NÃO tocará para ele, pois somente na OUTRA (Terceira) que irá tentar tocar para ele. Se este prestador tivesse ficado com o status TimeOut na Segunda tentativa, somente na Quarta tocará novamente para ele. Ou seja, sempre pula uma tentativa para poder enviar novamente.
 
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/ed6da58b-b6bf-4f05-ae84-5d06e208f23f)
 
