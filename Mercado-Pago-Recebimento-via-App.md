@@ -12,6 +12,7 @@ Portanto, esteja ciente que bloqueios podem ocorrer, e não há como mudar nada 
 - **Atenção: A utilização de pagamento via PIX (tanto para "recarga" como para pagamento direto para a plataforma nas solicitações), depende de liberação das funcionalidades direto com o Gateway (Mercado Pago) para funcionar corretamente. Entre em contato com eles, ou acesse seu painel, e verifique sobre a liberação caso queira utilizar.**  
 - Caso queira utilizar pagamentos via Pix (direto para a plataforma), é necessário estar ciente de todas as **particularidades e exigências dessa funcionalidade**.  
 Verifique a wiki sobre **"Pagamento via Pix para viagens"** com as [orientações necessárias para utilização da função](https://github.com/devbasetecnologia/devmobility/wiki/Pagamento-via-PIX-para-viagens).  
+- O Split de pagamento **NÃO está disponível na integração com Mercado Pago.** _Somente a integração com gateway da Pagar.me possui essa função (split de pagamentos)._  
 
 
 ## **Quais as taxas do Mercado Pago?**
