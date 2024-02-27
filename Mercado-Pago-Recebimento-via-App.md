@@ -34,12 +34,12 @@ Abaixo tem um print de como conversar com eles:
 
  
 ## **Após criar a conta o que devo fazer?**
-R: O Mercado Pago pode levar alguns dias para aprovar sua conta. Quando aprovada você pode nos enviar seu Login e Senha dessa conta para coletarmos os dados necessários e assim configurar em sua plataforma. Envie direto para nosso email suporte@devbase.com.br
-- Se preferir, pode apenas nos informar as duas chaves necessárias para configuração: **"Public Key" e "Access Token"**, que ficam dentro do menu _**"Configurações > Credenciais"**_.
+R: O Mercado Pago pode levar alguns dias para aprovar sua conta. Quando aprovada você precisa acessar o painel deles, com seu Login e Senha e coletar os dados necessários para configuração em sua plataforma. São apenas duas chaves que precisa nos enviar para configurarmos em sua plataforma. Envie as direto para nosso email suporte@devbase.com.br
+- Basta acessar o menu: **"Configurações > Credenciais"** do painel da sua conta Mercado Pago, e copiar as duas chaves necessárias para configuração: **"Public Key" e "Access Token"**.
 
 - **ATENÇÃO:** Você deverá encaminhar todos os dados somente através do e-mail **suporte@devbase.com.br**
 
-Ao receber o e-mail, a equipe da DevBase fará a configuração dessas chaves da conta no sistema (plataforma), e ele passará a aceitar pagamento em cartão de crédito via App E pix caso tenha liberado.
+Ao receber o e-mail, a equipe da DevBase fará a configuração dessas chaves da conta no sistema (plataforma), e ele passará a aceitar pagamento em cartão de crédito via App E Pix caso tenha liberado.
 
 
 
