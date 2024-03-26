@@ -34,9 +34,9 @@ Autorizo e aceito a cobrança da taxa de customização de R$ 399,00 uma única 
 ## **Informações sobre o Totem:**
 
 Usamos as cores do app de passageiro como base, mas se achar necessário podemos alterar.  
-  - Icone -> Recomendamos o tamanho (Largura x Altura): 1024 x 1024 px (Formato: PNG)  
-  - Splash -> Recomendamos o tamanho (Largura x Altura): 1200 x 1920 px (Formato: PNG) - Proporção 10:16
-  - Tela Login -> Recomendamos o tamanho (Largura x Altura): 1024 x 1024 px (Formato: PNG) 
+  - Icone -> Recomendamos o tamanho (Largura x Altura): 1024 x 1024 px (Formato: PNG).
+  - Splash -> Recomendamos o tamanho (Largura x Altura): 1200 x 1920 px (Formato: PNG) - Proporção 10:16.
+  - Tela Login -> Recomendamos o tamanho (Largura x Altura): 1024 x 1024 px (Formato: PNG).  
 É necessário cadastrar o usuário totem (Menu Cadastros > Totens) para logar no aplicativo.    
 O endereço do totem será usado como ponto de origem da solicitação criada e não é possível mudar pelo app durante a criação da solicitação. Após o login não é possível deslogar do app, então terá que reinstalar se precisar fazer isso.  
 Cada totem precisa do seu cadastro.   
