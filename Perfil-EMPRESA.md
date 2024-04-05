@@ -19,6 +19,7 @@ Abaixo segue a lista de telas possíveis que um adm. Empresa pode ter acesso:
 - Solicitações Acompanhar
 - Ver Mapa
 
+**Atenção: não inclua outras telas no Perfil que irá utilizar para o Adm. Empresa, pois não irão aparecer. Somente é possível utilizar essas telas (e funções) que estão na lista.**
 
 
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/492ac049-86e2-4303-88cf-d519a7275cd1)
