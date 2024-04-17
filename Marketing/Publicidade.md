@@ -82,6 +82,28 @@ Menu: "Marketing > Publicidade > Anuncios"
 
 
 18. **(obrigatório)** Campo para selecionar em qual tela será exibido o anúncio, assim que aberto a tela no app o anúncio será exibido.
+
+*Avaliação*
+
+<img src="https://github.com/devbasetecnologia/devmobility/assets/73498763/bbd2d0d1-2d59-46b5-9d65-97b098fe595a" width="200" height="350"/>
+
+*Forma de Pagamento*
+
+<img src="https://github.com/devbasetecnologia/devmobility/assets/73498763/abcfa1bb-c2d3-4a4a-a1d7-fe531f423e0b" width="200" height="350"/>
+
+*Principal*
+
+<img src="https://github.com/devbasetecnologia/devmobility/assets/73498763/474863bb-c1ed-4d25-84ac-775b34304309" width="200" height="350"/>
+
+*Solicitando*
+
+<img src="https://github.com/devbasetecnologia/devmobility/assets/73498763/2e843174-122f-4c64-b450-0ba071311240" width="200" height="350"/>
+
+*Viagem Finalizada*
+
+<img src="https://github.com/devbasetecnologia/devmobility/assets/73498763/e7105093-8a55-40fe-85f1-bf783e23f2bd" width="200" height="350"/>
+
+
 19. Campo para carregar imagem para este anúncio caso possua.
 20. Campo para definir um texto que será exibido no anúncio.
 21. Campo para colocação de um link do site ou rede social vinculado ao anúncio que será feito e que será colocado ou no texto ou na imagem do anúncio que ao clicar levará o usuário ao endereço definido neste link.
