@@ -32,3 +32,6 @@ Sugerimos sempre que desejar alterar o perfil Empresa, criar uma cópia do "padr
 Para copiar o perfil, basta clicar sobre o ícone que representa "duas folhas" (veja a imagem abaixo para facilitar).   
 
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/9ee40169-94d8-461a-ac3e-411a16d95a4a)  
+
+Após clicar sobre o ícone de copiar perfil, será criado um novo perfil no final da lista com o nome "cópia". Nesse exemplo acima, o nome do novo perfil seria "Master Adm Empresa - Copia Perfil".  
+Basta clicar sobre o ícone que representa uma "caneta", para que o administrador possa editar esse perfil e alterar as funções conforme preferir.
