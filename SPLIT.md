@@ -20,9 +20,12 @@ Se estiver faltando informação, ou tenha algum dado informado errado, o Split 
 Sobre as taxas de transação acertadas entre você (adm/dono da plataforma) e a Pagar.me, caso esteja com o Split ativo, é possível utilizar de 3 formas:  
 - Ativar somente a "Taxa Plataforma", ou seja, TODA a taxa será descontada da parte da PLATAFORMA (essa é a mais utilizada, e configurado por padrão);
 - Ativar somente a "Taxa Prestador", ou seja, TODA a taxa será descontada da parte do prestador; 
-- Ativar AMBAS as opções de taxas ATIVAS, nesse caso será realizada uma divisão da taxa entre o prestador e a plataforma, em cada uma das transações que ocorrer com cartão de crédito.  
+- Ativar AMBAS as opções de taxas (marcar as duas), nesse caso será realizada uma divisão da taxa entre o prestador e a plataforma, em cada uma das transações que ocorrer com cartão de crédito.  
 
-Atenção: a taxa de TRANSFERÊNCIA do valor para a conta do prestador, será descontada sempre do valor APENAS do prestador. 
+Essas opções são configuradas dentro do menu "Configurações > Apis/Integrações > API Pagamentos", dentro do cadastro da API de cada Filial. Sugerimos sempre solicitar a nossa equipe a alteração, para evitar equívocos no momento de ativar ou inativar alguma função.  
+Por padrão, sempre entregamos configurado apenas com a Taxa para Plataforma (como é a mais utilizada e comum entre os administradores).  
+
+**Atenção:** a taxa de TRANSFERÊNCIA do valor para a conta do prestador, será descontada sempre do valor APENAS do prestador. 
 
 
 ### SPLIT DE FILIAIS
