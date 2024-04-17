@@ -1,6 +1,6 @@
 **ATENÇÃO: As orientações abaixo são somente para perfis de Administradores de nível EMPRESA. Ou seja, Adms que estejam vinculados a uma Empresa que tenha sido cadastrada em sua plataforma.** 
 
-A plataforma permite que seja cadastrado "Empresas", para que tenham acesso a plataforma e com isso consigam realizar solicitações (Veja mais sobre o assunto no link Empresas).  
+A plataforma permite que seja cadastrado "Empresas", para que tenham acesso a plataforma e com isso consigam realizar solicitações (Veja mais sobre o assunto na [Wiki sobre Empresas](https://github.com/devbasetecnologia/devmobility/wiki/Cadastrar-Empresa)).  
 Com isso, é cadastrado um Administrador para essa empresa, que tem um perfil próprio, e limitado, para acessar a plataforma e algumas telas específicas da empresa.  
 Por segurança, todo "Administrador de nível Empresa" tem acesso somente a algumas telas dentro da plataforma (veja relação mais abaixo). Porém, é possível limitar ainda mais esse acesso, e remover algumas das telas que por ventura não seja de interesse desse Administrador.  
 
