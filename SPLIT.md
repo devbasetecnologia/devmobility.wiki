@@ -16,6 +16,13 @@ Além disso, não sabemos quanto tempo a Pagar.me pode demorar para liberar o va
 Outra coisa que é importante lembrar, é necessário que **todos os prestadores estejam com a conta bancária cadastrada corretamente no cadastro** de cada um.
 Se estiver faltando informação, ou tenha algum dado informado errado, o Split NÃO será feito para o prestador. (ficará no Saldo do App como já ocorre sem o SPLIT).  
 
+### TAXAS DA TRANSAÇÃO  
+Sobre as taxas de transação acertadas entre você (adm/dono da plataforma) e a Pagar.me, caso esteja com o Split ativo, é possível utilizar de 3 formas:  
+- Ativar somente a "Taxa Plataforma", ou seja, TODA a taxa será descontada da parte da PLATAFORMA (essa é a mais utilizada, e configurado por padrão);
+- Ativar somente a "Taxa Prestador", ou seja, TODA a taxa será descontada da parte do prestador; 
+- Ativar AMBAS as opções de taxas ATIVAS, nesse caso será realizada uma divisão da taxa entre o prestador e a plataforma, em cada uma das transações que ocorrer com cartão de crédito.  
+
+Atenção: a taxa de TRANSFERÊNCIA do valor para a conta do prestador, será descontada sempre do valor APENAS do prestador. 
 
 
 ### SPLIT DE FILIAIS
