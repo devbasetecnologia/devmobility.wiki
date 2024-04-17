@@ -4,7 +4,7 @@ A plataforma permite que seja cadastrado "Empresas", para que tenham acesso a pl
 Com isso, é cadastrado um Administrador para essa empresa, que tem um perfil próprio, e limitado, para acessar a plataforma e algumas telas específicas da empresa.  
 Por segurança, todo "Administrador de nível Empresa" tem acesso somente a algumas telas dentro da plataforma (veja relação mais abaixo). Porém, é possível limitar ainda mais esse acesso, e remover algumas das telas que por ventura não seja de interesse desse Administrador.  
 
-Para acessar a tela de cadastrar ou alterar um perfil é através do Menu "Config. Permissão > Cadastrar Perfis". (veja mais sobre esse assunto na ([Wiki Cadastro de Perfil]https://github.com/devbasetecnologia/devmobility/wiki/Cadastrar-Perfil).
+Para acessar a tela de cadastrar ou alterar um perfil é através do Menu "Config. Permissão > Cadastrar Perfis". (veja mais sobre esse assunto na [Wiki Cadastro de Perfil](https://github.com/devbasetecnologia/devmobility/wiki/Cadastrar-Perfil).
 
 Abaixo segue a lista de telas possíveis que um adm. Empresa pode ter acesso:  
 - Acompanhar Solicitações Agendadas
