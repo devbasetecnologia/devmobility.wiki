@@ -26,3 +26,9 @@ Abaixo segue a lista de telas possíveis que um adm. Empresa pode ter acesso:
 
 
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/492ac049-86e2-4303-88cf-d519a7275cd1)
+
+Por padrão, a plataforma já é entregue com vários Perfis prontos, inclusive um exclusivo para o nível EMPRESA ("Master Adm Empresa", veja print mais abaixo). Cada administrador pode alterar ou criar novos conforme desejar.  
+Sugerimos sempre que desejar alterar o perfil Empresa, criar uma cópia do "padrão" e alterar somente essa cópia conforme desejar, assim mantendo o perfil padrão sempre com todas as funções da empresa disponíveis para um melhor controle futuro.  
+Para copiar o perfil, basta clicar sobre o ícone que representa "duas folhas" (veja a imagem abaixo para facilitar).   
+
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/9ee40169-94d8-461a-ac3e-411a16d95a4a)  
