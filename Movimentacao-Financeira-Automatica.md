@@ -7,15 +7,17 @@ Menu > Financeiro > Config. Mov. Financeiras
 
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/338a6631-389c-45a8-b757-410939da65f3)  
 
-1- **Filtrar Cliente/Prestador:**  
+1- **Filtrar Cliente/Prestador:** Defina nessa campo se a movimentação será para um Cliente (passageiro) ou Prestador. Após definir, será apresentado um campo ao lado, onde será possível pesquisar e selecionar a pessoa em questão.  
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/c609df9f-a855-49f9-ac10-e9e8977df11d)
+  
 
-2- **Operação:**  
+2- **Operação:**  Defina nesse campo se será um Débito ou Crédito.  
 
-3- **Tipo de Movimentação:**  
+3- **Tipo de Movimentação:**  Defina nesse campo se a movimentação será "Única" ou "Recorrente".  
 
-4- **Valor:**  
+4- **Valor:** Defina aqui o valor dessa movimentação.  
 
-5- **Lista de Movimentações:**  
+5- **Lista de Movimentações:**  Nessa tabela, ficam listadas todas as movimentações realizadas por essa tela.  
 
 
 
