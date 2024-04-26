@@ -90,6 +90,7 @@
 [Edições de Saldo e de Pagamento](https://github.com/devbasetecnologia/devmobility/wiki/Edi%C3%A7%C3%B5es-de-saldo-e-de-pagamento)  
 [Aprovação de Pagamento Acerto](https://github.com/devbasetecnologia/devmobility/wiki/Aprova%C3%A7%C3%A3o-de-Pag.-Acerto)    
 [Periodicidade - Pré Pago](https://github.com/devbasetecnologia/devmobility/wiki/Acerto-Pre-Pago-Periodo)  
+[Config. Moviment. Financeira](https://github.com/devbasetecnologia/devmobility/wiki/Movimentacao-Financeira-Automatica)  
 
 
 - [**Configurações**](https://github.com/devbasetecnologia/devmobility/wiki/Configura%C3%A7%C3%B5es)  
