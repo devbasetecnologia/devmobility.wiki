@@ -1193,6 +1193,8 @@ model de retorno:
         DateTime DataHoraChegouOrigem;
         string PrevisaoChegadaDestino;
         bool ViagemFinalizada;
+        bool ViagemFinalizada;
+        decimal? DistanciaTotal;
     }
 
 Ex. de consumo:
@@ -1218,7 +1220,8 @@ Ex. de retorno bem sucedido:
         "PrevisaoChegadaOrigem": "2 minutos",
         "DataHoraChegouOrigem": null,
         "PrevisaoChegadaDestino": "",
-        "ViagemFinalizada": false
+        "ViagemFinalizada": false,
+        "DistanciaTotal": null
     }
 }
 ```
@@ -1237,7 +1240,7 @@ PrevisaoChegadaOrigem - null
 DataHoraChegouOrigem - null
 PrevisaoChegadaDestino - null
 ViagemFinalizada - false
-
+DistanciaTotal - null
 2 - aceitou:
 
 Etapa - 2
@@ -1250,7 +1253,7 @@ PrevisaoChegadaOrigem - "5 minutos"
 DataHoraChegouOrigem - null
 PrevisaoChegadaDestino - null
 ViagemFinalizada - false
-
+DistanciaTotal - null
 --
 
 3 - chegou origem:
@@ -1265,7 +1268,7 @@ PrevisaoChegadaOrigem - null
 DataHoraChegouOrigem - 15/09/2021 12:05:00
 PrevisaoChegadaDestino - null
 ViagemFinalizada - false
-
+DistanciaTotal - null
 --
 
 4 - Iniciou Viagem:
@@ -1280,7 +1283,7 @@ PrevisaoChegadaOrigem - null
 DataHoraChegouOrigem - null
 PrevisaoChegadaDestino - 15/09/2021 12:05:00
 ViagemFinalizada - false
-
+DistanciaTotal - null
 --
 
 5 - Finalizou:
@@ -1295,6 +1298,7 @@ PrevisaoChegadaOrigem - null
 DataHoraChegouOrigem - null
 PrevisaoChegadaDestino - null
 ViagemFinalizada - true
+"DistanciaTotal": 5.53
 
 Ex. de retorno com erro:
 ## Status: <font color="red">400</font> Bad Request
