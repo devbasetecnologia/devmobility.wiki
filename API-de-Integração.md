@@ -1230,75 +1230,78 @@ Outros exemplos dos possíveis retornos deste método:
 
 1 - localizando motorista:
 
-Etapa - 1
-StatusSolicitacao - "Localizando motorista."
-NomePrestador - null
-Veiculo - null
-Cor - null
-Placa - null
-PrevisaoChegadaOrigem - null
-DataHoraChegouOrigem - null
-PrevisaoChegadaDestino - null
-ViagemFinalizada - false
-DistanciaTotal - null
+Etapa - 1  
+StatusSolicitacao - "Localizando motorista."  
+NomePrestador - null  
+Veiculo - null  
+Cor - null  
+Placa - null  
+PrevisaoChegadaOrigem - null  
+DataHoraChegouOrigem - null  
+PrevisaoChegadaDestino - null  
+ViagemFinalizada - false  
+DistanciaTotal - null  
+--
+
 2 - aceitou:
 
-Etapa - 2
-StatusSolicitacao - "Seu motorista já está a caminho."
-NomePrestador - "João"
-Veiculo - "Celta"
-Cor - "Vermelho"
-Placa - "DNU5060"
-PrevisaoChegadaOrigem - "5 minutos"
-DataHoraChegouOrigem - null
-PrevisaoChegadaDestino - null
-ViagemFinalizada - false
-DistanciaTotal - null
+Etapa - 2  
+StatusSolicitacao - "Seu motorista já está a caminho."  
+NomePrestador - "João"  
+Veiculo - "Celta"  
+Cor - "Vermelho"  
+Placa - "DNU5060"  
+PrevisaoChegadaOrigem - "5 minutos"  
+DataHoraChegouOrigem - null  
+PrevisaoChegadaDestino - null  
+ViagemFinalizada - false  
+DistanciaTotal - null  
 --
 
 3 - chegou origem:
 
-Etapa - 3
-StatusSolicitacao - "O motorista chegou ao local de embarque."
-NomePrestador - "João"
-Veiculo - "Celta"
-Cor - "Vermelho"
-Placa - "DNU5060"
-PrevisaoChegadaOrigem - null
-DataHoraChegouOrigem - 15/09/2021 12:05:00
-PrevisaoChegadaDestino - null
-ViagemFinalizada - false
-DistanciaTotal - null
+Etapa - 3  
+StatusSolicitacao - "O motorista chegou ao local de embarque."  
+NomePrestador - "João"  
+Veiculo - "Celta"  
+Cor - "Vermelho"  
+Placa - "DNU5060"  
+PrevisaoChegadaOrigem - null  
+DataHoraChegouOrigem - 15/09/2021 12:05:00  
+PrevisaoChegadaDestino - null  
+ViagemFinalizada - false  
+DistanciaTotal - null  
 --
 
 4 - Iniciou Viagem:
 
-Etapa - 4
-StatusSolicitacao - "Em viagem."
-NomePrestador - "João"
-Veiculo - "Celta"
-Cor - "Vermelho"
-Placa - "DNU5060"
-PrevisaoChegadaOrigem - null
-DataHoraChegouOrigem - null
-PrevisaoChegadaDestino - 15/09/2021 12:05:00
-ViagemFinalizada - false
-DistanciaTotal - null
+Etapa - 4  
+StatusSolicitacao - "Em viagem."  
+NomePrestador - "João"  
+Veiculo - "Celta"  
+Cor - "Vermelho"  
+Placa - "DNU5060"  
+PrevisaoChegadaOrigem - null  
+DataHoraChegouOrigem - null  
+PrevisaoChegadaDestino - 15/09/2021 12:05:00  
+ViagemFinalizada - false  
+DistanciaTotal - null  
 --
 
 5 - Finalizou:
 
-Etapa - 5
-StatusSolicitacao - "Viagem finalizada"
-NomePrestador - "João"
-Veiculo - "Celta"
-Cor - "Vermelho"
-Placa - "DNU5060"
-PrevisaoChegadaOrigem - null
-DataHoraChegouOrigem - null
-PrevisaoChegadaDestino - null
-ViagemFinalizada - true
-"DistanciaTotal": 5.53
+Etapa - 5  
+StatusSolicitacao - "Viagem finalizada"  
+NomePrestador - "João"  
+Veiculo - "Celta"  
+Cor - "Vermelho"  
+Placa - "DNU5060"  
+PrevisaoChegadaOrigem - null  
+DataHoraChegouOrigem - null  
+PrevisaoChegadaDestino - null  
+ViagemFinalizada - true  
+DistanciaTotal: 5.53  
+--
 
 Ex. de retorno com erro:
 ## Status: <font color="red">400</font> Bad Request
