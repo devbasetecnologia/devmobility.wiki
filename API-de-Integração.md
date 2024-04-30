@@ -10,6 +10,7 @@
 - [**Consultar Forma de Pagamento por ServicoItem**](#consultar-forma-de-pagamento-por-servicoitem)
 - [**Consultar Forma de Pagamento por Serviço e Região**](#consultar-forma-de-pagamento-por-serviço-e-região)
 - [**Consultar Cliente**](#Consultar-Cliente)
+- [**Consultar Prestador**](#Consultar-Prestador)
 - [**Cadastrar Pré-Cliente**](#Cadastrar-Pré-Cliente)
 - [**Excluir Vínculo do Cliente Com a Empresa**](#Excluir-Vínculo-do-Cliente-Com-a-Empresa)
 - [**Status Localização**](#Status-Localização)
@@ -965,6 +966,64 @@ Ex. de retorno com erro:
     }
 }
 ```
+
+# **Consultar Prestador**
+
+URL: [https://webapiexterna-{NOMEAPP}.azurewebsites.net/api/External/Prestador?documento={documento}&telefone={telefone}](https://webapiexterna-NOMEAPP.azurewebsites.net/api/External/Prestador)
+Método: GET
+## Parâmetros
+
+Propriedade	|	Tipo	|	Tamanho	|	Obrigatório	|	Descrição	
+|-----------|:-----------|:-----------|:-----------|:-----------|									
+documento	|	String  |		|	Não 	|	
+telefone        |	String	|		|	Não 	|	
+
+Ex. de consumo:
+
+Header: 
+```
+GET /api/External/Prestador?documento=49492128004 HTTP/1.1
+Host: webapiexterna-cluber2.azurewebsites.net
+Authorization: Basic NCQhVnpMJnA0Wmo1OjVualBlJretc1QyYQ==
+```
+
+Ex. de retorno bem sucedido:
+## Status: <font color="green">201</font> Created
+```
+{
+    "Resultado": {
+        "ok": true,
+        "descricao": "Prestador",
+        "resultado": {
+            "PrestadorID": 311,
+            "PrestadorNome": "Prestador Teste 311",
+            "Documento": "36677705889",
+            "DataCadastro": "2022-01-03T22:56:14.3",
+            "Email": "syldyska2002@hotmail.com",
+            "Status": "Ativo",
+            "Plataforma": "Android",
+            "Genero": "Masculino",
+            "Versao": "b193-v5.1.2",
+            "Saldo": 0.00
+        }
+    }
+}
+```
+
+Ex. de retorno com erro:
+## Status: <font color="red">400</font> Bad Request
+```
+{
+    "Resultado": {
+        "ok": false,
+        "descricao": "Verifique a mensagem de erro.",
+        "resultado": {
+            "codigo": 121,
+            "mensagemErro": "PrestadorID informado não foi encontrado no cadastro."
+        }
+    }
+}
+```
 	
 # **Cadastrar Pré-Cliente**
 
@@ -1455,7 +1514,7 @@ Códigos retornados em caso de erro, identificando o motivo do erro e suas respe
 |<font color="#25396C">**114**</font> |TipoPagamentoID informado não aceito em solicitações feitas via integração.
 |<font color="#25396C">**115**</font> |TipoPagamentoID informado não aceito por solicitação do tipo entrega.
 |<font color="#25396C">**120**</font> |ClienteID não pode ser nulo.
-|<font color="#25396C">**121**</font> |ClienteID informado não foi encontrado no cadastro.
+|<font color="#25396C">**121**</font> |ID informado não foi encontrado no cadastro.
 |<font color="#25396C">**122**</font> |ID informado não está vinculado à empresa.
 |<font color="#25396C">**123**</font> |ClienteID informado é diferente do cadastro de integração.
 |<font color="#25396C">**124**</font> |ServicoItemID informado é do tipo conveniado, e não está vinculado ao cliente / empresa.
