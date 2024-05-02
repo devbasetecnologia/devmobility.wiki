@@ -20,7 +20,7 @@ Menu > Financeiro > Config. Mov. Financeiras
 - Campo "**Data Agendamento**" é incluído a data que será executada a operação. 
 - Campo "**Hora**" é incluído a hora que será realizado a operação, vale ressaltar que somente hora fechada (13, 16 etc), caso configurado 13hrs, a operação será executado entre 13hrs e 14hrs, NÃO é executado de imediato.
 
-![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/50dfdc98-8602-4871-a61a-41702cdb3898)
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/c2fc2a69-3148-4002-92f6-747bcfc29ef3)
 
 
 ***Recorrente***: Nesta opção é possível programar para que seja realizado periodicamente um Débito ou Crédito no Saldo dos Clientes/Motorista. 
