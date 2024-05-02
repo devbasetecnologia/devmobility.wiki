@@ -15,6 +15,9 @@ Menu > Financeiro > Config. Mov. Financeiras
 - ***Exemplo***: Caso realizado uma operação de "**Débito**", após a execução, será Retirado um valor do Saldo do Cliente/Motorista. Caso realizado uma operação de "**Crédito**", após a execução, será Adicionado um valor do Saldo do Cliente/Motorista.
 
 3- **Tipo de Movimentação:**  Defina nesse campo se a movimentação será "Única" ou "Recorrente".  
+- ***Única***: É realizado a operação apenas uma vez na data e hora que agendar, dessa forma será realizado o Débito ou Crédito do valor incluído. Campo "**Data Agendamento**"
+
+- ***Recorrente***: Nesta opção é possível programar para que seja realizado periodicamente um Débito ou Crédito no Saldo dos Clientes/Motorista, 
 
 4- **Valor:** Defina aqui o valor dessa movimentação.  
 
