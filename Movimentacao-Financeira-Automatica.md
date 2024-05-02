@@ -25,8 +25,10 @@ Menu > Financeiro > Config. Mov. Financeiras
 
 ***Recorrente***: Nesta opção é possível programar para que seja realizado periodicamente um Débito ou Crédito no Saldo dos Clientes/Motorista. 
 - Campo "**Tipo Intervalo**" é possível definir se deseja realizar em "Dias", "Semanas" ou "Meses". 
-- Campo "**Intervalo**" é possivel configurar o intervalo de tempo que será aplicado o Débito ou Crédito do valor, o intervalo irá ser considerado com base no campo "Tipo Intervalo" se definir "Dias" o intervalo será em dias, se definir "Semanas" o intervalo será em semana e se definir "Meses" o intervalo será em mês. 
-- Campo "**Dia da Semana / Dia do Mês**"
+- Campo "**Intervalo**" é possivel configurar o intervalo de tempo que será aplicado o Débito ou Crédito do valor, o intervalo irá ser considerado com base no campo "Tipo Intervalo" se definir "Dias" o intervalo será em dias, se definir "Semanas" o intervalo será em semana e se definir "Meses" o intervalo será em mês.
+- Campo "**Dia da Semana / Dia do Mês**" presente somente caso a configuração de Tipo Intervalo for de "Semanas" ou "Meses", neste campo é possível definir o dia da Semana ou do Mês que será aplicado. Caso configurado como "Semanas" e definido como 3, será considerado Terça-Feira. Caso configurado como "Mês" e definido como 16, será considerado dia 16 do mês.
+- Campo "**Quantidade" neste campo define quantas vezes será realizado a operação, caso definido 10, será gerado 10 movimentações a serem executadas nas datas correspondentes a configuração.
+- Campo "**Hora**" é incluído a hora que será realizado a operação, vale ressaltar que somente hora fechada (13, 16 etc), caso configurado 13hrs, a operação será executado entre 13hrs e 14hrs, NÃO é executado de imediato.
 
 4- **Valor:** Defina aqui o valor dessa movimentação.  
 
