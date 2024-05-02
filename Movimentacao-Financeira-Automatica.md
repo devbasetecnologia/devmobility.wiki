@@ -17,6 +17,9 @@ Menu > Financeiro > Config. Mov. Financeiras
 3- **Tipo de Movimentação:**  Defina nesse campo se a movimentação será "Única" ou "Recorrente".  
 - ***Única***: É realizado a operação apenas uma vez na data e hora que agendar, dessa forma será realizado o Débito ou Crédito do valor incluído. Campo "**Data Agendamento**" é incluído a data que será executada a operação. Campo "**Hora**" é incluído a hora que será realizado a operação, vale ressaltar que somente hora fechada (13, 16 etc), caso configurado 13hrs, a operação será executado entre 13hrs e 14hrs, NÃO é executado de imediato.
 
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/50dfdc98-8602-4871-a61a-41702cdb3898)
+
+
 - ***Recorrente***: Nesta opção é possível programar para que seja realizado periodicamente um Débito ou Crédito no Saldo dos Clientes/Motorista, 
 
 4- **Valor:** Defina aqui o valor dessa movimentação.  
