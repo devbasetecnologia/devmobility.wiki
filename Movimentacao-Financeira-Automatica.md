@@ -11,7 +11,7 @@ Menu > Financeiro > Config. Mov. Financeiras
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/c609df9f-a855-49f9-ac10-e9e8977df11d)
   
 
-2- **Operação:**  Defina nesse campo se será um Débito ou Crédito.  
+2- **Operação:**  Defina nesse campo se será um Débito (Retirada de Saldo) ou Crédito (Adição de Saldo).  
 
 3- **Tipo de Movimentação:**  Defina nesse campo se a movimentação será "Única" ou "Recorrente".  
 
