@@ -12,6 +12,7 @@ Menu > Financeiro > Config. Mov. Financeiras
   
 
 2- **Operação:**  Defina nesse campo se será um Débito (Retirada de Saldo) ou Crédito (Adição de Saldo).  
+***Exemplo***: Caso realizado uma operação de **Débito**, após a execução, será Retirado um valor do Saldo do Cliente/Motorista. Caso realizado uma operação de **Crédito**, após a execução, será Adicionado um valor do Saldo do Cliente/Motorista.
 
 3- **Tipo de Movimentação:**  Defina nesse campo se a movimentação será "Única" ou "Recorrente".  
 
