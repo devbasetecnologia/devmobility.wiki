@@ -37,6 +37,7 @@ Outra forma de alterar o status é quando cartão já ter falhado alguma vez "po
 Uma outra situação que pode ocorre com o status do cartão de crédito, é no momento que o cliente cadastrar, o status inicial do cartão pode ser diferente, dependendo de ter sido aprovado automaticamente quando foi cadastrado, ou se foi enviado para o processo de análise, que precisa ser aprovado manualmente por um Administrador, no Menu Cartões em Aprovação.
 
 Caso seja aprovado Automaticamente, o cartão de crédito já começa com o status " 1ª Chance ".
+
 Se ele for enviado para processo de análise, ao ser aprovado começa com o status " Cadastrado ".
 
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/d3575413-9134-416e-b648-16198b479c74)
