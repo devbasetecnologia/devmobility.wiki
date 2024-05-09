@@ -35,6 +35,7 @@ No menu 'Clientes > Listar' dentro de cada perfil de cliente é possível verifi
 Outra forma de alterar o status é quando cartão já ter falhado alguma vez "por exemplo, está com status 1ª Chance", caso seja usado novamente e o pagamento for autorizado, o sistema retorna o status dele para "Cadastrado"
 
 Uma outra situação que pode ocorre com o status do cartão de crédito, é no momento que o cliente cadastrar, o status inicial do cartão pode ser diferente, dependendo de ter sido aprovado automaticamente quando foi cadastrado, ou se foi enviado para o processo de análise, que precisa ser aprovado manualmente por um Administrador, no Menu Cartões em Aprovação.
+
 Caso seja aprovado Automaticamente, o cartão de crédito já começa com o status " 1ª Chance ".
 Se ele for enviado para processo de análise, ao ser aprovado começa com o status " Cadastrado ".
 
