@@ -8,6 +8,7 @@ Para acessar a tela de cadastrar ou alterar um perfil é através do Menu "Confi
 
 Abaixo segue a lista de telas possíveis que um adm. Empresa pode ter acesso:  
 - Acompanhar Solicitações Agendadas
+- Cadastrar Clientes
 - Cliente Padrão Empresa
 - Clientes Importação de Clientes
 - Clientes Listar
