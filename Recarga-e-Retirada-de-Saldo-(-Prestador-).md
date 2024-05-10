@@ -14,7 +14,7 @@ No menu do prestador, é necessário tocar na opção **Financeiro** como demons
 
 <img src="./.attachments/image-3d7d9100-58c9-4363-b0dd-094fe90ecc94.png" width="240">
 
-Na tela que irá abrir, o prestador dever clicar em **Adcionar Saldo**  
+Na tela que irá abrir, o prestador dever clicar em **Adicionar Saldo**  
 
 <img src="./.attachments/image-f445b2cd-e927-4c80-9665-096cb61ccd8c.png" width="240">  
 
