@@ -1,11 +1,11 @@
 
-Para utilizar o gateway de pagamento Pagar.me será necessário criar um conta com eles pelo link abaixo:
+Para utilizar o Gateway de pagamento Pagar.me, será necessário criar um conta com eles pelo link abaixo:
 
 
 https://indicacao.pagar.me/?partner=001Dn00000k5736IAA&platform=Devbase&logopartner=https://i.imgur.com/5c00z3P.jpg
 
 
-Pode fazer o cadastro nesse link, aí eles vão entrar em contato com você pra negociar as taxas.
+Faça o cadastro utilizando esse link, que a equipe da Pagar.me entrará em contato com você pra negociar as taxas.
 
 
 As taxas terão que ser negociadas direto com eles.
