@@ -1,7 +1,7 @@
-.
+Para criar uma conta de API de mapa no HERE, acesse o link abaixo: 
 
-
-URL: https://developer.here.com
+URL:   
+https://platform.here.com/sign-up  
 
 Preencha os campos com os seus dados: (Obs: lembre se de armazenar os dados de e-mail e password utilizados para a criação da conta)
 
