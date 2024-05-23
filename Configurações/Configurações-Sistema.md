@@ -35,7 +35,7 @@ Obs: Para um envio de e-mails massivo indicamos a contratação da plataforma tr
 
 3- **E-mail Financeiro:** (legado - sem utilidade);
 
-4- **Tentativas Solicitação:** Quantidade de vezes em que o Serviço de envio de chamadas tenta enviar a solicitação para os prestador, a quantidade que configurar neste campo representa quantos motoristas o sistema deve chamar até atingir o status "Excedeu Tentativas".
+4- **Tentativas Solicitação:** Quantidade de vezes em que o Serviço de envio de solicitações chama um (ou mais) prestador(es), a quantidade que configurar neste campo representa quantos motoristas o sistema deve chamar até atingir o status "Excedeu Tentativas".
 
 5- **Timeout Aceite Solicitação:** Tempo (em segundos) em que a solicitação aguarda uma resposta (se aceita ou rejeita) do prestador. Depois deste período, a solicitação é enviada para outro. OBS: NUNCA DEIXE ESTE CAMPO COM VALOR ABAIXO DE 15 SEGUNDOS;
 
