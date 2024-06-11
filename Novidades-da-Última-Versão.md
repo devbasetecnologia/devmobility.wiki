@@ -8,8 +8,11 @@
 - [**-Versão 6.0.***](#-versão-60)
 - [**-Versão 5.3.***](#-versão-53)
 
+# **-Versão 7.5.***  
+- Integração com a Seguradora IZA (Prevista até final de Junho/2024) 
 
-# **-Versão 7.4.***  
+
+# **-Versão 7.4.13**  
 
 **Atenção:**  
 **Algumas funções abaixo apenas funcionarão após os apps estarem atualizados com a última versão na loja.**    
@@ -20,7 +23,6 @@ A atualização dos apps está prevista para as próximas semanas (sem data defi
 ### **Novidades nesta versão - App prestador, App cliente e Painel Web:**  
 
 - Correções gerais e Melhorias de performance;  
-- Adicionada a Tela de "Movimentação Financeira Automática", para clientes e Prestadores;    
 - Incluir dados bancários do prestador na tela de acerto  
 - Incluir confirmação de exclusão na aprovação de cartão de crédito para evitar erros  
 - Incluir telefone do cliente ao exportar solicitações na tela de "solicitações > viagem > todas"  
@@ -28,6 +30,9 @@ A atualização dos apps está prevista para as próximas semanas (sem data defi
 - Incluir coluna de ADM que criou a solicitação no relatório do menu empresas  
 - Integração com a Seguradora IZA (Prevista até final de Junho/2024)  
 
+# **-Versão 7.4.9**
+
+- Adicionada a Tela de "Movimentação Financeira Automática", para clientes e Prestadores;  
 
 # **-Versão 7.4.0***  
 
