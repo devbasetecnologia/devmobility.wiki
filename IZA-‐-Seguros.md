@@ -17,4 +17,8 @@ _Disponível para transporte via aplicativo de 2 e 4 rodas._
 _Proteção atrelada ao motorista._  
 
 **Para mais informações, acesse o site abaixo e faça um orçamento:**  
-https://iza.com.vc/
+https://iza.com.vc/  
+
+
+Informações importantes:
+- prestador precisa ter data de nascimento cadastrada no cadastro dele
