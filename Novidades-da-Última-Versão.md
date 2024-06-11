@@ -30,7 +30,7 @@ Sugerimos verificar se já estão disponíveis na loja antes de configurar/utili
 
 # **-Versão 7.4.9**
 
-- Adicionada a Tela de "Movimentação Financeira Automática", para clientes e Prestadores;  
+- Adicionada a Tela de "Movimentação Financeira Automática", para clientes e Prestadores ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Movimentacao-Financeira-Automatica));  
 
 # **-Versão 7.4.***  
 
