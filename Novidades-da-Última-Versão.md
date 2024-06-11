@@ -19,7 +19,8 @@ A atualização dos apps está prevista para as próximas semanas (sem data defi
 
 ### **Novidades nesta versão - App prestador, App cliente e Painel Web:**  
 
-- tabela de configuração de regras  
+- Correções gerais e Melhorias de performance;  
+- Adicionada a Tela de "Movimentação Financeira Automática", para clientes e Prestadores;    
 - Incluir dados bancários do prestador na tela de acerto  
 - Incluir confirmação de exclusão na aprovação de cartão de crédito para evitar erros  
 - Incluir telefone do cliente ao exportar solicitações na tela de "solicitações > viagem > todas"  
