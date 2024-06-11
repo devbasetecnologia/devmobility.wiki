@@ -21,12 +21,11 @@ Sugerimos verificar se já estão disponíveis na loja antes de configurar/utili
 ### **Novidades nesta versão - App prestador, App cliente e Painel Web:**  
 
 - Correções gerais e Melhorias de performance;  
-- Incluir dados bancários do prestador na tela de acerto  
-- Incluir confirmação de exclusão na aprovação de cartão de crédito para evitar erros  
-- Incluir telefone do cliente ao exportar solicitações na tela de "solicitações > viagem > todas"  
-- Análise de rotas pelo ADM de empresas  
-- Incluir coluna de ADM que criou a solicitação no relatório do menu empresas  
-- Integração com a Seguradora IZA (Prevista até final de Junho/2024)  
+- Adicionado campo de "Dados bancários do prestador" na tela de acerto;    
+- Adicionado uma "confirmação de exclusão" na hora de excluir um cartão de cliente, para maior segurança (tela de aprovação de cartão de crédito);    
+- Incluído campo "Telefone do cliente" ao exportar lista de solicitações (tela de "solicitações > viagem > todas");  
+- Incluído botão de "Análise de rotas" para Administradores de Empresas (dentro do detalhamento da solicitação);    
+- Adicionado coluna "ADM" no relatório do menu empresa, para mostrar o administrador que criou a solicitação;  
 
 # **-Versão 7.4.9**
 
