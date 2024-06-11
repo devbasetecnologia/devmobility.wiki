@@ -13,7 +13,8 @@ Feita para quem quer resolver tudo de forma rápida e prática, a IZA tem prote�
 
 - Seguro Acidente Motorista e Passageiro da IZA  
 _Protege quem está dirigindo e, também, quem está sendo transportado_  
-Disponível para transporte via aplicativo de 2 e 4 rodas. Proteção atrelada ao motorista.  
+_Disponível para transporte via aplicativo de 2 e 4 rodas._  
+_Proteção atrelada ao motorista._  
 
 **Para mais informações, acesse o site abaixo e faça um orçamento:**  
 https://iza.com.vc/
