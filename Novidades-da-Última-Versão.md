@@ -1,4 +1,5 @@
 - [**-Versão 7.4.***](#-versão-74)
+- [**-Versão 7.4.0***](#-versão-740)
 - [**-Versão 7.3.***](#-versão-73)
 - [**-Versão 7.2.***](#-versão-72)
 - [**-Versão 7.1.***](#-versão-71)
@@ -7,14 +8,27 @@
 - [**-Versão 6.0.***](#-versão-60)
 - [**-Versão 5.3.***](#-versão-53)
 
+
 # **-Versão 7.4.***  
-(previsto para dia 21/02/24)  
 
 **Atenção:**  
 **Algumas funções abaixo apenas funcionarão após os apps estarem atualizados com a última versão na loja.**    
 Os apps precisam estar com a **versão 7.4 em diante**. Tanto passageiro, como também prestador.   
 Sugerimos verificar se já estão disponíveis na loja antes de configurar/utilizar essas novas funções.  
 A atualização dos apps está prevista para as próximas semanas (sem data definida), agradecemos a compreensão.  
+
+### **Novidades nesta versão - App prestador, App cliente e Painel Web:**  
+
+- tabela de configuração de regras  
+- Incluir dados bancários do prestador na tela de acerto  
+- Incluir confirmação de exclusão na aprovação de cartão de crédito para evitar erros  
+- Incluir telefone do cliente ao exportar solicitações na tela de "solicitações > viagem > todas"  
+- Análise de rotas pelo ADM de empresas  
+- Incluir coluna de ADM que criou a solicitação no relatório do menu empresas  
+- Integração com a Seguradora IZA (Prevista até final de Junho/2024)  
+
+
+# **-Versão 7.4.0***  
 
 ### **Novidades nesta versão - App prestador, App cliente e Painel Web:**  
 
