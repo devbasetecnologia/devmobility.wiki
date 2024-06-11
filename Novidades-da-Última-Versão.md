@@ -24,7 +24,7 @@ Sugerimos verificar se já estão disponíveis na loja antes de configurar/utili
 - Adicionado campo de "Dados bancários do prestador" na tela de acerto;    
 - Adicionado uma "Confirmação" quando o adm tentar Rejeitar um cartão de um cliente, para maior segurança (tela de Aprovação de Cartão de crédito) ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Cart%C3%B5es-em-Aprova%C3%A7%C3%A3o));      
 - Incluído campo "Telefone do cliente" ao exportar lista de solicitações (tela de "solicitações > viagem > todas");  
-- Incluído botão de "Análise de rotas" para Administradores de Empresas (dentro do detalhamento da solicitação);    
+- Incluído botão de "Analisar rota no mapa" (dentro do detalhamento da solicitação) para Administradores de EMPRESAS (conforme já presente para o admin da plataforma);    
 - Adicionado coluna "ADM" no relatório do menu empresa, para mostrar o administrador que criou a solicitação;  
 
 # **-Versão 7.4.9**
