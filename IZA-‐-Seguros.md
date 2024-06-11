@@ -22,3 +22,4 @@ https://iza.com.vc/
 
 Informações importantes:
 - prestador precisa ter data de nascimento cadastrada no cadastro dele
+- regra de cancelamento até no máximo 5 minutos (não mais)  
