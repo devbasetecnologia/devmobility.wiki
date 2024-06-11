@@ -22,7 +22,7 @@ Sugerimos verificar se já estão disponíveis na loja antes de configurar/utili
 
 - Correções gerais e Melhorias de performance;  
 - Adicionado campo de "Dados bancários do prestador" na tela de acerto;    
-- Adicionado uma "confirmação de exclusão" na hora de excluir um cartão de cliente, para maior segurança (tela de aprovação de cartão de crédito);    
+- Adicionado uma "Confirmação" quando o adm tentar Rejeitar um cartão de um cliente, para maior segurança (tela de Aprovação de Cartão de crédito) ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Cart%C3%B5es-em-Aprova%C3%A7%C3%A3o));      
 - Incluído campo "Telefone do cliente" ao exportar lista de solicitações (tela de "solicitações > viagem > todas");  
 - Incluído botão de "Análise de rotas" para Administradores de Empresas (dentro do detalhamento da solicitação);    
 - Adicionado coluna "ADM" no relatório do menu empresa, para mostrar o administrador que criou a solicitação;  
