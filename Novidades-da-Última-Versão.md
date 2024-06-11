@@ -34,7 +34,7 @@ A atualização dos apps está prevista para as próximas semanas (sem data defi
 
 - Adicionada a Tela de "Movimentação Financeira Automática", para clientes e Prestadores;  
 
-# **-Versão 7.4.0***  
+# **-Versão 7.4.***  
 
 ### **Novidades nesta versão - App prestador, App cliente e Painel Web:**  
 
