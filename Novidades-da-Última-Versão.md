@@ -11,14 +11,12 @@
 # **-Versão 7.5.***  
 - Integração com a Seguradora IZA (Prevista até final de Junho/2024) 
 
-
 # **-Versão 7.4.13**  
 
 **Atenção:**  
 **Algumas funções abaixo apenas funcionarão após os apps estarem atualizados com a última versão na loja.**    
-Os apps precisam estar com a **versão 7.4 em diante**. Tanto passageiro, como também prestador.   
-Sugerimos verificar se já estão disponíveis na loja antes de configurar/utilizar essas novas funções.  
-A atualização dos apps está prevista para as próximas semanas (sem data definida), agradecemos a compreensão.  
+Os apps precisam estar com a **versão 7.4.13 em diante**. Tanto passageiro, como também prestador.   
+Sugerimos verificar se já estão disponíveis na loja antes de configurar/utilizar essas novas funções.    
 
 ### **Novidades nesta versão - App prestador, App cliente e Painel Web:**  
 
