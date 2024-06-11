@@ -13,7 +13,7 @@ Feita para quem quer resolver tudo de forma rápida e prática, a IZA tem prote�
 
 - Seguro Acidente Motorista e Passageiro da IZA  
 _Protege quem está dirigindo e, também, quem está sendo transportado_  
-_Disponível para transporte via aplicativo de 2 e 4 rodas._  
+_Disponível para transporte via aplicativo de 4 rodas (somente corridas do tipo "Viagem", solicitação do tipo "entrega" NÃO está contemplado no seguro)._  
 _Proteção atrelada ao motorista._  
 
 **Para mais informações, acesse o site abaixo e faça um orçamento:**  
@@ -24,3 +24,7 @@ Informações importantes:
 - prestador precisa ter data de nascimento cadastrada no cadastro dele
 - regra de cancelamento até no máximo 5 minutos (não mais)  
 - fica registrado o log da solicitação (integração iza)
+- a geolocalização do prestador fica sendo enviada a cada 1 minuto durante a solicitação para registro da IZA.  
+- Importante LER e aceitar os termos e condições que constam na tela de config>sys, antes de ativar a funcionalidade. 
+- Caso a corrida for maçaneta em plataforma que tem seguradora configurada, é muito importante orientar o prestador a informar os dados correto do cliente ao criar a solicitação (Nome e Telefone). Corridas feita via painel web pelo adm TAMBÉM precisam que esses dados sejam informados. OBS.: Nunca utilizar o CLIENTE PADRÃO para corridas com seguro.  
+- Em caso de sinistro, entre em contato com a Devbase.
