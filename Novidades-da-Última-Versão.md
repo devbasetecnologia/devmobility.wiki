@@ -10,7 +10,8 @@
 
 # **-Versão 7.5.***  
 - Integração com a Seguradora IZA (Prevista até final de Junho/2024)  
-**Atenção: A integração com a IZA somente irá funcionar na versão do APP 7.5 em diante. Prevista para final de Junho/2024.**  
+**Atenção: A integração com a IZA somente irá funcionar na versão do APP 7.5 em diante.**  
+**Prevista para final de Junho/2024.**  
 Sugerimos verificar se já estão disponíveis na loja antes de utilizar essa nova função.
 
 # **-Versão 7.4.13**  
