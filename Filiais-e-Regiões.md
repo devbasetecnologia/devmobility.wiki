@@ -9,7 +9,7 @@ Se preferir, [clique aqui para ver um video sobre FILIAIS](https://youtu.be/7NOz
 
 # **Filiais e Regiões**
 
-O sistema permite a configuração de uma ou várias filiais e regiões, possibilitando delegar a administração de uma determinada região para uma pessoa ou grupo, que terá seu papel restrito aos dados daquela filial ou região. A configurações de inúmeras regiões por sua vez, permite a configuração de uma tabela de preços e condições para cada cidade.
+O sistema permite a configuração de uma ou várias filiais e regiões, possibilitando delegar a administração de uma determinada região para uma pessoa ou grupo, que terá seu papel restrito aos dados daquela filial ou região. A configurações de inúmeras regiões por sua vez, permite a configuração de uma tabela de preços e condições para cada REGIÃO, ou seja, será considerado os preços para cada cidade que fizer parte dessa REGIÃO.
 
 ## **Filial**
 
