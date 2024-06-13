@@ -5,7 +5,7 @@ Abaixo segue orientação SOMENTE para clientes que utilizam, ou desejam utiliza
 # **Introdução**  
 
 Para oferecer soluções ainda mais inovadoras para sua empresa, fizemos uma integração com a IZA Seguros.   
-Agora, você pode contratar Seguro Acidente Pessoal para seus colaboradores e prestadores de forma rápida e simples.  
+Agora, você pode contratar Seguro Acidente Pessoal para seus colaboradores e prestadores de forma integrada, rápida e simples.  
 
 **Quem é a IZA Seguros?**  
 A IZA é uma seguradora digital premiada, aprovada pela SUSEP e que oferece proteções personalizadas, diferenciadas e acessíveis.
@@ -16,16 +16,17 @@ _Protege quem está dirigindo e, também, quem está sendo transportado_
 _Disponível para transporte via aplicativo de 4 rodas (somente corridas do tipo "Viagem", solicitação do tipo "entrega" NÃO está contemplado no seguro)._  
 _Proteção atrelada ao motorista._  
 
-**Para mais informações, acesse o site abaixo e faça um orçamento:**  
+**Para mais informações, acesse o site abaixo e clique em "Quero uma cotação":**  
 - **https://seguro.iza.com.vc/devbase**  
 
 
 
 Informações importantes:
-- prestador precisa ter data de nascimento cadastrada no cadastro dele
-- regra de cancelamento até no máximo 5 minutos (não mais)  
-- fica registrado o log da solicitação (integração iza)
-- a geolocalização do prestador fica sendo enviada a cada 1 minuto durante a solicitação para registro da IZA.  
-- Importante LER e aceitar os termos e condições que constam na tela de config>sys, antes de ativar a funcionalidade. 
-- Caso a corrida for maçaneta em plataforma que tem seguradora configurada, é muito importante orientar o prestador a informar os dados correto do cliente ao criar a solicitação (Nome e Telefone). Corridas feita via painel web pelo adm TAMBÉM precisam que esses dados sejam informados. OBS.: Nunca utilizar o CLIENTE PADRÃO para corridas com seguro.  
+- O prestador precisa ter data de nascimento cadastrada no cadastro dele;  
+- Caso utilize a regra de cancelamento (taxa do cliente) precisa ser até o máximo 5 minutos (não mais), pois após isso o seguro já será contabilizado;  
+- Dentro do detalhamento da solicitação, ficará registrado o log referente a integração com a IZA (caso tenha contabilizado);  
+- A geolocalização do prestador fica sendo enviada a cada 1 minuto durante a solicitação para registro da IZA;    
+- Importante LER e Aceitar os termos e condições que constam na tela de "Configurações > Sistema", antes de ativar a funcionalidade; 
+- Caso a corrida for maçaneta em plataforma que tem seguradora configurada, é muito importante orientar o prestador a informar os dados correto do cliente ao criar a solicitação (Nome e Telefone). Corridas feitas via painel web pelo admin, TAMBÉM precisam que esses dados sejam informados;  
+- **OBS.: Nunca utilizar o CLIENTE PADRÃO para corridas com seguro;**    
 - Em caso de sinistro, entre em contato com a Devbase.
