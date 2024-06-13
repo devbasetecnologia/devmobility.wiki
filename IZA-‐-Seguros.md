@@ -21,7 +21,7 @@ _Proteção atrelada ao motorista._
 
 
 
-Informações importantes:
+## Informações importantes:
 - O prestador precisa ter data de nascimento cadastrada no cadastro dele;  
 - Caso utilize a regra de cancelamento (taxa do cliente) precisa ser até o máximo 5 minutos (não mais), pois após isso o seguro já será contabilizado;  
 - Dentro do detalhamento da solicitação, ficará registrado o log referente a integração com a IZA (caso tenha contabilizado);  
