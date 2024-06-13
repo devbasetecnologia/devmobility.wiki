@@ -17,7 +17,8 @@ _Disponível para transporte via aplicativo de 4 rodas (somente corridas do tipo
 _Proteção atrelada ao motorista._  
 
 **Para mais informações, acesse o site abaixo e faça um orçamento:**  
-https://iza.com.vc/  
+- **https://seguro.iza.com.vc/devbase**  
+
 
 
 Informações importantes:
