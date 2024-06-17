@@ -15,11 +15,15 @@ O número "DUNS" pode ser obtido através da Apple ou pelo representante CIAL Du
 A CIAL Dun & Bradstreet possui um acordo global com a Apple.  
 
 Para fazer a sua solicitação, por gentileza acesse o site:  
-
 https://developer.apple.com/pt/support/D-U-N-S/  
 
-Segue abaixo um link desse representante "CIAL Dun & Bradstreet":  
+Para entrar em contato com o suporte Apple, por favor acesse o link:  
+https://developer.apple.com/contact/phone/
 
+Segue também vídeo tutorial, para maiores informações:   
+https://video.drift.com/v/abCaXWgfrxw/ 
+
+Em todo caso, abaixo um link desse representante "CIAL Dun & Bradstreet", se precisar de mais informações:  
 https://www.cialdnb.com/pt-br/numero-d-u-n-s/
 
 ## Verificar o DUNS direto pela loja Apple.
