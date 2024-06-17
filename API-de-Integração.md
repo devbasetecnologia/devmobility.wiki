@@ -184,7 +184,7 @@ Latitude	|	Texto	|	20	|	Não	|	Latitude do endereço. ¹
 Longitude	|	Texto	|	20	|	Não	|	Longitude do endereço. ¹	
 EnderecoOrigem	|	Texto	|	300	|	Sim	|		
 ListaDestinoCidade	|	List\<EnderecoDestino\>	|		|	Sim	|	Lista de destinos. Obrigatória a informação de ao menos 1 destino.	
-TipoPagamentoID	|	Inteiro	|		|	Não	|	ID do tipo de pagamento. Somente para tipos de pagamento de Entrega. Caso o tipo de pagamento não seja para entrega, será retornado um erro.	
+TipoPagamentoID	|	Inteiro	|		|	Não	|	ID do tipo de pagamento. Somente para tipos de pagamento de Entrega. Caso o tipo de pagamento não seja para entrega não esteja vinculado no serviço por região, será retornado um erro.	
 
 
 ¹ Se latitude/longitude não forem informadas, serão definidas automaticamente com base nas informações do endereço.									
