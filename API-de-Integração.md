@@ -183,6 +183,7 @@ Latitude	|	Texto	|	20	|	Não	|	Latitude do endereço. ¹
 Longitude	|	Texto	|	20	|	Não	|	Longitude do endereço. ¹	
 EnderecoOrigem	|	Texto	|	300	|	Sim	|		
 ListaDestinoCidade	|	List\<EnderecoDestino\>	|		|	Sim	|	Lista de destinos. Obrigatória a informação de ao menos 1 destino.	
+TipoPagamentoID	|	Inteiro	|		|	Não	|	ID do tipo de pagamento.	
 
 
 ¹ Se latitude/longitude não forem informadas, serão definidas automaticamente com base nas informações do endereço.									
