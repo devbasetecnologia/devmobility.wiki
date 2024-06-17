@@ -12,7 +12,13 @@ Clientes que possuem uma conta de desenvolvedor do tipo EMPRESARIAL da Apple já
 
 ## Como obter o DUNS
 O número "DUNS" pode ser obtido através da Apple ou pelo representante CIAL Dun & Bradstreet no Brasil.  
-Segue abaixo um link desse representante "CIAL Dun & Bradstreet":
+A CIAL Dun & Bradstreet possui um acordo global com a Apple.  
+
+Para fazer a sua solicitação, por gentileza acesse o site:  
+
+https://developer.apple.com/pt/support/D-U-N-S/  
+
+Segue abaixo um link desse representante "CIAL Dun & Bradstreet":  
 
 https://www.cialdnb.com/pt-br/numero-d-u-n-s/
 
