@@ -145,5 +145,3 @@
 * **APP Prestador**       
 [Pagamento com saldo parcial Prestador](https://github.com/devbasetecnologia/devmobility/wiki/Pagamento-com-saldo-parcial-Prestador)
 
-
-[EM DESENVOLVIMENTO - SEM PREVISÃO](https://github.com/devbasetecnologia/devmobility/wiki/EM-DESENVOLVIMENTO-(-SEM-PREVIS%C3%83O-)) 
