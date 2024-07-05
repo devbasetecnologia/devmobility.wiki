@@ -34,8 +34,8 @@ Por outro lado, solicitações de melhorias vão além das personalizações pos
 
 Vamos a exemplos do próprio DevMobility:  
 
-    Customização possível: Criar um Serviço (categoria) para transporte de Pets. Isso é possível através de parametrizações do sistema.
-    Solicitação de Melhoria: Recalcular o valor de retirada (ou coleta) do cliente quando o motorista mais próximo está mais longe do que uma certa distância definida e exibir para o cliente que o valor da viagem será alterado por conta da distância do prestador que o está atendendo. Isso hoje não é possível personalizar dentro do DevMobility, pois se trata de um comportamento do sistema. Neste caso, é considerado uma melhoria.  
+-Customização possível: Criar um Serviço (categoria) para transporte de Pets. Isso é possível através de parametrizações do sistema.  
+-Solicitação de Melhoria: Recalcular o valor de retirada (ou coleta) do cliente quando o motorista mais próximo está mais longe do que uma certa distância definida e exibir para o cliente que o valor da viagem será alterado por conta da distância do prestador que o está atendendo. Isso hoje não é possível personalizar dentro do DevMobility, pois se trata de um comportamento do sistema. Neste caso, é considerado uma melhoria.  
 
 Entendendo que toda sugestão de melhoria do produto é importante e deve ser analisada cuidadosamente, nós disponibilizamos uma abertura no canal de suporte para sugestões, onde o cliente DevBase pode enviar novas ideias para contribuir com o nosso produto. Essas ideias são analisadas pelo nosso setor de desenvolvimento, levando em consideração o impacto que a alteração trará para todos os clientes da base, o comportamento de mercado, entre outros fatores impactantes ao sistema.  
 
