@@ -16,10 +16,11 @@ _Protege quem está dirigindo e, também, quem está sendo transportado_
 _Disponível para transporte via aplicativo de 4 rodas (somente corridas do tipo "Viagem", solicitação do tipo "entrega" NÃO está contemplado no seguro)._  
 _Proteção atrelada ao motorista._  
 
-**Para mais informações, acesse o site abaixo e clique em "Quero uma cotação":**  
+**Para mais informações e verificar valores, acesse o site abaixo e clique em "Quero uma cotação":**  
 - **https://seguro.iza.com.vc/devbase**  
 
-
+**Após contratação o que fazer ?**
+- Após realizar a contratação com a Seguradora IZA, ela irá enviar para a DevBase as credenciais para configurar em sua plataforma, porém antes da ativação será verificado pela equipe de desenvolvimento se em sua plataforma os prestadores estão APTOS a ter a Seguradora Ativa (conforme presente em "Informações Importantes") e caso necessário, será passado via CHAT os possíveis procedimentos a ser realizado para inclusão das informações faltando nos cadastros.
 
 ## Informações importantes:
 - O prestador precisa ter data de nascimento cadastrada no cadastro dele;  
