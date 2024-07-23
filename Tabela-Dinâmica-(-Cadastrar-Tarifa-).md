@@ -177,9 +177,9 @@ A imagem abaixo, representa um modelo de exemplo simples, para servir de ponto i
 
 As explicações de cada campo encontram-se mais acima, nesta mesma página.
 
-A quantidade de Solicitações Base está definida como "zero", pois assim o sistema tomará como base os valores informados na tabela abaixo, ou seja, nesse caso a partir de 5 solicitações, o sistema aplicará o fator "1,10" em cima dos valores das próximas corridas que ocorrerem nessa região informada (conforme definido no Raio de Verificação).
+A quantidade de Solicitações Base está definida como "zero", pois assim o sistema tomará como base os valores informados na tabela abaixo, ou seja, nesse caso a partir de 3 solicitações, o sistema aplicará o fator "1,10" em cima dos valores das próximas corridas que ocorrerem nessa região informada (conforme definido no Raio de Verificação).
 
-A partir de 7 solicitações, o fator será "1,30". E assim por diante conforme informado na tabela.
+A partir de 6 solicitações, o fator será "1,20". E assim por diante conforme informado na tabela.
   
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/1c5a5e5a-85d5-482d-b68f-db8928a4bf9c)
 
