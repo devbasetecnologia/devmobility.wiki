@@ -1,6 +1,6 @@
 **ATENÇÃO:**  
 Abaixo segue orientação SOMENTE para clientes que utilizam, ou desejam utilizar, a integração com a Seguradora IZA.  
-(Função prevista para até final de Junho/2024)  
+
 
 # **Introdução**  
 
