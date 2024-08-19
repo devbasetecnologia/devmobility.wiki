@@ -418,7 +418,8 @@ Se não tiver, ou se não cair em uma faixa, o cálculo será por km e minuto;
 
 ## **Parametros para Cálculo de Espera**
 
-![image](https://user-images.githubusercontent.com/73498763/190657373-bb099b2b-50f2-4e76-bd8f-59f04d15774c.png)
+![image](https://github.com/user-attachments/assets/5aaf950b-00d1-4c8b-88fd-646881a20ac3)  
+
 
 42. **Tolerância Espera**: Defina nesse campo o Tempo em minutos de Tolerância da Espera. 
 -Exemplo: "1", nesse caso após 1 minutos de espera, será aplicada a multa para o passageiro.
