@@ -431,7 +431,6 @@ Se não tiver, ou se não cair em uma faixa, o cálculo será por km e minuto;
 
 -Explicando: Supomos que a Tolerância foi definida com 1 minutos, e a espera dure 3 minutos. Nesse cenário seria cobrado R$0,15 adicional a cada minuto de espera, ou seja, R$1,80 (R$1,50 do valor da Multa Espera + R$0,15 por minuto adicional + R$0,15 por minuto adicional).
 
-45. **Tarifa 2 Sobre Preço Espera**: Trata-se do Fator multiplicador a ser aplicado sobre o "Preço Espera" e sobre a "Multa" também em **"horário noturno"**. Por exemplo, um fator de 1,04 aumentará o preço de espera por minuto em 4% e também a multa em 4%.
 
 Em detalhes da solicitação é possível verificar quanto tempo a solicitação foi deixada em espera, no menu "Destino" no campo "Espera".
 
