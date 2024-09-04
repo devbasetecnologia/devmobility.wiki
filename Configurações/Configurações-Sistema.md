@@ -43,7 +43,7 @@ Obs: Para um envio de e-mails massivo indicamos a contratação da plataforma tr
 
 7- **Aceitar Solicitação em Viagem KM:** Distância (em KM) que o prestador deve estar para finalizar a solicitação atual para poder receber novas solicitações. Exemplo, com o valor "1" nesse campo, quando faltar 1 km (ou menos) de distancia para finalizar a corrida em andamento, o prestador estará apto a atender outras solicitações. Acima do KM informado, o sistema não enviará outras solicitações. Recomendamos deixar o valor desse campo sempre baixo;
 
-![image](https://github.com/user-attachments/assets/d5fbbdea-40d1-43a2-9fd4-b68a663be047)
+![image](https://github.com/user-attachments/assets/37f7fca3-9432-4bcf-a7ba-92da2767cc29)
 
 
 8- **Quantidade Dias Avaliação Obrigatória:** Quantidade de dias em que o aplicativo obriga o passageiro a avaliar uma solicitação. (Ex: Se o campo estiver com 5, durante os 5 dias seguintes da solicitação o aplicativo irá solicitar a avaliação da última solicitação logo quando o aplicativo for aberto, não sendo possível efetuar nova solicitação caso o passageiro não avalie. No sexto dia a avaliação deixa de ser obrigatória). Esse campo deve estar preenchido pelo menos com "1" (dia), não deixe o valor "0" (zero). Caso não queria obrigar a avaliação, desmarque a opção "Avaliação Obrigatória" nos "Checks diversos" conforme explicado mais abaixo;
