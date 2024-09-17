@@ -39,10 +39,9 @@ Após acessar esse menu, o sistema apresentará a tela de "Gravar Tabela Dinâmi
 
 10- **Latitude e Longitude**: Também preenchido automaticamente pelo sistema, baseando-se no Endereço que estiver no campo anterior (Endereço Cálculo).
 
-11- **Descrição**: Pode adicionar uma descrição para melhor identificar a tabela dinâmica entre as outras. 
+11- **Descrição**: Pode adicionar uma descrição para melhor identificar a tabela dinâmica entre as outras, este campo não altera o funcionamento. 
 
 12- **Gravar**: Após informar os campos necessários, clique em "Gravar", para salvar as informações e assim cadastrar (ou alterar) o cálculo em questão.
-
 
 13- **Tabela Dinâmica Cálculos**: Aqui é apresentada a lista de cálculos já cadastrados no sistema, seja de forma manual ou automaticamente pelo sistema (se houver uma tabela cadastrada). Além de consultá-las, é possível também editá-las ou exclui-las.
 
