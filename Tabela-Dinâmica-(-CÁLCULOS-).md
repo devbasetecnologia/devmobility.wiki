@@ -17,7 +17,7 @@ Para consultar esse cálculos (ou cadastrar um novo), acesse o Menu "Configuraç
 
 Após acessar esse menu, o sistema apresentará a tela de "Gravar Tabela Dinâmica Cálculos", e mais abaixo a lista de "Cálculos" (item 11) que já foram cadastradas. Conforme imagen abaixo:
 
-![image](https://user-images.githubusercontent.com/73498763/207703372-bb87e372-06f9-4d67-b5ce-58c5a1241033.png)  
+![image](https://github.com/user-attachments/assets/3863180c-45d9-49a3-8414-9d7a6fdfc792)  
 
 1- **ID**: Número identificador, gerado automaticamente pelo sistema.
 
@@ -39,14 +39,18 @@ Após acessar esse menu, o sistema apresentará a tela de "Gravar Tabela Dinâmi
 
 10- **Latitude e Longitude**: Também preenchido automaticamente pelo sistema, baseando-se no Endereço que estiver no campo anterior (Endereço Cálculo).
 
-11- **Gravar**: Após informar os campos necessários, clique em "Gravar", para salvar as informações e assim cadastrar (ou alterar) o cálculo em questão.
+11- **Descrição**: Pode adicionar uma descrição para melhor identificar a tabela dinâmica entre as outras. 
+
+12- **Gravar**: Após informar os campos necessários, clique em "Gravar", para salvar as informações e assim cadastrar (ou alterar) o cálculo em questão.
 
 
-12- **Tabela Dinâmica Cálculos**: Aqui é apresentada a lista de cálculos já cadastrados no sistema, seja de forma manual ou automaticamente pelo sistema (se houver uma tabela cadastrada). Além de consultá-las, é possivel também editá-las ou exclui-las.
+13- **Tabela Dinâmica Cálculos**: Aqui é apresentada a lista de cálculos já cadastrados no sistema, seja de forma manual ou automaticamente pelo sistema (se houver uma tabela cadastrada). Além de consultá-las, é possível também editá-las ou exclui-las.
 
-13- **Editar**: Caso queira alterar as informações de um cálculo, ou apenas consultar todos os detalhes dele, clique nesse ícone que representa uma "pequena caneta", na linha da Cálculo desejado.
+14- **Descrição**: Pode utilizar esse filtro para localizar mais rapidamente uma dinâmica, apenas informando sua descrição.  
 
-14- **Excluir**: Caso queira excluir uma Cálculo existente, clique nesse ícone que representa uma "lixeira", na linha da Cálculo desejado.
+15- **Editar**: Caso queira alterar as informações de um cálculo, ou apenas consultar todos os detalhes dele, clique nesse ícone que representa uma "pequena caneta", na linha da Cálculo desejado.
+
+16- **Excluir**: Caso queira excluir uma Cálculo existente, clique nesse ícone que representa uma "lixeira", na linha da Cálculo desejado.
 
 ## **Exemplo de como criar um Cálculo para Tabela Dinâmica**
 
