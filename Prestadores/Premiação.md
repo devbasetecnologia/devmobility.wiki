@@ -26,7 +26,7 @@ Após acessar esse menu, o sistema apresentará a tela de "Gravar Campanha de Pr
 <!--ANTIGO<img src="./.attachments/image-cc2a567f-8d24-4a99-8581-56a45b06ed94.png"> -->
 
 <!-- TELA PREMIAÇÃO -->
-![image](https://user-images.githubusercontent.com/73498763/188970448-53144441-0605-47ae-b74e-d6efd112f16a.png)
+![image](https://github.com/user-attachments/assets/2b52f9eb-12a4-4998-85ea-0c14820effd2)
 
 
 1- **ID**: Número identificador, gerado automaticamente pelo sistema.
@@ -59,10 +59,13 @@ Após acessar esse menu, o sistema apresentará a tela de "Gravar Campanha de Pr
 
 12- **Cidade**: Caso seja definido uma filial e uma região, é possível escolher uma cidade específica para essa campanha. Assim como a filial e região, esse campo também não é de preenchimento obrigatório. Caso não esteja preenchido, todas as cidades que pertencem a região  definida estarão aptas nessa campanha durante sua vigência.
 
-13- **Ativo**: Marque essa opção para deixar a campanha em questão "Ativa". Caso esteja desmacado, a campanha ficará inativa.
+13- **Grupo**: Inclua neste campo o filtro de Grupo que deseja, dessa forma está premiação ficará exclusiva para os prestadores que estão configurados neste Grupo.
+- OBS: Caso altere o prestador de grupo o mesmo não ficará mais apto a está premiação.
+
+14- **Ativo**: Marque essa opção para deixar a campanha em questão "Ativa". Caso esteja desmacado, a campanha ficará inativa.
 *Por exemplo: esse campo pode ser utilizado para que não seja necessário "apagar" uma campanha que por algum motivo ficará inativa por um período.*
 
-14- **Gravar**: Após informar os campos necessários, clique em "Gravar", para salvar as informações e assim cadastrar a campanha.
+15- **Gravar**: Após informar os campos necessários, clique em "Gravar", para salvar as informações e assim cadastrar a campanha.
 
 
 ## **Consultar Campanhas de Premiação cadastradas**
