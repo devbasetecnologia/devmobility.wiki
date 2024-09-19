@@ -1,3 +1,4 @@
+- [**-Versão 7.6.***](#-versão-76)
 - [**-Versão 7.5.***](#-versão-75)
 - [**-Versão 7.4.***](#-versão-74)
 - [**-Versão 7.3.***](#-versão-73)
@@ -7,6 +8,12 @@
 - [**-Versão 6.1.***](#-versão-61)
 - [**-Versão 6.0.***](#-versão-60)
 - [**-Versão 5.3.***](#-versão-53)
+
+# **-Versão 7.6.***  
+- Relatório de acessos/login no sistema tanto para ADMIN quanto para Cliente, menu "Relatórios > Acessos Admins" e "Relatórios > Acessos Clientes".
+-   
+
+Sugerimos verificar se já estão disponíveis na loja antes de utilizar essa nova função.
 
 # **-Versão 7.5.***  
 - Integração com a Seguradora IZA (Prevista até final de Junho/2024)  
