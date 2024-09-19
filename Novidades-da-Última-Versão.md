@@ -11,8 +11,14 @@
 
 # **-Versão 7.6.***  
 - Relatório de acessos/login no sistema tanto para ADMIN quanto para Cliente, menu "Relatórios > Acessos Admins" e "Relatórios > Acessos Clientes".
--   
-
+- Relatório de extrato de movimentações financeiras dos motoristas para fins de IR presente no menu "Relatórios > Geração Excel" ID 46
+- Filtro por Grupo na tela de Premiação, menu "Prestadores > Premiação. ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Premiação))
+- Relatório com as solicitações canceladas e seus valores originais, menu "Relatórios > Geração Excel" ID 47.
+- Taxa de cancelamento ir imediatamente para o motorista, mesmo sem cliente pagar o saldo pendente gerado. Menu "Configurações > Serviços > Serviço por Região". ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Serviços-Por-Região#cancelamento))
+- Campo de descrição na tela de Cálculo de tabela dinâmica. Menu "Configurações > Tabela Dinamica > Cálculos". ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Tabela-Dinâmica-(-CÁLCULOS-)))
+- Relatório de clientes sem solicitação. Menu "Relatórios > Geração Excel" ID 48.
+- Gerar recibo em .PDF para download pelo admin. Menu "Solicitações > Viagem > Todos" no campo "Ações > Imprimir Recibo" poderá visualizar o recibo e gerar um PDF com a função de "Imprimir" do navegador.
+- Mapa do trajeto percorrido no recibo. No recibo que os clientes recebem das solicitações é possivel visualizar o mapa da corrida ao lado do endereço.
 Sugerimos verificar se já estão disponíveis na loja antes de utilizar essa nova função.
 
 # **-Versão 7.5.***  
@@ -26,7 +32,7 @@ Sugerimos verificar se já estão disponíveis na loja antes de utilizar essa no
 **Atenção:**  
 **Algumas funções abaixo apenas funcionarão após os apps estarem atualizados com a última versão na loja.**    
 Os apps precisam estar com a **versão 7.4.13 em diante**. Tanto passageiro, como também prestador.   
-Sugerimos verificar se já estão disponíveis na loja antes de configurar/utilizar essas novas funções.    
+Sugerimos verificar se já estão disponíveis na loja antes de configurar/utilizar essas novas funções.     
 
 ### **Novidades nesta versão - App prestador, App cliente e Painel Web:**  
 
