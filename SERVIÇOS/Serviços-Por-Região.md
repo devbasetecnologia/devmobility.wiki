@@ -265,7 +265,7 @@ Caso o recalculo seja feito, ele NUNCA será feito para baixo, ou seja, nunca se
 ## **Cancelamento**
 
 
-![image](https://user-images.githubusercontent.com/73498763/190655503-0a14b3b3-0b76-45c4-8f56-4b2af797879c.png)
+![image](https://github.com/user-attachments/assets/3f44d582-5fa6-4369-aa84-ee838f266819)
 
 
 1 e 3- **Tipo de Taxa de Cancelamento (Cliente/Prestador)**: Escolher entre "Porcentagem" ou "Valor Fixo". Note que existe um campo para Cliente e um para Prestador. Porém, não são obrigatórios, escolha apenas no qual será cobrado multa de cancelamento de solicitação, seguindo os demais critérios dos outros campos (ver abaixo)
@@ -302,6 +302,8 @@ Caso o motorista cancele uma solicitação e esteja próximo do endereço de ori
 **Atenção:** se for uma solicitação criada pela web, o sistema não continuará procurando por outro motorista após o cancelamento. Essa função está disponível apenas para solicitações criadas pelos apps.
 
 <img src="./.attachments/image-f39b8c1b-0c14-471a-9c6e-cea369fbbb78.png" width="350">
+
+7 - **Taxa de cancelamento ir direto para o motorista**: Com está flag ativa, o valor da taxa de cancelamento que o cliente precisa pagar irá entrar direto para o prestador, sem precisar aguardar o pagamento do saldo pendente em uma próxima corrida. (exclusivo para valores gerados na TAXA DE CANCELAMENTO).
 
 ## **Recálculo do Valor da Corrida**
 
