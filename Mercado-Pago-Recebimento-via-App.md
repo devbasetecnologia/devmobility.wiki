@@ -27,6 +27,7 @@ https://www.mercadopago.com.br/
 
 **ATENÇÃO:** 
 - O tipo de conta necessária para a integração (CHECKOUT TRANSPARENTE) deve ser verificado diretamente no site deles, no momento que estiver informando os dados que eles solicitarem.  
+OBS: Para que a opção de "CHECKOUT TRANSPARENTE" apareça para ser selecionado na criação da conta é necessário que no campo "Você está utilizando uma plataforma e-commerce ?" marque "NÃO".
 - Caso tenha alguma dúvida, é possível contactar a equipe do Mercado Pago pelo Whatsapp. Provavelmente eles conseguirão auxiliar.  
 Abaixo tem um print de como conversar com eles:  
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/59ec0173-88b6-4458-b145-f09a4047a454)  
