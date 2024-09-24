@@ -184,3 +184,9 @@ Caso, o cupom tenha sido criado na plataforma, marcando a opção **"Listar Cupo
 <img src="https://user-images.githubusercontent.com/73498763/99678300-6c28c800-2a59-11eb-9fab-7d8c84781e05.png" width="350">
 
 Ao clicar em aplicar o sistema ira fazer as validações dos filtros e datas/horas de validade e as vigências.
+
+O Cupom de Desconto é uma bonificação que a PLATAFORMA da para os Clientes. Dessa forma os PRESTADORES sempre irão receber o valor que possuem de direito na solicitação.
+
+- **Exemplo 1**: Caso o prestador NÃO POSSUA REPASSE CONFIGURADO, o valor TOTAL da solicitação foi de R$20,00 porém o cliente utilizou um cupom de desconto de R$1,00 dessa forma descontando do valor que o CLIENTE irá pagar na corrida. Mas o prestador não possui nenhum valor para passar para a plataforma, dessa forma o valor que o prestador tem de direito dessa corrida é R$20,00. Como o cliente pagou somente R$19,00 devido ao desconto, o restante (R$1,00) a plataforma precisa passar para o motorista.
+
+- **Exemplo 2**: Caso o prestador tivesse que realizar o pagamento de REPASSE (exemplo R$2,00) ele só teria de direito dessa solicitação R$18,00. Como o cliente teria pago somente R$19,00 a plataforma não precisaria repassar nenhum valor, porém somente receberia do motorista R$1,00 pois o mesmo recebeu apenas R$19,00 sendo R$1,00 a mais do valor que teria de direito..
