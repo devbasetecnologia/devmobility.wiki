@@ -299,7 +299,6 @@ Caso o prestador cancele uma solicitação, e ele esteja **abaixo da distância 
 Caso o motorista cancele uma solicitação e esteja próximo do endereço de origem (ou seja, abaixo da distância informada no campo "Distância para aplicar taxa de cancelamento"), será apresentada uma opção "cliente não encontrado no endereço de origem" (veja imagem mais abaixo): 
  -- Se ele marcar essa opção, o sistema irá cobrar multa do cliente, desde que esteja configurado nos campos conforme explicado acima.
  -- Se ele não marcar essa opção, quando ele cancelar, não será cobrado multa do cliente, e o app do cliente vai continuar procurando outros motoristas (para solicitações via app). 
-**Atenção:** se for uma solicitação criada pela web, o sistema não continuará procurando por outro motorista após o cancelamento. Essa função está disponível apenas para solicitações criadas pelos apps.
 
 <img src="./.attachments/image-f39b8c1b-0c14-471a-9c6e-cea369fbbb78.png" width="350">
 
