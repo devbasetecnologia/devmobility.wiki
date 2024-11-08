@@ -33,7 +33,7 @@ Obs: Para um envio de e-mails massivo indicamos a contratação da plataforma tr
 
 2- **E-mail SAC:** Email para contato com a plataforma, utilizado pelo sistema para informar qual conta deve receber os e-mail de ocorrências e atendimento (menu "Fale Conosco" no aplicativo);
 
-3- **E-mail Financeiro:** (legado - sem utilidade);
+3- **E-mail Financeiro:** Email para contato com o financeiro da plataforma;
 
 4- **Tentativas Solicitação:** Quantidade de vezes em que o Serviço de envio de solicitações chama um (ou mais) prestador(es), a quantidade que configurar neste campo representa quantas vezes o sistema deve enviar a solicitação até que algum prestador atenda, ou até atingir o status "Excedeu Tentativas". Caso seja chamada individual, será chamado essa quantidade de vezes "um a um", e caso esteja configurado para utilizar a "chamada multipla de prestadores", será acionado os prestadores conforme a quantidade definida (na primeira, segunda e demais seguintes) essa quantidade de tentativas.   
 
