@@ -31,3 +31,4 @@ _Proteção atrelada ao motorista._
 - Caso a corrida for maçaneta em plataforma que tem seguradora configurada, é muito importante orientar o prestador a informar os dados correto do cliente ao criar a solicitação (Nome e Telefone). Corridas feitas via painel web pelo admin, TAMBÉM precisam que esses dados sejam informados;  
 - **OBS.: Nunca utilizar o CLIENTE PADRÃO para corridas com seguro;**    
 - Em caso de sinistro, entre em contato com a Devbase.
+- ***ATENÇÃO***: Para o caso de CANCELAMENTO da Seguro IZA é necessário inicialmente entrar em contato com eles. Somente após cancelado do contrato junto a IZA será possível desativar na plataforma.
