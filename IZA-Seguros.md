@@ -22,6 +22,9 @@ _Proteção atrelada ao motorista._
 **Após contratação o que fazer ?**
 - Após realizar a contratação com a Seguradora IZA, ela irá enviar para a DevBase as credenciais para configurar em sua plataforma, porém antes da ativação será verificado pela equipe de desenvolvimento se em sua plataforma os prestadores estão APTOS a ter a Seguradora Ativa (conforme presente em "Informações Importantes") e caso necessário, será passado via CHAT os possíveis procedimentos a ser realizado para inclusão das informações faltando nos cadastros.
 
+**Como realizar cancelamento ?**
+- Para o caso de CANCELAMENTO da Seguro IZA é necessário inicialmente entrar em contato com eles. Somente após cancelado do contrato junto a IZA será possível desativar na plataforma.
+
 ## Informações importantes:
 - O prestador precisa ter data de nascimento cadastrada no cadastro dele;  
 - Caso utilize a regra de cancelamento (taxa do cliente) precisa ser até o máximo 5 minutos (não mais), pois após isso o seguro já será contabilizado;  
@@ -31,4 +34,3 @@ _Proteção atrelada ao motorista._
 - Caso a corrida for maçaneta em plataforma que tem seguradora configurada, é muito importante orientar o prestador a informar os dados correto do cliente ao criar a solicitação (Nome e Telefone). Corridas feitas via painel web pelo admin, TAMBÉM precisam que esses dados sejam informados;  
 - **OBS.: Nunca utilizar o CLIENTE PADRÃO para corridas com seguro;**    
 - Em caso de sinistro, entre em contato com a Devbase.
-- ***ATENÇÃO***: Para o caso de CANCELAMENTO da Seguro IZA é necessário inicialmente entrar em contato com eles. Somente após cancelado do contrato junto a IZA será possível desativar na plataforma.
