@@ -23,7 +23,7 @@ _Proteção atrelada ao motorista._
 - Após realizar a contratação com a Seguradora IZA, ela irá enviar para a DevBase as credenciais para configurar em sua plataforma, porém antes da ativação será verificado pela equipe de desenvolvimento se em sua plataforma os prestadores estão APTOS a ter a Seguradora Ativa (conforme presente em "Informações Importantes") e caso necessário, será passado via CHAT os possíveis procedimentos a ser realizado para inclusão das informações faltando nos cadastros.
 
 **Como realizar cancelamento ?**
-- Para o caso de CANCELAMENTO da Seguro IZA é necessário inicialmente entrar em contato com eles. Somente após cancelado do contrato junto a IZA será possível desativar na plataforma.
+- Para o caso de CANCELAMENTO da Seguro IZA é necessário inicialmente entrar em contato com eles para o cancelamento do contrato. Somente após realizar este procedimento será possível desativar na plataforma.
 
 ## Informações importantes:
 - O prestador precisa ter data de nascimento cadastrada no cadastro dele;  
