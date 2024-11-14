@@ -513,6 +513,9 @@ Ex. de retorno com erro:
 }
 ```
 
+# **Consultar Solicitação**
+
+
 # **Cancelar Solicitação**
 
 URL: [https://webapiexterna-{NOMEAPP}.azurewebsites.net/api/External/CancelarSolicitacao?solicitacaoID={id}&tipo={string}&cancEngano={boolean}&cliNaoEncontrado={boolean}](https://webapiexterna-NOMEAPP.azurewebsites.net/api/External/CancelarSolicitacao)
