@@ -3,6 +3,7 @@
 - [**Calcular Valores de Solicitação de Entrega**](#calcular-valores-de-solicitação-de-entrega)
 - [**Criação de Solicitação de Viagem**](#criação-de-solicitação-de-viagem)
 - [**Criação de Solicitação de Entrega**](#criação-de-solicitação-de-entrega)
+- [**Consultar Solicitação**](#consultar-solicitação)
 - [**Cancelar Solicitação**](#cancelar-solicitação)
 - [**Consultar Status da Solicitação**](#consultar-status-da-solicitação)
 - [**Consultar Agrupamentos de Veículo**](#consultar-agrupamentos-de-veículo)
