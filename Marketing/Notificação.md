@@ -97,5 +97,5 @@ Ao tocar na notificação, o app será aberto automaticamente, e a notificação
 O Push é um serviço gratuito oferecido pelo Google. Portanto, não temos controle sobre isso.    
 É raro, mas pode ocorrer de não chegar a notificação Push nos aparelhos. Justamente por isso foi incluido a opção de "Enviar Push e Alerta" (como explicado acima), caso o push não seja recebido, o alerta estará dentro do app do usuário com a informação enviada.
 
-Outra informação que importante, é que cada aparelho tem a opção de "bloquear" o recebimento de push dos apps, independente do sistema (ou google) enviar a notificação, o próprio dono do aparelho celular tem a opção de "desligar" o recebimento desses push´s.  
+Outra informação importante, é que CADA aparelho tem a opção de "bloquear" o recebimento de push dos apps, independente do sistema (ou google) enviar a notificação, o próprio dono do aparelho celular tem a opção de "desligar" o recebimento desses push´s.  
 Isso para qualquer app do celular. Então. esse também pode ser um "impeditivo" para o recebimento, e não há como interferir nessa configuração se o dono do aparelho definir que não quer receber.  
