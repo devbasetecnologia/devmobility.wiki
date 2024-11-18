@@ -21,6 +21,8 @@
 - [**Consultar Configurações**](#Consultar-Configurações)
 - [**Avaliar Motorista**](#Avaliar-Motorista)
 - [**Datas da Solicitação de Entrega**](#Datas-da-Solicitação-de-Entrega)
+- [**Status da Solicitação de Entrega**](#Status-da-Solicitação-de-Entrega)
+- [**Histórico Status da Solicitação de Entrega**](#Histórico-Status-da-Solicitação-de-Entrega)
 - [**Referência**](#referência)
 - [**Códigos de Erros da API**](#códigos-de-erros-da-api)
 
@@ -518,7 +520,7 @@ Ex. de retorno com erro:
 
 # **Consultar Solicitação**
 URL: [https://webapiexterna-{NOMEAPP}.azurewebsites.net/api/External/Solicitacao?solicitacaoID={id}](https://webapiexterna-NOMEAPP.azurewebsites.net/api/External/Solicitacao)
-Método: POST
+Método: GET
 
 ## Parâmetros
 
@@ -531,7 +533,7 @@ Ex. de consumo:
 
 Header: 
 ```
-POST /api/External/Solicitacao?solicitacaoID=4 HTTP/1.1
+GET /api/External/Solicitacao?solicitacaoID=4 HTTP/1.1
 Host: webapiexterna-cluber2.azurewebsites.net
 Authorization: Basic aHDCQHNlVXNyVDV0OkcqT1U2czQwOCYldXNrMHMkIypnY2xqZg==
 Content-Type: application/json
@@ -1078,7 +1080,7 @@ Ex. de retorno com erro:
 # **Consultar Empresa**
 
 URL: [https://webapiexterna-{NOMEAPP}.azurewebsites.net/api/External/Empresas?empresaID={empresaID}](https://webapiexterna-NOMEAPP.azurewebsites.net/api/External/Empresas)
-Método: POST
+Método: GET
 ## Parâmetros
 
 Propriedade	|	Tipo	|	Tamanho	|	Obrigatório	|	Descrição	
@@ -1089,7 +1091,7 @@ Ex. de consumo:
 
 Header: 
 ```
-POST /api/External/Empresas?empresaID=60 HTTP/1.1
+GET /api/External/Empresas?empresaID=60 HTTP/1.1
 Host: webapiexterna-cluber2.azurewebsites.net
 Authorization: Basic NCQhVnpMJnA0Wmo1OjVualBlJretc1QyYQ==
 ```
@@ -1623,6 +1625,8 @@ Ex. de retorno com erro:
     }
 }
 ```
+
+
 ## Status: <font color="red">400</font> Bad Request
 ```
 {
@@ -1636,6 +1640,139 @@ Ex. de retorno com erro:
     }
 }
 ```
+
+# **Status da Solicitação de Entrega**
+
+URL: [https://webapiexterna-{NOMEAPP}.azurewebsites.net/api/External/StatusSolicitacaoEntrega?solicitacaoID={solicitacaoID}](https://webapiexterna-NOMEAPP.azurewebsites.net/api/External/StatusSolicitacaoEntrega)
+Método: GET
+## Parâmetros
+
+Propriedade	|	Tipo	|	Tamanho	|	Obrigatório	|	Descrição	
+|-----------|:-----------|:-----------|:-----------|:-----------|									
+solicitacaoID   |	Integer |		|	Sim 	|		
+
+Ex. de consumo:
+
+Header: 
+```
+GET /api/External/StatusSolicitacaoEntrega?solicitacaoID=4102 HTTP/1.1
+Host: webapiexterna-cluber2.azurewebsites.net
+Authorization: Basic NCQhVnpMJnA0Wmo1OjVualBlJretc1QyYQ==
+```
+
+Ex. de retorno bem sucedido:
+## Status: <font color="green">200</font> Ok
+```
+{
+    "Resultado": {
+        "ok": true,
+        "descricao": "Status",
+        "resultado": {
+            "Status": [
+                {
+                    "Status": "Entregue com sucesso",
+                    "Mercadoria": ""
+                }
+            ]
+        }
+    }
+}
+```
+
+Ex. de retorno com erro:
+## Status: <font color="red">400</font> Bad Request
+```
+{
+    "Resultado": {
+        "ok": false,
+        "descricao": "Verifique a mensagem de erro.",
+        "resultado": {
+            "codigo": 160,
+            "mensagemErro": "SolicitacaoID informado não foi encontrado na base de dados."
+        }
+    }
+}
+```
+
+# **Histórico Status da Solicitação de Entrega**
+
+URL: [https://webapiexterna-{NOMEAPP}.azurewebsites.net/api/External/HistoricoStatusEntrega?solicitacaoID={solicitacaoID}](https://webapiexterna-NOMEAPP.azurewebsites.net/api/External/HistoricoStatusEntrega)
+Método: GET
+## Parâmetros
+
+Propriedade	|	Tipo	|	Tamanho	|	Obrigatório	|	Descrição	
+|-----------|:-----------|:-----------|:-----------|:-----------|									
+solicitacaoID   |	Integer |		|	Sim 	|		
+
+Ex. de consumo:
+
+Header: 
+```
+GET /api/External/HistoricoStatusEntrega?solicitacaoID=4102 HTTP/1.1
+Host: webapiexterna-cluber2.azurewebsites.net
+Authorization: Basic NCQhVnpMJnA0Wmo1OjVualBlJretc1QyYQ==
+```
+
+Ex. de retorno bem sucedido:
+## Status: <font color="green">200</font> Ok
+```
+{
+    "Resultado": {
+        "ok": true,
+        "descricao": "Hitorico Status",
+        "resultado": {
+            "HitoricoStatus": [
+                {
+                    "Mercadoria": "",
+                    "Status": "Pedido Criado",
+                    "DataHora": "2024-11-13T16:20:53.723"
+                },
+                {
+                    "Mercadoria": "",
+                    "Status": "Aguardando Coleta",
+                    "DataHora": "2024-11-13T16:21:16.6"
+                },
+                {
+                    "Mercadoria": "",
+                    "Status": "Em rota de coleta",
+                    "DataHora": "2024-11-13T16:21:17.087"
+                },
+                {
+                    "Mercadoria": "",
+                    "Status": "Aguardando entrega",
+                    "DataHora": "2024-11-13T16:22:31.113"
+                },
+                {
+                    "Mercadoria": "",
+                    "Status": "Em rota de entrega",
+                    "DataHora": "2024-11-13T16:22:31.67"
+                },
+                {
+                    "Mercadoria": "",
+                    "Status": "Chegada na entrega",
+                    "DataHora": "2024-11-13T16:22:53.98"
+                }
+            ]
+        }
+    }
+}
+```
+
+Ex. de retorno com erro:
+## Status: <font color="red">400</font> Bad Request
+```
+{
+    "Resultado": {
+        "ok": false,
+        "descricao": "Verifique a mensagem de erro.",
+        "resultado": {
+            "codigo": 160,
+            "mensagemErro": "SolicitacaoID informado não foi encontrado na base de dados."
+        }
+    }
+}
+```
+
 
 
 
