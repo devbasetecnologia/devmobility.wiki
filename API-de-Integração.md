@@ -12,6 +12,7 @@
 - [**Consultar Forma de Pagamento por Serviço e Região**](#consultar-forma-de-pagamento-por-serviço-e-região)
 - [**Consultar Cliente**](#Consultar-Cliente)
 - [**Consultar Prestador**](#Consultar-Prestador)
+- [**Consultar Empresa**](#Consultar-Empresa)
 - [**Cadastrar Pré-Cliente**](#Cadastrar-Pré-Cliente)
 - [**Excluir Vínculo do Cliente Com a Empresa**](#Excluir-Vínculo-do-Cliente-Com-a-Empresa)
 - [**Status Localização**](#Status-Localização)
@@ -19,6 +20,7 @@
 - [**Consultar Valor Final Solicitacão**](#Consultar-Valor-Final-Solicitacão)
 - [**Consultar Configurações**](#Consultar-Configurações)
 - [**Avaliar Motorista**](#Avaliar-Motorista)
+- [**Datas da Solicitação de Entrega**](#Datas-da-Solicitação-de-Entrega)
 - [**Referência**](#referência)
 - [**Códigos de Erros da API**](#códigos-de-erros-da-api)
 
@@ -515,7 +517,49 @@ Ex. de retorno com erro:
 ```
 
 # **Consultar Solicitação**
+URL: [https://webapiexterna-{NOMEAPP}.azurewebsites.net/api/External/Solicitacao?solicitacaoID={id}](https://webapiexterna-NOMEAPP.azurewebsites.net/api/External/Solicitacao)
+Método: POST
 
+## Parâmetros
+
+Propriedade	|	Tipo	|	Tamanho	|	Obrigatório	|	Descrição	
+|-----------|:-----------|:-----------|:-----------|:-----------|									
+solicitacaoID	|	Inteiro	|		|	Sim 	|	
+
+
+Ex. de consumo:
+
+Header: 
+```
+POST /api/External/Solicitacao?solicitacaoID=4 HTTP/1.1
+Host: webapiexterna-cluber2.azurewebsites.net
+Authorization: Basic aHDCQHNlVXNyVDV0OkcqT1U2czQwOCYldXNrMHMkIypnY2xqZg==
+Content-Type: application/json
+Cookie: ARRAffinity=0de3dfe0f956df48d150a3cc8506c1efae6a5e5a5e673891639f0556803020f3
+```
+
+Ex. de retorno bem sucedido:
+
+## Status: <font color="green">200</font> OK
+```
+{
+    "Solicitacao": [
+        {
+            "crd_numero": 26083,
+            "crd_nome_motorista": "Julio Camposilvan",
+            "crd_placa_veiculo": "AAA1A11",
+            "crd_inicio": "2024-11-13T18:47:35.88",
+            "crd_final": "2024-11-13T18:47:38.28",
+            "crd_valor_por_tempo": 0.30,
+            "crd_valor_por_distancia": 1.10,
+            "crd_tempo": 0.04,
+            "crd_distancia": 1.08,
+            "crd_valor": 10.50,
+            "crd_status": 4
+        }
+    ]
+}
+```
 
 # **Cancelar Solicitação**
 
@@ -1030,6 +1074,69 @@ Ex. de retorno com erro:
     }
 }
 ```
+
+# **Consultar Empresa**
+
+URL: [https://webapiexterna-{NOMEAPP}.azurewebsites.net/api/External/Empresas?empresaID={empresaID}](https://webapiexterna-NOMEAPP.azurewebsites.net/api/External/Empresas)
+Método: POST
+## Parâmetros
+
+Propriedade	|	Tipo	|	Tamanho	|	Obrigatório	|	Descrição	
+|-----------|:-----------|:-----------|:-----------|:-----------|									
+empresaID       |	Integer |		|	Não 	|
+
+Ex. de consumo:
+
+Header: 
+```
+POST /api/External/Empresas?empresaID=60 HTTP/1.1
+Host: webapiexterna-cluber2.azurewebsites.net
+Authorization: Basic NCQhVnpMJnA0Wmo1OjVualBlJretc1QyYQ==
+```
+
+Ex. de retorno bem sucedido:
+## Status: <font color="green">200</font> Ok
+```
+{
+    "Empresas": [
+        {
+            "EmpresaID": 60,
+            "EmpresaNome": "Empresa Várzea",
+            "CNPJ": "12.312.312/3123-12",
+            "FilialID": 1,
+            "FilialNome": "Matriz",
+            "RegiaoID": 1,
+            "RegiaoNome": "Central",
+            "EstadoDesc": "SÃO PAULO",
+            "CidadeDesc": "VÁRZEA PAULISTA",
+            "LimiteQtdeCorridas": 1000,
+            "LimiteValor": 1000.00,
+            "Ativo": "Sim",
+            "DTHCadastro": "2021-03-03T16:42:47.913",
+            "TipoCliente": "Não Faturado",
+            "IDClientePadrao": 422,
+            "NomeClientePadrao": "Anderson 422",
+            "UtilizaMobilidade": "Sim",
+            "UtilizaEntrega": "Sim",
+            "LimitarPedidoCidade": "Não",
+            "UtilizaApp": "Sim",
+            "ListaServicoComum": "Sim",
+            "EnderecoID": 942,
+            "EstadoID": 26,
+            "EnderecoEstadoDesc": null,
+            "CidadeID": 9921,
+            "EnderecoCidadeDesc": null,
+            "Logradouro": "Rua Tabajara",
+            "Numero": "123",
+            "Complemento": null,
+            "CEP": "13221361",
+            "Bairro": "Jardim America II",
+            "Latitude": "-23.1997142",
+            "Longitude": "-46.8286573"
+        }
+    ]
+}
+```
 	
 # **Cadastrar Pré-Cliente**
 
@@ -1123,7 +1230,7 @@ Ex. de retorno com erro:
     }
 }
 ```
-	
+			
 # **Status Localização**
 
 URL: [https://webapiexterna-{NOMEAPP}.azurewebsites.net/api/External/StatusLocalizacao?solicitacaoID={solicitacaoID}](https://webapiexterna-NOMEAPP.azurewebsites.net/api/External/StatusLocalizacao)
@@ -1465,6 +1572,71 @@ Ex. de retorno com erro:
     }
 }
 ```
+
+# **Datas da Solicitação de Entrega**
+
+URL: [https://webapiexterna-{NOMEAPP}.azurewebsites.net/api/External/DatasSolicitacaoEntrega?solicitacaoID={solicitacaoID}](https://webapiexterna-NOMEAPP.azurewebsites.net/api/External/DatasSolicitacaoEntrega)
+Método: GET
+## Parâmetros
+
+Propriedade	|	Tipo	|	Tamanho	|	Obrigatório	|	Descrição	
+|-----------|:-----------|:-----------|:-----------|:-----------|									
+solicitacaoID   |	Integer |		|	Sim 	|		
+
+Ex. de consumo:
+
+Header: 
+```
+GET /api/External/DatasSolicitacaoEntrega?solicitacaoID=4102 HTTP/1.1
+Host: webapiexterna-cluber2.azurewebsites.net
+Authorization: Basic NCQhVnpMJnA0Wmo1OjVualBlJretc1QyYQ==
+```
+
+Ex. de retorno bem sucedido:
+## Status: <font color="green">200</font> Ok
+```
+{
+    "Resultado": {
+        "ok": true,
+        "descricao": "Datas",
+        "resultado": {
+            "DataHoraCriacao": "2024-11-13T16:20:53.693",
+            "DataHoraInicio": "2024-11-13T16:21:17.087",
+            "DataHoraColeta": "2024-11-13T16:22:31.127",
+            "DataHoraFim": "2024-11-13T16:22:53.433"
+        }
+    }
+}
+```
+
+Ex. de retorno com erro:
+## Status: <font color="red">400</font> Bad Request
+```
+{
+    "Resultado": {
+        "ok": false,
+        "descricao": "Verifique a mensagem de erro.",
+        "resultado": {
+            "codigo": 160,
+            "mensagemErro": "SolicitacaoID informado não foi encontrado na base de dados."
+        }
+    }
+}
+```
+## Status: <font color="red">400</font> Bad Request
+```
+{
+    "Resultado": {
+        "ok": false,
+        "descricao": "Verifique a mensagem de erro.",
+        "resultado": {
+            "codigo": 161,
+            "mensagemErro": "SolicitacaoID informado não pertence à empresa."
+        }
+    }
+}
+```
+
 
 
 # Referência
