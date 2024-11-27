@@ -64,7 +64,7 @@ Para incluir um novo registro, caso ele tenha sido excluído conforme explicado 
 6- **Região**: Região do parâmetro Item de Serviço
 
 7- **Minutos de Antecedência Agendamento**: Campo para definir com quantos minutos de antecedência a corrida agendada tocará para os prestadores. Ex.: se a solicitação foi agendada para as 15 hrs, e o campo estiver preenchido com valor "5", a solicitação tocará para o(s) prestador(es) ás 14:55 hrs (ou seja, 5 minutos antes do horário agendado). 
-- Caso tenha um prestador vinculado na solicitação, ela tocará somente para ele (Ex. quando um prestador assume uma corrida agendada, ou quando um cria uma corrida agendada pela plataforma e já define um prestador para atendê-la0).  
+- Caso tenha um prestador vinculado na solicitação, ela tocará somente para ele (Ex. quando um prestador assume uma corrida agendada, ou quando um cria uma corrida agendada pela plataforma e já define um prestador para atendê-la).  
 - Caso não tenha prestador vinculado a solicitação em questão, o sistema enviará a corrida para o prestador mais próximo do ponto de origem.
 
 8- **Raio Atendimento**: Permite definir a distância do raio de atendimento em KMs. Esse raio é baseado na origem da solicitação (passageiro). Sempre que é feita uma solicitação, o sistema procura os motoristas on-line disponíveis no raio de atendimento definido nesse campo. Caso não encontre, o status da solicitação ficará como "Fora do raio de atendimento". Esse raio é medido em linha reta em relação a origem.
