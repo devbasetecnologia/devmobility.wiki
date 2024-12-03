@@ -2,7 +2,7 @@ In Progress...
 
 - [**Favoritar Prestadores**](#favoritar-prestadores)
   * [**Adicionar a Lista de Favoritos**](#adicionar-a-lista-de-favoritos)
-  * [**Criar Corrida**](#adicionar-a-lista-de-favoritos)
+  * [**Criar Corrida**](#criar-corrida)
 
 
 # **Favoritar Prestadores**
