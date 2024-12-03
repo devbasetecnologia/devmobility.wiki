@@ -13,4 +13,5 @@ Para a ativação da função primeiro é necessário ativar no menu **"Configur
 
 
 # **Adicionar a Lista de Favoritos**
-Após a ativação da função de "Permite
+Após a ativação da função de **"Permite favoritar Prestadores"** para que o motorista seja adicionado na lista do cliente é necessário que seja realizado uma SOLICITAÇÃO e ao finalizar a corrida o cliente avalie o motorista com 5 estrelas, assim será apresentado um campo para ser marcado e adicionará o motorista a lista de "prestadores favoritos".
+
