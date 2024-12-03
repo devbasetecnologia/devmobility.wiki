@@ -4,7 +4,8 @@
 
 # **Agenda Fator Tarifas Múltiplas**
 
-É possivel configurar tarifas diferentes para cada dia da semana e horário, no menu "Configurações > Serviços > Serviço por Região" dentro de cada Serviço é possivel configurar fatores multiplicadores que serão aplicados no dia e horários que informar nos campos.
+O sistema permite configurar tarifas diferentes para cada dia da semana e horário.  
+No menu "Configurações > Serviços > Serviço por Região" dentro de cada Serviço é possível configurar fatores multiplicadores que serão aplicados no dia e horários que informar nos campos.
 
 
 
