@@ -9,8 +9,7 @@
 - [**-Versão 6.0.***](#-versão-60)
 - [**-Versão 5.3.***](#-versão-53)
 
-# **-Versão 7.7.***  
-# (Data a definir, prevista para segunda semana de Dezembro/24)  
+# **-Versão 7.7.***  (Data a definir, prevista para segunda semana de Dezembro/24)  
 - Correções gerais e Melhorias de performance;  
 - Criado uma "trava" para criação de solicitações que foram simuladas antes da entrada de Tarifa 2 (noturna) e criadas após horário das tarifas.   
 - Incluído um Taxímetro virtual;  
