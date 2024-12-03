@@ -130,23 +130,29 @@ Dessa forma será adicionado o saldo direto no saldo do prestador.
 
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/ed6da58b-b6bf-4f05-ae84-5d06e208f23f)
 
-18- **Exibe Endereço**: Mostra os endereços da corrida para o prestador, na tela de aceitação de corrida.
+18 - **Exibe Ao Prestador Dispositivo de Origem da Solicitação**:
 
-19- **Corrida Prestador** (Maçaneta): Esse parâmetro permite ao prestador iniciar uma corrida, mesmo sem que um cliente realize uma solicitação (conhecido também como "maçaneta"). 
+19 - **Valor Visível**:
+
+20 - **Inf. Ganhos por KM e Min na tela Aceitar**:
+
+21- **Exibe Endereço**: Mostra os endereços da corrida para o prestador, na tela de aceitação de corrida.
+
+22- **Corrida Prestador** (Maçaneta): Esse parâmetro permite ao prestador iniciar uma corrida, mesmo sem que um cliente realize uma solicitação (conhecido também como "maçaneta"). 
 Quando o parâmetro estiver marcado, o aplicativo do prestador apresentará um botão "Abrir Corrida".
 
 <img src="./.attachments/image-6be89fe1-ff10-47ff-b8e7-10d09410d8f2.png" width="300">
 
-20- **Utiliza Tabela Dinâmica**: Marque essa opção, caso tenha configurado uma Tarifa dinâmica para essa região, e queira ativá-la nesse serviço por região. Trata-se das regras de precificação que podem ser cadastradas. Para mais informações, consulte as orientações sobre [Tabela Dinâmica, ou clique aqui.](https://github.com/devbasetecnologia/devmobility/wiki/Tabela-Din%C3%A2mica-(-Cadastrar-Tarifa-))  
+23- **Utiliza Tabela Dinâmica**: Marque essa opção, caso tenha configurado uma Tarifa dinâmica para essa região, e queira ativá-la nesse serviço por região. Trata-se das regras de precificação que podem ser cadastradas. Para mais informações, consulte as orientações sobre [Tabela Dinâmica, ou clique aqui.](https://github.com/devbasetecnologia/devmobility/wiki/Tabela-Din%C3%A2mica-(-Cadastrar-Tarifa-))  
 
-21- **Calcular Faixa Segmento**: Marque essa opção, caso desejar definir se nas solicitações que possuam mais de um destino, calcule o valor da Faixa de Preço (se tiver configurada) para cada um desses destinos.
+24- **Calcular Faixa Segmento**: Marque essa opção, caso desejar definir se nas solicitações que possuam mais de um destino, calcule o valor da Faixa de Preço (se tiver configurada) para cada um desses destinos.
 
-22- **Permitir Cliente Sugerir Valor**: Com esta flag ativa permite que o Passageiro sugira um preço maior na corrida. Para mais detalhes verifique na wiki [Passageiro sugerir valor, ou clique aqui.](https://github.com/devbasetecnologia/devmobility/wiki/Passageiro-sugerir-valor) 
+25- **Permitir Cliente Sugerir Valor**: Com esta flag ativa permite que o Passageiro sugira um preço maior na corrida. Para mais detalhes verifique na wiki [Passageiro sugerir valor, ou clique aqui.](https://github.com/devbasetecnologia/devmobility/wiki/Passageiro-sugerir-valor) 
 
-23- **Corrida Prestador Exclusivo Região**: Caso está flag esteja ativa, apenas prestadores localizados na Região deste Serviço (Região X por exemplo) poderão realizar "Corrida Prestador" (Abrir Corrida Maçaneta) neste serviço que possuir a flag ativa. Desta forma, prestadores localizados em outra Região (Região Y por exemplo) caso venham para a Região X NÃO poderão realizar solicitações em "Corrida Prestador" deste serviço. Caso esteja com a flag desativada, todos os prestadores mesmo que localizados em outra região poderão realizar corridas maçanetas.
+26- **Corrida Prestador Exclusivo Região**: Caso está flag esteja ativa, apenas prestadores localizados na Região deste Serviço (Região X por exemplo) poderão realizar "Corrida Prestador" (Abrir Corrida Maçaneta) neste serviço que possuir a flag ativa. Desta forma, prestadores localizados em outra Região (Região Y por exemplo) caso venham para a Região X NÃO poderão realizar solicitações em "Corrida Prestador" deste serviço. Caso esteja com a flag desativada, todos os prestadores mesmo que localizados em outra região poderão realizar corridas maçanetas.
 
 
-24- **Permite Enviar Troco On-Line**: Com está flag ativa o sistema irá permitir que o Prestador possa enviar um troco Online para o cliente no caso de uma solicitação em "Dinheiro", APENAS é possivel o prestador enviar troco online caso o prestador possua SALDO POSITIVO na plataforma e também que o valor do Saldo Positivo seja de acordo com o troco necessário. Ao informar que irá enviar troco online irá perguntar o "VALOR PAGO PELO CLIENTE", após Confirmar o valor do troco será direcionado para o Saldo do cliente.
+27- **Permite Enviar Troco On-Line**: Com está flag ativa o sistema irá permitir que o Prestador possa enviar um troco Online para o cliente no caso de uma solicitação em "Dinheiro", APENAS é possivel o prestador enviar troco online caso o prestador possua SALDO POSITIVO na plataforma e também que o valor do Saldo Positivo seja de acordo com o troco necessário. Ao informar que irá enviar troco online irá perguntar o "VALOR PAGO PELO CLIENTE", após Confirmar o valor do troco será direcionado para o Saldo do cliente.
 - **EXEMPLO:** A solicitação deu R$30,00 e o cliente somente possui uma nota de R$50,00 mas o prestador não possui troco no momento, dessa forma ele poderá enviar o troco pelo aplicativo caso possua R$20,00 de saldo positivo na plataforma.
 
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/eea5ba83-a116-43eb-850b-7f939a84121d)
@@ -158,6 +164,13 @@ Movimentação do Saldo Motorista:
 
 Movimentação do Saldo Cliente:
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/cabfe2fe-f275-43d6-96fc-27b4c790eb60)
+
+28 - **Valor Prestador Visível**:
+
+29 - **Tarifa Dinâmica na tela de Aceitar**:
+
+30 - **Permite Taxímetro Virtual**:
+
 
 
 ## **Detalhamento dos Parâmetros**
