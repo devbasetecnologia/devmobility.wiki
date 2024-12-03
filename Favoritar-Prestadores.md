@@ -7,4 +7,4 @@ In Progress...
 # **Favoritar Prestadores**
 Os clientes poderão realizar a adição de prestadores que gostarem em sua lista de prestadores "Favoritos", sendo possível realizar o envio das solicitações para estes motoristas. 
 Para a ativação da função primeiro é necessário ativar no menu "Configurações > Sistemas" o campo de descrição "Permite favoritar Prestadores".
-![image](https://github.com/user-attachments/assets/8eb9eaf1-2a3d-4eea-88c0-8517ccb11167)
+![image](https://github.com/user-attachments/assets/f31ecf1a-70fb-4106-9e12-32bb6cf13419)
