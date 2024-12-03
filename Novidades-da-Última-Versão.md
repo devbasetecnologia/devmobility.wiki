@@ -10,6 +10,11 @@
 - [**-Versão 5.3.***](#-versão-53)
 
 # **-Versão 7.7.***   (Prevista para segunda semana de Dezembro/24)  
+**Atenção:**  
+**Algumas funções abaixo apenas funcionarão após os apps estarem atualizados com a última versão na loja.**    
+Os apps precisam estar com a **versão 7.7.0 em diante**. Tanto passageiro, como também prestador.   
+Sugerimos verificar se já estão disponíveis na loja antes de configurar/utilizar essas novas funções. 
+
 - Correções gerais e Melhorias de performance;  
 - Criado uma "trava" para criação de solicitações que foram simuladas antes da entrada de Tarifa 2 (noturna) e criadas após horário das tarifas.   
 - Incluído um Taxímetro virtual;  
@@ -39,8 +44,7 @@ Sugerimos verificar se já estão disponíveis na loja antes de utilizar essa no
 # **-Versão 7.5.***  
 - Integração com a Seguradora IZA (Prevista até final de Junho/2024)  
 **Atenção: A integração com a IZA somente irá funcionar na versão do APP 7.5 em diante.**  
-**Atualização também está prevista para final de Junho/2024.**  
-Sugerimos verificar se já estão disponíveis na loja antes de utilizar essa nova função.
+
 
 # **-Versão 7.4.13**  
 
