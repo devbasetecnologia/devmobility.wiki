@@ -61,4 +61,10 @@ Menu: "Relacionamentos > Prestadores Favoritos"
 
 ![image](https://github.com/user-attachments/assets/3aca02ec-80f1-4b5a-95d2-28cbf6588312)
 
-1 - 
+1 - **Cliente**: Neste campo inclui para qual cliente será adicionado o prestador na lista de favoritos.
+
+2 - **Prestador**: Informa qual o prestador favorito.
+
+3 - **Gravar**: Salvar as informações preenchidas.
+
+4 - **Lista de Prestadores Favoritos do Cliente**: É apresentado a lista de todos os clientes e seus prestadores Favoritos.
