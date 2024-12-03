@@ -130,11 +130,15 @@ Dessa forma será adicionado o saldo direto no saldo do prestador.
 
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/ed6da58b-b6bf-4f05-ae84-5d06e208f23f)
 
-18 - **Exibe Ao Prestador Dispositivo de Origem da Solicitação**:
+18 - **Exibe Ao Prestador Dispositivo de Origem da Solicitação**: Com está opção ativa é possível identificar se a solicitação está sendo via web ou app. Para mais informações consulte a wiki sobre [Dispositivo de Origem](https://github.com/devbasetecnologia/devmobility/wiki/Dispositivo-de-Origem-da-Solicitação-no-App-Prestador)
 
-19 - **Valor Visível**:
+19 - **Valor Visível**: Valor total da solicitação que ficará visível para o prestador na tela de chamada.
+<img src="./.attachments/image-f69fe379-79f0-4972-9eff-5d8050faaeae.png" width="250"> 
+
 
 20 - **Inf. Ganhos por KM e Min na tela Aceitar**:
+
+
 
 21- **Exibe Endereço**: Mostra os endereços da corrida para o prestador, na tela de aceitação de corrida.
 
@@ -165,9 +169,13 @@ Movimentação do Saldo Motorista:
 Movimentação do Saldo Cliente:
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/cabfe2fe-f275-43d6-96fc-27b4c790eb60)
 
-28 - **Valor Prestador Visível**:
+28 - **Valor Prestador Visível**: Exibe o valor que o prestador terá direito ou irá ganhar na solicitação na tela de chamada.
 
-29 - **Tarifa Dinâmica na tela de Aceitar**:
+<img src="./.attachments/image-289b6366-9062-45d9-96a1-5cdb6d1a2016.png" width="250">
+
+29 - **Tarifa Dinâmica na tela de Aceitar**: Com a opção marcada, a tela de aceite de solicitação do prestador será exibida conforme a imagem abaixo:
+
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/35fbc457-3fbc-49e0-8164-4e4487d3be2e)
 
 30 - **Permite Taxímetro Virtual**:
 
