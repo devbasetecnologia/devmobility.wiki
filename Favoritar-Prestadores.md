@@ -3,7 +3,8 @@ In Progress...
 - [**Favoritar Prestadores**](#favoritar-prestadores)
   * [**Adicionar a Lista de Favoritos**](#adicionar-a-lista-de-favoritos)
   * [**Criar Corrida**](#criar-corrida)
-  * [**Taxa Adicional**](#criar-corrida)
+  * [**Taxa Adicional**](#taxa-adicional)
+  * [**Cadastrar Prestador favorito pelo Painel do Administrador**](#taxa-adicional)
 
 
 # **Favoritar Prestadores**
@@ -49,3 +50,5 @@ No menu "Configurações > Serviços > Serviço por Região" é possível defini
 - OBS: A **"Taxa Adicional Prestadores Favoritos"** não é somada junto a Tarifa Minima.
 
 ![image](https://github.com/user-attachments/assets/f2b43559-5546-4a07-b970-cad1ddabd641)
+
+## **Cadastrar Prestador favorito pelo Painel do Administrador**
