@@ -4,7 +4,7 @@ In Progress...
   * [**Adicionar a Lista de Favoritos**](#adicionar-a-lista-de-favoritos)
   * [**Criar Corrida**](#criar-corrida)
   * [**Taxa Adicional**](#taxa-adicional)
-  * [**Cadastrar Prestador favorito pelo Painel do Administrador**](#taxa-adicional)
+  * [**Cadastrar Prestador favorito pelo Painel do Administrador**](#cadastrar-prestador-favorito-pelo-painel-do-administrador)
 
 
 # **Favoritar Prestadores**
