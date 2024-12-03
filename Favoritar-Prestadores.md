@@ -29,6 +29,7 @@ Dentro do aplicativo de CLIENTE é possível visualizar a lista de motoristas qu
 Quando o cliente possuir prestadores na sua lista de "Motoristas Favoritos" o mesmo conseguirá enviar as solicitações para esses prestadores. Ao criar uma solicitação, no menu de inclusão de endereços irá ser apresentado uma opção de **"Chamar meus favoritos"**. Se a solicitação for criada com a opção ativa SOMENTE será enviada para os prestadores da lista de favoritos do cliente e será apresentado o icone de "coração" na apresentação dos serviços.
 
 OBS 1: A opção 'Chamar meus favoritos' somente irá aparecer se o cliente tiver prestadores na lista de favoritos.
+
 OBS 2: caso não possua prestadores favoritos disponíveis será apresentado uma mensagem para o cliente.
 
 - ***ATENÇÃO 1***: Somente irá enviar para os prestadores que estiverem dentro do RAIO DE ATENDIMENTO do serviço por região.
