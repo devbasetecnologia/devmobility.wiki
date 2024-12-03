@@ -52,3 +52,13 @@ No menu "Configurações > Serviços > Serviço por Região" é possível defini
 ![image](https://github.com/user-attachments/assets/f2b43559-5546-4a07-b970-cad1ddabd641)
 
 ## **Cadastrar Prestador favorito pelo Painel do Administrador**
+
+É possível o administrador adicionar os prestadores na "lista de favoritos" do cliente pelo painel administrativo caso queira.
+Menu: "Relacionamentos > Prestadores Favoritos"
+- OBS: Não é possível realizar a retirada do prestador da lista, somente o CLIENTE no aplicativo poderá realizar esse processo.
+
+![image](https://github.com/user-attachments/assets/b67c8e53-ccd4-437e-a236-8777eea68c02)
+
+![image](https://github.com/user-attachments/assets/3aca02ec-80f1-4b5a-95d2-28cbf6588312)
+
+1 - 
