@@ -173,13 +173,6 @@ Para mais detalhes verifique na wiki de "Avaliações" ([Veja mais orientações
 
 <img src="./.attachments/image-2ebf8207-7e39-4f61-a7f5-2c52c132702e.png" width="250">
 
-2- **Valor Prestador Visível:** Exibe o valor que o prestador terá direito ou irá ganhar na solicitação na tela de chamada (veja abaixo);
-
-<img src="./.attachments/image-289b6366-9062-45d9-96a1-5cdb6d1a2016.png" width="250">
-
-3- **Valor Visível:** Valor total da solicitação visível para o prestador na tela de chamada (veja abaixo);
-
-<img src="./.attachments/image-f69fe379-79f0-4972-9eff-5d8050faaeae.png" width="250">  
 
 5- **Valor Visível Andamento**: Com está flag ativa é possivel o prestador verificar o Valor Total da solicitação nos detalhes durante a corrida. Com esta flag ativa também irá aparecer quando prestador iniciar a solicitação logo acima do campo "finalizar viagem". Caso esteja desativado não irá aparecer o Valor Total nos detalhes da solicitação e nem na parte superior durante a viagem.
 
@@ -266,9 +259,6 @@ A validação é feita por empresa terceira (NewDbase), mas a contratação é d
 
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/ab068fa1-a428-4d18-998b-b7881eb72cc8)
 
-28- **Tarifa Dinâmica na tela de aceitar:**  Com a opção marcada, a tela de aceite de solicitação do prestador será exibida conforme a imagem abaixo:
-
-![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/35fbc457-3fbc-49e0-8164-4e4487d3be2e)
 
 29- **Utiliza Itens Perdidos:**  Com está flag ativa será possivel os clientes utilizarem o serviço de "Itens Perdidos".
 
@@ -308,8 +298,6 @@ A validação é feita por empresa terceira (NewDbase), mas a contratação é d
 45- **Permite cadastro com CNPJ para Clientes:**
 
 46- **Permite cadastro com CNPJ para Prestadores:**
-
-47- **Exibe Ao Prestador Dispositivo de Origem da Solicitação:** Com está opção ativa é possível identificar se a solicitação está sendo via web ou app. Para mais informações consulte a wiki sobre [Dispositivo de Origem](https://github.com/devbasetecnologia/devmobility/wiki/Dispositivo-de-Origem-da-Solicitação-no-App-Prestador)
 
 48- **Utiliza Audio no Chat:** Com está opção ativa é possivel os clientes e motoristas enviarem mensagem de Áudio no Chat da solicitação. Para mais informações consulte a wiki sobre [Áudio no Chat](https://github.com/devbasetecnologia/devmobility/wiki/Áudio-no-chat)
 
