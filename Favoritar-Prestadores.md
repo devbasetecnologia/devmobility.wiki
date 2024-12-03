@@ -1,7 +1,8 @@
 In Progress...
 
 - [**Favoritar Prestadores**](#favoritar-prestadores)
-  * [**Adicionar a Lista de Favoritos**](#gravar-serviço-por-região)
+  * [**Adicionar a Lista de Favoritos**](#adicionar-a-lista-de-favoritos)
+  * [**Criar Corrida**](#adicionar-a-lista-de-favoritos)
 
 
 # **Favoritar Prestadores**
@@ -12,7 +13,7 @@ Para a ativação da função primeiro é necessário ativar no menu **"Configur
 ![image](https://github.com/user-attachments/assets/80659103-df3b-494d-8052-953199ca56da)
 
 
-# **Adicionar a Lista de Favoritos**
+## **Adicionar a Lista de Favoritos**
 Após a ativação da função de **"Permite favoritar Prestadores"** para que o motorista seja adicionado na lista do cliente é necessário que seja realizado uma SOLICITAÇÃO e ao finalizar a corrida o cliente avalie o motorista com 5 estrelas, assim será apresentado um campo para ser marcado e adicionará o motorista a lista de "prestadores favoritos".
 - OBS: Somente irá aparecer a opção caso o cliente avalie o motorista com 5 estrelas.
 
@@ -23,4 +24,18 @@ Dentro do aplicativo de CLIENTE é possível visualizar a lista de motoristas qu
 ![image](https://github.com/user-attachments/assets/a09e1d40-8719-449c-a436-53ab00ac50a4)
 
 ![image](https://github.com/user-attachments/assets/335b2c5d-f201-4160-9219-8153c64a0485)
+
+## **Criar Corrida**
+Quando o cliente possuir prestadores na sua lista de "Motoristas Favoritos" o mesmo conseguirá enviar as solicitações para esses prestadores. Ao criar uma solicitação, no menu de inclusão de endereços irá ser apresentado uma opção de **"Chamar meus favoritos"**. Se a solicitação for criada com a opção ativa SOMENTE será enviada para os prestadores da lista de favoritos do cliente e será apresentado o icone de "coração" na apresentação dos serviços.
+
+OBS 1: A opção 'Chamar meus favoritos' somente irá aparecer se o cliente tiver prestadores na lista de favoritos.
+OBS 2: caso não possua prestadores favoritos disponíveis será apresentado uma mensagem para o cliente.
+
+- ***ATENÇÃO 1***: Somente irá enviar para os prestadores que estiverem dentro do RAIO DE ATENDIMENTO do serviço por região.
+- ***ATENÇÃO 2***: A corrida NÃO irá tocar para outros prestadores, somente para os motoristas FAVORITOS do cliente.
+
+![image](https://github.com/user-attachments/assets/bf81470b-1b70-421a-8b65-db26539cdc2c)
+![image](https://github.com/user-attachments/assets/34d689c2-6cec-4bc5-82d8-a0cf6faa2597)
+![image](https://github.com/user-attachments/assets/007c0e20-61ee-45e9-acb9-d2da5cab3c8e)
+
 
