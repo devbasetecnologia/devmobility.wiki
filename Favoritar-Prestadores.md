@@ -35,7 +35,9 @@ OBS 2: caso não possua prestadores favoritos disponíveis será apresentado uma
 - ***ATENÇÃO 2***: A corrida NÃO irá tocar para outros prestadores, somente para os motoristas FAVORITOS do cliente.
 
 ![image](https://github.com/user-attachments/assets/bf81470b-1b70-421a-8b65-db26539cdc2c)
+
 ![image](https://github.com/user-attachments/assets/34d689c2-6cec-4bc5-82d8-a0cf6faa2597)
+
 ![image](https://github.com/user-attachments/assets/007c0e20-61ee-45e9-acb9-d2da5cab3c8e)
 
 
