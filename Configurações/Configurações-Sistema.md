@@ -174,34 +174,34 @@ Para mais detalhes verifique na wiki de "Avaliações" ([Veja mais orientações
 <img src="./.attachments/image-2ebf8207-7e39-4f61-a7f5-2c52c132702e.png" width="250">
 
 
-5- **Valor Visível Andamento**: Com está flag ativa é possivel o prestador verificar o Valor Total da solicitação nos detalhes durante a corrida. Com esta flag ativa também irá aparecer quando prestador iniciar a solicitação logo acima do campo "finalizar viagem". Caso esteja desativado não irá aparecer o Valor Total nos detalhes da solicitação e nem na parte superior durante a viagem.
+2- **Valor Visível Andamento**: Com está flag ativa é possivel o prestador verificar o Valor Total da solicitação nos detalhes durante a corrida. Com esta flag ativa também irá aparecer quando prestador iniciar a solicitação logo acima do campo "finalizar viagem". Caso esteja desativado não irá aparecer o Valor Total nos detalhes da solicitação e nem na parte superior durante a viagem.
 
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/7b2c9125-47a6-43e3-ab0d-308136a123c4)
 
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/64342b4f-fd62-4b9a-b9cb-6329b6764380)
 
-6- **Avaliação Obrigatória:** Exige avaliação obrigatória após o término de uma solicitação. Esta opção está interligada e também utiliza a configuração "8" (***Qtde dias avaliação obrigatória***) dos [campos diversos](https://github.com/devbasetecnologia/devmobility/wiki/Configura%C3%A7%C3%B5es-Sistema#campos-diversos), veja mais acima;
+3- **Avaliação Obrigatória:** Exige avaliação obrigatória após o término de uma solicitação. Esta opção está interligada e também utiliza a configuração "8" (***Qtde dias avaliação obrigatória***) dos [campos diversos](https://github.com/devbasetecnologia/devmobility/wiki/Configura%C3%A7%C3%B5es-Sistema#campos-diversos), veja mais acima;
 
-7- **Tela Encontrar passageiro:** No app do motorista, isso decide se mostra os botões "Encontrar o passageiro" e "Cheguei no local de origem" antes do botão "Iniciar viagem";
+4- **Tela Encontrar passageiro:** No app do motorista, isso decide se mostra os botões "Encontrar o passageiro" e "Cheguei no local de origem" antes do botão "Iniciar viagem";
 
-8- **Abrir rota automático:** Quando aperta no botão "Iniciar corrida" ou de chegou ao destino de parada, abre o app de mapa direto ou janela para escolher entre eles (de acordo com config do aparelho). Se não tiver marcado, não faz nada;
+5- **Abrir rota automático:** Quando aperta no botão "Iniciar corrida" ou de chegou ao destino de parada, abre o app de mapa direto ou janela para escolher entre eles (de acordo com config do aparelho). Se não tiver marcado, não faz nada;
 
-9- **Exibe botão rota:** Exibe o botão redondo para abrir app de mapa ou janela para escolher entre eles (de acordo com config do aparelho);
+6- **Exibe botão rota:** Exibe o botão redondo para abrir app de mapa ou janela para escolher entre eles (de acordo com config do aparelho);
 
-10- **Exibe celular do cliente:** Durante uma chamada, através do detalhe da solicitação em andamento, permite ao motorista ter acesso ao número de telefone do passageiro (veja abaixo);
+7- **Exibe celular do cliente:** Durante uma chamada, através do detalhe da solicitação em andamento, permite ao motorista ter acesso ao número de telefone do passageiro (veja abaixo);
 
 <img src="./.attachments/image-d57f62a3-a56a-49b1-a214-691b666ffe9c.png" width="250">.... <img src="./.attachments/image-52bd4141-a373-4c29-bba6-183609be3dc8.png" width="250">  
 
 
-11- **Foto do cliente Obrigatória:** No aplicativo do cliente, durante o cadastro é obrigatório informar uma imagem para o perfil para completar o cadastro;
+8- **Foto do cliente Obrigatória:** No aplicativo do cliente, durante o cadastro é obrigatório informar uma imagem para o perfil para completar o cadastro;
 
-12- **Conta bancária obrigatória:** Exige o preenchimento da conta bancária do prestador durante o cadastro pelo aplicativo;
+9- **Conta bancária obrigatória:** Exige o preenchimento da conta bancária do prestador durante o cadastro pelo aplicativo;
 
-13- **Endereço prestador obrigatório:** Exige o preenchimento do endereço do prestador durante o cadastro pelo aplicativo;
+10- **Endereço prestador obrigatório:** Exige o preenchimento do endereço do prestador durante o cadastro pelo aplicativo;
 
-14- **Documento prestador obrigatório:** Exige o envio dos documentos do prestador durante o cadastro pelo aplicativo;
+11- **Documento prestador obrigatório:** Exige o envio dos documentos do prestador durante o cadastro pelo aplicativo;
 
-15- **Permite informar destino depois:** No aplicativo do passageiro, exibe a opção de informar o destino depois. Nesse caso, clicando nessa opção é possível iniciar uma solicitação sem informar o endereço de destino. (Veja imagem abaixo)
+12- **Permite informar destino depois:** No aplicativo do passageiro, exibe a opção de informar o destino depois. Nesse caso, clicando nessa opção é possível iniciar uma solicitação sem informar o endereço de destino. (Veja imagem abaixo)
 
 - **Atenção 1:** Caso este campo esteja DESATIVADO e o campo de informar destino depois configurado no menu "Cadastros > Regiões" da região estiver ATIVO, não irá funcionar, é necessário que este campo esteja ATIVO para que o da Região funcione corretamente.
 
@@ -215,7 +215,7 @@ Se o passageiro marcar "Informar destino depois", não haverá destino informado
 
 <img src="./.attachments/image-76565ecf-f959-49a3-a360-fdb56271a578.png" width="250">
 
-16- **Exibir tipo serviço horizontal:** Exibe as categorias horizontalmente, criando uma scroll bar caso ultrapasse os limites da tela. Caso não esteja marcado, todas as categorias são exibidas de forma empilhadas na tela, com no máximo 3 serviços por linha;
+13- **Exibir tipo serviço horizontal:** Exibe as categorias horizontalmente, criando uma scroll bar caso ultrapasse os limites da tela. Caso não esteja marcado, todas as categorias são exibidas de forma empilhadas na tela, com no máximo 3 serviços por linha;
 
 - **Exibir Tipo Serviço Horizontal: Marcado**
 
@@ -225,103 +225,107 @@ Se o passageiro marcar "Informar destino depois", não haverá destino informado
 
 <img src="./.attachments/image-e674a0dc-1449-40ae-bec4-47a7da2b54ce.png" width="250">
 
-17- **Exibe Chat**: Exibe botão de chat para prestador e cliente durante a solicitação;
+14- **Exibe Chat**: Exibe botão de chat para prestador e cliente durante a solicitação;
 
-18- **Exibe Tipo de pagamento**: Marque essa opção para exibir o tipo de pagamento na tela de aceite da corrida para o prestador. Caso a opção esteja desmarcada, o tipo de pagamento que o cliente escolheu na hora de realizar a solicitação não aparecerá na tela de aceite, somente no final da corrida, quando o prestador for encerrar a solicitação.  
+15- **Exibe Tipo de pagamento**: Marque essa opção para exibir o tipo de pagamento na tela de aceite da corrida para o prestador. Caso a opção esteja desmarcada, o tipo de pagamento que o cliente escolheu na hora de realizar a solicitação não aparecerá na tela de aceite, somente no final da corrida, quando o prestador for encerrar a solicitação.  
 
-19- **Utiliza Validação por SMS:** Validação de número de celular através do envio de um código de validação por SMS.
+16- **Utiliza Validação por SMS:** Validação de número de celular através do envio de um código de validação por SMS.
 Obs: Antes de ativar essa validação, verifique se o cadastro no serviço Marktel está correto e se existe pacote de créditos SMS, ativar a validação sem a satisfação destes pré-requisitos irá causar problemas no funcionamento do aplicativo!
 
-20- **Utiliza Login por Facebook no app** (DESCONTINUADO por burocracias do Facebook): Define se o botão de login por Facebook, estará disponível nos apps do cliente e do prestador. (Obs: Antes de ativar essa funcionalidade, verifique se os dados necessários já foram fornecidos e devidamente configurados na plataforma; ativar sem a satisfação destes pré-requisitos irá causar problemas no funcionamento do aplicativo!)
+17- **Utiliza Login por Facebook no app** (DESCONTINUADO por burocracias do Facebook): Define se o botão de login por Facebook, estará disponível nos apps do cliente e do prestador. (Obs: Antes de ativar essa funcionalidade, verifique se os dados necessários já foram fornecidos e devidamente configurados na plataforma; ativar sem a satisfação destes pré-requisitos irá causar problemas no funcionamento do aplicativo!)
 
-21- **Utiliza Login pelo Google no app:** Define se o botão de login pelo Google, estará disponível nos apps do cliente e do prestador. (Obs: Antes de ativar essa funcionalidade, verifique se os dados necessários já foram fornecidos e devidamente configurados na plataforma; ativar sem a satisfação destes pré-requisitos irá causar problemas no funcionamento do aplicativo!)
+18- **Utiliza Login pelo Google no app:** Define se o botão de login pelo Google, estará disponível nos apps do cliente e do prestador. (Obs: Antes de ativar essa funcionalidade, verifique se os dados necessários já foram fornecidos e devidamente configurados na plataforma; ativar sem a satisfação destes pré-requisitos irá causar problemas no funcionamento do aplicativo!)
 
 - Tela com as opções de login Facebook e Google:
 
 <img src="./.attachments/image-0c7bc219-a57a-4413-b8d0-00be7f55b677.png" width="250">
 
-22- **Utiliza Parcerias:** Marque esse campo para utilizar o menu de Parcerias nos APPs (cliente e prestador). Veja mais sobre o assunto na wiki referente a ["Parcerias"](https://github.com/devbasetecnologia/devmobility/wiki/Parcerias).  
+19- **Utiliza Parcerias:** Marque esse campo para utilizar o menu de Parcerias nos APPs (cliente e prestador). Veja mais sobre o assunto na wiki referente a ["Parcerias"](https://github.com/devbasetecnologia/devmobility/wiki/Parcerias).  
 
-23- **Valida CPF na Receita:** Valida o CPF do cliente e do prestador na receita federal.
+20- **Valida CPF na Receita:** Valida o CPF do cliente e do prestador na receita federal.
 
 - **Obs:** Antes de ativar essa validação, é necessário que seja contratado o serviço de Validação de CPF na receita. Não ative antes de efetivar a contratação.  
 A validação é feita por empresa terceira (NewDbase), mas a contratação é diretamente com nossa equipe DevBase. Veja o [tópico dos "itens entregáveis"](https://github.com/devbasetecnologia/devmobility/wiki/2.-Entreg%C3%A1veis-Para-Customiza%C3%A7%C3%A3o#valida%C3%A7%C3%A3o-de-cpf-opcional). 
 
 
 
-24- **Lista serviço comum para cliente conveniado:** Um cliente conveniado a uma empresa por padrão não tem acesso a visualizar e fazer pedidos para outros serviços (categoria). Quando esta opção está marcada, o cliente vinculado a uma empresa conveniada terá acesso aos serviços comuns, como **X**, **Select** e **Black**;  
+21- **Lista serviço comum para cliente conveniado:** Um cliente conveniado a uma empresa por padrão não tem acesso a visualizar e fazer pedidos para outros serviços (categoria). Quando esta opção está marcada, o cliente vinculado a uma empresa conveniada terá acesso aos serviços comuns, como **X**, **Select** e **Black**;  
 
-25- **Exibe chat admin no app:**  
+22- **Exibe chat admin no app:**  
 
-26- **Utiliza Tarifa Dinâmica:**  Para poder utilizar Tabela Dinamica é necessário estar com esta opção ativa, caso esteja desativada qualquer configuração de tabela dinamica realizado não será levado em consideração.
+23- **Utiliza Tarifa Dinâmica:**  Para poder utilizar Tabela Dinamica é necessário estar com esta opção ativa, caso esteja desativada qualquer configuração de tabela dinamica realizado não será levado em consideração.
 
-27- **Janela Tarifa Dinâmica:**  Com a opção marcada, será apresentada para o cliente um aviso referente ao fator da dinamica que será aplicado.
+24- **Janela Tarifa Dinâmica:**  Com a opção marcada, será apresentada para o cliente um aviso referente ao fator da dinamica que será aplicado.
 
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/ab068fa1-a428-4d18-998b-b7881eb72cc8)
 
 
-29- **Utiliza Itens Perdidos:**  Com está flag ativa será possivel os clientes utilizarem o serviço de "Itens Perdidos".
+25- **Utiliza Itens Perdidos:**  Com está flag ativa será possivel os clientes utilizarem o serviço de "Itens Perdidos".
 
-30- **Exibe retirar saldo (Prestador):**  O prestador consegue solicitar a retirada de saldo caso possua um valor positivo, no menu do aplicativo "Financeiro". Para mais informações consulte a wiki sobre [Solicitar Retirada de Saldo](https://github.com/devbasetecnologia/devmobility/wiki/Recarga-e-Retirada-de-Saldo-(-Prestador-)#prestador-solicitar-retirada-de-saldo-através-do-app)
+26- **Exibe retirar saldo (Prestador):**  O prestador consegue solicitar a retirada de saldo caso possua um valor positivo, no menu do aplicativo "Financeiro". Para mais informações consulte a wiki sobre [Solicitar Retirada de Saldo](https://github.com/devbasetecnologia/devmobility/wiki/Recarga-e-Retirada-de-Saldo-(-Prestador-)#prestador-solicitar-retirada-de-saldo-através-do-app)
 
 
-31- **Utiliza Viagem:**  Com está flag ativa será possível configurar um serviço de "Viagem" e os clientes utilizarem o serviço de "Viagem" no aplicativo. E no painel administrativo terá acesso ao menu "Solicitações > Viagem".
+27- **Utiliza Viagem:**  Com está flag ativa será possível configurar um serviço de "Viagem" e os clientes utilizarem o serviço de "Viagem" no aplicativo. E no painel administrativo terá acesso ao menu "Solicitações > Viagem".
 
-32- **Utiliza Entrega:**  Com está flag ativa será possível configurar um serviço de "Entrega" e os clientes utilizarem o serviço de "Entrega" no aplicativo. E no painel administrativo terá acesso ao menu "Solicitações > Entrega". Para mais informações consulte a wiki sobre [Serviço de Entrega](https://github.com/devbasetecnologia/devmobility/wiki/Serviço-de-Entregas)
+28- **Utiliza Entrega:**  Com está flag ativa será possível configurar um serviço de "Entrega" e os clientes utilizarem o serviço de "Entrega" no aplicativo. E no painel administrativo terá acesso ao menu "Solicitações > Entrega". Para mais informações consulte a wiki sobre [Serviço de Entrega](https://github.com/devbasetecnologia/devmobility/wiki/Serviço-de-Entregas)
 
-33- **Exibe chat Entrega:**  
+29- **Exibe chat Entrega:**  
 
-34- **Exibe chat Admin Entrega no APP:**  
+30- **Exibe chat Admin Entrega no APP:**  
 
-35- **Utiliza Suspensão:**  Responsável por ativar a configuração/Menu de "Punição" dos prestadores, no menu "Prestadores > Punição". Para mais informações consulte a wiki sobre [Punição](https://github.com/devbasetecnologia/devmobility/wiki/Punição)
+31- **Utiliza Suspensão:**  Responsável por ativar a configuração/Menu de "Punição" dos prestadores, no menu "Prestadores > Punição". Para mais informações consulte a wiki sobre [Punição](https://github.com/devbasetecnologia/devmobility/wiki/Punição)
 
-36- **Utiliza Blacklist:**  Permite com que um prestador inclua um passageiro, assim como o passageiro inclua um prestador, em uma lista, para que não ocorra mais solicitações entre ambos (prestador X cliente). Isso é feito através de uma avaliação ao final da corrida, com nota baixa (uma estrela), e marcando a opção que é apresentada. Para mais informações consulte a wiki sobre [BlackList](https://github.com/devbasetecnologia/devmobility/wiki/Blacklist)
+32- **Utiliza Blacklist:**  Permite com que um prestador inclua um passageiro, assim como o passageiro inclua um prestador, em uma lista, para que não ocorra mais solicitações entre ambos (prestador X cliente). Isso é feito através de uma avaliação ao final da corrida, com nota baixa (uma estrela), e marcando a opção que é apresentada. Para mais informações consulte a wiki sobre [BlackList](https://github.com/devbasetecnologia/devmobility/wiki/Blacklist)
 
-37- **Utiliza Validação por Email:** Ao ativar essa opção, o sistema exigirá a validação do e-mail para novos cadastros de clientes via aplicativo. Será enviado para o cliente um e-mail com link de verificação, para que o cadastro seja possível.
+33- **Utiliza Validação por Email:** Ao ativar essa opção, o sistema exigirá a validação do e-mail para novos cadastros de clientes via aplicativo. Será enviado para o cliente um e-mail com link de verificação, para que o cadastro seja possível.
 
 **OBS**: Limite de 3 envios por dia por cliente/prestador.
 
-38- **Utiliza Indicação:**  Trata-se da funcionalidade para possibilitar a indicação de novos usuários para os aplicativos, permitindo oferecer incentivos em forma de benefícios/prêmios para os envolvidos, tanto para quem indicou, quanto para quem foi indicado. Para mais informações consulte a wiki sobre [Indicação](https://github.com/devbasetecnologia/devmobility/wiki/Indicação)
+34- **Utiliza Indicação:**  Trata-se da funcionalidade para possibilitar a indicação de novos usuários para os aplicativos, permitindo oferecer incentivos em forma de benefícios/prêmios para os envolvidos, tanto para quem indicou, quanto para quem foi indicado. Para mais informações consulte a wiki sobre [Indicação](https://github.com/devbasetecnologia/devmobility/wiki/Indicação)
 
-39- **Utiliza Serviço de Venda:**  Com está flag ativa será possível configurar um serviço de "Venda" e os clientes utilizarem o serviço de "Produtos e Serviços" no aplicativo. E no painel administrativo terá acesso ao menu "Solicitações > Vendas". Para mais informações consulte a wiki sobre [Serviço de Vendas](https://github.com/devbasetecnologia/devmobility/wiki/Serviços-de-venda-(Exemplo-Água-e-Gás))
+35- **Utiliza Serviço de Venda:**  Com está flag ativa será possível configurar um serviço de "Venda" e os clientes utilizarem o serviço de "Produtos e Serviços" no aplicativo. E no painel administrativo terá acesso ao menu "Solicitações > Vendas". Para mais informações consulte a wiki sobre [Serviço de Vendas](https://github.com/devbasetecnologia/devmobility/wiki/Serviços-de-venda-(Exemplo-Água-e-Gás))
 
-40- **Utiliza Método de finalizar Off-line:** Com esta opção ativa será possível os prestadores finalizarem as solicitações mesmo com a internet desligada. Para mais informações consulte a wiki sobre [Finalizar em Modo Off-Line](https://github.com/devbasetecnologia/devmobility/wiki/Finalizar-corridas-em-modo-off-line)
+36- **Utiliza Método de finalizar Off-line:** Com esta opção ativa será possível os prestadores finalizarem as solicitações mesmo com a internet desligada. Para mais informações consulte a wiki sobre [Finalizar em Modo Off-Line](https://github.com/devbasetecnologia/devmobility/wiki/Finalizar-corridas-em-modo-off-line)
 
-41- **Exige Selfie:** Exige uma foto do rosto do cliente/motorista tirada no momento do cadastro. Caso está flag estiver desativada, os clientes/motoristas poderão utilizar uma foto da galeria (mesmo que não seja do rosto). Para mais informações consulte a wiki sobre [Exige Selfie](https://github.com/devbasetecnologia/devmobility/wiki/Obrigar-foto-no-cadastro---Exigir-Selfie)
+37- **Exige Selfie:** Exige uma foto do rosto do cliente/motorista tirada no momento do cadastro. Caso está flag estiver desativada, os clientes/motoristas poderão utilizar uma foto da galeria (mesmo que não seja do rosto). Para mais informações consulte a wiki sobre [Exige Selfie](https://github.com/devbasetecnologia/devmobility/wiki/Obrigar-foto-no-cadastro---Exigir-Selfie)
 
-42- **Ocorrêcia Valor Não Pago:** Com a opção ativada nas configurações, ao finalizar a viagem, motorista pode abrir ocorrência informando que não recebeu ou recebeu parcialmente o pagamento da solicitação. Nesses casos, ao verificar a ocorrência o administrador pode alterar as informações de pagamento, fazendo com que o sistema altere as movimentações financeiras e inclua o valor faltante como saldo negativo para o cliente - função disponibilizada através do botão "Cliente Não Pagou Corretamente" na tela de detalhe da solicitação. Para mais informações consulte a wiki sobre [Cliente não pagou corretamente](https://github.com/devbasetecnologia/devmobility/wiki/Cliente-não-pagou-corretamente)
+38- **Ocorrêcia Valor Não Pago:** Com a opção ativada nas configurações, ao finalizar a viagem, motorista pode abrir ocorrência informando que não recebeu ou recebeu parcialmente o pagamento da solicitação. Nesses casos, ao verificar a ocorrência o administrador pode alterar as informações de pagamento, fazendo com que o sistema altere as movimentações financeiras e inclua o valor faltante como saldo negativo para o cliente - função disponibilizada através do botão "Cliente Não Pagou Corretamente" na tela de detalhe da solicitação. Para mais informações consulte a wiki sobre [Cliente não pagou corretamente](https://github.com/devbasetecnologia/devmobility/wiki/Cliente-não-pagou-corretamente)
 
-43- **Permite utilizar PIX:**
+39- **Permite utilizar PIX:**
 
-44- **Chave PIX Obrigatória:** Torna obrigatório o preenchimento dos dados de pix pelo prestador.
+40- **Chave PIX Obrigatória:** Torna obrigatório o preenchimento dos dados de pix pelo prestador.
 
-45- **Permite cadastro com CNPJ para Clientes:**
+41- **Permite cadastro com CNPJ para Clientes:**
 
-46- **Permite cadastro com CNPJ para Prestadores:**
+42- **Permite cadastro com CNPJ para Prestadores:**
 
-48- **Utiliza Audio no Chat:** Com está opção ativa é possivel os clientes e motoristas enviarem mensagem de Áudio no Chat da solicitação. Para mais informações consulte a wiki sobre [Áudio no Chat](https://github.com/devbasetecnologia/devmobility/wiki/Áudio-no-chat)
+43- **Utiliza Audio no Chat:** Com está opção ativa é possivel os clientes e motoristas enviarem mensagem de Áudio no Chat da solicitação. Para mais informações consulte a wiki sobre [Áudio no Chat](https://github.com/devbasetecnologia/devmobility/wiki/Áudio-no-chat)
 
-49- **Utiliza Saldo Parcial:** Disponibiliza a utilização do Saldo Parcial nas solicitações. Para mais informações consulte a wiki sobre [Saldo Parcial](https://github.com/devbasetecnologia/devmobility/wiki/Pagamento-com-saldo-parcial)
+44- **Utiliza Saldo Parcial:** Disponibiliza a utilização do Saldo Parcial nas solicitações. Para mais informações consulte a wiki sobre [Saldo Parcial](https://github.com/devbasetecnologia/devmobility/wiki/Pagamento-com-saldo-parcial)
 
-50- **CashBack Master:** Com esse campo marcado, no serviço por região apenas mostrará os demais campos de configuração de cashback para os "admin" com perfil master e sem filial e região. Ou seja, se estiver marcado, perfis que tenham filtro de Filial/Região não poderão alterar.
+45- **CashBack Master:** Com esse campo marcado, no serviço por região apenas mostrará os demais campos de configuração de cashback para os "admin" com perfil master e sem filial e região. Ou seja, se estiver marcado, perfis que tenham filtro de Filial/Região não poderão alterar.
 
-51- **Cliente informa motivo de cancelamento:** O sistema permite que o cliente informe o motivo do cancelamento após cancelar uma solicitação. Para mais informações consulte a wiki sobre [Motivo Cancelamento](https://github.com/devbasetecnologia/devmobility/wiki/Motivos-de-Cancelamento)
+46- **Cliente informa motivo de cancelamento:** O sistema permite que o cliente informe o motivo do cancelamento após cancelar uma solicitação. Para mais informações consulte a wiki sobre [Motivo Cancelamento](https://github.com/devbasetecnologia/devmobility/wiki/Motivos-de-Cancelamento)
 
-52- **Prestador informa motivo de cancelamento:** O sistema permite que o prestador informe o motivo do cancelamento após cancelar uma solicitação. Para mais informações consulte a wiki sobre [Motivo Cancelamento](https://github.com/devbasetecnologia/devmobility/wiki/Motivos-de-Cancelamento)
+47- **Prestador informa motivo de cancelamento:** O sistema permite que o prestador informe o motivo do cancelamento após cancelar uma solicitação. Para mais informações consulte a wiki sobre [Motivo Cancelamento](https://github.com/devbasetecnologia/devmobility/wiki/Motivos-de-Cancelamento)
 
-53- **Agendamento pelo Aplicativo:** Permite o Cliente realizar o agendamento de uma solicitação pelo aplicativo. Para mais informações consulte a wiki sobre [Agendamento App Cliente](https://github.com/devbasetecnologia/devmobility/wiki/App-Passageiro#agendamento-de-solicitações-pelo-app-do-passageiro)
+48- **Agendamento pelo Aplicativo:** Permite o Cliente realizar o agendamento de uma solicitação pelo aplicativo. Para mais informações consulte a wiki sobre [Agendamento App Cliente](https://github.com/devbasetecnologia/devmobility/wiki/App-Passageiro#agendamento-de-solicitações-pelo-app-do-passageiro)
 
-54- **Permite realizar agendamento na tela principal:** Com está flag ativa, o cliente pode realizar um agendamento direto pela tela inicial do aplicativo, não sendo necessário acessar pelo menu "Agendamento" do aplicativo.
+49- **Permite realizar agendamento na tela principal:** Com está flag ativa, o cliente pode realizar um agendamento direto pela tela inicial do aplicativo, não sendo necessário acessar pelo menu "Agendamento" do aplicativo.
 
-55- **Permite criar solicitação para terceiros:** Possibilita a criação de uma solicitação para uma pessoa terceira. Para mais informações consulte a wiki sobre [Viagem para Terceiros](https://github.com/devbasetecnologia/devmobility/wiki/Viagem-para-Terceiros)
+50- **Permite criar solicitação para terceiros:** Possibilita a criação de uma solicitação para uma pessoa terceira. Para mais informações consulte a wiki sobre [Viagem para Terceiros](https://github.com/devbasetecnologia/devmobility/wiki/Viagem-para-Terceiros)
 
-56- **Altera passageiro na tela principal:** Com está flag ativa, o cliente pode realizar uma solicitação para terceiro direto pela tela inicial do aplicativo, não sendo necessário acessar pelo menu "Para outra Pessoa" do aplicativo.
+51- **Altera passageiro na tela principal:** Com está flag ativa, o cliente pode realizar uma solicitação para terceiro direto pela tela inicial do aplicativo, não sendo necessário acessar pelo menu "Para outra Pessoa" do aplicativo.
 
-57- **Exibe Recebíveis GatewayApp:** Exibe no aplicativo do prestador os dados referente as unidades recebíveis, um dado controlado pelo gateway para clientes que trabalham com SPLIT de pagamento. 
+52- **Exibe Recebíveis GatewayApp:** Exibe no aplicativo do prestador os dados referente as unidades recebíveis, um dado controlado pelo gateway para clientes que trabalham com SPLIT de pagamento. 
 
-58- **Utiliza Transbordo de Serviço:** Com está flag ativa disponibiliza a funcionalidade de Trasbordo de Serviço, configurada no menu "Configurações > Serviços > Serviço por Região". Para mais informações consulte a wiki sobre [Transbordo de Serviço](https://github.com/devbasetecnologia/devmobility/wiki/Serviços-Por-Região#transbordo-de-serviço)
+53- **Utiliza Transbordo de Serviço:** Com está flag ativa disponibiliza a funcionalidade de Trasbordo de Serviço, configurada no menu "Configurações > Serviços > Serviço por Região". Para mais informações consulte a wiki sobre [Transbordo de Serviço](https://github.com/devbasetecnologia/devmobility/wiki/Serviços-Por-Região#transbordo-de-serviço)
 
+54 - **
 
+55 - **
+
+56 - **
 
 ### **Fluxo de consulta na abertura dos aplicativos (Splash)**
 
