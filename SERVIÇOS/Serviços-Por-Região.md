@@ -139,7 +139,7 @@ Dessa forma será adicionado o saldo direto no saldo do prestador.
 
 20 - **Inf. Ganhos por KM e Min na tela Aceitar**:
 
-
+In Progress...
 
 21- **Exibe Endereço**: Mostra os endereços da corrida para o prestador, na tela de aceitação de corrida.
 
@@ -181,7 +181,7 @@ Movimentação do Saldo Cliente:
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/35fbc457-3fbc-49e0-8164-4e4487d3be2e)
 
 30 - **Permite Taxímetro Virtual**:
-
+In Progress...
 
 
 ## **Detalhamento dos Parâmetros**
