@@ -43,3 +43,9 @@ OBS 2: caso não possua prestadores favoritos disponíveis será apresentado uma
 ![image](https://github.com/user-attachments/assets/007c0e20-61ee-45e9-acb9-d2da5cab3c8e)
 
 
+## **Taxa Adicional**
+Com a utilização da função de Favoritar Prestador é possível realizar a cobrança de um valor que será calculado na solicitação.
+No menu "Configurações > Serviços > Serviço por Região" é possível definir um valor no campo **"Taxa Adicional Prestadores Favoritos"**, este valor irá ser somado junto aos parâmetros de calculo da solicitação.
+- OBS: A **"Taxa Adicional Prestadores Favoritos"** não é somada junto a Tarifa Minima.
+
+![image](https://github.com/user-attachments/assets/f2b43559-5546-4a07-b970-cad1ddabd641)
