@@ -24,10 +24,7 @@ Sugerimos verificar se já estão disponíveis na loja antes de configurar/utili
 - Nova opção para passageiro favoritar motorista;  
 - Novas configurações para Taxa Fixa no Cancelamento da solicitação;   
 - Incluído campo para informar cupom na tela novo pedido (via web).
-- Base de Directions no BD
- 
-
-  
+    
 
 # **-Versão 7.6.***  
 - Relatório de acessos/login no sistema tanto para ADMIN quanto para Cliente, menu "Relatórios > Acessos Admins" e "Relatórios > Acessos Clientes".
