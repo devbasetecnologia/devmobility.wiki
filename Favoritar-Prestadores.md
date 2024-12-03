@@ -3,6 +3,7 @@ In Progress...
 - [**Favoritar Prestadores**](#favoritar-prestadores)
   * [**Adicionar a Lista de Favoritos**](#adicionar-a-lista-de-favoritos)
   * [**Criar Corrida**](#criar-corrida)
+  * [**Taxa Adicional corrida com Prestador Favorito**](#criar-corrida)
 
 
 # **Favoritar Prestadores**
