@@ -133,6 +133,7 @@ Dessa forma será adicionado o saldo direto no saldo do prestador.
 18 - **Exibe Ao Prestador Dispositivo de Origem da Solicitação**: Com está opção ativa é possível identificar se a solicitação está sendo via web ou app. Para mais informações consulte a wiki sobre [Dispositivo de Origem](https://github.com/devbasetecnologia/devmobility/wiki/Dispositivo-de-Origem-da-Solicitação-no-App-Prestador)
 
 19 - **Valor Visível**: Valor total da solicitação que ficará visível para o prestador na tela de chamada.
+
 <img src="./.attachments/image-f69fe379-79f0-4972-9eff-5d8050faaeae.png" width="250"> 
 
 
@@ -164,9 +165,11 @@ Quando o parâmetro estiver marcado, o aplicativo do prestador apresentará um b
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/644be58c-366f-4881-b432-4619d7c49467)
 
 Movimentação do Saldo Motorista:
+
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/783cda54-b609-485a-8bba-a4a018e9aee6)
 
 Movimentação do Saldo Cliente:
+
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/cabfe2fe-f275-43d6-96fc-27b4c790eb60)
 
 28 - **Valor Prestador Visível**: Exibe o valor que o prestador terá direito ou irá ganhar na solicitação na tela de chamada.
