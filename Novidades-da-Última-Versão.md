@@ -9,6 +9,21 @@
 - [**-Versão 6.0.***](#-versão-60)
 - [**-Versão 5.3.***](#-versão-53)
 
+# **-Versão 7.7.*** (Data a definir, prevista para segunda semana de Dezembro/24)  
+- Correções gerais e Melhorias de performance;  
+- Criado uma "trava" para criação de solicitações que foram simuladas antes da entrada de Tarifa 2 (noturna) e criadas após horário das tarifas.   
+- Incluído um Taxímetro virtual;  
+- Novo parâmetro para Calcular e Exibir a distância de retirada (via API);  
+- Melhorado a visualização do saldo pendente para os clientes;  
+- Adicionado mais informações na tela de aceite de solicitação do app do motorista;  
+- Nova opção para passageiro favoritar motorista;  
+- Novas configurações para Taxa Fixa no Cancelamento da solicitação;   
+- Incluído campo para informar cupom na tela novo pedido (via web).
+- Base de Directions no BD
+ 
+
+  
+
 # **-Versão 7.6.***  
 - Relatório de acessos/login no sistema tanto para ADMIN quanto para Cliente, menu "Relatórios > Acessos Admins" e "Relatórios > Acessos Clientes".
 - Relatório de extrato de movimentações financeiras dos motoristas para fins de IR presente no menu "Relatórios > Geração Excel" ID 46
