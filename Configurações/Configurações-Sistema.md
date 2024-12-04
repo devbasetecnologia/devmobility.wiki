@@ -321,11 +321,11 @@ A validação é feita por empresa terceira (NewDbase), mas a contratação é d
 
 53- **Utiliza Transbordo de Serviço:** Com está flag ativa disponibiliza a funcionalidade de Trasbordo de Serviço, configurada no menu "Configurações > Serviços > Serviço por Região". Para mais informações consulte a wiki sobre [Transbordo de Serviço](https://github.com/devbasetecnologia/devmobility/wiki/Serviços-Por-Região#transbordo-de-serviço)
 
-54 - **
+54 - **Tela aceitar com Mapa**: Com está flag ativa será alterado a tela de aceite do motorista, apresentando mais informações detalhadas sobre a corrida, assim como a rota da corrida. Para mais informações consulte a wiki sobre [Tela de Aceite de corrida ‐ App Prestador](https://github.com/devbasetecnologia/devmobility/wiki/Tela-de-Aceite-de-corrida-‐-App-Prestador)
 
-55 - **
+55 - **Permite favoritar Prestadores**: Com está flag ativa será possível os clientes realizarem a inclusão dos motoristas na Lista de Favoritos deles. Para mais informações consulte a wiki sobre [Favoritar Prestadores](https://github.com/devbasetecnologia/devmobility/wiki/Favoritar-Prestadores)
 
-56 - **
+56 - **Permite Taxímetro Virtual**: Com está flag ativa será possível os motoristas na criação de solicitações pelo proprio aplicativo (Corrida Prestador/Maçaneta) utilizarem o Taxímetro, alterando o valor da corrida em tempo real. Para mais informações consulte a wiki sobre [Abrir Corrida ( Maçaneta )](https://github.com/devbasetecnologia/devmobility/wiki/Abrir-Corrida-(-Maçaneta-)#taximetro-virtual)
 
 ### **Fluxo de consulta na abertura dos aplicativos (Splash)**
 
