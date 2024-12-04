@@ -39,7 +39,8 @@ Segue print e informações sobre cada flag que irá impactar na visualização 
 - **OBS**: Opção exclusiva para o caso da "Tela Aceitar com Mapa" do menu "Configurações > Sistemas" esteja marcado.
 
 ### **Tela aceitar com Mapa MARCADO**
-
+Imagens de como ficará com as flags ativas/desativadas.
 
 
 ### **Tela aceitar com Mapa DESMARCADO**
+Imagens de como ficará com as flags ativas/desativadas.
