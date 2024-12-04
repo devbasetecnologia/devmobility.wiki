@@ -54,13 +54,13 @@ Imagens de como ficará com as flags ativas/desativadas.
 
 - **Exibe Endereço** ativo/desativado:
 
-![image](https://github.com/user-attachments/assets/77aa77b5-4fca-41e8-97ef-64c0b6bcceb2)
+![image](https://github.com/user-attachments/assets/2336636f-3c6f-4acd-bc62-b918005c739f)
 ![image](https://github.com/user-attachments/assets/f855366b-06d4-4f5c-b9de-36f51cbb19bf)
 
 - **Exibe Ao Prestador Dispositivo de Origem da Solicitação** ativo/desativado:
 
 ![image](https://github.com/user-attachments/assets/c8ce2b5a-f4cb-4de6-b3aa-02fed645a528)
-![image](https://github.com/user-attachments/assets/4f68aadb-98f7-4c41-912d-0b7ace92dff1)
+![image](https://github.com/user-attachments/assets/869c5245-e35a-4eaa-9932-b983747c495f)
 
 
 
