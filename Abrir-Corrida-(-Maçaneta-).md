@@ -41,6 +41,9 @@ Pelo botão **Valor combinado**, a solicitação ignora as regras de recálculo,
 
 
 # **Taximetro Virtual**
+
+In Progress...
+
 No menu "Configurações > Sistemas" é possível o administrador realizar a ativação da opção "Permite Taxímetro Virtual" disponibilizando a função na plataforma. Em seguida para que o motorista possa utilizar a opção nos serviços, é necessário realizar a ativação dentro do menu "Configurações > Serviços > Serviço por Região" no campo "Permite Taxímetro Virtual".
 
 Menu "Configurações > Sistemas":
