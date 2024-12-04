@@ -77,6 +77,9 @@ Imagens de como ficará com as flags ativas/desativadas.
 
 - **Tarifa Dinâmica na tela de Aceitar** ativo/desativado:
 
+![image](https://github.com/user-attachments/assets/56efcee0-f0b2-47f5-867f-74fa0f427a3e)
+![image](https://github.com/user-attachments/assets/5d832842-e8f4-44ac-b040-bb7a4fd92abd)
+
 
 - **Inf. Ganhos por KM e Min na tela Aceitar** ativo/desativado:
 
