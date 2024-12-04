@@ -134,5 +134,6 @@ Com essa opção ativa nas configurações, o cliente terá a opção de cancela
 
 
 
+# Aviso sobre saldo pendente para o cliente   
 
-
+![image](https://github.com/user-attachments/assets/3ef56954-6ab1-49aa-bdab-79858739d0be)
