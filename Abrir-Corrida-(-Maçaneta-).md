@@ -1,4 +1,5 @@
 - [**Introdução**](#introdução)
+- [**Taximetro Virtual**](#introdução)
 
 # **Introdução**
 
@@ -39,6 +40,14 @@ Pelo botão **Valor combinado**, a solicitação ignora as regras de recálculo,
 ***ATENÇÃO***: As solicitações realizadas com a Corrida Maçaneta, caso o prestador esteja localizado em outra Região/Cidade de sua configuração, os valores continuaram sendo cobrados conforme a região que o prestador esta configurado. NÃO é cobrado com base na tarifa que o prestador está no local e SIM a que ele esta configurado no menu "Prestadores > Listar".
 
 
+# **Taximetro Virtual**
+No menu "Configurações > Sistemas" é possível o administrador realizar a ativação da opção "Permite Taxímetro Virtual" disponibilizando a função na plataforma. Em seguida para que o motorista possa utilizar a opção nos serviços, é necessário realizar a ativação dentro do menu "Configurações > Serviços > Serviço por Região" no campo "Permite Taxímetro Virtual".
 
+Menu "Configurações > Sistemas":
 
+![image](https://github.com/user-attachments/assets/171f121a-524c-4f0a-81f9-2038a8fbee5c)
+
+Menu "Configurações > Serviços > Serviço por Região":
+
+![image](https://github.com/user-attachments/assets/f4bc7ec6-4fe2-4a15-a5e4-d99a1a861efe)
 
