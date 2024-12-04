@@ -23,7 +23,7 @@ Sugerimos verificar se já estão disponíveis na loja antes de configurar/utili
 - Adicionado mais informações na tela de aceite de solicitação do app do motorista;  
 - Nova opção para passageiro favoritar motorista. ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Favoritar-Prestadores))  
 - Novas configurações para Taxa Fixa no Cancelamento da solicitação;   
-- Incluído campo para informar cupom na tela novo pedido (via web).
+- Incluído campo para informar cupom na tela novo pedido (via web). ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Solicitacao-e-Agendamento-via-Painel-Admin))
     
 
 # **-Versão 7.6.***  
