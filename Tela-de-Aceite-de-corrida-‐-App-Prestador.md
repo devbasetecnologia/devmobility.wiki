@@ -48,8 +48,9 @@ Segue print e informações sobre cada flag que irá impactar na visualização 
 Imagens de como ficará com as flags ativas/desativadas.
 
 **Exibe Cliente** ativo/desativado:
-![image](https://github.com/user-attachments/assets/c78ac794-079f-4f36-aefd-ff9236a35f10)
-![image](https://github.com/user-attachments/assets/a1c7b460-2edd-4b6c-a6f5-953acd741362)
+
+![image](https://github.com/user-attachments/assets/ac55214b-7f87-439c-a384-e01663a47ea3)
+![image](https://github.com/user-attachments/assets/614f56bd-3fff-4f61-a6ba-e834a3709b71)
 
 
 
