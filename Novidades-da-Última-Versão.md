@@ -22,7 +22,7 @@ Sugerimos verificar se já estão disponíveis na loja antes de configurar/utili
 - Melhorado a visualização do saldo pendente para os clientes;  
 - Adicionado mais informações na tela de aceite de solicitação do app do motorista;  
 - Nova opção para passageiro favoritar motorista. ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Favoritar-Prestadores))  
-- Novas configurações para Taxa Fixa no Cancelamento da solicitação;   
+- Novas configurações para Taxa Fixa no Cancelamento da solicitação. ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Servi%C3%A7os-Por-Regi%C3%A3o#cancelamento))   
 - Incluído campo para informar cupom na tela novo pedido (via web). ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Solicitacao-e-Agendamento-via-Painel-Admin))
     
 
