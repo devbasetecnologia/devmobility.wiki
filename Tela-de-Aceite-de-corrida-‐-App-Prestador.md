@@ -1,7 +1,7 @@
 - [**Tela de Aceite de corrida - App Prestador**](#tela-de-aceite-de-corrida---app-prestador)
   * [**Configurações Serviço por Região - Tela de Aceite**](#configurações-serviço-por-região---tela-de-aceite)
-    + [**Tela aceitar com Mapa MARCADO**](#fluxo-de-consulta-na-abertura-dos-aplicativos-splash)
-    + [**Tela aceitar com Mapa DESMARCADO**](#fluxo-de-consulta-na-abertura-dos-aplicativos-splash)
+    + [**Tela aceitar com Mapa MARCADO**](#tela-aceitar-com-mapa-marcado)
+    + [**Tela aceitar com Mapa DESMARCADO**](#tela-aceitar-com-mapa-desmarcado)
 
 # **Tela de Aceite de corrida - App Prestador**
 O administrador poderá definir como desejará que o aplicativo do motorista seja apresentado a TELA DE ACEITE da solicitação. No menu "Configurações > Sistemas" no campo **"Tela aceitar com Mapa"** sendo apresentado informações diferentes para o caso de deixar marcado ou desmarcado.
