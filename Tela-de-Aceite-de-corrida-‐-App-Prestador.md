@@ -64,7 +64,10 @@ Imagens de como ficará com as flags ativas/desativadas.
 ![image](https://github.com/user-attachments/assets/9668d214-92f5-4f5e-9807-0f61d5781276)
 ![image](https://github.com/user-attachments/assets/09ac3c9f-2a2f-4167-931c-b90b15341941)
 
+- **Valor Prestador Visível** ativo/desativado:
 
+![image](https://github.com/user-attachments/assets/85cabf9e-ba21-4225-aece-016ab95d143b)
+![image](https://github.com/user-attachments/assets/016daaf5-8dcd-4b5c-b694-40f27964fab8)
 
 
 ### **Tela aceitar com Mapa DESMARCADO**
