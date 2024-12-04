@@ -23,19 +23,20 @@ Segue print e informações sobre cada flag que irá impactar na visualização 
 
 ![image](https://github.com/user-attachments/assets/ca9636a8-8306-4f78-837e-c8821c155069)
 
-1 - 
+1 - **Exibe Cliente**: Mostra o nome do cliente para o prestador.
 
-2 - 
+2 - **Exibe Endereço**: Mostra os endereços de ORIGEM e DESTINO da corrida para o prestador.
 
-3 - 
+3 - **Exibe Ao Prestador Dispositivo de Origem da Solicitação**: Com está opção ativa é possível identificar se a solicitação está sendo via web ou aplicativo. Para mais informações consulte a wiki sobre [Dispositivo de Origem](https://github.com/devbasetecnologia/devmobility/wiki/Dispositivo-de-Origem-da-Solicita%C3%A7%C3%A3o-no-App-Prestador)
 
-4 - 
+4 - **Valor Prestador Visível**: Exibe o valor que o prestador terá direito ou irá ganhar na solicitação.
 
-5 - 
+5 - **Valor Visível**: Valor total da solicitação que ficará visível para o prestador.
 
-6 - 
+6 - **Tarifa Dinâmica na tela de Aceitar**: Com a opção marcada, a tela de aceite de solicitação do prestador será exibida o icone e o fator multiplicador da dinâmica.
 
-7 - 
+7 - **Inf. Ganhos por KM e Min na tela Aceitar**:
+- **OBS**: Opção exclusiva para o caso da "Tela Aceitar com Mapa" do menu "Configurações > Sistemas" esteja marcado.
 
 ### **Tela aceitar com Mapa MARCADO**
 
