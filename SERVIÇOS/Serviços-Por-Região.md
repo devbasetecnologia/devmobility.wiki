@@ -185,8 +185,7 @@ Movimentação do Saldo Cliente:
 
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/35fbc457-3fbc-49e0-8164-4e4487d3be2e)
 
-30 - **Permite Taxímetro Virtual**:
-In Progress...
+30 - **Permite Taxímetro Virtual**: Com está flag ativa será possível os motoristas na criação de solicitações utilizar neste SERVIÇO POR REGIÃO a opção de "Taxímetro" pelo proprio aplicativo (Corrida Prestador/Maçaneta), alterando o valor da corrida em tempo real. Para mais informações consulte a wiki sobre [Abrir Corrida ( Maçaneta )](https://github.com/devbasetecnologia/devmobility/wiki/Abrir-Corrida-(-Ma%C3%A7aneta-)#taximetro-virtual)
 
 
 ## **Detalhamento dos Parâmetros**
