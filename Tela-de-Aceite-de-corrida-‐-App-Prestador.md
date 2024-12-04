@@ -2,9 +2,11 @@
 
 
 # **Tela de Aceite de corrida - App Prestador**
-O administrador poderá definir como desejará que o aplicativo do motorista seja apresentado a TELA DE ACEITE da solicitação. No menu "Configurações > Sistemas" no campo **"Tela aceitar com Mapa"** será possível marcar ou desmarcar a opção.
+O administrador poderá definir como desejará que o aplicativo do motorista seja apresentado a TELA DE ACEITE da solicitação. No menu "Configurações > Sistemas" no campo **"Tela aceitar com Mapa"** sendo apresentado informações diferentes para o caso de deixar marcado ou desmarcado.
 
-- Ao deixar *"Marcado"* a opção de **"Tela aceitar com Mapa"** a tela de aceite do motorista será apresentado algumas informações diferentes. Como por exemplo, a apresentação de "Mapa"
+- Ao deixar *"Marcado"* a opção de **"Tela aceitar com Mapa"** a tela de aceite do motorista será apresentado algumas informações diferentes. Em principal, será apresentado a ROTA da solicitação direto na tela de aceite do motorista. Também será possível definir algumas informações extras para que seja apresentado na tela de aceite do motorista, sendo possível configurar no menu "Configurações > Serviços > Serviço por Região".
+
+![image](https://github.com/user-attachments/assets/c8ee8fdd-3c97-4e9a-9bf2-7350c8abb451)
 
 
 - Ao deixar *"Desmarcado"* a opção de **"Tela aceitar com Mapa"** a tela de aceite do motorista será apresentado as informações "Padrões", conforme print abaixo.
