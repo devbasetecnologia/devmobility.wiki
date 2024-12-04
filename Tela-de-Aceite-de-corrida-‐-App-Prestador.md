@@ -50,7 +50,7 @@ Imagens de como ficará com as flags ativas/desativadas.
 **Exibe Cliente** ativo/desativado:
 
 ![image](https://github.com/user-attachments/assets/ac55214b-7f87-439c-a384-e01663a47ea3)
-![image](https://github.com/user-attachments/assets/de5094d0-3395-416b-aa45-0e00bfbca278)
+![image](https://github.com/user-attachments/assets/726cc39c-df97-4f38-b7bd-62d283642fa2)
 
 
 
