@@ -14,5 +14,4 @@ O administrador poderá definir como desejará que o aplicativo do motorista sej
 ![image](https://github.com/user-attachments/assets/2818bef1-53a1-4cd7-9a17-128178d57c78)
 
 
-
-...
+# **Configurações Serviço por Região - Tela de Aceite**
