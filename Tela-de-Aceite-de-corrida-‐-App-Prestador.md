@@ -84,6 +84,7 @@ Imagens de como ficará com as flags ativas/desativadas.
 - **Inf. Ganhos por KM e Min na tela Aceitar** ativo/desativado:
 
 ![image](https://github.com/user-attachments/assets/dec20264-aeb3-4c9a-b522-67c952d8dfd9)
+![image](https://github.com/user-attachments/assets/88f8f10d-2901-497b-8ef2-0fc1e2601807)
 
 
 ### **Tela aceitar com Mapa DESMARCADO**
