@@ -1,3 +1,4 @@
+- [**-Versão 7.7.***](#-versão-77)
 - [**-Versão 7.6.***](#-versão-76)
 - [**-Versão 7.5.***](#-versão-75)
 - [**-Versão 7.4.***](#-versão-74)
@@ -5,9 +6,7 @@
 - [**-Versão 7.2.***](#-versão-72)
 - [**-Versão 7.1.***](#-versão-71)
 - [**-Versão 7.0.***](#-versão-70)
-- [**-Versão 6.1.***](#-versão-61)
-- [**-Versão 6.0.***](#-versão-60)
-- [**-Versão 5.3.***](#-versão-53)
+
 
 # **-Versão 7.7.***   (Prevista para segunda semana de Dezembro/24)  
 **Atenção:**  
