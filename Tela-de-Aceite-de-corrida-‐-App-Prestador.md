@@ -35,7 +35,10 @@ Segue print e informações sobre cada flag que irá impactar na visualização 
 
 6 - **Tarifa Dinâmica na tela de Aceitar**: Com a opção marcada, a tela de aceite de solicitação do prestador será exibida o icone e o fator multiplicador da dinâmica.
 
-7 - **Inf. Ganhos por KM e Min na tela Aceitar**:
+7 - **Inf. Ganhos por KM e Min na tela Aceitar**: Ao marcar está flag dentro da tela de aceite do motorista, logo abaixo do valor total da corrida será apresentado o valor estimado que o motorista irá receber por Km e por Minuto com base nas informações de Endereço de Origem até Endereço de Destino. 
+- O calculo de ganho por KM é: Valor Solicitação / Distancia Total = Ganho por KM.
+- O calculo de ganho por Minuto é: Valor Solicitação / Tempo Total = Ganho por Minuto.
+
 - **OBS**: Opção exclusiva para o caso da "Tela Aceitar com Mapa" do menu "Configurações > Sistemas" esteja marcado.
 
 ### **Tela aceitar com Mapa MARCADO**
