@@ -137,9 +137,14 @@ Dessa forma será adicionado o saldo direto no saldo do prestador.
 <img src="./.attachments/image-f69fe379-79f0-4972-9eff-5d8050faaeae.png" width="250"> 
 
 
-20 - **Inf. Ganhos por KM e Min na tela Aceitar**:
+20 - **Inf. Ganhos por KM e Min na tela Aceitar**: Ao marcar está flag dentro da tela de aceite do motorista, logo abaixo do valor total da corrida será apresentado o valor estimado que o motorista irá receber por Km e por Minuto com base nas informações de Endereço de Origem até Endereço de Destino. 
+- O calculo de ganho por KM é: Valor Solicitação / Distancia Total = Ganho por KM.
+- O calculo de ganho por Minuto é: Valor Solicitação / Tempo Total = Ganho por Minuto.
 
-In Progress...
+- **OBS**: Opção exclusiva para o caso da "Tela Aceitar com Mapa" do menu "Configurações > Sistemas" esteja marcado.
+
+![image](https://github.com/user-attachments/assets/29c27cd0-682d-4129-8a5d-b9a48b5fb361)
+
 
 21- **Exibe Endereço**: Mostra os endereços da corrida para o prestador, na tela de aceitação de corrida.
 
