@@ -60,6 +60,8 @@ Imagens de como ficará com as flags ativas/desativadas.
 - **Exibe Ao Prestador Dispositivo de Origem da Solicitação** ativo/desativado:
 
 ![image](https://github.com/user-attachments/assets/c8ce2b5a-f4cb-4de6-b3aa-02fed645a528)
+![image](https://github.com/user-attachments/assets/4f68aadb-98f7-4c41-912d-0b7ace92dff1)
+
 
 
 
