@@ -20,7 +20,7 @@ Sugerimos verificar se já estão disponíveis na loja antes de configurar/utili
 - Incluído um Taxímetro virtual. ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Abrir-Corrida-(-Ma%C3%A7aneta-)#taximetro-virtual))  
 - Novo parâmetro para Calcular e Exibir a distância de retirada (via API);  
 - Melhorado a visualização do saldo pendente para os clientes;  
-- Adicionado mais informações na tela de aceite de solicitação do app do motorista;  
+- Adicionado mais informações na tela de aceite de solicitação do app do motorista. ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Tela-de-Aceite-de-corrida-%E2%80%90-App-Prestador))  
 - Nova opção para passageiro favoritar motorista. ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Favoritar-Prestadores))  
 - Novas configurações para Taxa Fixa no Cancelamento da solicitação. ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Servi%C3%A7os-Por-Regi%C3%A3o#cancelamento))   
 - Incluído campo para informar cupom na tela novo pedido (via web). ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Solicitacao-e-Agendamento-via-Painel-Admin))
