@@ -47,6 +47,12 @@ Segue print e informações sobre cada flag que irá impactar na visualização 
 ### **Tela aceitar com Mapa MARCADO**
 Imagens de como ficará com as flags ativas/desativadas.
 
+**Exibe Cliente** ativo/desativado:
+![image](https://github.com/user-attachments/assets/c78ac794-079f-4f36-aefd-ff9236a35f10)
+![image](https://github.com/user-attachments/assets/a1c7b460-2edd-4b6c-a6f5-953acd741362)
+
+
+
 
 ### **Tela aceitar com Mapa DESMARCADO**
 Imagens de como ficará com as flags ativas/desativadas.
