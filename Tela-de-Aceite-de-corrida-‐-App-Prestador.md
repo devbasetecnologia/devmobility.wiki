@@ -39,7 +39,7 @@ Segue print e informações sobre cada flag que irá impactar na visualização 
 - O calculo de ganho por KM é: Valor Solicitação / Distancia Total = Ganho por KM.
 - O calculo de ganho por Minuto é: Valor Solicitação / Tempo Total = Ganho por Minuto.
 
-- **OBS**: Opção exclusiva para o caso da "Tela Aceitar com Mapa" do menu "Configurações > Sistemas" esteja marcado.
+- ***ATENÇÃO***: Opção exclusiva para o caso da "Tela Aceitar com Mapa" do menu "Configurações > Sistemas" esteja MARCADO.
 
 ### **Tela aceitar com Mapa MARCADO**
 Imagens de como ficará com as flags ativas/desativadas.
