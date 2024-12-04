@@ -141,7 +141,9 @@ Dessa forma será adicionado o saldo direto no saldo do prestador.
 - O calculo de ganho por KM é: Valor do Motorista / Distancia Total = Ganho por KM.
 - O calculo de ganho por Minuto é: Valor do Motorista / Tempo Total = Ganho por Minuto.
 
-- **OBS**: Opção exclusiva para o caso da "Tela Aceitar com Mapa" do menu "Configurações > Sistemas" esteja marcado.
+- **OBS**: Caso a opção de "Valor Visível Motorista" esteja desmarcada, está opção mesmo que marcada, deixará de ser apresentada.
+
+- ***ATENÇÃO***: Opção exclusiva para o caso da "Tela Aceitar com Mapa" do menu "Configurações > Sistemas" esteja MARCADO.
 
 ![image](https://github.com/user-attachments/assets/29c27cd0-682d-4129-8a5d-b9a48b5fb361)
 
