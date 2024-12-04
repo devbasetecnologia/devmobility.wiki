@@ -138,4 +138,5 @@ Com essa opção ativa nas configurações, o cliente terá a opção de cancela
 
 ![image](https://github.com/user-attachments/assets/3ef56954-6ab1-49aa-bdab-79858739d0be)
 
-Caso o cliente não tenha pago corretamente alguma solicitação, ele ficará com saldo pendente em seu cadastro. Esse saldo será mostrado na tela de solicitação de viagem para informar que dentro do valor daquela viagem estará incluso um saldo pendente de outra solicitação anterior.
+Caso o cliente não tenha pago corretamente alguma solicitação, ele ficará com saldo pendente em seu cadastro. 
+Esse saldo será mostrado na tela de solicitação de viagem para informar que dentro do valor daquela viagem estará incluso um saldo pendente referente a alguma solicitação anterior.
