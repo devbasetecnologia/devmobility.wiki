@@ -69,6 +69,14 @@ Imagens de como ficará com as flags ativas/desativadas.
 ![image](https://github.com/user-attachments/assets/85cabf9e-ba21-4225-aece-016ab95d143b)
 ![image](https://github.com/user-attachments/assets/016daaf5-8dcd-4b5c-b694-40f27964fab8)
 
+- **Valor Visível** ativo/desativado:
+
+
+- **Tarifa Dinâmica na tela de Aceitar** ativo/desativado:
+
+
+- **Inf. Ganhos por KM e Min na tela Aceitar** ativo/desativado:
+
 
 ### **Tela aceitar com Mapa DESMARCADO**
 Imagens de como ficará com as flags ativas/desativadas.
