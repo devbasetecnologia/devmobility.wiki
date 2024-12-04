@@ -54,3 +54,14 @@ Menu "Configurações > Serviços > Serviço por Região":
 
 ![image](https://github.com/user-attachments/assets/f4bc7ec6-4fe2-4a15-a5e4-d99a1a861efe)
 
+Após a ativação do Taxímetro nos menus acima, no aplicativo do motorista a opção já estará disponível para ser visualizada assim que for realizado a inclusão do endereço de Origem e Destino.
+- ***ATENÇÃO***: A solicitação ao ser criada com TAXÍMETRO somente será calculado os valores de **"PREÇO BASE"**, **"PREÇO POR KM"** e **"PREÇO POR MINUTO"**. 
+
+- **OBS**: Caso seja criado com a opção de "INFORMAR DESTINO DEPOIS" o valor inicial apresentado será a TARIFA MINIMA. Se não tiver nenhum valor de "TARIFA MINIMA", será apresentado apenas o PREÇO BASE inicialmente.
+
+![image](https://github.com/user-attachments/assets/c4a6f9f7-53e7-48a3-ac36-f86b4666dc48)
+
+Após criar a solicitação, o TAXÍMETRO irá ser apresentado assim que for INICIADO a corrida, irá ser apresentado no topo da tela do aplicativo de motorista. A atualização dos valores ocorre conforme DISTANCIA percorrida pelo motorista e tampo o TEMPO da solicitação. (Ambos são atualizados durante a corrida).
+
+![image](https://github.com/user-attachments/assets/26fbff60-708a-498a-9fa4-16fdc6f1d640)
+
