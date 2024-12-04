@@ -138,5 +138,5 @@ Com essa opção ativa nas configurações, o cliente terá a opção de cancela
 
 ![image](https://github.com/user-attachments/assets/3ef56954-6ab1-49aa-bdab-79858739d0be)
 
-Após a realização do procedimento de inclusão de um valor pendente no saldo do cliente, conforme descrito na wiki: [Cliente não pagou corretamente](https://github.com/devbasetecnologia/devmobility/wiki/Cliente-n%C3%A3o-pagou-corretamente)
+Após a realização do procedimento de inclusão de um valor pendente no saldo do cliente, conforme descrito na wiki: [Cliente não pagou corretamente](https://github.com/devbasetecnologia/devmobility/wiki/Cliente-n%C3%A3o-pagou-corretamente).
 Esse saldo será exibido na tela de solicitação de viagem, informando que o valor da viagem inclui um saldo pendente referente a alguma solicitação anterior não paga corretamente.
