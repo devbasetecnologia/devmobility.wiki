@@ -453,7 +453,7 @@ Se não tiver, ou se não cair em uma faixa, o cálculo será por km e minuto;
 -Exemplo: "1", nesse caso após 1 minutos de espera, será aplicada a multa para o passageiro.
 
 43. **Multa Espera**: Coloque nesse campo o valor em reais, que será cobrado na multa caso o tempo de tolerância espera seja ultrapassado. 
--Exemplo: "1,50", nesse caso o sistema cobrará o valor adicional na solicitação de R$1,50, caso seja ultrapassado o tempo de espera definido no campo **"Tolerância Espera"**. A multa é cobrada do passageiro apenas uma vez.
+-Exemplo: "1,50", nesse caso o sistema cobrará o valor adicional na solicitação de R$1,50, caso seja ultrapassado o tempo de espera definido no campo **"Tolerância Espera"**. **A multa é cobrada do passageiro apenas uma vez.**
 
 44. **Preço Espera**: Esse campo se trata do Valor (em reais) que será cobrado por minuto adicional, após o Tempo de Tolerância Espera ser ultrapassado.
 -Exemplo: valor "0,15", nesse caso será cobrado R$0,15 (a mais) a cada minuto de espera.
