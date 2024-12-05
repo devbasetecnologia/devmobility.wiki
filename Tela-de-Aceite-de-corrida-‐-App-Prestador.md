@@ -72,7 +72,7 @@ Imagens de como ficará com as flags ativas/desativadas.
 - **Valor Visível** ativo/desativado:
 
 ![image](https://github.com/user-attachments/assets/b4f6bacf-6f03-44a0-b067-24e9ab1ce34b)
-![image](https://github.com/user-attachments/assets/09a11ceb-c01c-4624-932f-8b56c5301c3a)
+![image](https://github.com/user-attachments/assets/5e364f04-8ef3-4dde-a28b-f64c31345f9b)
 
 
 
