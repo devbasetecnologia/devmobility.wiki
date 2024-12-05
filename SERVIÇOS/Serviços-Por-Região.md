@@ -347,6 +347,7 @@ Caso o motorista cancele uma solicitação e esteja próximo do endereço de ori
 Exemplos: 
 
 Taxa Cancelamento = R$4,00.
+
 Taxa Fixa = R$3,00.
 
 - ***Exemplo 1***: Caso NENHUMA das flags esteja marcada será cobrado do cliente R$4,00. E do prestador será calculado o valor de R$4,00 - R$3,00 = R$1,00 (pois o valor da taxa fixa é da plataforma). Em seguida R$1,00 - Repasse.
