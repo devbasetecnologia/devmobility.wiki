@@ -78,14 +78,14 @@ Imagens de como ficará com as flags ativas/desativadas.
 
 - **Tarifa Dinâmica na tela de Aceitar** ativo/desativado:
 
-![image](https://github.com/user-attachments/assets/56efcee0-f0b2-47f5-867f-74fa0f427a3e)
-![image](https://github.com/user-attachments/assets/5d832842-e8f4-44ac-b040-bb7a4fd92abd)
+![image](https://github.com/user-attachments/assets/c4f7e3ee-2432-40a2-b0a0-06fb732f4a2a)
+![image](https://github.com/user-attachments/assets/4d3ece7c-13ae-415a-9142-5fd63d81873b)
 
 
 - **Inf. Ganhos por KM e Min na tela Aceitar** ativo/desativado:
 
-![image](https://github.com/user-attachments/assets/dec20264-aeb3-4c9a-b522-67c952d8dfd9)
-![image](https://github.com/user-attachments/assets/88f8f10d-2901-497b-8ef2-0fc1e2601807)
+![image](https://github.com/user-attachments/assets/aaa6eaf5-aad8-4235-82ae-592bf0152144)
+![image](https://github.com/user-attachments/assets/e9d16136-91c7-4046-8fad-02fa10e65a60)
 
 
 ### **Tela aceitar com Mapa DESMARCADO**
