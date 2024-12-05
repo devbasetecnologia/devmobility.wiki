@@ -340,19 +340,22 @@ Caso o motorista cancele uma solicitação e esteja próximo do endereço de ori
 
 7 - **Taxa de cancelamento ir direto para o motorista**: Com está flag ativa, o valor da taxa de cancelamento que o cliente precisa pagar irá entrar direto para o prestador, sem precisar aguardar o pagamento do saldo pendente em uma próxima corrida. (exclusivo para valores gerados na TAXA DE CANCELAMENTO).
 
-In Progress...
-
-8 - **Adicionar Valor da Taxa Fixa**:
+8 - **Adicionar Valor da Taxa Fixa**: Caso está flag estiver marcada, ao ser gerada a taxa de cancelamento o valor cobrado será "Taxa de Cancelamento + Taxa Fixa". (Somente TAXA FIXA).
 
 9 - **Não Realizar Repasse da Taxa Fixa**: Ao marcar está flag o valor da TAXA FIXA não será calculado para retirada do valor do prestador, somente será calculado o REPASSE dele.
 
-- ***Exemplo 1***: Solicitação cancelada com taxa de cancelamento no valor de R$4,00. Caso esteja com a opção de ADICIONAR VALOR DA TAXA FIXA marcado irá ocorrer.....
+Exemplos: 
+Taxa Cancelamento = R$4,00.
+Taxa Fixa = R$3,00.
 
-- ***Exemplo 2***: Solicitação cancelada com taxa de cancelamento no valor de R$4,00. Caso esteja com a opção de ADICIONAR VALOR DA TAXA FIXA marcado irá ocorrer.....
+- ***Exemplo 1***: Caso NENHUMA das flags esteja marcada será cobrado do cliente R$4,00. E do prestador será calculado o valor de R$4,00 - R$3,00 = R$1,00 (pois o valor da taxa fixa é da plataforma). Em seguida R$1,00 - Repasse.
 
-- ***Exemplo 3***: Solicitação cancelada com taxa de cancelamento no valor de R$4,00. Caso esteja com a opção de ADICIONAR VALOR DA TAXA FIXA marcado irá ocorrer.....
+- ***Exemplo 2***: Caso esteja APENAS com a opção de **ADICIONAR VALOR DA TAXA FIXA** marcado irá ser cobrado do cliente o valor de R$7,00. E do prestador será calculado inicialmente R$7,00 - R$3,00 = R$4,00 (pois o valor da taxa fixa é da plataforma). Em seguida R$4,00 - Repasse.
 
-- ***Exemplo 4***: Solicitação cancelada com taxa de cancelamento no valor de R$4,00. Caso esteja com a opção de ADICIONAR VALOR DA TAXA FIXA marcado irá ocorrer.....
+- ***Exemplo 3***: Caso esteja com a opção de **ADICIONAR VALOR DA TAXA FIXA** marcado e a opção **NÃO REALIZAR REPASSE DA TAXA FIXA** irá ser cobrado do cliente o valor de R$7,00. E do prestador será calculado R$7,00 - Repasse.
+
+- ***Exemplo 4***: Caso esteja APENAS com a opção de **NÃO REALIZAR REPASSE DA TAXA FIXA** marcado irá ser cobrado do cliente o valor de R$4,00. E do prestador será calculado R$4,00 - Repasse.
+
 
 ## **Recálculo do Valor da Corrida**
 
