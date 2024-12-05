@@ -300,7 +300,7 @@ Caso o recalculo seja feito, ele NUNCA será feito para baixo, ou seja, nunca se
 ## **Cancelamento**
 
 
-![image](https://github.com/user-attachments/assets/3f44d582-5fa6-4369-aa84-ee838f266819)
+![image](https://github.com/user-attachments/assets/eef0dcb8-7181-4d9b-9f04-f8703415a5ae)
 
 
 1 e 3- **Tipo de Taxa de Cancelamento (Cliente/Prestador)**: Escolher entre "Porcentagem" ou "Valor Fixo". Note que existe um campo para Cliente e um para Prestador. Porém, não são obrigatórios, escolha apenas no qual será cobrado multa de cancelamento de solicitação, seguindo os demais critérios dos outros campos (ver abaixo)
@@ -339,6 +339,20 @@ Caso o motorista cancele uma solicitação e esteja próximo do endereço de ori
 <img src="./.attachments/image-f39b8c1b-0c14-471a-9c6e-cea369fbbb78.png" width="350">
 
 7 - **Taxa de cancelamento ir direto para o motorista**: Com está flag ativa, o valor da taxa de cancelamento que o cliente precisa pagar irá entrar direto para o prestador, sem precisar aguardar o pagamento do saldo pendente em uma próxima corrida. (exclusivo para valores gerados na TAXA DE CANCELAMENTO).
+
+In Progress...
+
+8 - **Adicionar Valor da Taxa Fixa**:
+
+9 - **Não Realizar Repasse da Taxa Fixa**: Ao marcar está flag o valor da TAXA FIXA não será calculado para retirada do valor do prestador, somente será calculado o REPASSE dele.
+
+- ***Exemplo 1***: Solicitação cancelada com taxa de cancelamento no valor de R$4,00. Caso esteja com a opção de ADICIONAR VALOR DA TAXA FIXA marcado irá ocorrer.....
+
+- ***Exemplo 2***: Solicitação cancelada com taxa de cancelamento no valor de R$4,00. Caso esteja com a opção de ADICIONAR VALOR DA TAXA FIXA marcado irá ocorrer.....
+
+- ***Exemplo 3***: Solicitação cancelada com taxa de cancelamento no valor de R$4,00. Caso esteja com a opção de ADICIONAR VALOR DA TAXA FIXA marcado irá ocorrer.....
+
+- ***Exemplo 4***: Solicitação cancelada com taxa de cancelamento no valor de R$4,00. Caso esteja com a opção de ADICIONAR VALOR DA TAXA FIXA marcado irá ocorrer.....
 
 ## **Recálculo do Valor da Corrida**
 
