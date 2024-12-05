@@ -53,6 +53,10 @@ Ao acessar o menu "Solicitações > Viagens > Novo Pedido" possuem alguns campos
 
 14 - **Mapa**: O mapa onde é apresentado os pontos de Endereço de Origem, Endereço de Destino e caso possua Parada Adicional é apresentada os pontos com o pin em vermelho.
 
+15 - **Cupom de desconto**: Neste campo será possível informar um cupom de desconto manualmente ou buscar cupons disponíveis no aplicativo que estejam disponíveis para essa solicitação.
+
+16 - **Informações do cupom**: Neste local, será exibido o cupom que está sendo aplicado à solicitação e suas informações, como nome do cupom, desconto, valor da solicitação com desconto e suas regras.
+
 17 - **Criar Solicitação**: Botão que irá aparecer após preenchimento das informações, após clicar nele será gerada a solicitação.
 
 
