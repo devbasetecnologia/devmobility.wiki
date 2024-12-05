@@ -51,28 +51,28 @@ Imagens de como ficará com as flags ativas/desativadas.
 
 - **Exibe Cliente** ativo/desativado:
 
-![image](https://github.com/user-attachments/assets/726cc39c-df97-4f38-b7bd-62d283642fa2)
+![image](https://github.com/user-attachments/assets/ae9d757e-0454-453d-bde5-bbef6ab0d8c3)
 ![image](https://github.com/user-attachments/assets/ac55214b-7f87-439c-a384-e01663a47ea3)
 
 - **Exibe Endereço** ativo/desativado:
 
-![image](https://github.com/user-attachments/assets/2336636f-3c6f-4acd-bc62-b918005c739f)
+![image](https://github.com/user-attachments/assets/342430d1-c72a-4bc3-b7ae-f20a1bac22b9)
 ![image](https://github.com/user-attachments/assets/f855366b-06d4-4f5c-b9de-36f51cbb19bf)
 
 - **Exibe Ao Prestador Dispositivo de Origem da Solicitação** ativo/desativado:
 
-![image](https://github.com/user-attachments/assets/9668d214-92f5-4f5e-9807-0f61d5781276)
-![image](https://github.com/user-attachments/assets/09ac3c9f-2a2f-4167-931c-b90b15341941)
+![image](https://github.com/user-attachments/assets/2a30b03d-1ca8-40b7-ab88-9e22358e320f)
+![image](https://github.com/user-attachments/assets/96078d1a-b630-406c-9ced-532d436ed188)
 
 - **Valor Prestador Visível** ativo/desativado:
 
-![image](https://github.com/user-attachments/assets/85cabf9e-ba21-4225-aece-016ab95d143b)
-![image](https://github.com/user-attachments/assets/016daaf5-8dcd-4b5c-b694-40f27964fab8)
+![image](https://github.com/user-attachments/assets/9d95b690-a1cc-4beb-b94a-d42eba4b2321)
+![image](https://github.com/user-attachments/assets/ae008f93-8132-401a-90b3-45c894393a63)
 
 - **Valor Visível** ativo/desativado:
 
-![image](https://github.com/user-attachments/assets/b4f6bacf-6f03-44a0-b067-24e9ab1ce34b)
-![image](https://github.com/user-attachments/assets/5e364f04-8ef3-4dde-a28b-f64c31345f9b)
+![image](https://github.com/user-attachments/assets/2dc784ca-80f6-4a2e-b81d-a8e1ee7f782a)
+![image](https://github.com/user-attachments/assets/928b9afa-c89b-48bc-a8a4-4537e30029c4)
 
 
 
