@@ -78,7 +78,7 @@ Imagens de como ficará com as flags ativas/desativadas.
 
 - **Tarifa Dinâmica na tela de Aceitar** ativo/desativado:
 
-![image](https://github.com/user-attachments/assets/c4f7e3ee-2432-40a2-b0a0-06fb732f4a2a)
+![image](https://github.com/user-attachments/assets/c1e29c6b-9710-4cb9-a6a3-964a59927ec3)
 ![image](https://github.com/user-attachments/assets/4d3ece7c-13ae-415a-9142-5fd63d81873b)
 
 
