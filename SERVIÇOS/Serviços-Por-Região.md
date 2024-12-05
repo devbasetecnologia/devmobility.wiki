@@ -196,7 +196,7 @@ A seguir, será apresentada uma descrição detalhada de cada um dos parâmetros
 
 ## **Parâmetros para Cálculo do Valor da Corrida**
   
-![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/1f2d40da-f161-43e7-a485-2669efeb3e77)  
+![image](https://github.com/user-attachments/assets/a157d237-b34c-4925-bb62-b37d78f3b2f4) 
 
 
 1- **Tarifa Mínima**: valor mínimo a ser cobrado do cliente em uma corrida. Caso o valor calculado pelo sistema seja inferior ao valor definido nesse parâmetro, será cobrado, ao invés disso, o valor da Tarifa Mínima. Essa tarifa não leva em consideração KMs rodados e nem KMs "mínimos" para ser aplicada, é apenas um valor mínimo para cobrar como "garantia". 
@@ -216,6 +216,9 @@ A seguir, será apresentada uma descrição detalhada de cada um dos parâmetros
 6- **Taxa Fixa**: Valor definido aqui também será adicionado ao valor total no cálculo do valor da viagem. Útil para adicionar valores como impostos, que será adicionado ao valor final do corrida, e consequentemente somado ao repasse da plataforma (se houver repasse configurado). O valor informado nesse campo será repassado totalmente para a plataforma, ou seja, não entrará no cálculo do valor do prestador.
 
 7- **Taxa Percentual**: Semelhante à Taxa Fixa, porém é um percentual a ser aplicado em cima do valor total da viagem (gerando um novo valor total) que será adicionado ao valor final do corrida, e consequentemente somado ao repasse da plataforma (se houver repasse configurado). O valor informado nesse campo será repassado totalmente para a plataforma, ou seja, não entrará no cálculo do valor do prestador.
+
+8- **Taxa Adicional Prestadores Favoritos**: O valor que for incluído neste campo irá ser adicionado ao calculo da solicitação para o caso do cliente realizar a criação da corrida utilizando apenas os motoristas da lista de "favoritos" dele.
+- ***OBS***: O valor NÃO é somado junto a TARIFA MINIMA. 
 
 
 ## Agenda Fator Tarifa  
