@@ -345,6 +345,7 @@ Caso o motorista cancele uma solicitação e esteja próximo do endereço de ori
 9 - **Não Realizar Repasse da Taxa Fixa**: Ao marcar está flag o valor da TAXA FIXA não será calculado para retirada do valor do prestador, somente será calculado o REPASSE dele.
 
 Exemplos: 
+
 Taxa Cancelamento = R$4,00.
 Taxa Fixa = R$3,00.
 
