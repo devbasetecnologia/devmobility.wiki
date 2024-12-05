@@ -90,3 +90,34 @@ Imagens de como ficará com as flags ativas/desativadas.
 
 ### **Tela aceitar com Mapa DESMARCADO**
 Imagens de como ficará com as flags ativas/desativadas.
+
+- **Exibe Cliente** ativo/desativado:
+
+![image](https://github.com/user-attachments/assets/df2c0371-1045-4ee4-815d-c95edcf97509)
+![image](https://github.com/user-attachments/assets/a79dcdaf-f112-4724-81c6-865d27a6dc46)
+
+
+- **Exibe Endereço** ativo/desativado:
+![image](https://github.com/user-attachments/assets/3544f21e-fed5-4925-92cf-aa0fd6913607)
+![image](https://github.com/user-attachments/assets/dda5b917-eba2-4680-a749-76bf0c38157b)
+
+
+
+- **Exibe Ao Prestador Dispositivo de Origem da Solicitação** ativo/desativado:
+![image](https://github.com/user-attachments/assets/6c62b59e-ca83-4511-944a-24ee02ad0adf)
+![image](https://github.com/user-attachments/assets/afee1776-8765-42ae-a097-2ce7de89ba11)
+
+
+
+- **Valor Prestador Visível** ativo/desativado:
+
+
+
+- **Valor Visível** ativo/desativado:
+
+
+
+
+
+- **Tarifa Dinâmica na tela de Aceitar** ativo/desativado:
+
