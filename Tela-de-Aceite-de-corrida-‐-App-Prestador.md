@@ -112,14 +112,21 @@ Imagens de como ficará com as flags ativas/desativadas.
 
 
 - **Valor Prestador Visível** ativo/desativado:
+![image](https://github.com/user-attachments/assets/8838597c-5351-4f02-8df7-ea9b58afd1cd)
+![image](https://github.com/user-attachments/assets/31ee805d-a5d0-4cb2-a218-c9c1d7f2ad73)
+
 
 
 
 - **Valor Visível** ativo/desativado:
 
+![image](https://github.com/user-attachments/assets/93902216-26af-406a-949e-0f13bbbcbf79)
+![image](https://github.com/user-attachments/assets/1b3c7617-4f4e-43ab-8829-14619cfe364d)
 
 
 
 
 - **Tarifa Dinâmica na tela de Aceitar** ativo/desativado:
 
+![image](https://github.com/user-attachments/assets/cf930742-9cbc-423b-9dd2-90774de4e1bc)
+![image](https://github.com/user-attachments/assets/08c6c47e-ae45-44da-aa99-b13e8f227579)
