@@ -20,9 +20,9 @@ Ao acessar o menu "Solicitações > Viagens > Novo Pedido" possuem alguns campos
 
 ![mapa cupom](https://github.com/user-attachments/assets/f15ba2fe-dd36-4e86-a5d6-5e04c3cf4975)
 
-![image](https://github.com/user-attachments/assets/8b32d338-2708-4d11-b576-453a0d0afc6a)
+![image](https://github.com/user-attachments/assets/90cce858-e30b-4f4c-a158-9eecacb46ee4)
 
-![image](https://github.com/user-attachments/assets/4961029a-2584-46b1-ab3e-74a79a334fb2)
+![image](https://github.com/user-attachments/assets/e53abe85-d909-493b-a1de-3ac493e03be6)
 
 
 1 - **Empresa**: Neste campo é possivel incluir a Empresa que deseja vincular a solicitação, caso seja um perfil de administrador será necessário incluir a empresa, caso seja o perfil de empresa, este campo ao solicitação a corrida estará preenchido.
@@ -55,9 +55,11 @@ Ao acessar o menu "Solicitações > Viagens > Novo Pedido" possuem alguns campos
 
 15 - **Cupom de desconto**: Neste campo será possível informar um cupom de desconto manualmente ou buscar cupons disponíveis no aplicativo que estejam disponíveis para essa solicitação.
 
-16 - **Informações do cupom**: Neste local, será exibido o cupom que está sendo aplicado à solicitação e suas informações, como nome do cupom, desconto, valor da solicitação com desconto e suas regras.
+16 - **Somente cupons visíveis no aplicativo**: Caso marcado, os únicos cupons disponíveis para utilização serão os marcados como "Listar Cupom No APP" em Marketing > Promoções.  
 
-17 - **Criar Solicitação**: Botão que irá aparecer após preenchimento das informações, após clicar nele será gerada a solicitação.
+17 - **Informações do cupom**: Neste local, será exibido o cupom que está sendo aplicado à solicitação e suas informações, como nome do cupom, desconto, valor da solicitação com desconto e suas regras.
+
+18 - **Criar Solicitação**: Botão que irá aparecer após preenchimento das informações, após clicar nele será gerada a solicitação.
 
 
 
