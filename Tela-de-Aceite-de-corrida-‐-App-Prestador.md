@@ -112,8 +112,9 @@ Imagens de como ficará com as flags ativas/desativadas.
 
 
 - **Valor Prestador Visível** ativo/desativado:
+
 ![image](https://github.com/user-attachments/assets/8838597c-5351-4f02-8df7-ea9b58afd1cd)
-![image](https://github.com/user-attachments/assets/31ee805d-a5d0-4cb2-a218-c9c1d7f2ad73)
+![image](https://github.com/user-attachments/assets/b9585663-7e40-473f-a9cd-25926642d6d4)
 
 
 
@@ -121,7 +122,7 @@ Imagens de como ficará com as flags ativas/desativadas.
 - **Valor Visível** ativo/desativado:
 
 ![image](https://github.com/user-attachments/assets/93902216-26af-406a-949e-0f13bbbcbf79)
-![image](https://github.com/user-attachments/assets/1b3c7617-4f4e-43ab-8829-14619cfe364d)
+![image](https://github.com/user-attachments/assets/82539393-c103-487a-a6be-3aa2f714adcd)
 
 
 
