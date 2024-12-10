@@ -53,7 +53,7 @@ Ao acessar o menu "Solicitações > Viagens > Novo Pedido" possuem alguns campos
 
 14 - **Mapa**: O mapa onde é apresentado os pontos de Endereço de Origem, Endereço de Destino e caso possua Parada Adicional é apresentada os pontos com o pin em vermelho.
 
-15 - **Cupom de desconto**: Neste campo será possível informar um cupom de desconto manualmente ou buscar cupons disponíveis no aplicativo que estejam disponíveis para essa solicitação. OBS: Cupons só disponíveis para clientes cadastrados, não funcionará para cliente padrão.
+15 - **Cupom de desconto**: Neste campo será possível informar um cupom de desconto manualmente ou buscar cupons disponíveis no aplicativo que estejam disponíveis para essa solicitação.
 
 16 - **Somente cupons visíveis no aplicativo**: Caso marcado, os únicos cupons disponíveis para utilização serão os marcados como "Listar Cupom No APP" em Marketing > Promoções.  
 
