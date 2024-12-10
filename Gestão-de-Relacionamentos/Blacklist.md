@@ -21,7 +21,7 @@ O Menu Black List, mantém o registro de todos os casos que receberam baixa aval
 - **"Não atender mais este cliente"** - para o caso dos prestadores;
 - **"Não chamar este motorista nas próximas corridas"** - para o caso dos passageiros.
 
-Para acessar, utilize o Menu "Gestão de Relacionamentos > Black List". 
+Para acessar, utilize o Menu "Relacionamentos > Black List". 
 
 <img src="./.attachments/image-51018bc9-0ecb-4b16-ba28-3194010ed16e.png" width="250">
 
