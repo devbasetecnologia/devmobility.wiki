@@ -294,7 +294,9 @@ Caso o recalculo seja feito, ele NUNCA será feito para baixo, ou seja, nunca se
 
 8- **Avisa o passageiro ao recalcular a retirada**: Envia um aviso para o cliente sobre a alteração de valores por causa do recálculo da retirada, exibindo os novos valores e os valores anteriores
 
-9- **Libera a opção de cancelar no aviso de recálculo**: Permite que o cliente cancele a solicitação na própria mensagem que alerta sobre a alteração de valores
+9- **Libera a opção de cancelar no aviso de recálculo**: Permite que o cliente cancele a solicitação na própria mensagem que alerta sobre a alteração de valores.
+
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/341cc1ba-9669-4b3a-ad60-93371ecd90e1)  
 
 
 ## **Cancelamento**
