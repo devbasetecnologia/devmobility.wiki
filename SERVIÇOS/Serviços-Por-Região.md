@@ -251,33 +251,38 @@ Veja a wiki sobre "Agenda Fator Tarifa" para ter toda orientação necessária s
 ## **Retirada/Retorno**
 
   
-![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/a5ce39e8-e8c9-4350-9cf4-ce7a12c619c1)
+![image](https://github.com/user-attachments/assets/97e89dc7-57b3-4647-95b6-8c3266b81906)
 
 1- **Distância Retirada Passageiro**: Define a partir de quantos km será cobrada uma taxa de retirada para o passageiro (que será adicionada ao valor estimado da corrida).
 
 2- **Valor por km Retirada Passageiro**: Custo por km a ser calculado caso a corrida se enquadre nas condições para cobrança pela retirada do passageiro. Obs.: é calculado o valor em cima de toda a distância percorrida para retirada do passageiro. Ex. Supondo que o parâmetro Distancia Retirada Passageiro seja 5 km, e uma corrida tenha uma distância de retirada de 6 km, será calculado o adicional em cima dos 6 km, não do 1 que excedeu.
 
-3- **Porcentagem Retorno Prestador**: Percentual a ser adicionado no valor da corrida, caso se enquadre na regra definida para Distância de Retorno do Prestador.
+3- **Tolerância do Recálculo da Retirada Passageiro**: (Definido em KM) Neste campo é possível definir um valor de tolerância para que seja recalculado o valor e distancia da retirada do passageiro. Caso a distancia do motorista até o passageiro seja de 1,50km e tenha uma tolerância de 0,50km somente irá recalcular a distancia caso a distancia de retirada do motorista seja acima de 2,00km.
 
-4- **Distância Retorno Prestador**: Define a partir de quantos km totais de corrida será cobrada uma taxa de retorno do prestador (que será adicionada ao valor estimado da corrida).  
+- OBS: Configuração somente será levada em consideração para o caso da opção "8- Recalcular retirada do passageiro" estiver MARCADA.
+
+
+4- **Porcentagem Retorno Prestador**: Percentual a ser adicionado no valor da corrida, caso se enquadre na regra definida para Distância de Retorno do Prestador.
+
+5- **Distância Retorno Prestador**: Define a partir de quantos km totais de corrida será cobrada uma taxa de retorno do prestador (que será adicionada ao valor estimado da corrida).  
 **Atenção:** a cobrança de retorno sempre será recalculada ao final da corrida, baseada na distancia que foi realmente realizada pelo prestador, ou seja, se ele finalizar a corrida com um distancia inferior ao que foi definido no campo de retorno, o valor de retorno NÃO será cobrado do cliente, mesmo que tenha sido estimado inicialmente. **Somente será cobrado, se o prestador finalizar com a distancia superior ao configurado.**
 
-5- **Cobrar Retirada do Passageiro**: Indica se será cobrada a retirada do passageiro (de acordo com as regras e valores informados nos parâmetros relativos a essa cobrança).
+6- **Cobrar Retirada do Passageiro**: Indica se será cobrada a retirada do passageiro (de acordo com as regras e valores informados nos parâmetros relativos a essa cobrança).
 
-6- **Cobrar Retorno Prestador**: Indica se será cobrado o retorno do prestador (de acordo com as regras e valores informados nos parâmetros relativos a essa cobrança).  
+7- **Cobrar Retorno Prestador**: Indica se será cobrado o retorno do prestador (de acordo com as regras e valores informados nos parâmetros relativos a essa cobrança).  
 
-7- **Recalcular retirada do passageiro**: Função responsável por realizar o RECALCULO do valor da retirada do passageiro (distância entre o Motorista até o ponto de origem do cliente).  
-Importante: Somente será realizado um recalculo de valor ao final da corrida, E somente funcionará se a opção de recalculo do "VALOR da CORRIDA" estiver ATIVO. Nesse caso fará o recalculo da retirada também.  
+8- **Recalcular retirada do passageiro**: Função responsável por realizar o RECALCULO do valor da retirada do passageiro (distância entre o Motorista até o ponto de origem do cliente). Com está opção marcada, será realizado o calculo da Distância do Passageiro X Motorista com base na ROTA que a API Directions identificou para o motorista se direcionar ao cliente e não mais em Linha Reta.
+
+- OBS: Inicialmente, quando o cliente simular a corrida, será realizado o calculo da distancia do Passageiro até o Motorista em LINHA RETA, porém, caso esta flag esteja ativa, assim que o sistema identificar um prestador, será apresentado na tela deste motorista o valor de RETIRADA DO PASSAGEIRO com base na ROTA da API. Assim que o motorista realizar o aceite da corrida, caso a distancia desse motorista esteja acima da "3- Tolerância do Recálculo da Retirada Passageiro" irá ser apresentado uma notificação de recalculo (configuração "9- Avisa o passageiro ao recalcular a retirada").
+  
 Se estiver usando a opção "Valor pré-calculado", o recalculo de retirada NÃO SERÁ REALIZADO, e será cobrado apenas o que foi estimado inicialmente, baseado no primeiro prestador que o sistema encontrou (e que consequentemente foi utilizado para o calculo).  
 Caso o recalculo seja feito, ele NUNCA será feito para baixo, ou seja, nunca será menor do que foi estimado inicialmente.  
 
-### >**Se o campo "Recalcular retirada do passageiro" ESTIVER marcado**
-- Funcionará conforme informado acima, será feito um recalculo de valor ao final da corrida, e somente funcionará o recalculo do "VALOR da CORRIDA" estiver ATIVO.  
 
 ### >**Se o campo "Recalcular retirada do passageiro" NÃO estiver marcado**  
 - Caso o prestador mais próximo NÃO atender a solicitação e ela for enviada para outro prestador, e esse prestador esteja a uma distância maior que a configurada para a cobrança de retirada, o sistema não irá alterar o valor para o cliente, pois o valor já foi apresentado para o cliente e portanto não pode ter o preço de sua solicitação alterado por conta disso.  
 
-**Atenção:** A cobrança da retirada é realizada somente se a distância do prestador, que estiver mais próximo no momento em que o cliente faz a solicitação, ultrapasse a distância definida para a retirada.
+**Atenção:** A cobrança da retirada é realizada somente se a distância do prestador, que estiver mais próximo no momento em que o cliente faz a solicitação, ultrapasse a distância configurada em "Distância Retirada Passageiro".
 - ***Exemplificando:*** se o primeiro prestador a ser acionado, estiver a uma distância menor que a distância configurada para a cobrança de retirada, a estimativa que é passada para o cliente não levará em consideração o valor de retirada.
 
 - **OBS 1:** A retirada do passageiro NÃO recalcula para MENOS, ou seja, caso um prestador que tenha aceito a solicitação esteja em uma distancia que cobrou um valor de R$10,00 se ele cancelar e outro prestador aceitar e este estiver mais proximo do passageiro onde deveria cobrar R$5,00 NÃO será recalculado, o valor final cobrado de Retirada do Passageiro será de R$10,00.
@@ -292,9 +297,9 @@ Caso o recalculo seja feito, ele NUNCA será feito para baixo, ou seja, nunca se
 
 <img src="./.attachments/image-63f7af09-6fa2-404a-b599-3f87f0b22019.png">
 
-8- **Avisa o passageiro ao recalcular a retirada**: Envia um aviso para o cliente sobre a alteração de valores por causa do recálculo da retirada, exibindo os novos valores e os valores anteriores
+9- **Avisa o passageiro ao recalcular a retirada**: Envia um aviso para o cliente sobre a alteração de valores por causa do recálculo da retirada, exibindo os novos valores e os valores anteriores
 
-9- **Libera a opção de cancelar no aviso de recálculo**: Permite que o cliente cancele a solicitação na própria mensagem que alerta sobre a alteração de valores.
+10- **Libera a opção de cancelar no aviso de recálculo**: Permite que o cliente cancele a solicitação na própria mensagem que alerta sobre a alteração de valores.
 
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/341cc1ba-9669-4b3a-ad60-93371ecd90e1)  
 
