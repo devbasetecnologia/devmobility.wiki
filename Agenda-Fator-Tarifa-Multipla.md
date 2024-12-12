@@ -55,9 +55,11 @@ Quando chegar os horários que foram configurados as Tarifas da Agenda no aplica
 
 Você tem a liberdade de configurar como desejar, podendo criar tanto bandeira 1,2,3,4 etc, quantas desejar, apenas não podendo sobrepor os horarios que já possua uma bandeira ativa.
 Exemplos de configurações.
-Você pode configurar como desejar, recomendamos que por ORGANIZAÇÃO utilize "AM" das 00 as 12hrs e "PM" das 12:01 as 23:59".
-Segue abaixo exemplo de configurações, no primeiro exemplo de forma "Separada" ou seja, uma configuração para um Horario de Inicio e outro de fim.
-No segundo exemplo referente a configuração utilizando tanto AM inicial e final, como PM inicial e final. Este segundo exemplo nada mais é do que o exemplo 1 unido caso deseje utilizar o mesmo fator em ambos os horários. O funcionamento será IGUAL.
+Você pode configurar como desejar, recomendamos que por ORGANIZAÇÃO utilize "AM" das 00 as 12hrs e "PM" das 12:01 as 23:59".  
+
+**Segue abaixo exemplos de configurações**
+- No primeiro exemplo de forma "Separada" ou seja, uma configuração para um Horario de Inicio e outro de fim.  
+- No segundo exemplo referente a configuração utilizando tanto AM inicial e final, como PM inicial e final. Este segundo exemplo nada mais é do que o exemplo 1 unido caso deseje utilizar o mesmo fator em ambos os horários. O funcionamento será IGUAL.
 
 Exemplo 1:
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/05dfc7bb-2cac-468f-90e4-344f4ef39f97)
