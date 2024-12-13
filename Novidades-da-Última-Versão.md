@@ -17,7 +17,7 @@ Sugerimos verificar se já estão disponíveis na loja antes de configurar/utili
 - Correções gerais e Melhorias de performance;  
 - Criado uma "trava" para criação de solicitações que foram simuladas antes da entrada de Tarifa 2 (noturna) e criadas após horário das tarifas.   
 - Incluído um Taxímetro virtual. ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Abrir-Corrida-(-Ma%C3%A7aneta-)#taximetro-virtual))  
-- Novo parâmetro para Calcular e Exibir a distância de retirada (via API). ([Veja mais orientações aqui]https://github.com/devbasetecnologia/devmobility/wiki/Servi%C3%A7os-Por-Regi%C3%A3o#retiradaretorno))    
+- Novo parâmetro para Calcular e Exibir a distância de retirada (via API). ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Servi%C3%A7os-Por-Regi%C3%A3o#retiradaretorno))    
 - Melhorado a visualização do saldo pendente para os clientes. ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/App-Passageiro))  
 - Adicionado mais informações na tela de aceite de solicitação do app do motorista. ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Tela-de-Aceite-de-corrida-%E2%80%90-App-Prestador))  
 - Nova opção para passageiro favoritar motorista. ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Favoritar-Prestadores))  
