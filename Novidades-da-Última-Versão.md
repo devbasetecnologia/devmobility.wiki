@@ -8,7 +8,7 @@
 - [**-Versão 7.0.***](#-versão-70)
 
 
-# **-Versão 7.7.***   (Prevista para segunda semana de Dezembro/24)  
+# **-Versão 7.7.***  
 **Atenção:**  
 **Algumas funções abaixo apenas funcionarão após os apps estarem atualizados com a última versão na loja.**    
 Os apps precisam estar com a **versão 7.7.0 em diante**. Tanto passageiro, como também prestador.   
