@@ -450,21 +450,31 @@ Se não tiver, ou se não cair em uma faixa, o cálculo será por km e minuto;
 
 ## **Faixa Preço Cidade**
 
-<img src="./.attachments/image-1f5a2ced-28f1-43e5-b3dd-091d03a59b3e.png">
+![image](https://github.com/user-attachments/assets/e34184ad-5a72-4b24-b3aa-a3eb03cba124)
 
-34. **ID**: O código identificador, ele é gerado automaticamente pelo sistema.
-
-35. **De Estado**: Selecione o Estado de origem. Obrigatório para filtrar as cidades desse estado. 
-
-36. **Até Estado**: Selecione o Estado de Destino. Obrigatório para filtrar as cidades desse estado. 
-
-37. **De Cidade**: Selecione a Cidade de origem. O sistema somente apresentará as cidades que a Região definida no Serviço por Região atende, ou seja, somente as cidades da regiões que a sua plataforma está operando (conforme definido na tela Regiões).
-
-38. **Até Cidade**: Selecione a Cidade de Destino. O sistema somente apresentará as cidades que existem no Estado selecionado acima.
-
-39. **Valor Fixo**: Nesse campo é possivel definir um valor fixo para o trajeto entre as cidades escolhidas. Os valores definidos nos Serviços por Região, serão desconsiderados nesse caso.
-
-40. **Valor Adicional (Pedágio)**: Nesse campo é possivel definir um valor adicional para o trajeto entre as cidades escolhidas. Os valores definidos nesse campo serão adicionados ao valor final da corrida, conforme estipulado nos Serviços por Região. Esse é o campo ideal para definir valores como o Pedágio entre cidades.  
+A Faixa de Preço Cidades/Regiões permite que seja cobrado um valor fixo ou adicionado um valor em uma corrida entre 2 cidades. Geralmente utilizado quando os valores das corridas gerados pela plataforma não são atrativos ou existe um pedágio entre as cidades, assim é possível definir um valor adicional para custear esse pedágio.
+ 
+1. ID: O código identificador, ele é gerado automaticamente pelo sistema.
+ 
+2. Até Região: **Este campo não é mais utilizado e será removido em uma atualização futura**.
+ 
+3. De Estado: Selecione o Estado de origem. Obrigatório para filtrar as cidades desse estado.
+ 
+4. Até Estado: Selecione o Estado de Destino. Obrigatório para filtrar as cidades desse estado.
+ 
+5. De Cidade: Selecione a Cidade de origem. O sistema somente apresentará as cidades que a Região definida no Serviço por Região atende, ou seja, somente as cidades da regiões que a sua plataforma está operando (conforme definido na tela Regiões).
+ 
+6. Até Cidade: Selecione a Cidade de Destino. O sistema somente apresentará as cidades que existem no Estado selecionado acima.
+ 
+7. Valor Fixo: Nesse campo é possível definir um valor fixo para o trajeto entre as cidades escolhidas. Os valores definidos nos Serviços por Região, serão desconsiderados nesse caso.
+ 
+8. Valor Adicional: Nesse campo é possível definir um valor adicional para o trajeto entre as cidades escolhidas. Os valores definidos nesse campo serão adicionados ao valor final da corrida, conforme estipulado nos Serviços por Região. Esse é o campo ideal para definir valores como o Pedágio entre cidades.
+ 
+9. Até o Peso: Neste campo é possível definir um valor adicional baseado no peso em caso de solicitações do tipo entrega.
+ 
+OBS 1: Ao utilizar um valor fixo, alguns dos parâmetros básicos do sistema ainda são considerados para o cálculo do valor da corrida, respeitando o valor da "tarifa mínima" e somando o valor configurado no "preço base".  Então por exemplo, se o valor fixo entre uma cidade e outra for R$60 ,00 e o "preço base" R$ 6,00, o valor da corrida será R$ 66,00;
+ 
+OBS 2: Caso a mesma faixa entre cidades possua um "Valor Fixo" e um "Valor Adicional" este valor adicional também será somado ao valor da corrida. Seguindo o exemplo da solicitação anterior, caso houvesse um valor adicional de pedágio de R$14,00 o total da corrida seria R$80,00  
 
 ## **Tipos de pagamento**
 
