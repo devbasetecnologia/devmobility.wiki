@@ -472,9 +472,9 @@ A Faixa de Preço Cidades/Regiões permite que seja cobrado um valor fixo ou adi
  
 9. Até o Peso: Neste campo é possível definir um valor adicional baseado no peso em caso de solicitações do tipo entrega.
  
-OBS 1: Ao utilizar um valor fixo, alguns dos parâmetros básicos do sistema ainda são considerados para o cálculo do valor da corrida, respeitando o valor da "tarifa mínima" e somando o valor configurado no "preço base".  Então por exemplo, se o valor fixo entre uma cidade e outra for R$60 ,00 e o "preço base" R$ 6,00, o valor da corrida será R$ 66,00;
+**OBS 1**: Ao utilizar um valor fixo, alguns dos parâmetros básicos do sistema ainda são considerados para o cálculo do valor da corrida, respeitando o valor da "tarifa mínima" e somando o valor configurado no "preço base".  Então por exemplo, se o valor fixo entre uma cidade e outra for R$60 ,00 e o "preço base" R$ 6,00, o valor da corrida será R$ 66,00;
  
-OBS 2: Caso a mesma faixa entre cidades possua um "Valor Fixo" e um "Valor Adicional" este valor adicional também será somado ao valor da corrida. Seguindo o exemplo da solicitação anterior, caso houvesse um valor adicional de pedágio de R$14,00 o total da corrida seria R$80,00  
+**OBS 2**: Caso a mesma faixa entre cidades possua um "Valor Fixo" e um "Valor Adicional" este valor adicional também será somado ao valor da corrida. Seguindo o exemplo da solicitação anterior, caso houvesse um valor adicional de pedágio de R$14,00 o total da corrida seria R$80,00  
 
 ## **Tipos de pagamento**
 
