@@ -478,15 +478,9 @@ A Faixa de Preço Cidades/Regiões permite que seja cobrado um valor fixo ou adi
 
 ## **Tipos de pagamento**
 
-<img src="./.attachments/image-8635fbd5-60ef-4592-8aa6-d3bc9a07f8e4.png">
+![image](https://github.com/user-attachments/assets/34918511-0917-4e74-aa1f-d4cc63245eff)
 
-32.	**Tipos de Pagamento**: Aqui devem ser selecionados quais tipos de pagamento são válidos para esse tipo de serviço, nesta filial/região.
-
-33.	**Gravar**: Este botão deve ser pressionado para confirmar qualquer alteração feita no cadastro.
-
-
-41.	**Gravar**: Este botão deve ser pressionado para confirmar qualquer alteração feita no cadastro.
-
+Neste campo devem ser selecionados quais tipos de pagamento são válidos para esse serviço nesta filial e região.
 
 ## **Parametros para Cálculo de Espera**
 
