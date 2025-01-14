@@ -3,6 +3,7 @@
   * [**Pagamento com saldo parcial (prestador)**](#pagamento-com-saldo-parcial-prestador)
   * [**App Prestador Modo Dia e Noite no Mapa**](#app-prestador-modo-dia-e-noite-no-mapa)
   * [**Cancelamento**](#Cancelamento)
+  * [**Trocar veículo em uso**](#Trocar-veículo-em-uso)
 
 # **Aplicativo de Prestador**
 
@@ -42,12 +43,29 @@ Modo Noturno (Noite) na tela do mapa entre 18hs e 6hs. De acordo com a configura
 
 # **Cancelamento**
 Por algum motivo se o prestador precisar cancelar uma solicitação, deve clicar no ícone "i" no canto superior direito.
+
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/54ec6eee-12c9-47e3-98e4-c97a4d371876)
 
 Ao Abrir a tela de detalhes da solicitação poderá clicar no botão de cancelar.
+
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/31ab341b-904f-427f-94e1-b4119a6fb13a)
 
 Após confirmar o cancelamento será exibido alguns motivos para escolher a melhor situação que descreve o cancelamento.
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/fc12cf8f-1866-4a61-b629-e6dedbdb6678)
 
 Para editar ou configurar novas frases verifique no tópico sobre [Motivos de Cancelamento](https://github.com/devbasetecnologia/devmobility/wiki/Motivos-de-Cancelamento#Motivos-de-Cancelamento)
+
+# **Trocar veículo em uso**
+Através do aplicativo o prestador consegue alterar qual veículo está usando no momento desde que os veículos sejam do mesmo tipo.
+
+Para realizar a alteração de veículo em uso o prestador deve acessar o Menu lateral > Veículos
+
+![image](https://github.com/user-attachments/assets/2c84eae9-204f-4e4e-ac7b-84194561a266)
+![image](https://github.com/user-attachments/assets/7d58da2d-bcf3-4107-902e-2f21a1723d4b)
+
+Nesta tela o prestador poderá visualizar os seus veículos aprovados. Após clicar no veículo que deseja utilizar, uma janela de opções será aberta e o prestador deverá selecionar a opção "Selecionar Veículo". Assim o veículo em uso será alterado pelo selecionado.
+
+![image](https://github.com/user-attachments/assets/518ed22e-a471-46eb-8ed0-8b5b7f7b85a1)
+
+**OBS:** Caso o prestador deseje alterar o veículo para outro tipo(ex. carro para moto), o processo a ser feito se encontra no seguinte tópico: [Posso cadastrar veículos de tipo diferente? (por ex., carro e moto)](https://github.com/devbasetecnologia/devmobility/wiki/Perguntas-Frequentes-(-Prestadores-)#posso-cadastrar-ve%C3%ADculos-de-tipo-diferente-por-ex-carro-e-moto).
+
