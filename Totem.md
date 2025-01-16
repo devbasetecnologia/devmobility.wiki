@@ -73,6 +73,7 @@ https://github.com/devbasetecnologia/devmobility/wiki/1.-Perguntas-Frequentes#am
 ## Funcionamento do Totem  
 
 - O Totem somente faz solicitações em que o tipo de pagamento fica em posse do prestador. Exemplo: dinheiro, "Maquininha do prestador", Pix do prestador.
+- Após fazer o login no aplicativo com o usuário de totem, este usuário ficará logado por tempo indeterminado. Mantendo assim o totem disponível para uso dos clientes.
 - Na hora de solicitar a corrida, o Totem mostra todos os serviços baseados no prestador que está dentro do raio. **NÃO é possível "vincular" um serviço ao totem**, ou seja, definir um tipo de serviço (categoria) que funcione apenas para o Totem.
   
 Tela inicial, onde é necessário utilizar o login e senha do Totem, para deixar habilitado e os clientes conseguirem utilizar:  
