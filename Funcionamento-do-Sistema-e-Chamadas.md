@@ -26,7 +26,7 @@ O funcionamento de todo sistema, bem como comportamento do mesmo, é igual para 
 O sistema parte do pressuposto que sempre irá tocar para o prestador mais próximo do passageiro, desde que atenda os requisitos mencionados acima.  
 
 É importante lembrar, que existe a funcionalidade de "Chamada Múltipla", onde pode ocorrer de tocar para mais de um prestador ao mesmo tempo, e assim possibilitando que a chamada seja atendida por um prestador que não seja exatamente o mais próximo, mas sim o mais rápido na hora de aceitar a solicitação que estiver em "disputa" com outros prestadores.  
-[Clique aqui e veja a documentação sobre "Chamada Múltipla" para entender melhor sobre o funcionamento da função.(https://github.com/devbasetecnologia/devmobility/wiki/Chamada-multipla-Prestadores)].   
+[Clique aqui e veja a documentação sobre "Chamada Múltipla" para entender melhor sobre o funcionamento da função.](https://github.com/devbasetecnologia/devmobility/wiki/Chamada-multipla-Prestadores)   
 
 
 
