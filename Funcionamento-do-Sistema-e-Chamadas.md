@@ -1,7 +1,35 @@
+- [**Funcionamento do Sistema**](#funcionamento-do-Sistema)
 - [**Funcionamento das Chamadas**](#funcionamento-das-chamadas)
   * [**Status de Solicitações**:](#status-de-solicitações)
   * [**Status de Chamadas**:](#status-de-chamadas)
   * [**Mensagens apresentadas no app**:](#mensagens-apresentadas-no-app)
+
+# **Funcionamento do Sistema**
+
+Primeiramente informamos que não é possível uma pessoa (prestador) se beneficiar do algoritmo do sistema para receber mais corridas que outras.
+
+O sistema sempre tenta enviar a solicitação para o motorista mais próximo da origem (local do cliente), desde que esteja dentro do raio de atendimento E atenda a todas as informações da solicitação em questão (tipo de serviço, tipo de pagamento, etc.)
+
+Em todo caso, para ajudar no entendimento, segue abaixo os motivos que fazem com que a solicitação não toque para determinado prestador.
+
+- Fora do Raio de atendimento do serviço por região que o cliente escolheu.
+- O prestador não tem marcado o tipo de serviço que o cliente selecionou no cadastro dele (prestador).
+- Ou o tipo de pagamento que o passageiro escolheu não estava disponível no cadastro dele, ou até mesmo ele - (prestador) pode ter "desmarcado" por engano.
+- Fora isso, pode ser que o GPS do prestador não estava ativo no momento, ou oscilando, ou até mesmo a INTERNET dele falhando (ou desligada) no momento.
+- Além disso tem a Blacklist também, caso vcs utilizem, pode ser que o prestador (ou o passageiro) tenham se colocado na blacklist (um do outro).
+- Prestador(a) estar com o "Filtro Feminino" Ativo, ou seja, ela ativou a opção na parte superior do aplicativo, "Apenas Mulheres", e dessa forma ela só receberá solicitações relacionadas ao serviço feminino, e não receberá dos serviços "tradicionais".
+- Já o motivo de não receber corridas em dinheiro, pode ser por estarem com o Acerto em atraso, ou ultrapassaram o limite negativo que vocês definiram. Nesse caso ele terá uma mensagem na tela "em vermelho".
+
+Esses são os motivos mais comuns.
+
+O funcionamento de todo sistema, bem como comportamento do mesmo, é igual para TODOS os clientes DevBase.
+O sistema parte do pressuposto que sempre irá tocar para o prestador mais próximo do passageiro, desde que atenda os requisitos mencionados acima.  
+
+É importante lembrar, que existe a funcionalidade de "Chamada Múltipla", onde pode ocorrer de tocar para mais de um prestador ao mesmo tempo, e assim possibilitando que a chamada seja atendida por um prestador que não seja exatamente o mais próximo, mas sim o mais rápido na hora de aceitar a solicitação que estiver em "disputa" com outros prestadores. Veja a documentação sobre "Chamada Múltipla" para entender o funcionamento.  
+
+
+
+
 
 # **Funcionamento das Chamadas**
 
