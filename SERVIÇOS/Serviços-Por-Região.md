@@ -381,7 +381,7 @@ Taxa Fixa = R$3,00.
 => NÃO informar destino depois (Opção "Informar destino depois" DESMARCADO).
 
 - A opção **"Permite Informar destino depois"** fica em "Configurações > Sistema". Veja o tópico [Configurações Sistema](https://github.com/devbasetecnologia/devmobility/wiki/Configura%C3%A7%C3%B5es-Sistema).
-- ***Exceção***: Caso o cliente queira **alterar o destino, ou acrescentar paradas** durante uma corrida, o sistema não cobrará mais o valor que foi estimado (se a opção estiver marcada), e a corrida será recalculada. O passageiro será informado no app (conforme imagem abaixo), que o preço da corrida pode ser alterado, e o prestador também receberá a mensagem dizendo que o trajeto foi alterado. Assim como, caso tenha a ativação de "Tempo Em Espera", o valor será recalculado.
+- ***Exceção***: Caso o cliente queira **alterar o destino, ou acrescentar paradas** durante uma corrida, o sistema não cobrará mais o valor que foi estimado (se a opção estiver marcada), e a corrida será recalculada. O passageiro será informado no app (conforme imagem abaixo), que o preço da corrida pode ser alterado, e o prestador também receberá a mensagem dizendo que o trajeto foi alterado.
 
 <img src="./.attachments/image-ca3260a2-c2c2-48f9-81bd-e8859c75bcef.png" width="350">
  
