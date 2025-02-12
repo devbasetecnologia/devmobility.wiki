@@ -35,7 +35,7 @@ Consultem em: **Menu > Configurações > Sistema > no campo "E-mail SAC"**:
 
 ## **Tela do SAC na plataforma**
 
-Além do e-mail enviado, um registro é gerado para verificação, análise e consulta. É possível acessar esses registros através do menu: "Gestão de Relacionamentos > SAC"
+Além do e-mail enviado, um registro é gerado para verificação, análise e consulta. É possível acessar esses registros através do menu: "Relacionamentos > SAC"
 
 <img src="./.attachments/image-7ca19e1a-ef82-4e23-84f5-003c6225193d.png">
 
