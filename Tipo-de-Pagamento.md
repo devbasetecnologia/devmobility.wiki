@@ -25,7 +25,7 @@ Dessa forma a plataforma "deixará" de receber esse valor (no caso receberá "a 
 
 - **Exemplo:** O pagamento em **dinheiro** fica em **posse do prestador**, então quando existe repasse, o prestador que tem posse do pagamento repassa o valor da plataforma para ela. O pagamento em **cartão de crédito** fica em **posse da plataforma**, então quando o cliente paga pelo cartão de crédito através do aplicativo, a plataforma precisa repassar o valor do prestador para ele. 
 
-6- **Ícone**: Define o ícone que irá aparecer na hora de escolher o "Tipo de Pagamento" na solicitação.  
+6- **Ícone**: Define o ícone que irá aparecer na hora de escolher o "Tipo de Pagamento" na solicitação. Tamanho recomendado 150 px, formato quadrado em PNG.  
 
 7- **Ativo:** define se o tipo de pagamento aparecerá ou não como opção de pagamento.
 
