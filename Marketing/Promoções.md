@@ -48,7 +48,7 @@ Para acessar a tela de cadastro de promoção, menu "Marketing > Promoções.
 
 12- **Cidade**: Campo para definir o filtro de cidade para aplicação do cupom, **caso selecionado o cupom só será aplicado para clientes nesta cidade**. Para selecionar uma cidade necessário que campo de região tenha sido selecionado anteriormente;  
 
-13- **Tipo de pagamento**: Campo para definir um tipo de pagamento para aplicação do cupom. Ex: Se selecionado dinheiro o cupom só será aplicado se ao iniciar uma solicitação o cliente escolher a forma de pagamento dinheiro, caso contrário ira dar mensagem informando cliente que não poderá usar o cupom para aquele tipo de pagamento no aplicativo. Caso não seja definido um tipo, o cupom será válido para TODOS os tipos de pagamento que estiverem disponíveis no serviço (categoria) escolhido pelo cliente.    
+13- **Tipo de pagamento**: Campo para definir um tipo de pagamento para aplicação do cupom. Ex: Se selecionado dinheiro o cupom só será aplicado se ao iniciar uma solicitação o cliente escolher a forma de pagamento dinheiro, caso contrário ira dar mensagem informando cliente que não poderá usar o cupom para aquele tipo de pagamento no aplicativo. Caso não seja definido um tipo específico, o cupom será válido para TODOS os tipos de pagamento que estiverem disponíveis no serviço (categoria) escolhido pelo cliente.    
 
 14- **Quantidade de Uso**: Campo para definir quantidade de vezes que o cupom gerado poderá ser utilizado. Caso este campo seja informado o mesmo cupom poderá ser utilizado a quantidade de vezes informado neste campo.  
 
