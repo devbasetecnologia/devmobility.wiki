@@ -1,6 +1,7 @@
 -[Do que se trata a mensagem](#Mensagem ‐ Simulações em Contingência na Dashboard)
 -[O que devo fazer?](#O que recomendamos fazer!)
 -[Orientações sobre Configurações de mapas](#Orientações sobre Configurações de Mapa)
+-[Como verificar quais simulações utilizaram a Contingência](# Como verificar quais simulações utilizaram a Contingência)  
 
 # Mensagem ‐ Simulações em Contingência na Dashboard
 
@@ -34,6 +35,11 @@ Primeiramente verifique qual exatamente é a API de mapa que você está utiliza
 - Após se certificar de qual API de mapa você utiliza em "Calcular valores" (no exemplo acima é o HERE), você deve acessar sua conta dessa API e verificar se tem alguma pendência. As pendências podem ser vários motivos: falta de pagamento, falta de documentação, cartão expirado, etc.  
 - Caso realmente tenha alguma pendência, será necessário corrigi-la, para assim poder voltar a utilizar essa API de mapa.  
 - Se não tiver nenhuma pendência, significa apenas que a API de mapa não conseguiu fornecer a rota que o cliente simulou, usando assim a outra API que foi definida em contingência (conforme explicado mais acima). Nesse caso, não há com o que se preocupar, pois são fatores que podem ocorrer esporadicamente.  
+
+
+# Como verificar quais simulações utilizaram a Contingência 
+
+- Para verificar as simulações que caíram na contingência Acesse Menu > Relatórios > Simulações e consulte a Filial informada na mensagem Amarela do alerta. Se a coluna Maps API mostrar um grande número de simulações com uma API diferente da configurada (ex: Google), provavelmente sua conta principal (ex: Here) tem um problema e precisa ser corrigida.
 
 É importante lembrar, que recomendamos sempre utilizar a API de mapas HERE, nos campos de Directions, para assim ter um melhor custo X benefício. Mas se você utiliza outra API nesse campo, como por exemplo o Google, você terá que acessar a conta de faturamento do Google para verificar a possível pendência.  
 
