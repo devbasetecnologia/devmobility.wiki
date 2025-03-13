@@ -3,6 +3,7 @@
 - [Orientações sobre Configurações de mapas](#Orientações sobre Configurações de Mapa)  
 - [Como verificar quais simulações utilizaram a Contingência](# Como verificar quais simulações utilizaram a Contingência)    
 
+
 # Mensagem ‐ Simulações em Contingência na Dashboard
 
 Referente a mensagem que aparece na Dashboard (veja print mais abaixo):  
