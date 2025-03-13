@@ -17,4 +17,8 @@ De qualquer forma, sempre recomendamos que acesse sua conta da API e verifique s
 
  Veja print de exemplo abaixo:  
 
-![image](https://github.com/user-attachments/assets/fa5deea1-2748-43c5-8c69-dd35d4ea4114)
+![image](https://github.com/user-attachments/assets/fa5deea1-2748-43c5-8c69-dd35d4ea4114)     
+
+
+Mais informações sobre as configurações de mapa, você pode verificar no link abaixo:  
+https://github.com/devbasetecnologia/devmobility/wiki/Configura%C3%A7%C3%A3o-Mapas
