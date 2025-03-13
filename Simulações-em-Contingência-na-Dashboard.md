@@ -1,3 +1,7 @@
+- [Do que se trata a mensagem](#Mensagem ‐ Simulações em Contingência na Dashboard)
+- [O que devo fazer?](#O que recomendamos fazer!)
+- [Orientações sobre Configurações de mapas](#Orientações sobre Configurações de Mapa)
+
 # Mensagem ‐ Simulações em Contingência na Dashboard
 
 Referente a mensagem que aparece na Dashboard (veja print mais abaixo):  
@@ -32,6 +36,8 @@ Primeiramente verifique qual exatamente é a API de mapa que você está utiliza
 - Se não tiver nenhuma pendência, significa apenas que a API de mapa não conseguiu fornecer a rota que o cliente simulou, usando assim a outra API que foi definida em contingência (conforme explicado mais acima). Nesse caso, não há com o que se preocupar, pois são fatores que podem ocorrer esporadicamente.  
 
 É importante lembrar, que recomendamos sempre utilizar a API de mapas HERE, nos campos de Directions, para assim ter um melhor custo X benefício. Mas se você utiliza outra API nesse campo, como por exemplo o Google, você terá que acessar a conta de faturamento do Google para verificar a possível pendência.  
+
+# Orientações sobre Configurações de Mapa  
 
 Mais informações sobre as configurações de mapa, você pode verificar no link abaixo:  
 https://github.com/devbasetecnologia/devmobility/wiki/Configura%C3%A7%C3%A3o-Mapas
