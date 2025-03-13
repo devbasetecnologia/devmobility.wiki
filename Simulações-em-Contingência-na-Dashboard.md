@@ -6,7 +6,7 @@ Referente a mensagem que aparece na Dashboard (veja print mais abaixo):
 
 Trata-se de uma mensagem apenas informativa ao administrador.
 
-Essa mensagem será apresentada, caso ocorra em sua plataforma de 5% das simulações gerais no dia que utilizaram uma outra API, diferente da qual está configurado no campo "Directions" em sua plataforma, no campo "Calcular Valores" (Configurações > APIs/Integrações > Configurações de Maps)   
+Essa mensagem será apresentada em sua plataforma, somente se ocorrer mais de 5% das simulações utilizaram uma outra API de mapa (contingência), diferente da qual está configurado no campo "Directions" em sua plataforma, no campo "Calcular Valores" (Configurações > APIs/Integrações > Configurações de Maps)   
 
 Isso geralmente pode ocorrer por três motivos:   
 - Alguma pendência na sua conta de mapa (ex. não conseguiu processar o pagamento, cartão vencido, etc).   
@@ -19,6 +19,16 @@ De qualquer forma, sempre recomendamos que acesse sua conta da API e verifique s
 
 ![image](https://github.com/user-attachments/assets/fa5deea1-2748-43c5-8c69-dd35d4ea4114)     
 
+  
+# O que recomendamos fazer!  
+
+Primeiramente verifique qual exatamente é a API de mapa que você está utilizando para montagem de rotas (Directions).  
+Para isso, acesse o menu "Configurações > APIs/Integrações > Configurações Maps", e verifique o campo "Calcular Valores" dentro da parte "Directions". Veja um print de exemplo abaixo:  
+
+![image](https://github.com/user-attachments/assets/63c02cf5-7c77-4f21-8bfe-4943d76ed293)
+  
+Após se certificar de qual API de mapa você utiliza em "Calcular valores" (no exemplo acima é o HERE), você deve acessar sua conta dessa API e verificar se tem alguma pendência. As pendências podem ser vários motivos: falta de pagamento, falta de documentação, cartão expirado, etc. Caso realmente tenha alguma pendência, será necessário corrigi-la, para assim poder voltar a utilizar essa API de mapa.
+Se não tiver nenhuma pendência, significa apenas que a API de mapa não conseguiu fornecer a rota que o cliente simulou, usando assim a outra API que foi definida em contingência (conforme explicado mais acima). Nesse caso, não há com o que se preocupar, pois são fatores que podem ocorrer esporadicamente.  
 
 Mais informações sobre as configurações de mapa, você pode verificar no link abaixo:  
 https://github.com/devbasetecnologia/devmobility/wiki/Configura%C3%A7%C3%A3o-Mapas
