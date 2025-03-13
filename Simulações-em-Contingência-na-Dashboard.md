@@ -1,6 +1,6 @@
 - [Do que se trata a mensagem](#Mensagem‐Simulações em Contingência na Dashboard)  
 - [O que devo fazer?](#O que recomendamos fazer!)  
-- [Orientações sobre Configurações de mapas](#Orientações sobre Configurações de Mapa)  
+- [Orientações sobre Configurações de mapas](#orientações-sobre-configurações-de-mapa)  
 - [Como verificar quais simulações utilizaram a Contingência](# Como verificar quais simulações utilizaram a Contingência)    
 - [**Filiais e Regiões**](#filiais-e-regiões)
 
