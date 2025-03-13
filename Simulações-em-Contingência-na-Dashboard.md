@@ -1,8 +1,7 @@
 - [Do que se trata a mensagem](#mensagem--simulações-em-contingência-na-dashboard)  
 - [O que devo fazer?](#o-que-recomendamos-fazer)  
+- [Como verificar quais simulações utilizaram a Contingência](#como-verificar-quais-simulações-utilizaram-a-contingência)    
 - [Orientações sobre Configurações de mapas](#orientações-sobre-configurações-de-mapa)  
-- [Como verificar quais simulações utilizaram a Contingência](# Como verificar quais simulações utilizaram a Contingência)    
-- [**Filiais e Regiões**](#filiais-e-regiões)
 
 # Mensagem ‐ Simulações em Contingência na Dashboard
 
