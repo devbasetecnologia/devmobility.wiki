@@ -10,7 +10,7 @@ Referente a mensagem que aparece na Dashboard (veja print mais abaixo):
 
 Trata-se de uma mensagem apenas informativa ao administrador.
 
-Essa mensagem será apresentada em sua plataforma, somente se ocorrer mais de 5% das simulações utilizaram uma outra API de mapa (contingência), diferente da qual está configurado no campo "Directions" em sua plataforma, no campo "Calcular Valores" (Configurações > APIs/Integrações > Configurações de Maps)   
+Essa mensagem será apresentada em sua plataforma, somente se ocorrer mais de 10% das simulações utilizaram uma outra API de mapa (contingência), diferente da qual está configurado no campo "Directions" em sua plataforma, no campo "Calcular Valores" (Configurações > APIs/Integrações > Configurações de Maps)   
 
 Isso geralmente pode ocorrer por três motivos:   
 - Alguma pendência na sua conta de mapa (ex. não conseguiu processar o pagamento, cartão vencido, etc).   
