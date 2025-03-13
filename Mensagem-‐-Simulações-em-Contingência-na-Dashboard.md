@@ -1,6 +1,6 @@
-Referente a mensagem que aparece na Dashboard (veja print mais abaixo):
-"Atenção Há um grande número de simulações caindo em contingência. Verifique sua conta de API de mapas configurada nos campos de Directions!"  
-"Filial: Matriz teve XX simulações em contingência."     
+Referente a mensagem que aparece na Dashboard (veja print mais abaixo):  
+**"Atenção Há um grande número de simulações caindo em contingência. Verifique sua conta de API de mapas configurada nos campos de Directions!"**  
+**"Filial: Matriz teve XX simulações em contingência."**     
 
 Trata-se de uma mensagem apenas informativa ao administrador.
 
