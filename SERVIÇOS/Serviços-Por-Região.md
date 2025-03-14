@@ -487,8 +487,8 @@ Neste campo devem ser selecionados quais tipos de pagamento são válidos para e
 ![image](https://github.com/user-attachments/assets/5aaf950b-00d1-4c8b-88fd-646881a20ac3)  
 
 
-42. **Tolerância Espera**: Defina nesse campo o Tempo em minutos de Tolerância da Espera. 
--Exemplo: "1", nesse caso após 1 minutos de espera, será aplicada a multa para o passageiro.
+42. **Tolerância Espera**: Defina nesse campo o Tempo em minutos de Tolerância da Espera.
+-Exemplo: "1", nesse caso após 1 minutos de espera, será aplicada a multa para o passageiro e será calculado o "Preço Espera", funcionando como um 'gatilho' para a cobrança.
 
 43. **Multa Espera**: Coloque nesse campo o valor em reais, que será cobrado na multa caso o tempo de tolerância espera seja ultrapassado. 
 -Exemplo: "1,50", nesse caso o sistema cobrará o valor adicional na solicitação de R$1,50, caso seja ultrapassado o tempo de espera definido no campo **"Tolerância Espera"**. **A multa é cobrada do passageiro apenas uma vez.**
