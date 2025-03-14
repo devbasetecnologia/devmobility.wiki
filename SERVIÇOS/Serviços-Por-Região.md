@@ -493,10 +493,10 @@ Neste campo devem ser selecionados quais tipos de pagamento são válidos para e
 43. **Multa Espera**: Coloque nesse campo o valor em reais, que será cobrado na multa caso o tempo de tolerância espera seja ultrapassado. 
 -Exemplo: "1,50", nesse caso o sistema cobrará o valor adicional na solicitação de R$1,50, caso seja ultrapassado o tempo de espera definido no campo **"Tolerância Espera"**. **A multa é cobrada do passageiro apenas uma vez.**
 
-44. **Preço Espera**: Esse campo se trata do Valor (em reais) que será cobrado por minuto adicional, após o Tempo de Tolerância Espera ser ultrapassado.
--Exemplo: valor "0,15", nesse caso será cobrado R$0,15 (a mais) a cada minuto de espera.
+44. **Preço Espera**: Esse campo se trata do Valor (em reais) que será cobrado por minuto, após o Tempo de Tolerância Espera ser ultrapassado.
+-Exemplo: valor "0,15", nesse caso será cobrado R$0,15 (a mais) a cada minuto de espera (tempo em espera total).
 
--Explicando: Supomos que a Tolerância foi definida com 1 minutos, e a espera dure 3 minutos. Nesse cenário seria cobrado R$0,15 adicional a cada minuto de espera, ou seja, R$1,80 (R$1,50 do valor da Multa Espera + R$0,15 por minuto adicional + R$0,15 por minuto adicional).
+-Explicando: Supomos que a Tolerância foi definida com 1 minuto, e a espera dure 3 minutos. Nesse cenário seria cobrado R$0,15 a cada minuto de espera, ou seja, R$1,95 (R$1,50 do valor da Multa Espera + R$0,15 por minuto adicional + R$0,15 por minuto adicional + R$0,15 por minuto adicional).
 
 
 Em detalhes da solicitação é possível verificar quanto tempo a solicitação foi deixada em espera, no menu "Destino" no campo "Espera".
