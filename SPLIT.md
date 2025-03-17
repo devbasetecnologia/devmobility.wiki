@@ -2,7 +2,7 @@
 
 **ATENÇÃO: o SPLIT funciona apenas com o Gateway da Pagar.me.**  
 
-Resumindo, o SPLIT trata-se da divisão que é feita dos valores da corrida (somente em cartão de crédito) dentro da pagar.me.   
+Resumindo, o SPLIT trata-se da divisão que é feita dos valores da corrida (**somente em cartão de crédito**) dentro da pagar.me.   
 - O Valor que é da plataforma (repasse) "fica" no Recebedor da conta (sua padrão).  
 - O Valor que é do prestador, fica "separado" no "ID recebedor" dele, porém a plataforma não conseguirá pegar esse valor em nenhuma hipótese, somente transferir para a conta dele.  
 
