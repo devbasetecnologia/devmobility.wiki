@@ -373,6 +373,8 @@ Taxa Fixa = R$3,00.
 
 2 - **Percentual Tolerância de Tempo**: (ATENÇÃO: DEVE SER INFORMADO UM PERCENTUAL, Ex.: 10,00) Estabelece quanto "por cento" de minutos a corrida deve ultrapassar o tempo estimado inicialmente pelo sistema para que o seja efetuado o recálculo do componente valor tempo, no valor total da corrida. Ou seja, somente após ultrapassar o valor percentual informado, que será efetuado o recálculo. Se não for informado, o recálculo será efetuado normalmente.
 
+- ***ATENÇÃO***: No sistema possui por padrão uma tolerância de 300 metros para a DISTÂNCIA e 2 minutos para o TEMPO. Dessa forma caso não possua nenhuma tolerância configurada, ainda levará em consideração estes valores. Ou, caso possua o percentual de tolerância configurada e na solicitação ultrapassar este percentual, porém não ultrapassar a tolerância do sistema, não irá recalcular o campo em questão (distancia ou tempo).
+
 3 - **Valor Pré Calculado**: Se esse indicador for marcado, será cobrado do cliente sempre o valor que for exibido inicialmente no aplicativo. O valor jamais será recalculado, independentemente de qualquer outra configuração de tolerância ou afins, **porém existem algumas exceções, como alteração de rota, ou adicionar paradas durante a corrida**. *(veja exceções mais abaixo)*
 
 - **Atenção:** O "Valor pré calculado", **não pode ser usado quando a opção "informar o destino depois" esteja marcada**. Pois o serviço com "valor pré calculado", utilizará o valor que foi estimado, conforme o destino informado na hora que é feita a solicitação. Se o passageiro marcar "Informar destino depois", não haverá destino informado, e com isso o valor da distância ficará "0" (zero).
