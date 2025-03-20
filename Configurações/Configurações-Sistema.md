@@ -291,9 +291,9 @@ A validação é feita por empresa terceira (NewDbase), mas a contratação é d
 
 38- **Ocorrêcia Valor Não Pago:** Com a opção ativada nas configurações, ao finalizar a viagem, motorista pode abrir ocorrência informando que não recebeu ou recebeu parcialmente o pagamento da solicitação. Nesses casos, ao verificar a ocorrência o administrador pode alterar as informações de pagamento, fazendo com que o sistema altere as movimentações financeiras e inclua o valor faltante como saldo negativo para o cliente - função disponibilizada através do botão "Cliente Não Pagou Corretamente" na tela de detalhe da solicitação. Para mais informações consulte a wiki sobre [Cliente não pagou corretamente](https://github.com/devbasetecnologia/devmobility/wiki/Cliente-não-pagou-corretamente)
 
-39- **Permite utilizar PIX:**
+39- **Permite utilizar PIX:** Permite o motorista incluir/editar/visualizar as informações do pix nos dados bancários
 
-40- **Chave PIX Obrigatória:** Torna obrigatório o preenchimento dos dados de pix pelo prestador.
+40- **Chave PIX Obrigatória:** Torna obrigatório o preenchimento dos dados de pix pelo prestador. Caso a opção "Permite utilizar PIX" estiver desmarcada, nem mesmo será apresentado a opção do PIX nos dados bancários. 
 
 41- **Permite cadastro com CNPJ para Clientes:**
 
