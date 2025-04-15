@@ -14,8 +14,9 @@
 - [SPLIT](#split)
 
 # Cadastro pelo Aplicativo
-Para fazer um cadastro pelo aplicativo, o prestador precisa apenas tocar no link destacado na imagem abaixo e se iniciará um passo a passo para que o cadastro seja efetuado
-<img src="./.attachments/image-a657ff90-13df-41ff-bdf7-c6cbd567d96d.png" width="250">
+Para fazer um cadastro pelo aplicativo, o prestador precisa apenas tocar no link destacado na imagem abaixo e se iniciará um passo a passo para que o cadastro seja efetuado  
+![image](https://github.com/user-attachments/assets/ee2a096e-6c05-48ff-8f46-92a23310265f)  
+
 
  - 1) Primeiro preencha todos os dados cadastrais que aparece na primeira tela corretamente, leia os termos de uso, selecione o check, e toque em **Continuar** (observe a **imagem número 1**). Após esta fase o seu cadastro inicial já está no sistema, se ele for interrompido, o prestador precisa logar com o e-mail e a senha fornecida neste passo e prosseguir com os passos seguintes depois de logado.
 
