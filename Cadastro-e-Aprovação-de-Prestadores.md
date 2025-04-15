@@ -31,7 +31,7 @@ Para fazer um cadastro pelo aplicativo, o prestador precisa apenas tocar no link
 
 - 5) Faça o upload dos documentos solicitados, eles ficarão no status **Em Aprovação** até que o administrador os aprove (veja a **imagem número 5**)
 
-O cadastro foi concluído e agora está aguardando aprovação, o prestador conseguirá logar no aplicativo mas os items no menu estarão bloqueados (observe na **imagem número 6**), ele apenas pode alterar e corrigir seus dados cadastrais  
+O cadastro foi concluído e agora está aguardando aprovação, o prestador conseguirá logar no aplicativo mas os itens no menu estarão bloqueados (observe na **imagem número 6**), ele apenas pode alterar e corrigir seus dados cadastrais  
 
 ![image](https://github.com/user-attachments/assets/3674d021-7532-4e88-9869-133ebc88e872)  
 
@@ -49,13 +49,13 @@ Escolha a **Filial**, **Região** e **Cidade** que o prestador atenderá.
 Preencha os dados do **Endereço**, ao preencher o **CEP** corretamente, os demais dados de endereço serão preenchidos automaticamente sendo necessário completar apenas com o **Número**.
 Preencha também os dados da **Conta Bancária** do prestador.
 <img src="./.attachments/image-4c3590e0-403e-4664-b0a6-82f75313f688.png">
-Escolha as configurações de **Acerto** do prestador. Para mais detalhes **[Clique Aqui.](https://dev.azure.com/devbasetecnologia/cluber/_wiki/wikis/cluber.wiki/60/Cadastro-e-Aprova%C3%A7%C3%A3o-de-Prestadores?anchor=6---acerto)**
+Escolha as configurações de **Acerto** do prestador. Para mais detalhes **[Clique Aqui.](https://github.com/devbasetecnologia/devmobility/wiki/Cadastro-e-Aprova%C3%A7%C3%A3o-de-Prestadores#6---acerto)**
 Com o as configurações de Acerto preenchidas, clique em **GRAVAR**.
 
 Após **Gravar** pela primeira vez, preencha os dados do veículo e clique em **Gravar Veículo**.
 <img src="./.attachments/image-ead07d57-4a18-447b-af65-d157a8461a68.png">
 
-Agora é necessário adicionar os documentos do prestador e dos veículos, escolha o **Tipo Documento**, caso o documento seja de um veículo, escolha qual é o **veículo** que o documento pertence, preencha a **Data de Validade** e o **Status** do documento. Clique em **Choose File**, escolha o documento para fazer o uploade e aguarde o processamento. Agora clique em **Adicionar**. Com todos os documentos adcionados, clique em **Gravar** no final da tela.
+Agora é necessário adicionar os documentos do prestador e dos veículos, escolha o **Tipo Documento**, caso o documento seja de um veículo, escolha qual é o **veículo** que o documento pertence, preencha a **Data de Validade** e o **Status** do documento. Clique em **Choose File**, escolha o documento para fazer o upload e aguarde o processamento. Agora clique em **Adicionar**. Com todos os documentos adicionados, clique em **Gravar** no final da tela.
 <img src="./.attachments/image-25f7cfae-6fc3-4f25-84f6-7e3f5a2ce001.png">
 
 Pronto, o cadastro está concluído. Agora é necessário passar pelos passos de aprovação.
@@ -81,7 +81,7 @@ Com os passos a cima, um novo quadro de **Serviços por Região** aparecerá na 
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/29dd39ec-aaaa-4668-86c9-18e62881d814)
 
 ## 5 - Formas de Pagamento
-Após gravar os serviços, um novo quadro de Tipos de Pagamento aparecerá. Os registros que tem a caixa de seleção desabilitados, não tem dependência com o prestador (clique [**aqui**](https://dev.azure.com/devbasetecnologia/cluber/_wiki/wikis/cluber.wiki/56/Menu-Financeiro?anchor=tipo-pagamento) para mais detalhes) e estarão automaticamente disponíveis para todos. Caso o prestador que esteja sendo avaliado tenha condições de atender solicitações com algum tipo de pagamento que tenha dependência do prestador, selecione-o e clique em **Gravar Tipo Pagamento**
+Após gravar os serviços, um novo quadro de Tipos de Pagamento aparecerá. Os registros que tem a caixa de seleção desabilitados, não tem dependência com o prestador (clique [**aqui**](https://github.com/devbasetecnologia/devmobility/wiki/Tipo-de-Pagamento) para mais detalhes) e estarão automaticamente disponíveis para todos. Caso o prestador que esteja sendo avaliado tenha condições de atender solicitações com algum tipo de pagamento que tenha dependência do prestador, selecione-o e clique em **Gravar Tipo Pagamento**
 
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/818f633d-c35d-4e6c-9348-b2b59a896a47)
 
