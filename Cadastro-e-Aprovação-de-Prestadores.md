@@ -31,9 +31,9 @@ Para fazer um cadastro pelo aplicativo, o prestador precisa apenas tocar no link
 
 - 5) Faça o upload dos documentos solicitados, eles ficarão no status **Em Aprovação** até que o administrador os aprove (veja a **imagem número 5**)
 
-O cadastro foi concluído e agora está aguardando aprovação, o prestador conseguirá logar no aplicativo mas os items no menu estarão bloqueados (observe na **imagem número 6**), ele apenas pode alterar e corrigir seus dados cadastrais
+O cadastro foi concluído e agora está aguardando aprovação, o prestador conseguirá logar no aplicativo mas os items no menu estarão bloqueados (observe na **imagem número 6**), ele apenas pode alterar e corrigir seus dados cadastrais  
 
-<img src="./.attachments/image-fd85b1de-943e-4f60-8912-d52795176009.png" width="230"> <img src="./.attachments/image-6a72643b-8057-49e5-ae31-6d333b62d4a3.png" width="230"> <img src="./.attachments/image-1e2a78ab-ae46-4408-b6db-a9880ba91404.png" width="230">
+![image](https://github.com/user-attachments/assets/3674d021-7532-4e88-9869-133ebc88e872)  
 
 
 # Cadastro pelo Painel do Administrador
