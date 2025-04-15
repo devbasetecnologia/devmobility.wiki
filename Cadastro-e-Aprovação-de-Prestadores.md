@@ -22,9 +22,10 @@ Para fazer um cadastro pelo aplicativo, o prestador precisa apenas tocar no link
 
 - 2) Depois clique na imagem para abrir a câmera ou seu álbum de fotos e selecionar uma imagem de perfil, com a imagem escolhida toque em **Continuar**. (**imagem número 2**)
 
-- 3) Digite seu CEP e seu endereço deverá ser automaticamente preenchido, apenas complete-o com seu número, como na **imagem número 3**, e toque em **Continuar** Novamente.
+- 3) Digite seu CEP e seu endereço deverá ser automaticamente preenchido, apenas complete-o com seu número, como na **imagem número 3**, e toque em **Continuar** Novamente.  
 
-<img src="./.attachments/image-b1613be1-04b7-4765-8672-580de5a99c96.png" width="230"> <img src="./.attachments/image-4969b36a-83fc-4134-a44c-32e17a08bced.png" width="230"> <img src="./.attachments/image-8313e181-424c-4911-befd-a52c3b85ff3b.png" width="230">
+![image](https://github.com/user-attachments/assets/c6c34b31-5674-433a-a9fc-bcc03cc047fa)  
+
 
 - 4) Preencha as informações de seu veículo, como na **imagem número 4**, e toque em **Continuar**.
 
