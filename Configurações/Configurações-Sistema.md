@@ -166,6 +166,7 @@ Para mais detalhes verifique na wiki de "Avaliações" ([Veja mais orientações
   
 ![image](https://github.com/user-attachments/assets/dec70cac-1214-45a8-a55a-d6b97f0d500d)
   
+![image](https://github.com/user-attachments/assets/86699d07-4a51-4fe1-a8a8-926d81331ca3)
 
 
 1- **Serviço Feminino:** Informa que o sistema possui serviço feminino para o aplicativo do prestador com gênero feminino ter a opção de atender somente serviços femininos ou não (ver documentação mais detalhada em [Serviço Feminino](/SERVIÇOS/Serviço-Feminino));
@@ -326,6 +327,8 @@ A validação é feita por empresa terceira (NewDbase), mas a contratação é d
 55 - **Permite favoritar Prestadores**: Com está flag ativa será possível os clientes realizarem a inclusão dos motoristas na Lista de Favoritos deles. Para mais informações consulte a wiki sobre [Favoritar Prestadores](https://github.com/devbasetecnologia/devmobility/wiki/Favoritar-Prestadores)
 
 56 - **Permite Taxímetro Virtual**: Com está flag ativa será possível os motoristas na criação de solicitações pelo proprio aplicativo (Corrida Prestador/Maçaneta) utilizarem o Taxímetro, alterando o valor da corrida em tempo real. Para mais informações consulte a wiki sobre [Abrir Corrida ( Maçaneta )](https://github.com/devbasetecnologia/devmobility/wiki/Abrir-Corrida-(-Maçaneta-)#taximetro-virtual)
+
+57 - **Utiliza Directions Simulação**: Após o ACEITE DO MOTORISTA na solicitação ocorrerá uma consulta de Directions para definir a rota do motorista até o cliente, **caso está flag esteja ATIVO**, a consulta feita inicialmente será salva e utilizada durante todo o trajeto do motorista até o cliente, assim não ocorrendo o "recalculo" da rota no aplicativo do motorista, por exemplo, e também evitando CUSTOS com a API. **Caso esteja DESMARCADO**, ocorrerá a consulta inicial normalmente, porém durante o caminho do motorista até o cliente ocorrerá outras consultas para redesenhar a linha presente no aplicativo do cliente, e também o cliente poderá "forçar" a atualização da rota ao clicar no icone de "refresh" localizado no aplicativo de cliente, realizando outra consulta de Directions com base na posição do motorista.
 
 ### **Fluxo de consulta na abertura dos aplicativos (Splash)**
 
