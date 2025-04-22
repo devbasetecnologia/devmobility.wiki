@@ -2,7 +2,8 @@
 
 ## Regras Para Aplicar Repasse dos Valores
 
-Dentro do menu "Configurações > Serviços > Serviços por Região", é possivel configurar regras para aplicação de repasses diferentes dentro de uma mesma solicitação.
+Dentro do menu "Configurações > Serviços > Serviços por Região", é possivel configurar regras para aplicação de repasses diferentes dentro de uma mesma solicitação.  
+- **Importante:** Caso utilize repasse configurado no Grupo de prestadores ou no Tipo de Pagamento, lembre-se que todos os repasses são "somados" dentro da solicitação. Portanto, certifique-se de estar considerando esses fatores antes de criar as regras de repasse.  
 
 ![image](https://user-images.githubusercontent.com/73498763/136280253-a8f1bf54-db96-4158-b02c-048d40c4497d.png)
 
