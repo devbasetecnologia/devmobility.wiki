@@ -27,7 +27,7 @@ Para configurar essas opções no sistema é necessário seguir alguns passos:
 
 **Menu > Empresas > Cadastrar**  
 
-<img src="./.attachments/image-a1591263-a059-487d-bbef-64bbc41104e7.png">  
+![image](https://github.com/user-attachments/assets/4adea003-a8f7-4a88-baed-1a4fda496b77) 
 
 Obs: O serviço será exibido para os clientes que estiverem no Raio de Atendimento do Serviço. Esse cálculo de distância é feito entre o endereço que o cliente informa no aplicativo para a entrega e o endereço cadastrado na empresa, como na tela acima. Caso no cadastro da empresa não possua endereço cadastrado, não irá aparecer o serviço tipo venda para o cliente.
 
