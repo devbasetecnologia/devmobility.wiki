@@ -11,7 +11,7 @@ Nesses casos, ao verificar a ocorrência o administrador pode alterar as informa
 **Atenção:**   
 - **Esta opção somente é exibida quando o tipo de pagamento da solicitação for de "Posse do Prestador" (ex: dinheiro, máquina de cartão);**  
 - **Não é possível utilizar essa função em corridas que o cliente tenha utilizado um "Cupom desconto".** Caso isso ocorra, o acerto/ajustes, deverá ser feito direto pelo admin da plataforma.    
-
+- A opção Cliente não pagou corretamente (Presente nos detalhes da solicitação no campo **Pagamento**), aparece mesmo que o motorista não tenha criado uma ocorrência no final da solicitação.
 
 Após finalizar a corrida o prestador terá que selecionar o campo de exemplo abaixo. 
 
