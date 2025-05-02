@@ -29,7 +29,7 @@ Para configurar essas opções no sistema é necessário seguir alguns passos:
 
 <img src="./.attachments/image-a1591263-a059-487d-bbef-64bbc41104e7.png">  
 
-Obs: O serviço será exibido para os clientes que estiverem no Raio de Atendimento do Serviço. Esse cálculo de distância é feito entre o endereço que o cliente informa no aplicativo para a entrega e o endereço cadastrado na empresa, como na tela acima. Caso a no cadastro da empresa não possua endereço cadastrado, não irá aparecer o serviço tipo venda para o cliente.
+Obs: O serviço será exibido para os clientes que estiverem no Raio de Atendimento do Serviço. Esse cálculo de distância é feito entre o endereço que o cliente informa no aplicativo para a entrega e o endereço cadastrado na empresa, como na tela acima. Caso no cadastro da empresa não possua endereço cadastrado, não irá aparecer o serviço tipo venda para o cliente.
 
 ### **Vincular a empresa parceira (distribuidora) ao serviço criado (Ex: Gás P13):**  
 
