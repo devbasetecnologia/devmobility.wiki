@@ -13,6 +13,7 @@ Para realizar a aprovação do prestador é simples.
 Abaixo colocamos os passos de maneira resumida para facilitar e ganhar tempo.
 _**Caso queira as informações mais detalhadas, consulte a tela [Cadastro e Aprovação de Prestadores.](https://github.com/devbasetecnologia/devmobility/wiki/Cadastro-e-Aprova%C3%A7%C3%A3o-de-Prestadores)**_
 
+Primeiramente acesse o menu "Prestador > Listar", encontre o prestador desejado e clique em "Ações > Aprovar".   
 
 **-Após acessar o detalhe do prestador em questão, siga os passos informativo que é mostrado ao passar o Mouse em cima do botão _Aprovar Cadastro_ :** 
 <!--                            DICA DE SEQUENCIA                         -->
