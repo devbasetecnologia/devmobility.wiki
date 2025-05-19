@@ -536,7 +536,10 @@ Quando o Prestador coloca a solicitação "Em Espera", é enviado uma notificaç
 
 ## **CashBack**
 
-É a função destinada para o retorno de um valor para o cliente após realizar uma solicitação que possua está função configurada, este valor entra direto no saldo do cliente dentro da plataforma.
+- Definição de "Cashback", em português "dinheiro de volta", é um programa de recompensas onde o consumidor recebe um reembolso por uma parte do valor gasto em compras.  
+
+Trata-se da função destinada para o retorno de um valor para o cliente após realizar uma solicitação que possua está função configurada, este valor entra direto no saldo do cliente dentro da plataforma.  
+**Somente para clientes (passageiro).**
 
 ![image](https://user-images.githubusercontent.com/73498763/207698920-a639f831-7093-419b-a1ee-e228e86b26ec.png)
 
