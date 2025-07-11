@@ -106,6 +106,8 @@ Para que seja possivel realizar a criação de solicitação é necessário que 
 
 4º - (Opcional) É possivel direcionar uma solicitação agendada diretamente para um prestador, vinculando ele a corrida, dessa forma o prestador já fica como se estivesse "assumido" a solicitação.
 
+- **OBS**: O agendamento sempre levará em consideração o fuso horário configurado na plataforma, ou seja se o fuso da plataforma é -3 horário de Brasília, as solicitações tanto para criação quanto para chamar o motorista seguirá o horário de Brasília, mesmo que na região do prestador/passageiro seja o fuso -4.
+
 - **OBS**: O administrador pode definir se o mesmo irá receber um Alerta no aplicativo ou não, caso esteja com a Flag ao lado do nome "desmarcado", significa que ele não receberá o alerta, caso esteja com a Flag ao lado do nome "marcada", significa que ele receberá o alerta no aplicativo.
 
 ![opera_o7AswmTzhF](https://github.com/devbasetecnologia/devmobility/assets/73498763/7d0acb23-dcc2-4bed-b2d1-840891ff67ed)
