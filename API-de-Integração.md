@@ -44,6 +44,11 @@ Todo consumo da webapi deve ser realizado acompanhando do envio das credenciais 
 
 <IMG  src="https://i.stack.imgur.com/8B6Dh.png"/>
 
+# Limite de requisições (Rate limiting)
+Endpoints que contenham *SolicitacaID* como parâmetro estão sujeitos a um limite de requisições de 1 consumo a cada 15 segundos, por SolicitacaoID. Porém, não há restrição para o acionamento do mesmo endpoint com diferentes códigos de SolicitacaoID.
+
+Se esse limite não for respeitado e for realizado consumo para um mesmo endpoint e SolicitacaoID em um intervalor menor que 15 segundos, será retornado o código 401 - Unauthorized ou código 500 - Internal Server Error.
+
 # Obtenção de chaves de autenticação
 Suas credencias de autenticação para o ambiente de produção devem ser solicitadas diretamente para o administrador da plataforma.
 
