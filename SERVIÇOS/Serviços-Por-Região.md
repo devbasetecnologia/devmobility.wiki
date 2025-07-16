@@ -337,7 +337,7 @@ Caso o prestador cancele uma solicitação, e ele esteja **abaixo da distância 
 - Os campos não são obrigatórios, é possivel informar apenas um dos campos se desejar.
 
 - **Cliente não encontrado no endereço de origem**: Somente presente no app do Prestador. 
-Caso o motorista cancele uma solicitação e esteja próximo do endereço de origem (ou seja, abaixo da distância informada no campo "Distância para aplicar taxa de cancelamento"), será apresentada uma opção "cliente não encontrado no endereço de origem" (veja imagem mais abaixo): 
+Caso o motorista cancele uma solicitação e esteja próximo do endereço de origem (ou seja, abaixo da distância informada no campo "Cancelamento Distância que o Prestador Deve Andar Até Passageiro "), será apresentada uma opção "cliente não encontrado no endereço de origem" (veja imagem mais abaixo): 
  -- Se ele marcar essa opção, o sistema irá cobrar multa do cliente, desde que esteja configurado nos campos conforme explicado acima.
  -- Se ele não marcar essa opção, quando ele cancelar, não será cobrado multa do cliente, e o app do cliente vai continuar procurando outros motoristas (para solicitações via app).
 - ***ATENÇÃO***: se for uma solicitação criada pelo Totem, o sistema não continuará procurando por outro motorista após o cancelamento. E caso o prestador marque a opção de "Cliente não encontrado no endereço de origem" irá cancelar a solicitação e ficar com o status de "Cancelado pelo Motorista".
