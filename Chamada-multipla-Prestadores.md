@@ -18,7 +18,8 @@ Com essa opção marcada, o sistema fará o envio das solicitações de forma um
 
 
 
-**Este é o Ícone que vai aparecer no aceite do Prestador quando estiver acontecendo uma Chamada para Múltiplos Prestadores:**   
+**Este é o Ícone que vai aparecer no aceite do Prestador quando estiver acontecendo uma Chamada para Múltiplos Prestadores:**  isto é quando a solicitação tocar para 2 ou mais prestadores, aparecerá a imagem/ícone do "Raio" para os que estão sendo chamados. Assim eles podem identificar que essa solicitação está tocando para mais prestadores.
+Quando o "Raio" não aparece é porque está tocando somente para um prestador.
 
 ![image](https://user-images.githubusercontent.com/73498763/137384799-4c52d918-886c-4750-9334-70db58001834.png)
 
