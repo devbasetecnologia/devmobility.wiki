@@ -1,4 +1,4 @@
-
+##Atenção: Esse procedimento de importação é realizado exclusivamente por nossa equipe da Devbase.  
 - Para acessar essa tela, vá em "Menu Cliente > Importação de clientes".
 
 <!--                      MENU CLIENTES IMPORTAÇÃO          -->
