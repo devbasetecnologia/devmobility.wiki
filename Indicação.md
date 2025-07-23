@@ -156,6 +156,7 @@ Nesse exemplo, clicamos sobre o botão "Gerar Código" no campo de "Indique para
 ![image](https://user-images.githubusercontent.com/73498763/98578884-a7c6d380-229c-11eb-9d4d-434d18ab83dc.png)
 
 # Link de Indicação
+- O Link segue sempre o mesmo padrão:  https://paineladmin1.azurewebsites.net/[nome da plataforma]/linkapp  
 
 Após o Passageiro ou Motorista compartilharem o link, a pessoa indicada receberá uma mensagem com o código gerado e um link que será direcionado para o navegador padrão do dispositivo e será apresentado as opções de download que a mesma pode realizar, assim mostrando os aplicativos e as lojas para que possa ser escolhido o que deseja.
 Veja exemplo abaixo, de como será apresentado o link e a tela após clicar:
