@@ -9,34 +9,10 @@ Essa documentação é apenas para clientes que ainda estão utilizando a BF Pay
 
 Obs: uma conta bancária deve ser vinculada à conta da BF Pay, onde você irá receber o saldo das corridas que foram feitas no cartão de crédito.   
 
-## **Qual a taxa da BF Pay?**
-R: As taxas de transação de cartão inicialmente são de 3,80%. A taxa de geração do boleto é de R$ 2,90 por boleto pago. 
-Quanto a transferências para contas de outra titularidade, será cobrado uma taxa de R$ 2,50 (custo do "TED").
 
 ## **Qual é o prazo para transferência de valores? É possivel solicitar uma "antecipação"?**  
 R: O Prazo de transferência de valores, para sua conta bancária, é de 30 dias.   
 Você poderá solicitar uma Antecipação de recebíveis, se desejar, somente após 3 meses de histórico de faturamento. Nesse caso, a BF Pay será responsável pela análise e possível liberação. 
-
-## **Como utilizo a conta na BF Pay?**
-R: Nesse link abaixo:
-
-https://devbase.bfpay.com.br/criar  
-
-## **Requisitos para utilização do BF Pay**
-
-R: Para utilização do gateway da BF Pay, é necessário que o sistema **"Antifraude" esteja cadastrado em sua plataforma**.
-Para isso, é preciso ter uma conta com a empresa NewDbase, que é a responsável pelo sistema "Antifraude", pois é ela que faz a verificação de CPF junto a "Receita federal".  
-
-O custo é de aproximadamente R$ 0,17 centavos (por consulta), e o **Antifraude precisa estar ligado no modo "Severo"**.
-Para saber mais sobre o "antifraude", [verifique o topico sobre esse assunto clicando aqui](https://github.com/devbasetecnologia/devmobility/wiki/Antifraude).
-
-## **Após criar a conta, e enviar os documentos solicitados, o que devo fazer?**
-### R: **Apenas avisar a gente**, para podermos configurar sua plataforma com os dados, assim que a conta for aprovada.   
-Caso a conta não tenha sido aprovada, avisaremos o mais rápido possível, para que providencie a correção.
-
-Após sua conta estar criada, você pode acessá-la sempre que necessário utilizando o link abaixo, com seu login e senha (cadastrados no momento da criação da conta), tanto para verificar se a conta foi aprovada, como também para consultar e acompanhar os lançamentos:  
-https://devbase.bfpay.com.br/
-
 
 ## **Como faço para calcular o saldo do prestador levando em consideração recebimentos em cartão e dinheiro?**
 R: Você não precisa calcular o saldo, o sistema faz este cálculo. O prestador poderá verificar o seu saldo no menu do aplicativo **Menu > Finaceiro > Saldo**.
@@ -98,7 +74,7 @@ Com isso, você pode verificar qual foi esse cliente e consultar na sua platafor
 ![image](https://user-images.githubusercontent.com/73498763/118170170-2ba27980-b400-11eb-88d0-4f029f11786a.png)
 
 ​
-https://devbase.bfpay.com.br/  
+
 
 ## **Verificação de "Disputas"**
 
