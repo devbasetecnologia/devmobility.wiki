@@ -61,7 +61,7 @@ Ao enviar o sistema ira gravar esta notificação e o mesmo aparecerá no Grid (
 4- **E-mail**: Caso queira que o sistema envie a notificação por e-mail, conforme consta no cadastro do usuário (cliente/prestador). Essa opção, utilizará a cota de envios de e-mails conforme seu servidor de e-mails disponibiliza, conforme foi contratado com eles. 
 **Atenção**: antes de enviar e-mails "em lote", é muito importante verificar essas informações com a empresa que foi contratada com Servidor de e-mails, para saber se permitem e se estão preparados.
 
-5- **SMS**: Caso queira que o sistema envie a notificação por mensagem SMS. Será enviado o SMS conforme o número do celular, que consta no cadastro do usuário (cliente/prestador). Essa opção tem custo com a empresa contratada (Marktel ou Otimatel), e utilizará a cota de envios de SMS conforme foi contratado com essa empresa. O máximo de caracteres permitido pela operadora, no texto da mensagem, **são 140 caracteres**.
+5- **SMS**: Caso queira que o sistema envie a notificação por mensagem SMS. Será enviado o SMS conforme o número do celular, que consta no cadastro do usuário (cliente/prestador). Essa opção tem custo com a empresa contratada (Marktel), e utilizará a cota de envios de SMS conforme foi contratado com essa empresa. O máximo de caracteres permitido pela operadora, no texto da mensagem, **são 140 caracteres**.
 
 6- **Mensagem**: Digite nesse campo o texto da Mensagem. (veja a imagem de exemplo mais abaixo)
 
