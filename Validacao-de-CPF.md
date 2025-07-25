@@ -28,3 +28,9 @@ José C. Oliveira = Jose C Oliveira
 
 - Atenção: o formato abaixo será recusado:  
 **José C.Oliveira** = pois seria considerado "Jose **COliveira**"
+
+**CAso seja recusado** Irá aparecer a seguinte mensagem: Nome Informado incompatível com CPF, assim como na imagem abaixo:
+
+<img width="325" height="650" alt="image" src="https://github.com/user-attachments/assets/42537356-bcef-49da-a924-5e1893304a26" />
+
+
