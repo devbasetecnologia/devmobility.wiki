@@ -12,6 +12,8 @@ A contratação desse serviço, ainda permite utilizar as funções de Antifraud
 - **"Valida CPF na Receita"** = que apenas validará se o CPF informado no momento do cadastro é válido (e nada mais).  
  
  **Observação:** Se o CPF não for válido aparecerá a seguinte mesnagem: **Documento deve ser valido**, assim como na imagem abaixo:
+
+
 <img width="376" height="664" alt="image" src="https://github.com/user-attachments/assets/37022f1f-d53e-473e-8620-335832db47c0" />
  
 
