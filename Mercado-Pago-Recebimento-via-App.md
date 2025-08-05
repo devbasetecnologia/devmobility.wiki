@@ -85,3 +85,7 @@ Caso eles solicitem alguma explicação, sobre como o sistema funciona, segue al
 
 - Se a corrida for finalizada, faz a captura (cobrança efetiva). Pode ocorrer também o cancelamento da autorização e a criação de outra, quando no final da corrida o valor for maior que o estimado.
 Por exemplo: fazemos uma autorização de R$ 10,00, mas no final da corrida o valor é de R$ 15,00. O sistema cancela a autorização de R$ 10,00 e faz uma nova de R$ 15,00.
+
+
+## **ATENÇÃO**
+Para mais detalhes sobre algumas particularidades sobre o funcionamento do Gateway recomendamos que veja o tópico [Particularidades sobre o funcionamento dos Gateways](https://github.com/devbasetecnologia/devmobility/wiki/Particularidades-sobre-o-funcionamento-dos-Gateways)
