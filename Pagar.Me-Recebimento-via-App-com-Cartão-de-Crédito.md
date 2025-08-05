@@ -48,6 +48,7 @@ Envie um email para o suporte@devbase.com.br, com o seu **Login e Senha** da con
 Após sua conta estar criada, você pode acessá-la sempre que necessário utilizando o link abaixo, com seu login e senha (cadastrados no momento da criação da conta), tanto para verificar se a conta foi aprovada, como também para consultar e acompanhar os lançamentos:    
 https://beta.dashboard.pagar.me/#/account/login
 
-
+## **ATENÇÃO**
+Para mais detalhes sobre algumas particularidades sobre o funcionamento do Gateway recomendamos que veja o tópico [Particularidades sobre o funcionamento dos Gateways](https://github.com/devbasetecnologia/devmobility/wiki/Particularidades-sobre-o-funcionamento-dos-Gateways)
 
 
