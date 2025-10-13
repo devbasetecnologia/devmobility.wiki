@@ -13,7 +13,7 @@ O sistema permite Vincular um Serviço por Região. Para realizar o Vínculo, cl
 
 Após acessar esse menu, o sistema apresentará a tela de Vincular Serviço por Região e Empresas, bem como a lista de vínculos que já estejam cadastrados. Conforme imagem abaixo:
 
-<img width="1494" height="300" alt="image" src="https://github.com/user-attachments/assets/f0c1a0bf-7c6c-4e22-a85e-db40486e03ca" />
+<img width="1494" height="500" alt="image" src="https://github.com/user-attachments/assets/f0c1a0bf-7c6c-4e22-a85e-db40486e03ca" />
 
 1- **Filial**: Selecione a Filial que deseja criar o vínculo.
 
