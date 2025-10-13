@@ -101,7 +101,7 @@ Nesse caso, o ideal é o administrador colocar ao menos um prestador online na r
 
 ## **Opções relacionadas a Coleta e Entrega**
 
-!![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/983a449d-ca39-4356-ae22-f6d9035d72df)  
+![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/983a449d-ca39-4356-ae22-f6d9035d72df)  
 
 1- **Coleta**: Marque essa opção se essa região atenderá serviços do tipo de Entrega. Essa opção define apenas que ela estará disponível para "Coletas". Caso queira que ela atenda também para "Entrega", o campo ao lado também deve ser marcado. Veja explicação abaixo.
 
