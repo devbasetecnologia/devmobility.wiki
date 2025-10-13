@@ -1,5 +1,5 @@
 - [**Vincular Serviço por Região**](#vincular-serviço-por-região)
-
+- [**Lista de Serviço por Região Vinculados nas Empresas**](#lista-de-serviço-por-região-vinculados-nas-empresas)
 Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/LzXCdNP_uZE)  :tv:
 
 - **Atenção: Menu - "Empresas > Vincular Serviço por Região"**
@@ -25,6 +25,9 @@ Após acessar esse menu, o sistema apresentará a tela de Vincular Serviço por 
 **ATENÇÃO:** Os serviços desse campos devem ser do tipo "Conveniado" ou "Venda". Você pode verificar essas informações no menu "Configurações > Serviços > Serviços".
 
 5- **Gravar**: Após informar os campos necessários, clique em "Gravar", para salvar as informações e assim criar o vínculo entre serviço e empresa.
+
+
+## **Lista de Serviço por Região Vinculados nas Empresas**
 
 ![image](https://user-images.githubusercontent.com/73498763/232943963-e1456d90-cb9f-4888-8a8c-e9cde45d8188.png)
 
