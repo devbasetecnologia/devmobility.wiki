@@ -1,0 +1,1 @@
+Página para toda informação referente a Gorjeta.
