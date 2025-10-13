@@ -15,18 +15,16 @@ Após acessar esse menu, o sistema apresentará a tela de Vincular Serviço por 
 
 <img width="1494" height="500" alt="image" src="https://github.com/user-attachments/assets/f0c1a0bf-7c6c-4e22-a85e-db40486e03ca" />
 
-1- **Filial**: Selecione a Filial que deseja criar o vínculo.
+1- **Empresa**: Selecione nesse campo a empresa que será vinculada a esse serviço.
 
-2- **Região**: Selecione qual a Região (dessa Filial) que deseja criar o vínculo.
+2- **Filial**: Selecione a Filial que deseja criar o vínculo. Caso a empresa definida possua FILIAL definida este campo será puxado de forma automatica.
 
-3- **ID**: Número identificador, gerado automaticamente pelo sistema.
+3- **Região**: Selecione qual a Região (dessa Filial) que deseja criar o vínculo. Caso a empresa definida possua REGIÃO definida este campo será puxado de forma automatica.
 
-4- **Serviço**: Selecione nesse campo o tipo de serviço que será vinculado a empresa.
-Atenção: os serviços desse campos devem ser do tipo "Conveniado" ou "Venda". Você pode verificar essas informações no menu "Configurações > Serviços".
+4- **Serviço**: Selecione nesse campo o tipo de serviço que será vinculado a empresa. Os serviços serão apresentados com base na FILIAL e REGIÃO definidas, se a empresa não possuir nenhum filtro de Filial/Região será possível vincular o Serviço Conveniado "X" de duas Regiões diferentes, para assim a empresa operar em ambas as Filiais/Regiões vinculadas. OBS: Caso o serviço por região já esteja vinculado na empresa, não irá apresentar neste campo novamente.
+**ATENÇÃO:** Os serviços desse campos devem ser do tipo "Conveniado" ou "Venda". Você pode verificar essas informações no menu "Configurações > Serviços > Serviços".
 
-5- **Empresa**: Selecione nesse campo a empresa que será vinculada a esse serviço.
-
-6- **Gravar**: Após informar os campos necessários, clique em "Gravar", para salvar as informações e assim criar o vínculo entre serviço e empresa.
+5- **Gravar**: Após informar os campos necessários, clique em "Gravar", para salvar as informações e assim criar o vínculo entre serviço e empresa.
 
 ![image](https://user-images.githubusercontent.com/73498763/232943963-e1456d90-cb9f-4888-8a8c-e9cde45d8188.png)
 
