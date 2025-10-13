@@ -14,7 +14,7 @@ Após acessar esse menu, o sistema apresentará a tela de cadastro de novo centr
 
 <!--                         Gravar centro de custo                                 -->
 
-<img width="1920" height="380" alt="image" src="https://github.com/user-attachments/assets/4e288ae6-1b50-4e85-a30d-9ce40f93591c" />
+<img width="2161" height="380" alt="image" src="https://github.com/user-attachments/assets/c4747bdc-d4f5-4630-8c04-186d52ff16f4" />
 
 
 
