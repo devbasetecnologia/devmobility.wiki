@@ -28,13 +28,15 @@ Após acessar esse menu, o sistema apresentará a tela de cadastro de nova empre
 
 4- **CNPJ**: Informe o CNPJ referente a empresa que está sendo cadastrada.
 
-5- **Filial**: Selecione a Filial correspondente a essa empresa. Trata-se da Filial que atenderá as solicitações dessa empresa.
+5- **Filial**: Selecione a Filial correspondente a essa empresa. Trata-se da Filial que atenderá as solicitações dessa empresa. (Não Obrigatório) 
 
-6- **Região**: Selecione a Região correspondente a essa empresa. Trata-se da Região que atenderá as solicitações dessa empresa.
+6- **Região**: Selecione a Região correspondente a essa empresa. Trata-se da Região que atenderá as solicitações dessa empresa. (Não Obrigatório) 
 
-7- **Estado**: Selecione o Estado referente a Filial e Região que serão vinculados nessa empresa. O Estado deve ser informado primeiramente para filtrar as cidades no próximo campo.
+7- **Estado**: Selecione o Estado referente a Filial e Região que serão vinculados nessa empresa. O Estado deve ser informado primeiramente para filtrar as cidades no próximo campo. (Não Obrigatório) 
 
-8- **Cidade**: Selecione a Cidade referente a Filial e Região que serão vinculados nessa empresa.
+8- **Cidade**: Selecione a Cidade referente a Filial e Região que serão vinculados nessa empresa. (Não Obrigatório) 
+
+- **OBS:** Os campos de Filial/Região/Estado/Cidade não são obrigatórios, somente é necessário incluir estes filtros caso você deseja criar a empresa EXCLUSIVAMENTE para o local em questão, se desejar que a empresa opere em qualquer Filial/Região e seja possivel cadastrar qualquer Serviço por Região NÃO PRECISA incluir nenhum dos filtros.
 
 9- **Limite Qtde de Solicitação**: Nesse campo é possível informar (se desejar) um limite para a quantidade de solicitações que essa empresa poderá realizar. Esse limite é um valor Mensal. Esse campo não é de preenchimento obrigatório, caso não queira definir um limite, não preencha esse campo.
 
@@ -46,7 +48,7 @@ Após acessar esse menu, o sistema apresentará a tela de cadastro de nova empre
 Na hora de fazer a solicitação, tanto os clientes (pessoas vinculadas à empresa), quanto os administradores da empresa, fazem o pedido sem escolher a forma de pagamento, e o sistema libera como se já estivesse pago.
 Dessa forma, o admin da plataforma pode extrair um relatório das solicitações daquela empresa e enviar a fatura dos períodos que combinaram com a empresa, para fazer o acerto. Esse acerto é feito "por fora" da plataforma, conforme acordado com a empresa.
 
-12- **E-mail**: Digite o email da empresa ou contato responsável por ela. (Campo obrigatório)
+12- **E-mail**: Digite o email da empresa ou contato responsável por ela. (Campo obrigatório). O e-mail incluído neste campo será criado o primeiro administrador para está empresa no menu "Cadastros > Administradores" de forma automática.
 
 <!-- 13- **CPF/CNPJ**: Trata-se do CPF ou CNPJ do cliente padrão referente a essa empresa. -->
 
