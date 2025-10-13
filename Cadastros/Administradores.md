@@ -18,7 +18,7 @@ Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/xZ
 
 4 - **Email:** Incluir o e-mail de acesso do administrador.
 
-5 - **Perfil:** Neste campo é possível definir o perfil do administrador e as permissões que ele terá na plataforma. Para a configuração de PERFIL é possível acessar o menu "Config. Permissões > Cadastrar Perfil", no sistema por padrão já possui alguns perfis criados com acessos limitados, veja os tópicos sobre ["Cadastrar Perfil"] (https://github.com/devbasetecnologia/devmobility/wiki/Cadastrar-Perfil) e ["Tipos de Administradores"](https://github.com/devbasetecnologia/devmobility/wiki/Tipos-de-Administradores)  
+5 - **Perfil:** Neste campo é possível definir o perfil do administrador e as permissões que ele terá na plataforma. Para a configuração de PERFIL é possível acessar o menu "Config. Permissões > Cadastrar Perfil", no sistema por padrão já possui alguns perfis criados com acessos limitados, veja os tópicos sobre ["Cadastrar Perfil"](https://github.com/devbasetecnologia/devmobility/wiki/Cadastrar-Perfil) e ["Tipos de Administradores"](https://github.com/devbasetecnologia/devmobility/wiki/Tipos-de-Administradores)  
 
 - **ATENÇÃO:** Caso não definido NENHUM perfil, o administrador não conseguirá realizar o acesso na plataforma, este campo é OBRIGATÓRIO.
 
