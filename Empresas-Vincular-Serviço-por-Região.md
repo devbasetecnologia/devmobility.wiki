@@ -7,13 +7,13 @@ Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/Lz
 # **Vincular Serviço por Região**
 
 O sistema permite Vincular um Serviço por Região. Para realizar o Vínculo, clique no menu "Empresas > Vincular Serviço por Região".
-- Atenção: para fazer esse procedimento, primeiramente é necessário ter a empresa cadastrada (veja tópico [Cadastrar Empresa](https://github.com/devbasetecnologia/devmobility/wiki/Cadastrar-Empresa)), e também um serviço cadastrado (veja tópico [SERVIÇOS](https://github.com/devbasetecnologia/devmobility/wiki/SERVI%C3%87OS)).
+- Atenção: para fazer esse procedimento, primeiramente é necessário ter a empresa cadastrada (veja tópico [Cadastrar Empresa](https://github.com/devbasetecnologia/devmobility/wiki/Empresas-Cadastrar)), e também um serviço cadastrado (veja tópico [SERVIÇOS](https://github.com/devbasetecnologia/devmobility/wiki/SERVI%C3%87OS)).
 
 ![image](https://user-images.githubusercontent.com/73498763/232943696-12b2766f-4100-4660-9107-f7ce1723b698.png)
 
 Após acessar esse menu, o sistema apresentará a tela de Vincular Serviço por Região e Empresas, bem como a lista de vínculos que já estejam cadastrados. Conforme imagem abaixo:
 
-![image](https://user-images.githubusercontent.com/73498763/232943814-ab18ca42-29a6-4fc6-bdfe-0b44361e39c3.png)
+<img width="1494" height="300" alt="image" src="https://github.com/user-attachments/assets/f0c1a0bf-7c6c-4e22-a85e-db40486e03ca" />
 
 1- **Filial**: Selecione a Filial que deseja criar o vínculo.
 
