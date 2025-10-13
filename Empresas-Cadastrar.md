@@ -28,13 +28,13 @@ Após acessar esse menu, o sistema apresentará a tela de cadastro de nova empre
 
 4- **CNPJ**: Informe o CNPJ referente a empresa que está sendo cadastrada.
 
-5- **Filial**: Selecione a Filial correspondente a essa empresa. Trata-se da Filial que atenderá as solicitações dessa empresa. (Não Obrigatório) 
+5- **Filial**: (Não Obrigatório) Selecione a Filial correspondente a essa empresa. Trata-se da Filial que atenderá as solicitações dessa empresa.  
 
-6- **Região**: Selecione a Região correspondente a essa empresa. Trata-se da Região que atenderá as solicitações dessa empresa. (Não Obrigatório) 
+6- **Região**: (Não Obrigatório) Selecione a Região correspondente a essa empresa. Trata-se da Região que atenderá as solicitações dessa empresa.  
 
-7- **Estado**: Selecione o Estado referente a Filial e Região que serão vinculados nessa empresa. O Estado deve ser informado primeiramente para filtrar as cidades no próximo campo. (Não Obrigatório) 
+7- **Estado**: (Não Obrigatório) Selecione o Estado referente a Filial e Região que serão vinculados nessa empresa. O Estado deve ser informado primeiramente para filtrar as cidades no próximo campo.  
 
-8- **Cidade**: Selecione a Cidade referente a Filial e Região que serão vinculados nessa empresa. (Não Obrigatório) 
+8- **Cidade**: (Não Obrigatório) Selecione a Cidade referente a Filial e Região que serão vinculados nessa empresa.  
 
 - **OBS:** Os campos de Filial/Região/Estado/Cidade não são obrigatórios, somente é necessário incluir estes filtros caso você deseja criar a empresa EXCLUSIVAMENTE para o local em questão, se desejar que a empresa opere em qualquer Filial/Região e seja possivel cadastrar qualquer Serviço por Região NÃO PRECISA incluir nenhum dos filtros.
 
