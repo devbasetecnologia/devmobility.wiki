@@ -25,7 +25,7 @@ Após acessar esse menu, o sistema apresentará a tela de Vincular Clientes a Em
 
 <!--                                   Gravar cliente empresa                     -->
 
-<img width="1514" height="300" alt="image" src="https://github.com/user-attachments/assets/76728aa4-f3ac-44b8-a2a5-e1980b39a772" />
+<img width="1200" height="300" alt="image" src="https://github.com/user-attachments/assets/76728aa4-f3ac-44b8-a2a5-e1980b39a772" />
 
 
 1- **ID**: Número identificador, gerado automaticamente pelo sistema.
