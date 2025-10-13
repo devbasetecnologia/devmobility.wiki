@@ -23,7 +23,8 @@ Após acessar esse menu, o sistema apresentará a tela de Vincular Serviço por 
 3- **Região**: Selecione qual a Região (dessa Filial) que deseja criar o vínculo. Caso a empresa definida possua REGIÃO definida este campo será puxado de forma automatica.
 
 4- **Serviço**: Selecione nesse campo o tipo de serviço que será vinculado a empresa. Os serviços serão apresentados com base na FILIAL e REGIÃO definidas, se a empresa não possuir nenhum filtro de Filial/Região será possível vincular o Serviço Conveniado "X" de duas Regiões diferentes, para assim a empresa operar em ambas as Filiais/Regiões vinculadas. OBS: Caso o serviço por região já esteja vinculado na empresa, não irá apresentar neste campo novamente.
-**ATENÇÃO:** Os serviços desse campos devem ser do tipo "Conveniado" ou "Venda". Você pode verificar essas informações no menu "Configurações > Serviços > Serviços".
+
+- **ATENÇÃO:** Os serviços desse campos devem ser do tipo "Conveniado" ou "Venda". Você pode verificar essas informações no menu "Configurações > Serviços > Serviços".
 
 5- **Gravar**: Após informar os campos necessários, clique em "Gravar", para salvar as informações e assim criar o vínculo entre serviço e empresa.
 
