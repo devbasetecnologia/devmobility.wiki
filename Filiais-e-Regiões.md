@@ -125,6 +125,24 @@ Se o passageiro marcar "Informar destino depois", não haverá destino informado
 
 - A opção **"Valor pré calculado"** fica em "Configurações > Serviços > Serviços por Região", dentro de cada serviço. Veja o tópico [Serviços por Região](/SERVIÇOS/Serviços-Por-Região).
 
+
+
+
+## **Opções relacionadas ao Saque**
+
+<img width="1619" height="168" alt="image" src="https://github.com/user-attachments/assets/6eedc520-2692-4cff-9301-93f746b7b678" />
+
+1- **Exibe Retirar Saldo (Prestador)**: No aplicativo do prestador, no menu financeiro será exibida a opção SOLICITAR RETIRADA DO SALDO onde o prestador pode enviar um alerta para a plataforma informando que gostaria de sacar o seu saldo. O administrador consegue verificar esses pedidos através do painel no menu Financeiro > Pedidos de Saque. É possível também adicionar uma descrição informando as condições do saque.
+
+2- **Exibe Retirar Saldo Imediato (Prestador)**: Assim como na opção acima, será habilitada a opção de solicitar retirada do saldo, porém é possível criar uma condição diferente. Por exemplo, garantir que a transferência será feita em menos tempo mediante ao pagamento de uma taxa ou porcentagem. É possível também adicionar uma descrição informando as condições do saque imediato.
+
+Abaixo uma imagem de como o saque e o saque imediato são exibidos no aplicativo do prestador:
+
+<img width="353" height="660" alt="image" src="https://github.com/user-attachments/assets/101e612a-b306-4b4d-b0ca-753087a98d48" />
+
+**Atenção: O processo de transferência para o prestador deve ser feito manualmente pelo Administrador, a solicitação de saque gera somente um alerta para a plataforma.**
+
+
 # **Replicação de Serviços**
 Quando uma região é criada, o sistema permite que escolha quais ou todos os serviços atuais sejam replicado para esta nova região, para facilitar o cadastro, bastando apenas a configuração dos valores e condições, sem necessidade de criar os registros "do zero".
 Quando um serviço novo é criado, essa mesma escolha de replicação também ocorre, porém é do serviço para todas as regiões existentes.
