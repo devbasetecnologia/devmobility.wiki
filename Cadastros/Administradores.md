@@ -20,13 +20,26 @@ Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/xZ
 
 5 - **Perfil:** Neste campo é possível definir o perfil do administrador e as permissões que ele terá na plataforma. Para a configuração de PERFIL é possível acessar o menu "Config. Permissões > Cadastrar Perfil", no sistema por padrão já possui alguns perfis criados com acessos limitados, veja os tópicos sobre ["Cadastrar Perfil"] https://github.com/devbasetecnologia/devmobility/wiki/Cadastrar-Perfil) e ["Tipos de Administradores"](https://github.com/devbasetecnologia/devmobility/wiki/Tipos-de-Administradores)  
 
-- **Atenção:** Administradores do Tipo "Master", **obrigatóriamente tem acesso ao Dashboard** do sistema, pois é uma tela inicial. 
-Ou seja, esse admim **precisa ter um "Perfil" com a tela "Dashboard" liberada**. 
-- Se tentar usar um Perfil que **não** contenha a tela "Dashboard", o administrador **não conseguirá acessar o sistema**, se ele for do **"Tipo Master"**.
+- **ATENÇÃO:** Caso não definido NENHUM perfil, o administrador não conseguirá realizar o acesso na plataforma, este campo é OBRIGATÓRIO.
 
+6 - **Status:** Caso marcado como "ATIVO" o administrador poderá acessar a plataforma normalmente. Caso deseja que o mesmo não possa mais acessar o painel, basta alterar o status para "INATIVO".
 
+7 - **Filial:** Ao preencher o campo de FILIAL o administrador terá o acesso as informações LIMITADAS somente a Filial definida.
 
-- Caso queira criar um administrador, que não tenha acesso a tela "Dashboard", será necessário definir o **"Tipo"** dele como **"Operacional"** (ao invés de Master). Dessa forma, o sistema usuará a primeira tela definida no perfil como sendo a tela inicial (após logar no sistema).
+8 - **Região:** Somente é possível incluir este campo após preencher a Filial. E ao preencher o campo de REGIÃO administrador terá o acesso as informações LIMITADAS somente a FILIAL/REGIÃO definidas.
 
-.
-.
+9 - **Estado:** Ao preencher o campo de ESTADO administrador terá o acesso as informações LIMITADAS somente ao Estado definido.
+
+10 - **Cidade:** Somente é possível incluir este campo após preencher o ESTADO. E ao preencher o campo de CIDADE o administrador terá o acesso as informações LIMITADAS somente ao ESTADO/CIDADE definidas. 
+
+- **OBS:** Caso tenha definido todos os filtros de FILIAL/REGIÃO/ESTADO/CIDADE o acesso do administrador será extremamente limitado, podendo visualizar somente informações corresponde a estes filtros no painel. Ou seja, se um prestador não estiver dentro desses filtros, não será apresentado ao administrador.
+
+11 - **Empresa:** Ao criar o administrador é possível definir ele para uma EMPRESA especifica assim ele tendo acesso exclusivamente as informações dessa empresa. Por padrão o PRIMEIRO administrador da empresa é criado juntamente no menu 'Empresas > Cadastrar' ao definir o E-MAIL na criação da empresa. Porém caso desejar possuir mais de um administrador (com permissões diferentes ou iguais) você pode criar o administrador da empresa vinculando ela neste campo.
+
+<img width="923" height="159" alt="image" src="https://github.com/user-attachments/assets/8245e916-2388-4d25-aa9e-cd505873afe1" />
+
+- **CENTRO DE CUSTO:** Ao definir a empresa do administrador é possível vincular ele a um Centro de Custo da propria empresa, ao realizar este vinculo o administrador terá visualização somente as informações referente a este centro de custo. (solicitações, criação de corrida etc).
+
+12 - **Administrador Empresa:** Campo marcado de forma automática ao incluir a empresa.
+
+13 - **Administrador Prefeitura:** Caso queira que o administrador seja um administrador da Prefeitura com permissões pré-definidas no sistema (sem poder alterar), basta marcar está flag.
