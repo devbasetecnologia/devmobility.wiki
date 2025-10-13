@@ -14,7 +14,7 @@ Após acessar esse menu, o sistema apresentará a tela de cadastro de novo centr
 
 <!--                         Gravar centro de custo                                 -->
 
-<img width="1497" height="300" alt="image" src="https://github.com/user-attachments/assets/2569b842-ecb6-41f1-8c10-af5b645f5e28" />
+<img width="1497" height="300" alt="image" src="https://github.com/user-attachments/assets/348a22b6-fc17-4389-a2f8-34d53bc49ebf" />
 
 
 
@@ -28,17 +28,13 @@ Após acessar esse menu, o sistema apresentará a tela de cadastro de novo centr
 
 3- **Descrição do Centro de Custo**: Informe nesse campo a Descrição referente a esse Centro de Custo.
 
-4- **Limite Mensal Qtde de Solicitação**: Informe nesse campo qual é o Limite Mensal de quantidade de solicitações que esse centro de custo permitirá realizar.
+4- **Empresa**: Selecione nesse campo a empresa que será referente a esse Centro de Custo.
 
-5- **Limite Mensal Valor**: Informe nesse campo qual é o Limite de Valor Mensal que esse centro de custo permitirá realizar.
+5- **Limite Mensal Qtde de Solicitação**: Informe nesse campo qual é o Limite Mensal de quantidade de solicitações que esse centro de custo permitirá realizar.
 
-6- **Filial**: Selecione a Filial que terá esse centro de custo.
+6- **Limite Mensal Valor**: Informe nesse campo qual é o Limite de Valor Mensal que esse centro de custo permitirá realizar.
 
-7- **Região**: Selecione qual a Região (dessa Filial) que terá esse centro de custo.
-
-8- **Empresa**: Selecione nesse campo a empresa que será referente a esse Centro de Custo.
-
-9- **Gravar**: Após informar os campos necessários, clique em "Gravar", para salvar as informações e assim cadastrar o Centro de Custo.
+7- **Gravar**: Após informar os campos necessários, clique em "Gravar", para salvar as informações e assim cadastrar o Centro de Custo.
 
 <!--                             lista de centro de custo              -->
 
