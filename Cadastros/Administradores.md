@@ -8,7 +8,7 @@ Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/xZ
 
 ## **Cadastrar Administradores**
 
-<img width="1579" height="756" alt="image" src="https://github.com/user-attachments/assets/4d6c7292-5f1f-4a91-8beb-86ece6c2fdd7" />
+<img width="1576" height="779" alt="image" src="https://github.com/user-attachments/assets/c659cef6-a79f-48b3-94ff-83172caee011" />
 
 1 - **Icone:** Local para incluir um icone para identificação do administrador que será apresentado tanto ao editar o administrador tanto ao logar no acesso dele será possível verificar icone na barra lateral. Dimensões recomendadas: 512x512px ou 1024x1024px.
 
