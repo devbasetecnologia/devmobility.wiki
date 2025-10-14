@@ -18,7 +18,7 @@ Para fazer esse procedimento, é necessário possuir alguns parametros já defin
 - 3º -> Possuir um Centro de Custo vinculado nesta Empresa no menu "Empresas > Centros de Custo" ([Empresas Centros de Custo](https://github.com/devbasetecnologia/devmobility/wiki/Empresas-Centros-de-Custo)).
 
 
-<img width="1481" height="200" alt="image" src="https://github.com/user-attachments/assets/2ae54af3-3c5e-47df-9c22-f83e82709539" />
+<img width="1481" height="300" alt="image" src="https://github.com/user-attachments/assets/2ae54af3-3c5e-47df-9c22-f83e82709539" />
 
 
 1- **ID**: Número identificador, gerado automaticamente pelo sistema.
