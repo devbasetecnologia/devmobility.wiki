@@ -20,8 +20,9 @@ Verifique os tópicos referente a esse menu, no índice ao lado, conforme assunt
 
 - **Listar:** veja tópico sobre [Listar](https://github.com/devbasetecnologia/devmobility/wiki/Clientes-Listar)
 - **Histórico:** veja tópico sobre [Histórico](https://github.com/devbasetecnologia/devmobility/wiki/Clientes-hist%C3%B3rico)
-- **Vincular Serviço por Região:** veja tópico sobre [Vincular Serviço por Região](https://github.com/devbasetecnologia/devmobility/wiki/Vincular-Servi%C3%A7o-X-Cliente)
-- **Novo Cliente:** veja tópico sobre [Novo Cliente](https://github.com/devbasetecnologia/devmobility/wiki/Novo-Cliente)
-- **Importação de Clientes:** veja tópico sobre [ Importação de Clientes](https://github.com/devbasetecnologia/devmobility/wiki/Importa%C3%A7%C3%A3o-de-Clientes)
-- **Cartões em Aprovação:** veja tópico sobre [Cartões em Aprovação](https://github.com/devbasetecnologia/devmobility/wiki/Cart%C3%B5es-em-Aprova%C3%A7%C3%A3o)
+- **Vincular Serviço por Região:** veja tópico sobre [Vincular Serviço por Região](https://github.com/devbasetecnologia/devmobility/wiki/Clientes-Vincular-Serviço-por-Região)
+- **Vincular Centros de Custo:** veja tópico sobre [Vincular Centros de Custo](https://github.com/devbasetecnologia/devmobility/wiki/Clientes-Vincular-Centro-de-Custo)
+- **Novo Cliente:** veja tópico sobre [Novo Cliente](https://github.com/devbasetecnologia/devmobility/wiki/Clientes-Novo-Cliente)
+- **Importação de Clientes:** veja tópico sobre [ Importação de Clientes](https://github.com/devbasetecnologia/devmobility/wiki/Clientes-Importação-de-Clientes)
+- **Cartões em Aprovação:** veja tópico sobre [Cartões em Aprovação](https://github.com/devbasetecnologia/devmobility/wiki/Clientes-Cartões-em-Aprovação)
 <!-- - **Vincular Serviço por Região:** veja tópico sobre [Vincular Serviço X Cliente](https://github.com/devbasetecnologia/devmobility/wiki/Vincular-Servi%C3%A7o-X-Cliente)-->
