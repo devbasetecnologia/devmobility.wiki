@@ -50,11 +50,12 @@
 
 - [**Clientes**](https://github.com/devbasetecnologia/devmobility/wiki/Clientes)    
 --[Listar](https://github.com/devbasetecnologia/devmobility/wiki/Clientes-Listar)  
---[Histórico](https://github.com/devbasetecnologia/devmobility/wiki/Clientes-hist%C3%B3rico)                                                                                                           
---[Vincular Serviço Cliente](https://github.com/devbasetecnologia/devmobility/wiki/Vincular-Servi%C3%A7o-X-Cliente)                                                                                                                          
---[Novo Cliente](https://github.com/devbasetecnologia/devmobility/wiki/Novo-Cliente)                                                                                       
---[Importação de Clientes](https://github.com/devbasetecnologia/devmobility/wiki/Importa%C3%A7%C3%A3o-de-Clientes)                                                               
---[Cartões em Aprovação](https://github.com/devbasetecnologia/devmobility/wiki/Cart%C3%B5es-em-Aprova%C3%A7%C3%A3o)                                                   
+--[Histórico](https://github.com/devbasetecnologia/devmobility/wiki/Clientes-Histórico)                                                                                                           
+--[Vincular Serviço Cliente](https://github.com/devbasetecnologia/devmobility/wiki/Clientes-Vincular-Serviço-por-Região)        
+--[Vincular Centros de Custo](https://github.com/devbasetecnologia/devmobility/wiki/Clientes-Vincular-Centro-de-Custo)                                                                                                                    
+--[Novo Cliente](https://github.com/devbasetecnologia/devmobility/wiki/Clientes-Novo-Cliente)                                                                                       
+--[Importação de Clientes](https://github.com/devbasetecnologia/devmobility/wiki/Clientes-Importação-de-Clientes)                                                               
+--[Cartões em Aprovação](https://github.com/devbasetecnologia/devmobility/wiki/Clientes-Cartões-em-Aprovação)                                                   
 
 
 - [**Empresas**](https://github.com/devbasetecnologia/devmobility/wiki/Empresas)  
