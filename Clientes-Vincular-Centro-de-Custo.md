@@ -34,6 +34,19 @@ Para fazer esse procedimento, é necessário possuir alguns parametros já defin
 
 # **Funcionamento**
 
-Após adicionar o Cliente no Centro de Custo da Empresa o administrador que tentar realizar a criação de corrida com o cliente em questão, caso desejar incluir um centro de custo na corrida, somente poderá selecionar o centro de custo vinculado neste cliente.
+Após vincular o Cliente no Centro de Custo da Empresa o administrador ao realizar a criação de corrida (menu "Solicitações > Novo Pedido") com o cliente em questão, caso desejar incluir um centro de custo na corrida, somente poderá selecionar o centro de custo vinculado neste cliente.
 
-Exemplo:
+Abaixo segue configuração de exemplo:
+
+Menu "Empresas > Centros de Custo" possui 3 centros de custo criados para a empresa.
+<img width="1806" height="221" alt="image" src="https://github.com/user-attachments/assets/1ccbda89-9ae9-4e31-91f4-eaae15bfaf88" />    
+
+
+Menu "Clientes > Vincular Centro de Custo" foi realizado o vinculo de 2 desses centros de custo no cliente.
+<img width="1400" height="228" alt="image" src="https://github.com/user-attachments/assets/5a1bc207-6824-491c-96b5-733d0cbd524a" />    
+
+Ao realizar a criação de uma corrida no menu 'Solicitações > Novo Pedido' selecionar a EMPRESA e indicar o Cliente em questão as opções de Centro de Custo será limitadas apenas aos 2 centros de custo vinculados no cliente.
+<img width="752" height="272" alt="image" src="https://github.com/user-attachments/assets/23748a0e-5f66-4149-bdbf-c27998d51b45" />    
+<img width="749" height="276" alt="image" src="https://github.com/user-attachments/assets/a52b226c-76c6-4f5b-a5b0-c232f7aac43b" />
+
+
