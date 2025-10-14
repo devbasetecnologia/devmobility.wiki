@@ -1,5 +1,5 @@
 - [**Vincular Centros de Custo ao Cliente**](#vincular-centros-de-custo-ao-cliente)
-
+- [**Funcionamento**](#funcionamento)
 
 # **Vincular Centros de Custo ao Cliente**
 
@@ -32,3 +32,8 @@ Para fazer esse procedimento, é necessário possuir alguns parametros já defin
 5- **Centro de Custo**: Campo para definir qual o Centro de Custo que será vinculado no cliente. Após selecionar o Cliente será liberado o campo para selecionar. Caso nenhum Centro de Custo esteja vinculado na empresa na empresa selecionada será necessário acessar o menu 'Empresas > Centros de Custos' e realizar o vinculo.
 
 
+# **Funcionamento**
+
+Após adicionar o Cliente no Centro de Custo da Empresa o administrador que tentar realizar a criação de corrida com o cliente em questão, caso desejar incluir um centro de custo na corrida, somente poderá selecionar o centro de custo vinculado neste cliente.
+
+Exemplo:
