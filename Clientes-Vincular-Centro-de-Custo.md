@@ -39,11 +39,11 @@ Após vincular o Cliente no Centro de Custo da Empresa o administrador ao realiz
 Abaixo segue configuração de exemplo:
 
 Menu "Empresas > Centros de Custo" possui 3 centros de custo criados para a empresa.
-<img width="1806" height="221" alt="image" src="https://github.com/user-attachments/assets/1ccbda89-9ae9-4e31-91f4-eaae15bfaf88" />    
+<img width="1481" height="268" alt="image" src="https://github.com/user-attachments/assets/14cec179-a9a5-4180-8ba2-d5b97f1f2a81" />    
 
 
 Menu "Clientes > Vincular Centro de Custo" foi realizado o vinculo de 2 desses centros de custo no cliente.
-<img width="1400" height="228" alt="image" src="https://github.com/user-attachments/assets/5a1bc207-6824-491c-96b5-733d0cbd524a" />    
+<img width="1478" height="232" alt="image" src="https://github.com/user-attachments/assets/e1957804-7667-4ddf-8121-328f83b65a5f" />    
 
 Ao realizar a criação de uma corrida no menu 'Solicitações > Novo Pedido' selecionar a EMPRESA e indicar o Cliente em questão as opções de Centro de Custo será limitadas apenas aos 2 centros de custo vinculados no cliente.
 <img width="752" height="272" alt="image" src="https://github.com/user-attachments/assets/23748a0e-5f66-4149-bdbf-c27998d51b45" />    
