@@ -11,4 +11,4 @@ Para fazer esse procedimento, é necessário possuir alguns parametros já defin
 
 - 2º -> Possuir o cliente vinculado na Empresa no menu "Empresas > Vincular Clientes" (veja tópico [Empresas Vincular Clientes](https://github.com/devbasetecnologia/devmobility/wiki/Empresas-Vincular-Clientes))
 
-- 3º -> Possuir um Centro de Custo vinculado nesta Empresa (veja tópico [Empresas Centros de Custo](https://github.com/devbasetecnologia/devmobility/wiki/Empresas-Centros-de-Custo)).
+- 3º -> Possuir um Centro de Custo vinculado nesta Empresa no menu "Empresas > Centros de Custo" (veja tópico [Empresas Centros de Custo](https://github.com/devbasetecnologia/devmobility/wiki/Empresas-Centros-de-Custo)).
