@@ -21,8 +21,10 @@ Para fazer esse procedimento, é necessário possuir alguns parametros já defin
 
 2- **Data Cadastro**: Data e hora do cadastro, gerado automaticamente pelo sistema.
 
-3- **Empresa**:
+3- **Empresa**: Todas as empresas listadas na plataforma no menu "Empresas > Cadastrar" serão apresentadas neste campo.
 
-4- **Cliente**:
+4- **Cliente**: Campo para definir qual o Cliente que será feito o vinculo. Ao selecionar a Empresa será liberado o campo para ser selecionado. Caso nenhum cliente esteja vinculado na empresa selecionada será necessário acessar o menu 'Empresas > Vincular Clientes' e realizar o vinculo.
 
-5- **Centro de Custo**:
+5- **Centro de Custo**: Campo para definir qual o Centro de Custo que será vinculado no cliente. Após selecionar o Cliente será liberado o campo para selecionar. Caso nenhum Centro de Custo esteja vinculado na empresa na empresa selecionada será necessário acessar o menu 'Empresas > Centros de Custos' e realizar o vinculo.
+
+
