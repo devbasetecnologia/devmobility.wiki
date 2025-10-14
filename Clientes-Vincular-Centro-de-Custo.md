@@ -7,8 +7,8 @@ O sistema permite Vincular um Centro de Custo ao Cliente. Para realizar o Víncu
 
 Para fazer esse procedimento, é necessário possuir alguns parametros já definidos/configurados no sistema.
 
-- 1º -> É necessário ter uma Empresa cadastrada no menu "Empresas > Cadastrar" (veja tópico [Empresas Cadastrar](https://github.com/devbasetecnologia/devmobility/wiki/Empresas-Cadastrar))
+- 1º -> É necessário ter uma Empresa cadastrada no menu "Empresas > Cadastrar" ([Empresas Cadastrar](https://github.com/devbasetecnologia/devmobility/wiki/Empresas-Cadastrar))
 
-- 2º -> Possuir o cliente vinculado na Empresa no menu "Empresas > Vincular Clientes" (veja tópico [Empresas Vincular Clientes](https://github.com/devbasetecnologia/devmobility/wiki/Empresas-Vincular-Clientes))
+- 2º -> Possuir o cliente vinculado na Empresa no menu "Empresas > Vincular Clientes" ([Empresas Vincular Clientes](https://github.com/devbasetecnologia/devmobility/wiki/Empresas-Vincular-Clientes))
 
-- 3º -> Possuir um Centro de Custo vinculado nesta Empresa no menu "Empresas > Centros de Custo" (veja tópico [Empresas Centros de Custo](https://github.com/devbasetecnologia/devmobility/wiki/Empresas-Centros-de-Custo)).
+- 3º -> Possuir um Centro de Custo vinculado nesta Empresa no menu "Empresas > Centros de Custo" ([Empresas Centros de Custo](https://github.com/devbasetecnologia/devmobility/wiki/Empresas-Centros-de-Custo)).
