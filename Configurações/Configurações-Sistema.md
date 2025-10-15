@@ -80,10 +80,9 @@ Obs: Para um envio de e-mails massivo indicamos a contratação da plataforma tr
 
 ## **Configurações Agendamento**
 
-<img width="1338" height="150" alt="image" src="https://github.com/user-attachments/assets/9d2a95b9-a12a-4357-ae6e-67723cf9eb55" />
+<img width="1338" height="200" alt="image" src="https://github.com/user-attachments/assets/9d2a95b9-a12a-4357-ae6e-67723cf9eb55" />     
 
 Configuração Assumir Agendamento:
-
 
 1- **Não Permite o Prestador assumir um agendamento:** Neste caso o agendamento é feito pelo painel admin, que pode ou não escolher um prestador responsável para atender a solicitação em questão. Caso o responsável por criar o pedido não escolha um prestador responsável, o sistema escolherá automaticamente o prestador apto para atender a solicitação e o enviará a solicitação como uma corrida normal;
 
