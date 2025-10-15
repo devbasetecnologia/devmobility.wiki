@@ -27,7 +27,7 @@ Na parte inferior da tela é possível efetuar um teste se as informações info
 Obs: Para um envio de e-mails massivo indicamos a contratação da plataforma transacional de envio de E-mail SMTP da [SendinBlue](https://pt.sendinblue.com/). O envio de e-mail massivo feito diretamente por um servidor comum de e-mails pode causar bloqueio do e-mail e até mesmo do domínio, por isso a indicação do SendinBlue pode ser em alguns casos a única maneira de evitar tal transtorno.
 
 ## **Campos diversos**
-![image](https://user-images.githubusercontent.com/73498763/236235053-4901a202-a37b-4133-9315-9f6f3d294ba8.png)
+<img width="1461" height="668" alt="image" src="https://github.com/user-attachments/assets/79f47f5f-315e-48f1-9844-137b1524efd2" />
 
 1- **E-mail Contato:** Email para contato com a plataforma, exibido em "Templates de E-mail" enviados;
 
@@ -39,34 +39,36 @@ Obs: Para um envio de e-mails massivo indicamos a contratação da plataforma tr
 
 5- **Timeout Aceite Solicitação:** Tempo (em segundos) em que a solicitação aguarda uma resposta (se aceita ou rejeita) do prestador. Depois deste período, a solicitação é enviada para outro. OBS: NUNCA DEIXE ESTE CAMPO COM VALOR ABAIXO DE 15 SEGUNDOS;
 
-6- **Tempo Serviço WebJob:** Tempo (em segundos) em que o servidor verifica as solicitações existentes e as envia para os prestadores. OBS: NUNCA DEIXE ESTE CAMPO COM VALOR ABAIXO DE 10 SEGUNDOS;
+6- **TimeOut Aceite Proposta:** Tempo (em segundos) em que o Cliente/Motorista precisam Aceitar/Recusar/Aguardar a proposta de negociação. Depois desse período, a proposta é recusada e enviada para outro motorista.
+ 
+7- **Tempo Serviço WebJob:** Tempo (em segundos) em que o servidor verifica as solicitações existentes e as envia para os prestadores. OBS: NUNCA DEIXE ESTE CAMPO COM VALOR ABAIXO DE 10 SEGUNDOS;
 
-7- **Aceitar Solicitação em Viagem KM:** Distância (em KM) que o prestador deve estar para finalizar a solicitação atual para poder receber novas solicitações. Exemplo, com o valor "1" nesse campo, quando faltar 1 km (ou menos) de distancia para finalizar a corrida em andamento, o prestador estará apto a atender outras solicitações. Acima do KM informado, o sistema não enviará outras solicitações. Recomendamos deixar o valor desse campo sempre baixo;
+8- **Aceitar Solicitação em Viagem KM:** Distância (em KM) que o prestador deve estar para finalizar a solicitação atual para poder receber novas solicitações. Exemplo, com o valor "1" nesse campo, quando faltar 1 km (ou menos) de distancia para finalizar a corrida em andamento, o prestador estará apto a atender outras solicitações. Acima do KM informado, o sistema não enviará outras solicitações. Recomendamos deixar o valor desse campo sempre baixo;
 
 ![image](https://github.com/user-attachments/assets/37f7fca3-9432-4bcf-a7ba-92da2767cc29)
 
 
-8- **Quantidade Dias Avaliação Obrigatória:** Quantidade de dias em que o aplicativo obriga o passageiro a avaliar uma solicitação. (Ex: Se o campo estiver com 5, durante os 5 dias seguintes da solicitação o aplicativo irá solicitar a avaliação da última solicitação logo quando o aplicativo for aberto, não sendo possível efetuar nova solicitação caso o passageiro não avalie. No sexto dia a avaliação deixa de ser obrigatória). Esse campo deve estar preenchido pelo menos com "1" (dia), não deixe o valor "0" (zero). Caso não queria obrigar a avaliação, desmarque a opção "Avaliação Obrigatória" nos "Checks diversos" conforme explicado mais abaixo;
+9- **Quantidade Dias Avaliação Obrigatória:** Quantidade de dias em que o aplicativo obriga o passageiro a avaliar uma solicitação. (Ex: Se o campo estiver com 5, durante os 5 dias seguintes da solicitação o aplicativo irá solicitar a avaliação da última solicitação logo quando o aplicativo for aberto, não sendo possível efetuar nova solicitação caso o passageiro não avalie. No sexto dia a avaliação deixa de ser obrigatória). Esse campo deve estar preenchido pelo menos com "1" (dia), não deixe o valor "0" (zero). Caso não queria obrigar a avaliação, desmarque a opção "Avaliação Obrigatória" nos "Checks diversos" conforme explicado mais abaixo;
 
-9- **Cliente Padrão:** Usuário padrão do sistema, utilizado pela tela de Novo Pedido para efetuar chamadas a partir do painel web pelo administrador. Ver documentação completa na wiki "Inclusão de Solicitações via Painel" "https://github.com/devbasetecnologia/devmobility/wiki/Inclusão-de-Solicitações-via-Painel-Adm"
+10- **Cliente Padrão:** Usuário padrão do sistema, utilizado pela tela de Novo Pedido para efetuar chamadas a partir do painel web pelo administrador. Ver documentação completa na wiki "Inclusão de Solicitações via Painel" "https://github.com/devbasetecnologia/devmobility/wiki/Inclusão-de-Solicitações-via-Painel-Adm"
 
-10- **Administrador Padrão (Chat Web):** É definido qual o Administrador que estará aparecendo o nome nas mensagens para os Clientes e Prestadores nas solicitações. 
+11- **Administrador Padrão (Chat Web):** É definido qual o Administrador que estará aparecendo o nome nas mensagens para os Clientes e Prestadores nas solicitações. 
 
-11- **Telefone de Contato:** Número do telefone para contato com o serviço de atendimento ao cliente da plataforma, que será disponibilizado na opção Fale Conosco;
+12- **Telefone de Contato:** Número do telefone para contato com o serviço de atendimento ao cliente da plataforma, que será disponibilizado na opção Fale Conosco;
 
-12- **Telefone de Contato Whatsapp:** Número do telefone para contato com o serviço de atendimento ao cliente da plataforma, que será disponibilizado na opção Fale Conosco na opção de "Enviar Mensagem Whatsapp" neste menu;
+13- **Telefone de Contato Whatsapp:** Número do telefone para contato com o serviço de atendimento ao cliente da plataforma, que será disponibilizado na opção Fale Conosco na opção de "Enviar Mensagem Whatsapp" neste menu;
 
-13- **Link App Android:** Link do Aplicativo Android (Passageiro) para preencher o e-mail de comunicado de mudança de aplicativo e indicação;
+14- **Link App Android:** Link do Aplicativo Android (Passageiro) para preencher o e-mail de comunicado de mudança de aplicativo e indicação;
 
-14- **Link App iOS:** Link do Aplicativo iOS (Passageiro) para preencher o e-mail de comunicado de mudança de aplicativo e indicação;
+15- **Link App iOS:** Link do Aplicativo iOS (Passageiro) para preencher o e-mail de comunicado de mudança de aplicativo e indicação;
 
-15- **Link App Android Prestador:** Link do Aplicativo Android (Motorista) utilizado em indicação;
+16- **Link App Android Prestador:** Link do Aplicativo Android (Motorista) utilizado em indicação;
 
-16- **Nome do App:** Nome do aplicativo utilizado para preencher os e-mails enviados pelo Sistema;
+17- **Nome do App:** Nome do aplicativo utilizado para preencher os e-mails enviados pelo Sistema;
 
-17- **Assinatura/Foto:** Nesta campo define qual o tipo de comprovante será utilizado em solicitações de Entrega;
+18- **Assinatura/Foto:** Nesta campo define qual o tipo de comprovante será utilizado em solicitações de Entrega;
 
-18- **Imagem Template E-mail:** Imagem exibida nos templates de e-mail que são enviados para os clientes e prestadores: recibo, redefinição de senha e etc;
+19- **Imagem Template E-mail:** Imagem exibida nos templates de e-mail que são enviados para os clientes e prestadores: recibo, redefinição de senha e etc;
 
 - **Atenção:** Não existe tamanho exato definido. Porém, recomendamos que a imagem não seja muito grande (tanto em Dimensão, como em tamanho), e assim evitar que ela não seja "carregada" no e-mail enviado ao cliente.
 - O ideal é que as **dimensões tenha aproximadamente 300x300 ou 400x400** (se for imagem quadrada). Se for uma imagem retangular, **tente evitar que ela passe essas dimensões** na altura, ou na largura.
