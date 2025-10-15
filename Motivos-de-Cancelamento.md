@@ -13,7 +13,7 @@ Quando é necessário ser cancelado uma solicitação, o usuário pode escolher 
 
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/75a5fffd-52b6-47d2-a84d-82c919b9aa8e)
 
-### Dados do Motivo de Cancelamento
+## **Dados do Motivo de Cancelamento**
 
 Nesse campo é onde pode ser criado as frases para os motivos de cancelamento que será apresentado.
 
@@ -27,13 +27,13 @@ Nesse campo é onde pode ser criado as frases para os motivos de cancelamento qu
 6. **Ativo:** Quando selecionada esse flag, irá apresentar o motivo de cancelamento para ser selecionado.
 
 
-### Lista de Motivos de Cancelamento
+## **Lista de Motivos de Cancelamento**
 
 Nesse campo é onde exibe a lista de motivo que foram criados na plataforma, caso seja preciso pode utilizar os botões de altera ou apagar um motivo. 
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/d5ef43a8-dab2-41f1-a31a-052288503520)
 
 
-### Motivo Cancelamento Administrador Empresa
+## **Motivo Cancelamento Administrador Empresa**
 
 Ao realizar o acesso no painel utilizando um ADMINISTRADOR DE EMPRESA é possível realizar o CANCELAMENTO das solicitações e incluir o MOTIVO DO CANCELAMENTO desejado, somente é lista os motivos de cancelamento que foram cadastrados com a opção de "PLATAFORMA". 
 
@@ -47,6 +47,6 @@ Depois de cancelar a corrida e incluir o motivo será possível visualizar tanto
 
 
 
-### Outras informações sobre Motivos do Cancelamento
+## **Outras informações sobre Motivos do Cancelamento**
 
 - **Cancelamento App Cliente:** veja tópico sobre [Cancelamento App Cliente](https://github.com/devbasetecnologia/devmobility/wiki/App-Passageiro#cancelamento-no-app-cliente)
