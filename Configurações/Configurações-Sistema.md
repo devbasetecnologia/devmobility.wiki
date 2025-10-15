@@ -27,7 +27,7 @@ Na parte inferior da tela é possível efetuar um teste se as informações info
 Obs: Para um envio de e-mails massivo indicamos a contratação da plataforma transacional de envio de E-mail SMTP da [SendinBlue](https://pt.sendinblue.com/). O envio de e-mail massivo feito diretamente por um servidor comum de e-mails pode causar bloqueio do e-mail e até mesmo do domínio, por isso a indicação do SendinBlue pode ser em alguns casos a única maneira de evitar tal transtorno.
 
 ## **Campos diversos**
-<img width="1461" height="668" alt="image" src="https://github.com/user-attachments/assets/79f47f5f-315e-48f1-9844-137b1524efd2" />
+<img width="1461" height="400" alt="image" src="https://github.com/user-attachments/assets/79f47f5f-315e-48f1-9844-137b1524efd2" />
 
 1- **E-mail Contato:** Email para contato com a plataforma, exibido em "Templates de E-mail" enviados;
 
