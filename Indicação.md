@@ -23,7 +23,7 @@ Trata-se da funcionalidade para possibilitar a indicação de novos usuários pa
 
 **Para ativar a função em sua plataforma**, primeiramente é necessário acessar o menu **"Configurações > Sistema"**, e marcar a opção **"Utiliza Indicação"** e depois clicar em "Gravar", conforme imagem abaixo:  
 
-![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/802e6fb8-f667-4732-8860-6c9e73311ca4)
+<img width="1594" height="545" alt="image" src="https://github.com/user-attachments/assets/b13e17b0-b6b2-4e61-88f1-33c8380166c7" />
 
 ## **Menu Indicação**
 
@@ -36,7 +36,7 @@ Para acessar essa tela, utilize o menu: **"Marketing > Indicação > Campanha"**
 
 Após acessar esse menu, será apresentado a seguinte tela, para criação de uma campanha de indicação:
 
-![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/b305c71f-5c62-4c60-8449-79ed3c70c656)  
+<img width="1658" height="484" alt="image" src="https://github.com/user-attachments/assets/a92fca34-c836-4501-8c2b-f013c7653336" /> 
 
 1- ***ID:** Identificação. Campo preenchido de forma automática pelo sistema após finalizar (gravar) a campanha.
 
@@ -48,15 +48,19 @@ Após acessar esse menu, será apresentado a seguinte tela, para criação de um
 
 5- **Cidade:** Selecione a Cidade que vai utilizar a campanha em questão. Trata-se da Cidade que pertence à região selecionada (caso tenha definido uma). Esse campo também não é obrigatório, e se não for preenchido, a campanha será aplicada em todas as cidades da região que foi selecionada.
 
-6- **Indicação(DE):** Trata-se dos campos relacionados a quem enviará a indicação. Primeiramente escolha entre "Cliente" ou "Prestador". Após selecionar, será apresentado um campo ao lado com as opções do "Beneficio da Indicação (DE)", que são: "Desconto" ou "Crédito" para cliente, e "Isenção" e "Crédito" para o prestador. 
+6- **Quantidade de solicitações para prêmio:** Quantidade necessário de solicitações finalizadas pelo INDICADO para que o prêmio seja pago a que o indicou. 
+
+* Caso não seja inserido nenhum número nesse campo, o prêmio será recebido por quem indicou quando o INDICADO finalizar sua primeira solicitação.
+
+7- **Ativo:** Marque esse campo para deixar a campanha "Ativa". Caso queira "desligar" a campanha, apenas desmarque esse campo.
+
+8- **Indicação(DE):** Trata-se dos campos relacionados a quem enviará a indicação. Primeiramente escolha entre "Cliente" ou "Prestador". Após selecionar, será apresentado um campo ao lado com as opções do "Beneficio da Indicação (DE)", que são: "Desconto" ou "Crédito" para cliente, e "Isenção" e "Crédito" para o prestador. 
 - Ou seja, esse campo é usado para definir quando um "Cliente ou Prestador" faça uma indicação para algum outro usuário que faça o cadastro informando esse código de indicação. Se isso ocorrer, esse cliente ou prestador (que fez a indicação), poderá ter o benefício conforme definido. Esse benefício será disponibilizado somente após o indicado realizar (e finalizar) uma solicitação. Veja exemplos mais abaixo:    
 
-7- **Indicação(PARA):** Trata-se dos campos relacionados a quem receberá a indicação. Primeiramente escolha entre "Cliente" ou "Prestador". Após selecionar, será apresentado um campo ao lado com as opções do "Beneficio da Indicação (PARA)", que são: "Desconto" ou "Crédito" para cliente, e "Isenção" e "Crédito" para o prestador. 
+9- **Indicação(PARA):** Trata-se dos campos relacionados a quem receberá a indicação. Primeiramente escolha entre "Cliente" ou "Prestador". Após selecionar, será apresentado um campo ao lado com as opções do "Beneficio da Indicação (PARA)", que são: "Desconto" ou "Crédito" para cliente, e "Isenção" e "Crédito" para o prestador. 
 - Ou seja, esse campo é usado para definir quando um "Cliente ou Prestador" receber uma indicação de algum outro usuário, e fazer o cadastro informando esse código de indicação, esse cliente ou prestador, poderá ter o benefício conforme definido. Esse benefício será disponibilizado logo após o indicado realizar o cadastro no app. Veja exemplos mais abaixo:   
 
-8- **Ativo:** Marque esse campo para deixar a campanha "Ativa". Caso queira "desligar" a campanha, apenas desmarque esse campo.
-
-9- **Gravar:** Após realizar as configurações/alterações necessárias, clique nesse botão para "salvar" as informações.
+10- **Gravar:** Após realizar as configurações/alterações necessárias, clique nesse botão para "salvar" as informações.
 
 # Exemplos de Campanhas
 
