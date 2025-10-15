@@ -80,16 +80,22 @@ Obs: Para um envio de e-mails massivo indicamos a contratação da plataforma tr
 
 ## **Configurações Agendamento**
 
-<img src="./.attachments/image-1b4735dd-c181-4cfb-9104-9ef371352841.png">
+<img width="1338" height="251" alt="image" src="https://github.com/user-attachments/assets/9d2a95b9-a12a-4357-ae6e-67723cf9eb55" />
 
 Configuração Assumir Agendamento:
- - **1** - Não Permite o Prestador assumir um agendamento: neste caso o agendamento é feito pelo painel admin, que pode ou não escolher um prestador responsável para atender a solicitação em questão. Caso o responsável por criar o pedido não escolha um prestador responsável, o sistema escolherá automaticamente o prestador apto para atender a solicitação e o enviará a solicitação como uma corrida normal;
- - **2** - Permite a um prestador assumir agendamento: neste caso o agendamento é feito pelo painel admin, que pode ou não escolher um prestador responsável para atender a solicitação em questão. Caso o responsável por criar o pedido não escolha um prestador responsável, a solicitação será listada para todos os prestadores em condições de atender a solicitação, e um deles poderá assumir a responsabilidade por essa solicitação agendada;
- - **3** - Prestador pode iniciar diretamente a corrida agendada sem precisa antes assumir o agendamento: neste caso o agendamento é feito pelo painel admin, que pode ou não escolher um prestador responsável para atender a solicitação em questão. Caso o responsável por criar o pedido não escolha um prestador responsável, a solicitação será listada para todos os prestadores em condições de atender a solicitação, e um deles poderá iniciar a solicitação a partir da tela de agendamento, mesmo sem tê-la assumido;
+1- **Não Permite o Prestador assumir um agendamento:** Neste caso o agendamento é feito pelo painel admin, que pode ou não escolher um prestador responsável para atender a solicitação em questão. Caso o responsável por criar o pedido não escolha um prestador responsável, o sistema escolherá automaticamente o prestador apto para atender a solicitação e o enviará a solicitação como uma corrida normal;
 
-- **Minutos de tolerância para iniciar corrida após o horário agendado**
-Tempo (em minutos) após o horário agendado, que o prestador poderá iniciar a corrida diretamente pela tela de agendamento. Este tempo configurado impacta nas 3 opções anteriores. Nas opções 1 e 2 caso o prestador seja o responsável pela solicitação tendo sido escolhido pelo criador da solicitação ou tendo assumido posteriormente, e na opção 3 independentemente de ser o responsável;
 
+2- **Permite a um prestador assumir agendamento:** Neste caso o agendamento é feito pelo painel admin, que pode ou não escolher um prestador responsável para atender a solicitação em questão. Caso o responsável por criar o pedido não escolha um prestador responsável, a solicitação será listada para todos os prestadores em condições de atender a solicitação, e um deles poderá assumir a responsabilidade por essa solicitação agendada;
+
+
+3- **Prestador pode iniciar diretamente a corrida agendada sem precisa antes assumir o agendamento:** Neste caso o agendamento é feito pelo painel admin, que pode ou não escolher um prestador responsável para atender a solicitação em questão. Caso o responsável por criar o pedido não escolha um prestador responsável, a solicitação será listada para todos os prestadores em condições de atender a solicitação, e um deles poderá iniciar a solicitação a partir da tela de agendamento, mesmo sem tê-la assumido;
+- **OBS:** Caso o prestador tenha sido VINCULADO a solicitação agendada pelo ADMINISTRADOR o mesmo poderá INICIAR a corrida sem a necessidade de aguardar o horário de agendamento, independente do tipo de configuração de ASSUMIR AGENDAMENTO for definida.
+
+
+4- **Minutos de tolerância para iniciar corrida após o horário agendado:** Tempo (em minutos) após o horário agendado, que o prestador poderá iniciar a corrida diretamente pela tela de agendamento. Este tempo configurado impacta nas 3 opções anteriores. Nas opções 1 e 2 caso o prestador seja o responsável pela solicitação tendo sido escolhido pelo criador da solicitação ou tendo assumido posteriormente, e na opção 3 independentemente de ser o responsável;
+
+5- **Máximo de Dias para Agendamento:** Neste campo é definido até quantos dias pode ser criado o agendamento. Por exemplo, se definido como "30" (30 dias) o cliente/administrador pode criar um agendamento para daqui a no máximo 30 dias, mais que isso não será possível. 
 
 ## **Carros apresentados no Mapa do cliente**
 
