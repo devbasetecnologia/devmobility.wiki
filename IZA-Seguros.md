@@ -13,7 +13,7 @@ Feita para quem quer resolver tudo de forma rápida e prática, a IZA tem prote�
 
 - Seguro Acidente Motorista e Passageiro da IZA  
 _Protege quem está dirigindo e, também, quem está sendo transportado_  
-_**Disponível para transporte via aplicativo de 4 rodas** (somente corridas do tipo "Viagem", solicitação do tipo "entrega" NÃO está contemplado no seguro)._  
+_**Disponível para transporte via aplicativo de carros e motos** (somente corridas do tipo "Viagem", solicitações do tipo "entrega" NÃO estão contempladas no seguro)._  
 _Proteção atrelada ao motorista._  
 
 **Para mais informações e verificar valores, acesse o site abaixo e clique em "Quero uma cotação":**  
