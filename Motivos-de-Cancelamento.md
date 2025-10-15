@@ -1,6 +1,7 @@
 - [**Motivos de Cancelamento**](#Motivos-de-Cancelamento)
 - [**Dados do Motivo de Cancelamento**](#Dados-do-Motivo-de-Cancelamento)
-- [**Lista de Motivos do Cancelamento**](#Lista-de-Motivos-do-Cancelamento)
+- [**Lista de Motivos de Cancelamento**](#Lista-de-Motivos-de-Cancelamento)
+- [**Motivo Cancelamento Administrador Empresa**](#Motivo-de-cancelamento-administrador-Empresa)
 - [**Outras informações sobre Motivos do Cancelamento**](#Outras-informações-sobre-Motivos-do-Cancelamento)
 
 
@@ -26,10 +27,25 @@ Nesse campo é onde pode ser criado as frases para os motivos de cancelamento qu
 6. **Ativo:** Quando selecionada esse flag, irá apresentar o motivo de cancelamento para ser selecionado.
 
 
-### Lista de Motivos do Cancelamento
+### Lista de Motivos de Cancelamento
 
 Nesse campo é onde exibe a lista de motivo que foram criados na plataforma, caso seja preciso pode utilizar os botões de altera ou apagar um motivo. 
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/d5ef43a8-dab2-41f1-a31a-052288503520)
+
+
+### Motivo Cancelamento Administrador Empresa
+
+Ao realizar o acesso no painel utilizando um ADMINISTRADOR DE EMPRESA é possível realizar o CANCELAMENTO das solicitações e incluir o MOTIVO DO CANCELAMENTO desejado, somente é lista os motivos de cancelamento que foram cadastrados com a opção de "PLATAFORMA". 
+
+Após localizar a corrida desejada no menu 'Viagens > Acompanhar' e clicar no campo "Ações > Cancelar" será apresentado uma janela para selecionar o motivo do cancelamento:
+
+<img width="1044" height="283" alt="image" src="https://github.com/user-attachments/assets/42f8e671-077d-42f5-8af7-b8f7aa2d490e" />    
+
+Depois de cancelar a corrida e incluir o motivo será possível visualizar tanto nos detalhes da solicitação, quanto no menu 'Relatórios > Geração Excel' ID 43 apresentando as corridas canceladas pelos clientes e os motivos.
+
+<img width="561" height="257" alt="image" src="https://github.com/user-attachments/assets/84800f47-a3a3-4541-bf36-7ac88ac00e0c" />
+
+
 
 ### Outras informações sobre Motivos do Cancelamento
 
