@@ -29,7 +29,7 @@ Ao acessar o menu será possível verificar uma lista de todas as transações q
 
 6 - **Tipo Pagamento:** Informação referente ao Tipo de Pagamento utilizado (Pix, Cartão de Credito).
 
-7 - **Valor:** Informação do valor da transação.
+7 - Valor da transação.
 
 8 - **OrderID:** Código da operação, possível utilizar esta informação para localizar no Gateway de Pagamento.
 
@@ -39,8 +39,8 @@ Ao acessar o menu será possível verificar uma lista de todas as transações q
 
 11 - **Gateway:** Qual o Gateway que foi gerado a transação.
 
-12 - **Filial:**
+12 - Filial da transação.
 
-13 - **Região:**
+13 - Região da transação.
 
 
