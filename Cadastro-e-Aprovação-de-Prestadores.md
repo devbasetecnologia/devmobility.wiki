@@ -40,23 +40,28 @@ O cadastro foi concluído e agora está aguardando aprovação, o prestador cons
 Para realizar o cadastro através do painel do administrador, no menu **Prestador > Listar**, clique em **Cadastrar Novo Prestador**
 <img src="./.attachments/image-2edb2fad-e3a5-4bc9-976d-e50b7ee2e9b3.png"> <img src="./.attachments/image-0539fd6f-a3fe-4fe5-bea2-dec8a889dcfc.png">
 
-Uma nova tela será carregada com todos os campos vazios, na primeira parte da tela, coloque a foto do administrador clicando em **1) Alterar Foto**. Depois preencha os campos que estão habilitados na área destacada **número 2**.
-Na área destacada **número 3** os campos não são obrigatórios. Se o administrador desejar, pode incluir o prestador em um **Grupo**, os outros campos não devem ser preenchidos.
-Marque a opção **4) Telefone Válido**
-<img src="./.attachments/image-1cafd856-5a75-4e24-bd8f-f04312a56974.png">
+Uma nova tela será carregada com todos os campos vazios. Após selecionar a foto do prestador através do botão **ESCOLHER ARQUIVO** você deve preencher todos os dados que estão dentro da área vermelha, pois esses dados são obrigatórios e essenciais para o funcionamento e cadastro do prestador.
+
+O restante dos campos são opcionais para caso você queira incluir o prestador em um **GRUPO**, definir um **NÍVEL** para ele ou inserir um nome personalizado para localizar esse prestador no mapa no campo **IDENTIFICADOR**
+
+Além do preenchimento das informações obrigatórias, é necessário marcar a opção **TELEFONE VÁLIDO** também destacada em vermelho.
+<img width="1684" height="672" alt="perfil prestador" src="https://github.com/user-attachments/assets/7a79935f-4581-4e19-8617-388371c8925b" />
 Escolha a **Filial**, **Região** e **Cidade** que o prestador atenderá. 
-<img src="./.attachments/image-4b5ebf79-dc3f-499b-bfd2-3ee11b03c055.png">
+<img width="1347" height="121" alt="Wiki prestador" src="https://github.com/user-attachments/assets/eea641bb-c015-46c4-9511-b9c0c50c2904" />
 Preencha os dados do **Endereço**, ao preencher o **CEP** corretamente, os demais dados de endereço serão preenchidos automaticamente sendo necessário completar apenas com o **Número**.
-Preencha também os dados da **Conta Bancária** do prestador.
-<img src="./.attachments/image-4c3590e0-403e-4664-b0a6-82f75313f688.png">
-Escolha as configurações de **Acerto** do prestador. Para mais detalhes **[Clique Aqui.](https://github.com/devbasetecnologia/devmobility/wiki/Cadastro-e-Aprova%C3%A7%C3%A3o-de-Prestadores#6---acerto)**
-Com o as configurações de Acerto preenchidas, clique em **GRAVAR**.
+<img width="1660" height="476" alt="wiki prestador campo endereço" src="https://github.com/user-attachments/assets/cef1d34f-7bd3-4633-9f86-29fe0f0bd828" />
 
-Após **Gravar** pela primeira vez, preencha os dados do veículo e clique em **Gravar Veículo**.
-<img src="./.attachments/image-ead07d57-4a18-447b-af65-d157a8461a68.png">
+Após realizar o cadastro do endereço do prestador, você poderá cadastrar o veículo e os documentos do veículo e prestador.
 
-Agora é necessário adicionar os documentos do prestador e dos veículos, escolha o **Tipo Documento**, caso o documento seja de um veículo, escolha qual é o **veículo** que o documento pertence, preencha a **Data de Validade** e o **Status** do documento. Clique em **Choose File**, escolha o documento para fazer o upload e aguarde o processamento. Agora clique em **Adicionar**. Com todos os documentos adicionados, clique em **Gravar** no final da tela.
-<img src="./.attachments/image-25f7cfae-6fc3-4f25-84f6-7e3f5a2ce001.png">
+Escolha o Tipo do veículo e preencha com as informações solicitadas.
+<img width="1661" height="408" alt="wiki prestador campo veiculo" src="https://github.com/user-attachments/assets/915b7b36-f6c0-462b-998e-23973901ca68" />
+
+Escolha o **Tipo Documento**, caso o documento seja de um veículo, escolha qual é o **veículo** que o documento pertence, preencha a **Data de Validade** e clique em **Escolher arquivo** para realizar o upload do documento. Com todos os documentos adicionados, clique em **Gravar** no final da tela.
+<img width="1437" height="280" alt="wiki prestador campo documento" src="https://github.com/user-attachments/assets/bcb06bfe-ee93-4e4d-8bac-6239f4fcce28" />
+
+Após realizar o upload do documento você pode colocar o cursor sobre o nome do documento para visualiza-lo em tela sem a necessidade de download:
+<img width="1644" height="560" alt="image" src="https://github.com/user-attachments/assets/c8001cef-0c25-4a7a-8816-6050907f9160" />
+
 
 Pronto, o cadastro está concluído. Agora é necessário passar pelos passos de aprovação.
 
@@ -66,29 +71,31 @@ Para realizar a aprovação do prestador é simples, basta seguir com atenção 
 
 ## 1 - Filial, Região e Cidade Atendida
 Verifique se o prestador tem os campos Filial, Região e Cidade preenchidos. Caso não tenha, é necessário escolhe-las para o prestador, pois estes campos definem quais serviços ele poderá atender.
-<img src="./.attachments/image-b7a28bbf-2c4f-4cd4-b008-6a3ab49e6d29.png">
+<img width="1347" height="121" alt="Wiki prestador" src="https://github.com/user-attachments/assets/cad6071c-2e3e-4304-81dc-5931adeddbae" />
+
 ## 2 - Documentos do Prestador e do Veículo
-Verifique se todos os documentos foram carregados, através do botão **1)Download** é possível baixar os documentos para visualizar e verificar se estão corretos, depois basta clicar em **2)Aprovar**
-<img src="./.attachments/image-c5eefb9c-b628-49e0-a1b9-91844eebaf70.png">
+Verifique se todos os documentos foram carregados. Através do botão **Ações > Download** é possível baixar os documentos para visualizar e documentar. Caso queira somente visualizar, deixe o cursor sobre o nome do documento para visualiza-lo em tela conforme prints anteriores. Verifique se estão corretos, depois basta clicar em **Ações > Aprovar**
+<img width="1598" height="203" alt="image" src="https://github.com/user-attachments/assets/b911452d-8784-4e1a-9d46-d14a9ab9cd92" />
 
 ## 3 - Veículos
 Verifique se o prestador tem um veículo e se as informações do veículo estão corretas, então clique no botão **Ações** e escolha a opção **Aprovar**
-<img src="./.attachments/image-88737ce8-6adb-4b6f-a8cd-891385a63190.png">
+Caso o veículo esteja suspenso, além da aprovação será necessário definir o veículo como ativo através do botão **Definir como ativo** no menu **Ações**.
+<img width="1646" height="223" alt="image" src="https://github.com/user-attachments/assets/7301e097-c7ae-4f10-82e3-03da0c885ae7" />
 
 ## 4 - Serviços Atendidos
-Com os passos a cima, um novo quadro de **Serviços por Região** aparecerá na tela. Escolha os serviços que o prestador está apto a atender e clique em **Gravar** 
+Após realizar os passos acima, um novo quadro de **Serviços por Região** aparecerá na tela. Escolha os serviços que o prestador está apto a atender e clique em **Gravar** 
 
-![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/29dd39ec-aaaa-4668-86c9-18e62881d814)
+<img width="1349" height="564" alt="wiki prestador campo serviços por região" src="https://github.com/user-attachments/assets/dd58e808-567b-414e-93f7-885754436575" />
 
 ## 5 - Formas de Pagamento
-Após gravar os serviços, um novo quadro de Tipos de Pagamento aparecerá. Os registros que tem a caixa de seleção desabilitados, não tem dependência com o prestador (clique [**aqui**](https://github.com/devbasetecnologia/devmobility/wiki/Tipo-de-Pagamento) para mais detalhes) e estarão automaticamente disponíveis para todos. Caso o prestador que esteja sendo avaliado tenha condições de atender solicitações com algum tipo de pagamento que tenha dependência do prestador, selecione-o e clique em **Gravar Tipo Pagamento**
+Após gravar os serviços, um novo quadro de Tipos de Pagamento aparecerá. Os registros que tem a caixa de seleção desabilitados, não tem dependência com o prestador (clique [**aqui**](https://github.com/devbasetecnologia/devmobility/wiki/Tipo-de-Pagamento) para mais detalhes) e estarão automaticamente disponíveis para todos. Caso o prestador que esteja sendo avaliado tenha condições de atender solicitações com algum tipo de pagamento que tenha dependência do prestador, selecione-o e clique em **Gravar**
 
-![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/818f633d-c35d-4e6c-9348-b2b59a896a47)
+<img width="628" height="376" alt="image" src="https://github.com/user-attachments/assets/1f681aa0-e748-4921-9f75-3e676e7be277" />
 
 ## 6 - Acerto
 Escolha se o prestador é **Pós-Pago**, **Pré-Pago Crédito** e *Pré-Pago Período**, se ele for **Pré-Pago Crédito**, o campo **Limite Negativo** aparecerá e poderá ser alterado caso o administrador julgue necessário para aquele motorista. Se for **Pós-Pago**, selecione uma **Periodicidade**. Se for **Pré-Pago Período**, selecione uma periodicidade ao prestador, essa periodicidade do prestador está relacionado ao tempo que o mesmo poderá utilizar o aplicativo, semelhante a "mensalidade".
 
-<img src="./.attachments/image-ae39878a-8a20-4708-8bd8-52e415415ccf.png">
+<img width="1134" height="168" alt="image" src="https://github.com/user-attachments/assets/8713929d-0395-47e8-ae14-8cadeb329334" />
 
 ### 6.1 - Pré-Pago Crédito
 O prestador **Pré-Pago**, é o prestador que deve primeiro colocar saldo através da **[Recarga](https://github.com/devbasetecnologia/devmobility/wiki/Recarga-e-Retirada-de-Saldo-(-Prestador-))** para depois atender as solicitações. É possível configurar o **Limite Negativo** para este prestador, para que ele possa continuar atendendo chamadas mesmo que seu saldo acabe até atingir este limite. Quando o limite for atingido, o prestador deverá obrigatoriamente efetuar uma recarga para continuar recebendo chamadas em que o dinheiro fique em **[Posse do Prestador](https://github.com/devbasetecnologia/devmobility/wiki/Tipo-de-Pagamento)**.
@@ -103,8 +110,9 @@ Com este tipo de acerto os prestadores poderão pagar um valor para poder utiliz
 Para mais orientações, acessa a wiki referente a este tipo de acerto. [Acerto Pré Pago Periodo, ou clique aqui.](https://github.com/devbasetecnologia/devmobility/wiki/Acerto-Pré-Pago-Periodo)
 
 ## 7 - Conclusão da Aprovação
-Com tudo validado, mude o status para **Aprovado** clique em **Gravar** e o prestador estará aprovado.
-<img src="./.attachments/image-0676e076-4111-498f-ab3e-1ee11dcd1f16.png">
+Com tudo validado, preencha a conta bancária do prestador (opcional) e clique no botão **Aprovar Cadastro** e o prestador estará aprovado.
+
+<img width="157" height="77" alt="image" src="https://github.com/user-attachments/assets/e9b58e98-6ef2-4597-90d7-823bb38443bb" />
 
 # SPLIT
 Caso a plataforma opte pela contratação do Gateway de pagamento da "Pagar.me" é possivel configurar o "split".
