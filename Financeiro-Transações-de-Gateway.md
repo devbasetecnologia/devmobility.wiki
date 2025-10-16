@@ -19,28 +19,28 @@ Ao acessar o menu será possível verificar uma lista de todas as transações q
 - "**Pagamento Acerto**": para as Recargas/Acertos, possível localizar no menu 'Financeiro > Pagamento Acerto'
 - "**Pagamento Gorjeta**": para as Gorjetas que foram pagas na solicitação (caso possua a opção configurada), possível localizar no menu 'Financeiro > Pagamento Gorjeta'.
 
-2 - **ID da Transação:**
+2 - **ID da Transação:** Este campo é apresentado o ID do "Tipo de Transação". Ou seja, se no campo "Tipo Transação" está apresentando como "SOLICITAÇÃO" significa que este ID é de uma SOLICITAÇÃO, possível filtrar no menu "Solicitações > Viagem > Todas" na coluna "ID".
 
-3 - **Status:**
+3 - **Status:** Referente ao Status que está no sistema referente a está transação. (Paga, Pendente, Autorização Anulada, Reembolsada etc).
 
-4 - **Cliente:**
+4 - **Cliente:** Nome do Cliente vinculado a transação.
 
-5 - **Prestador:**
+5 - **Prestador:** Nome do Prestador vinculado a transação.
 
-6 - **Tipo Pagamento:**
+6 - **Tipo Pagamento:** Informação referente ao Tipo de Pagamento utilizado (Pix, Cartão de Credito).
 
-7 - **Valor:**
+7 - **Valor:** Informação do valor da transação.
 
-8 - **Tipo Transação:**
+8 - **OrderID:** Código da operação, possível utilizar esta informação para localizar no Gateway de Pagamento.
 
-9 - **OrderID:**
+9 - **Data/Hora Criação:** Data e hora que foi gerado criado pelo usuário a transação.
 
-10 - **Data/Hora Criação:**
+10 - **Data/Hora Pagamento:** Data e Hora que foi identificado como "pago" (ou não) a transação. OBS: Caso não tenha sido pago, a data/hora irá apresentar com informação de "01/01/0001 00:00:00.
 
-11 - **Data/Hora Pagamento:**
+11 - **Gateway:** Qual o Gateway que foi gerado a transação.
 
 12 - **Filial:**
 
-12 - **Região:**
+13 - **Região:**
 
 
