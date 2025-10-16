@@ -16,28 +16,28 @@ Ao acessar o menu será possível verificar uma lista de todas as transações q
 
 1 - **Tipo Transação:**
 
-2 - **Tipo Transação:**
+2 - **ID da Transação:**
 
-3 - **Tipo Transação:**
+3 - **Status:**
 
-4 - **Tipo Transação:**
+4 - **Cliente:**
 
-5 - **Tipo Transação:**
+5 - **Prestador:**
 
-6 - **Tipo Transação:**
+6 - **Tipo Pagamento:**
 
-7 - **Tipo Transação:**
+7 - **Valor:**
 
 8 - **Tipo Transação:**
 
-9 - **Tipo Transação:**
+9 - **OrderID:**
 
-10 - **Tipo Transação:**
+10 - **Data/Hora Criação:**
 
-11 - **Tipo Transação:**
+11 - **Data/Hora Pagamento:**
 
-12 - **Tipo Transação:**
+12 - **Filial:**
 
-12 - **Tipo Transação:**
+12 - **Região:**
 
 
