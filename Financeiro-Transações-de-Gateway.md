@@ -12,7 +12,7 @@ Dentro do menu "Financeiro > Transações de Gateway" é possível verificar tod
 
 Ao acessar o menu será possível verificar uma lista de todas as transações que foram realizadas no gateway (caso possua configurado em sua plataforma) no periodo filtrado.
 
-<img width="2255" height="550" alt="image" src="https://github.com/user-attachments/assets/6fe9ac44-fcc5-46e2-8a80-be7e7c63e1f2" />  
+<img width="1627" height="300" alt="image" src="https://github.com/user-attachments/assets/b19df65d-e40d-4f66-ba1e-479cfabd8704" />
 
 1 - **Tipo Transação:**
 
