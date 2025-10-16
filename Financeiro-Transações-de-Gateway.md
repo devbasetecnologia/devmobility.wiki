@@ -14,7 +14,10 @@ Ao acessar o menu será possível verificar uma lista de todas as transações q
 
 <img width="1000" height="350" alt="image" src="https://github.com/user-attachments/assets/b19df65d-e40d-4f66-ba1e-479cfabd8704" />
 
-1 - **Tipo Transação:**
+1 - **Tipo Transação:** Neste campo é possível visualizar 3 tipos de transações referente a qual local foi feito a transação, sendo:
+- "**Solicitação**": para as Corridas, possível localizar no menu "Solicitações > Viagem > Todas".
+- "**Pagamento Acerto**": para as Recargas/Acertos, possível localizar no menu 'Financeiro > Pagamento Acerto'
+- "**Pagamento Gorjeta**": para as Gorjetas que foram pagas na solicitação (caso possua a opção configurada), possível localizar no menu 'Financeiro > Pagamento Gorjeta'.
 
 2 - **ID da Transação:**
 
