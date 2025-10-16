@@ -1,14 +1,14 @@
-- [**Transações de Gateway**](#transações-de-gateway)
-- [**Lista Transações de Gateway**](#lista-transações-de-gateway)
+- [**Transações Gateway**](#transações-gateway)
+- [**Lista Transações de Gateway**](#lista-transações-gateway)
 
-# **Transações de Gateway**
+# **Transações Gateway**
 
 Dentro do menu "Financeiro > Transações de Gateway" é possível verificar todas as movimentações financeiras que utilizaram o Gateway de Pagamento. (Cartão de Credito e Pix).
 
 <img width="248" height="726" alt="image" src="https://github.com/user-attachments/assets/9b4fbc50-0eb7-40b5-8174-e71590739bfe" />    
 
 
-# **Lista Transações de Gateway**
+# **Lista Transações Gateway**
 
 Ao acessar o menu será possível verificar uma lista de todas as transações que foram realizadas no gateway (caso possua configurado em sua plataforma) no periodo filtrado.
 
