@@ -29,6 +29,10 @@ Clicar em **Ações** e escolha a opção **Aprovar**,**Atenção:** utilize a b
 ## 2 - Aprovar documentos do prestador e do Veículo.
 ![vivaldi_yJJzpsaCnz](https://user-images.githubusercontent.com/73498763/202013791-bb04f1fe-2854-4bfd-be8a-b7881eeaac9f.gif)
 
+**Obs**:Você pode também colocar o cursor sobre o nome do documento para visualiza-lo em tela sem a necessidade de download.
+<img width="1644" height="560" alt="image" src="https://github.com/user-attachments/assets/d4101319-2d2e-4bd1-8fe6-3beaf7d2d42a" />
+
+
 
 
 ## 3 - Definir Filial, Região e Serviço.
