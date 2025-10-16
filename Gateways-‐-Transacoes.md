@@ -1,1 +1,0 @@
-Página dedicada as Movimentações e Transações referente aos Gateways de pagamento.
