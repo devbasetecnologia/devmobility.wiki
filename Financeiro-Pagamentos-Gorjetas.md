@@ -1,6 +1,12 @@
 - [**Pagamentos Gorjetas**](#Pagamento-gorjeta)
 - [**Detalhes Solicitações**](#Detalhes-solicitações)
 
+Para mais informações a respeito de configuração e funcionamento das gorjetas você pode verificar os três menus abaixo:
+- "**Configurações > Serviços > Serviço por Região**". Para mais informações da opção de "Permitir Receber Gorjeta" consulte ["Serviço por Região" clicando aqui](https://github.com/devbasetecnologia/devmobility/wiki/Serviços-Por-Região#gravar-serviço-por-região).
+
+- "**Configurações > Sistemas**". Para mais informações consulte ["Configurações Sistemas" clicando aqui](https://github.com/devbasetecnologia/devmobility/wiki/Configurações-Sistema#valores-gorjeta).
+
+- "**Financeiro > Tipo de Pagamento**". Para mais informações consulte ["Tipo de Pagamento" clicando aqui](https://github.com/devbasetecnologia/devmobility/wiki/Financeiro-Tipo-de-Pagamento).
 
 # **Pagamentos Gorjetas**
 
@@ -27,3 +33,10 @@ Nos tipos de pagamento "PIX" será possível realizar duas ações:
 - 1- **Consultar Gateway**: Consulta o status do pagamento no Gateway de pagamentos (se estivar marcando como pago na Cielo, o sistema dá baixa como verificação automática)
 
 - 2- **Confirmar Manual**: Força uma baixa manual do acerto, vai colocar o status "Pago - Baixa Manual" e liberar o valor para o prestador/cliente, mesmo se não estiver com status pago no gateway.
+
+
+# **Detalhes Solicitações**
+
+Dentro do menu "Solicitações" no campo de "Ações > Detalhes" será possível visualizar o bloco de "GORJETA" referente as informações de Gorjeta da corrida, apresentando os detalhes da gorjeta, juntamente com o OrderID caso seja uma transação que utilizou o gateway de pagamento. Podendo realizar o "Cancelamento" da transação, ou as "Consultas/Confirmações" caso seja tipo de pagamento "Pix".
+
+<img width="750" height="352" alt="image" src="https://github.com/user-attachments/assets/fe9fa966-3c4a-4d13-9085-047af9bb86f0" />
