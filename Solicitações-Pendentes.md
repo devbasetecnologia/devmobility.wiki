@@ -2,7 +2,12 @@
 
 Para que os prestadores possam utilizar a lista de solitações pendetes, ela precisa ser habilitada no Menu>Configurações>Sistema e marcar a flag Utiliza Lista de Solicitações Pendentesm no campo Chamada a múltiplos prestadores. Exemplo na imagem abaixo:
 
-<img width="1100" height="576" alt="image" src="https://github.com/user-attachments/assets/77ca57e0-a136-4a36-b3ed-0d326228844c" />
+
+
+<img width="1081" height="391" alt="image" src="https://github.com/user-attachments/assets/3202fe08-fb9b-424b-9eae-57f2beb1188a" />
+
+
+
 
 **1 - Utiliza Lista de Solicitações Pendentes:** Ao ativar essa configuração, as solicitações não atendidas após a conclusão de todos os ciclos de chamadas a múltiplos prestadores serão direcionadas para a Lista de Solicitações Pendentes. (Observação: A configuração Tentativas de Solicitação será ignorada.)
 
