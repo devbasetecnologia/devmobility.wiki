@@ -21,6 +21,7 @@ Nos tipos de pagamento "Saldo", "Cartão de Credito" etc, será possível força
 
 
 Nos tipos de pagamento "PIX" será possível realizar duas ações:
+
 <img width="240" height="137" alt="image" src="https://github.com/user-attachments/assets/22301276-5fd1-4273-a0bc-1a405eab71ee" />
 
 - 1- **Consultar Gateway**: Consulta o status do pagamento no Gateway de pagamentos (se estivar marcando como pago na Cielo, o sistema dá baixa como verificação automática)
