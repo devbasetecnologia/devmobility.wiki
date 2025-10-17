@@ -1863,5 +1863,6 @@ Códigos retornados em caso de erro, identificando o motivo do erro e suas respe
 |<font color="#25396C">**162**</font> |Não encontrado nenhum dado com esta SolicitacaoID.
 |<font color="#25396C">**163**</font> |SolicitacaoID informado não pode ser 0 (zero) ou nulo.
 |<font color="#25396C">**170**</font> |Avaliação não pertence ao cliente e prestador da SolicitacaoID informada.
+|<font color="#25396C">**171**</font> |ServicoItemID informado não pode permitir o prestador sugerir valor.
 |<font color="#25396C">**199**</font> |Model ausente ou inválido. Verifique o layout do json de request, e se o Content-Length informado no header está correto.
 |<font color="#25396C">**200**</font> |Ocorreu um erro no processamento da requisição. ID do log: 
