@@ -1,9 +1,14 @@
  ### Orientações e configurações necessárias para utilizar a função "Negocia" nos apps do Passageiro e Prestador. 
 
 
-Para pode utilizar a função negocia, antes de tudo é preciso ativar a função em cada serviço por região que dejesa ativar a função negocia, marcando a  flaf Permite Prestador Sugerir Valor, no Menu>Configurações>Serviços>Serviços POre Região.
+Para liberar a função negocia em sua plataforma, antes de tudo é preciso ativar a função em cada serviço por região que dejesa ativar a função negocia, marcando a  flaf Permite Prestador Sugerir Valor, no Menu>Configurações>Serviços>Serviços POre Região.
 
 <img width="1110" height="676" alt="image" src="https://github.com/user-attachments/assets/e7bbdd11-312e-4902-a6d0-8c17d4cdf335" />
+
+Após habilitada a função o prestador poderá sugerir o seu valor para aceitar a corrida, o prestador poderá sugerir três opções de valores já pré configurados, a primeira opção é de 5% a  mais do valor da solicitação, a segunda opção é de 7,5% a mais do valor da solicitação, e a terceira opção é de 10% a mais do valor da solicitação, e também tem a opção para o prestador poder editar e adicionar de forma manual o valor que ele quer sugerir, lembrando que o prestador não pode sugerir mais que o dobro do valor, por exemplo se a solicitação é de R$ 20,35 ele pode sugerir no máximo o valor de R$ 40,70.
+
+
+
 
 
 
