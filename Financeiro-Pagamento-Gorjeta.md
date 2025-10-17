@@ -1,5 +1,5 @@
-- [**Financeiro Pagamento Gorjeta**](#Financeiro-pagamento-gorjeta)
+- [**Pagamento Gorjeta**](#Pagamento-gorjeta)
 - [**Detalhes Solicitações**](#Detalhes-solicitações)
 
 
-# **Financeiro Pagamento Gorjeta**
+# **Pagamento Gorjeta**
