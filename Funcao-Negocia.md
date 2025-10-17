@@ -15,10 +15,20 @@ E também tem a opção para o prestador poder editar, clicando no ócone do lá
 
 <img width="901" height="790" alt="image" src="https://github.com/user-attachments/assets/b64c0003-79f4-4cbb-b8ff-439a2ed1bc74" />
 
+
 Após o prestador enviar a sua oferta ela aparecerá na tela para o passageiro com uma ou mais ofertas dependendo da quantidade de oferta enviada pelos prestadores, por exemplo nas imagens abaixo:
 
 
+
 <img width="901" height="790" alt="iOYwc5EKuw" src="https://github.com/user-attachments/assets/d2471521-bafe-4947-9d4c-74e7faeb9ab0" />
+
+
+
+O passageiro tem um tempo para aceitar as ofertas dos prestadores, esse tempo é configurado no Menu>Configurações>Sistema no campo Timeout Aceite Proposta.
+
+#OBS: Sugerirmos também o tempo de aceite para o prestador (Timeout Aceite Solicitação) no menu>Configurações>Sistema, não estar muito baixo, para ter tempo hábil no caso do prestador, tentar sugerir um valor de forma manual utilizando a quarta opção onde ele editar o valor de sugestão.
+
+
 
 
 
