@@ -26,7 +26,7 @@ Após o prestador enviar a sua oferta ela aparecerá na tela para o passageiro c
 
 O passageiro tem um tempo para aceitar as ofertas dos prestadores, esse tempo é configurado no Menu>Configurações>Sistema no campo Timeout Aceite Proposta.
 
-#OBS: Sugerirmos também o tempo de aceite para o prestador (Timeout Aceite Solicitação) no menu>Configurações>Sistema, não estar muito baixo, para ter tempo hábil no caso do prestador, tentar sugerir um valor de forma manual utilizando a quarta opção onde ele editar o valor de sugestão.
+#OBS:# Sugerirmos também o tempo de aceite para o prestador (Timeout Aceite Solicitação) no menu>Configurações>Sistema, não estar muito baixo, para ter tempo hábil no caso do prestador, tentar sugerir um valor de forma manual utilizando a quarta opção onde ele editar o valor de sugestão.
 
 
 
@@ -43,6 +43,3 @@ O passageiro tem um tempo para aceitar as ofertas dos prestadores, esse tempo é
 
 
  
-
-.  
-.
