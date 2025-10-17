@@ -9,6 +9,7 @@ Para liberar a função negocia em sua plataforma, antes de tudo é preciso ativ
 
 
 Após habilitada a função o prestador poderá sugerir o seu valor para aceitar a corrida, o prestador poderá sugerir três opções de valores já pré configurados, a primeira opção é de 5% a  mais do valor da solicitação, a segunda opção é de 7,5% a mais do valor da solicitação, e a terceira opção é de 10% a mais do valor da solicitação.
+
 E também tem a opção para o prestador poder editar, clicando no ócone do lápis na tela de aceite e adicionar de forma manual o valor que ele quer sugerir, lembrando que o prestador não pode sugerir mais que o dobro do valor, por exemplo se a solicitação é de R$ 91,32 ele pode sugerir no máximo o valor de R$ 182,64. exemplos nas imagens abaixo:
 
 
