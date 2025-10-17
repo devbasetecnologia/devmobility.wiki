@@ -22,7 +22,7 @@ E também tem a opção para o prestador poder editar, clicando no ícone do lá
 
 <img width="901" height="790" alt="image" src="https://github.com/user-attachments/assets/b64c0003-79f4-4cbb-b8ff-439a2ed1bc74" />
 
-
+**1 - Ícone Editar:** Clicando nesse ícone o prestador consegue sugerir o valor de forma manual.  
 
 Após o prestador enviar a sua oferta ela aparecerá na tela para o passageiro com uma ou mais ofertas dependendo da quantidade de oferta enviada pelos prestadores, por exemplo nas imagens abaixo:
 
