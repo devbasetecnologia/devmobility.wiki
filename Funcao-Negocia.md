@@ -21,7 +21,8 @@ Após o prestador enviar a sua oferta ela aparecerá na tela para o passageiro c
 
 
 
-<img width="901" height="790" alt="iOYwc5EKuw" src="https://github.com/user-attachments/assets/d2471521-bafe-4947-9d4c-74e7faeb9ab0" />
+<img width="901" height="790" alt="image" src="https://github.com/user-attachments/assets/2e8746a3-d02d-4358-aaef-dda58b21dec2" />
+
 
 
 
