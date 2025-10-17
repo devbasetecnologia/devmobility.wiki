@@ -1,3 +1,5 @@
-## Funcionamento e orientações sobre a Gorjeta  
+- [**Financeiro Pagamento Gorjeta**](#Financeiro-pagamento-gorjeta)
+- [**Detalhes Solicitações**](#Detalhes-solicitações)
 
-Página para toda informação referente a Gorjeta.
+
+# **Financeiro Pagamento Gorjeta**
