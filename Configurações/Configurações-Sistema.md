@@ -205,6 +205,7 @@ Para mais detalhes verifique na wiki de "Avaliações" ([Veja mais orientações
 <img width="420" height="688" alt="image" src="https://github.com/user-attachments/assets/ca34944f-0bd5-4453-ae66-00818f1c5601" />....<img width="420" height="688" alt="image" src="https://github.com/user-attachments/assets/256278f2-070f-426f-97b1-de5216816745" />
 
 **Atenção:** Após a atualização 7.8 o prestador também poderá ter acesso ao número de telefone do passageiro ao assumir um agendamento (veja abaixo):
+
 <img width="439" height="688" alt="image" src="https://github.com/user-attachments/assets/9cf24623-f5d0-4dc4-8bf6-c957e4262971" />
 
 8- **Foto do cliente Obrigatória:** No aplicativo do cliente, durante o cadastro é obrigatório informar uma imagem para o perfil para completar o cadastro;
