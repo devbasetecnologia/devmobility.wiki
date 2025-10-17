@@ -4,7 +4,7 @@
 Para liberar a função negocia em sua plataforma, antes de tudo é preciso ativar a função em cada serviço por região que dejesa utilizar essa função, marcando a flaf Permite Prestador Sugerir Valor, no Menu>Configurações>Serviços>Serviços Por Região.
 
 
-<img width="1110" height="676" alt="image" src="https://github.com/user-attachments/assets/e7bbdd11-312e-4902-a6d0-8c17d4cdf335" />
+<img width="901" height="790" alt="image" src="https://github.com/user-attachments/assets/e7bbdd11-312e-4902-a6d0-8c17d4cdf335" />
 
 
 
@@ -18,8 +18,8 @@ E também tem a opção para o prestador poder editar, clicando no ócone do lá
 Após o prestador enviar a sua oferta ela aparecerá na tela para o passageiro com uma ou mais ofertas dependendo da quantidade de oferta enviada pelos prestadores, por exemplo nas imagens abaixo:
 
 
-<img width="400" height="800" alt="image" src="https://github.com/user-attachments/assets/1a3bc394-bc48-4d4e-9c9d-812cdafef608" />
-<img width="400" height="800" alt="image" src="https://github.com/user-attachments/assets/39b4834a-448d-46da-8439-6b8a9460e7f8" />
+<img width="901" height="790" alt="iOYwc5EKuw" src="https://github.com/user-attachments/assets/d2471521-bafe-4947-9d4c-74e7faeb9ab0" />
+
 
 
 
