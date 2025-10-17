@@ -8,7 +8,7 @@
 
 Nesta tela serão apresentados todos os prestadores cadastrados na Plataforma independente dos seus status além algumas informações básicas sobre o seu cadastro:
 
-<img width="1741" height="208" alt="image" src="https://github.com/user-attachments/assets/bed25a6c-9e11-4fe8-8381-35f806cbea6f" />
+<img width="841" height="209" alt="image" src="https://github.com/user-attachments/assets/5cc2a894-2f3e-49d1-84b9-939e7747d3f8" />
 
 
 1- **ID:** Número de identificação do prestador gerado automaticamente pelo sistema no momento do cadastro. 
@@ -28,6 +28,9 @@ Nesta tela serão apresentados todos os prestadores cadastrados na Plataforma in
 8- **Filiais:** Filial definida no cadastro do prestador.
 
 9- **Regiões:** Região definida no cadastro do prestador.
+
+<img width="903" height="208" alt="image" src="https://github.com/user-attachments/assets/c85be200-a3f7-4eb4-a788-646affbfe3c7" />
+
 
 10- **Status:** Status do cadastro do prestador(Em aprovação, aprovado, suspenso ou excluído).
 
