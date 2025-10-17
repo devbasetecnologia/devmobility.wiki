@@ -15,3 +15,16 @@ Para que os prestadores possam utilizar a lista de solicitações pendetes, ela 
 
 ## Exibição no App do Prestador.
 
+A Lista de solicitações Pendetes, será exibida acessando o menu logo acima da faixa onde aparece a mensagem de Você está ON-LINE, tocando e arrastando para cima será exibido Solicitações Pendentes, assim como na imagem abaixo:
+
+<img width="359" height="635" alt="image" src="https://github.com/user-attachments/assets/c9096ed7-cf54-464f-9b3b-eff1bb58773d" />
+
+<img width="361" height="635" alt="image" src="https://github.com/user-attachments/assets/ed21e50d-624f-4d55-a5f9-071114c4e20d" />
+
+Após arrastar para cima e tocar no botão Solicitações Pendentes irá aparecer a lista de solictações pendentes, assim como na imagem abaixo:
+
+<img width="899" height="1599" alt="image" src="https://github.com/user-attachments/assets/a3784954-5c41-4e14-9846-b1c2687a4531" />
+
+
+
+
