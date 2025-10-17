@@ -3,6 +3,7 @@
 
 Para liberar a função negocia em sua plataforma, antes de tudo é preciso ativar a função em cada serviço por região que dejesa utilizar essa função, marcando a flaf Permite Prestador Sugerir Valor, no Menu>Configurações>Serviços>Serviços Por Região.
 
+
 <img width="1110" height="676" alt="image" src="https://github.com/user-attachments/assets/e7bbdd11-312e-4902-a6d0-8c17d4cdf335" />
 
 
