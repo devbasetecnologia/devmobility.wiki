@@ -8,7 +8,7 @@ Para liberar a função negocia em sua plataforma, antes de tudo é preciso ativ
 
 
 
-**Funcionamento da função negocia**
+### **Funcionamento da função negocia**
 
 Após habilitada a função o prestador poderá sugerir o seu valor para aceitar a corrida, o prestador poderá sugerir três opções de valores já pré configurados, a primeira opção é de 5% a  mais do valor da solicitação, a segunda opção é de 7,5% a mais do valor da solicitação, e a terceira opção é de 10% a mais do valor da solicitação.
 
