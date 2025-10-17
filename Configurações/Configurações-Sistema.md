@@ -75,7 +75,7 @@ Obs: Para um envio de e-mails massivo indicamos a contratação da plataforma tr
 - **Além das dimensões, é muito importante evitar usar imagens "pesadas"**, ou seja, com muitos KB (KBytes) ou MB (MegaBytes), pois isso também pode causar demora ao carregar para o cliente. **Utilize imagens com poucos "KBs"** (KBytes). Veja imagens de exemplo abaixo: *(quadrada e retangular)*
 - O texto da imagem enviada não pode ter "espaço" entre uma palavra e outra. Deve ser "tudo junto". Exemplo: não usar "imagem email.jpg", pois não vai funcionar, **precisa ser "imagememail.jpg" (tudo junto), assim funcionará.**
 
-<img src="./.attachments/image-61223a88-8bfe-4679-949f-3d946dd43e9e.png" width="250">  ...  <img src="./.attachments/image-7bdae762-8bb4-49a1-8cea-0a72ffb851a8.png" width="270">
+<img width="480" height="200" alt="image" src="https://github.com/user-attachments/assets/79430547-050f-4a2c-92ac-c2a3d6c0a693" />
 
 
 ## **Configurações Agendamento**
@@ -102,7 +102,7 @@ Configuração Assumir Agendamento:
 
 É possivel definir a quantidade de carros que será apresentado no mapa do cliente, quando ele for realizar uma solicitação.
 
-<img src="./.attachments/image-7fc4627e-1c43-46fd-a65e-2e77c08afe1a.png">
+<img width="795" height="131" alt="image" src="https://github.com/user-attachments/assets/577d404f-7aff-42ff-ba03-ab94b1500e96" />
 
 - **Quantidade de prestadores próximos:** O número informado nesse campo, representa a quantidade máxima de imagens de veículos que aparecerão próximos da origem da solicitação, caso haja essa quantidade de prestadores online. 
 Se o número de prestadores online nessa região e raio informado for menor do que o valor que consta nesse campo, o sistema mostrará o valor real de motoristas online.
@@ -114,7 +114,7 @@ Se o número de prestadores online nessa região e raio informado for menor do q
 2 - O app exibe apenas motoristas que não estão na blacklist do cliente;  
 3 - O app exibe apenas motoristas em dia, e com saldo acima do limite negativo permitido.  
 
-<img src="./.attachments/image-caa378f6-a53c-4415-992a-576bc051f1f1.png">
+<img width="795" height="106" alt="image" src="https://github.com/user-attachments/assets/ab574f0e-1023-49ea-8b45-d41c816cbe48" />
 
 - **Raio de prestadores Próximos:** O número informado nesse campo, representa o raio de distancia em KMs, baseado na origem da solicitação, que as imagens dos veículos serão apresentados no mapa do aplicativo do passageiro.
 (Novamente recomendamos não definir um valor muito alto nesse campo, para não gerar lentidão nos aparelhos dos passageiros ao consultar).
@@ -122,7 +122,7 @@ Se o número de prestadores online nessa região e raio informado for menor do q
 
 **Exemplo de como é apresentado no app do passageiro.**
 
-<img src="./.attachments/image-1bb8b54f-78b5-4b8e-9302-87b427faabb2.png" width="350">
+<img width="350" height="688" alt="image" src="https://github.com/user-attachments/assets/993c6735-1239-467e-a373-121fa6dae108" />
 
 
 ## **Parâmetros para aplicar a Taxa de Cancelamento**
@@ -183,7 +183,7 @@ Para mais detalhes verifique na wiki de "Avaliações" ([Veja mais orientações
 1- **Serviço Feminino:** Informa que o sistema possui serviço feminino para o aplicativo do prestador com gênero feminino ter a opção de atender somente serviços femininos ou não (ver documentação mais detalhada em [Serviço Feminino](/SERVIÇOS/Serviço-Feminino));
 - **Atenção:** Deixar essa opção **desmarcada**, NÃO afeta os serviços femininos (Ex.: Pink, Mulheres, etc). Somente não será apresentado na tela das prestadoras, a opção de atender "Apenas mulheres", conforme imagem abaixo.
 
-<img src="./.attachments/image-2ebf8207-7e39-4f61-a7f5-2c52c132702e.png" width="250">
+<img width="420" height="688" alt="image" src="https://github.com/user-attachments/assets/c12b6a14-50dd-4e0c-bed3-a0faf6d60be1" />
 
 
 2- **Valor Visível Andamento**: Com está flag ativa é possivel o prestador verificar o Valor Total da solicitação nos detalhes durante a corrida. Com esta flag ativa também irá aparecer quando prestador iniciar a solicitação logo acima do campo "finalizar viagem". Caso esteja desativado não irá aparecer o Valor Total nos detalhes da solicitação e nem na parte superior durante a viagem.
@@ -202,8 +202,10 @@ Para mais detalhes verifique na wiki de "Avaliações" ([Veja mais orientações
 
 7- **Exibe celular do cliente:** Durante uma chamada, através do detalhe da solicitação em andamento, permite ao motorista ter acesso ao número de telefone do passageiro (veja abaixo);
 
-<img src="./.attachments/image-d57f62a3-a56a-49b1-a214-691b666ffe9c.png" width="250">.... <img src="./.attachments/image-52bd4141-a373-4c29-bba6-183609be3dc8.png" width="250">  
+<img width="420" height="688" alt="image" src="https://github.com/user-attachments/assets/ca34944f-0bd5-4453-ae66-00818f1c5601" />....<img width="420" height="688" alt="image" src="https://github.com/user-attachments/assets/256278f2-070f-426f-97b1-de5216816745" />
 
+**Atenção:** Após a atualização 7.8 o prestador também poderá ter acesso ao número de telefone do passageiro ao assumir um agendamento (veja abaixo):
+<img width="439" height="688" alt="image" src="https://github.com/user-attachments/assets/9cf24623-f5d0-4dc4-8bf6-c957e4262971" />
 
 8- **Foto do cliente Obrigatória:** No aplicativo do cliente, durante o cadastro é obrigatório informar uma imagem para o perfil para completar o cadastro;
 
@@ -225,17 +227,17 @@ Se o passageiro marcar "Informar destino depois", não haverá destino informado
 
 - A opção **"Valor pré calculado"** fica em "Configurações > Serviços > Serviços por Região", dentro de cada serviço. Veja o tópico [Serviços por Região](/SERVIÇOS/Serviços-Por-Região).
 
-<img src="./.attachments/image-76565ecf-f959-49a3-a360-fdb56271a578.png" width="250">
+<img width="420" height="688" alt="image" src="https://github.com/user-attachments/assets/734964f7-a0c6-4d0a-a6bb-31dee1d44bf3" />
 
 13- **Exibir tipo serviço horizontal:** Exibe as categorias horizontalmente, criando uma scroll bar caso ultrapasse os limites da tela. Caso não esteja marcado, todas as categorias são exibidas de forma empilhadas na tela, com no máximo 3 serviços por linha;
 
 - **Exibir Tipo Serviço Horizontal: Marcado**
 
-<img src="./.attachments/image-6bd49ce5-3ce0-472a-8acc-0a11109c85de.png" width="250"> 
+<img width="420" height="688" alt="image" src="https://github.com/user-attachments/assets/d0dc1fd5-5e1f-40e5-acca-ca3ab89507ff" /> 
 
 - **Exibir Tipo Serviço Horizontal: Desmarcado**
 
-<img src="./.attachments/image-e674a0dc-1449-40ae-bec4-47a7da2b54ce.png" width="250">
+<img width="420" height="688" alt="image" src="https://github.com/user-attachments/assets/9a10bc48-dcb1-4d64-84ae-d6fc284b4a69" />
 
 14- **Exibe Chat**: Exibe botão de chat para prestador e cliente durante a solicitação;
 
@@ -250,7 +252,7 @@ Obs: Antes de ativar essa validação, verifique se o cadastro no serviço Markt
 
 - Tela com as opções de login Facebook e Google:
 
-<img src="./.attachments/image-0c7bc219-a57a-4413-b8d0-00be7f55b677.png" width="250">
+<img width="420" height="688" alt="image" src="https://github.com/user-attachments/assets/333f628f-505a-4ed7-8b99-c2e569d6a806" />
 
 19- **Utiliza Parcerias:** Marque esse campo para utilizar o menu de Parcerias nos APPs (cliente e prestador). Veja mais sobre o assunto na wiki referente a ["Parcerias"](https://github.com/devbasetecnologia/devmobility/wiki/Parcerias).  
 
