@@ -4,7 +4,7 @@
 Para liberar a função negocia em sua plataforma, antes de tudo é preciso ativar a função em cada serviço por região que deseja utilizar essa função, marcando a flag Permite Prestador Sugerir Valor, no Menu>Configurações>Serviços>Serviços Por Região.
 
 
-<img width="901" height="790" alt="image" src="https://github.com/user-attachments/assets/c21091b7-f477-425e-8e93-72a6ad673f11" />
+<img width="901" height="790" alt="image" src="https://github.com/user-attachments/assets/fc136d82-755d-4b4e-8ec6-a15575553c7d" />
 
 
 
