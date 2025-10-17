@@ -18,8 +18,8 @@ E também tem a opção para o prestador poder editar, clicando no ócone do lá
 Após o prestador enviar a sua oferta ela aparecerá na tela para o passageiro com uma ou mais ofertas dependendo da quantidade de oferta enviada pelos prestadores, por exemplo nas imagens abaixo:
 
 
-<img width="899" height="1599" alt="image" src="https://github.com/user-attachments/assets/1a3bc394-bc48-4d4e-9c9d-812cdafef608" />
-<img width="720" height="1280" alt="image" src="https://github.com/user-attachments/assets/8a94e950-b0f5-4183-9f2d-cbf3b0dea9ed" />
+<img width="400" height="800" alt="image" src="https://github.com/user-attachments/assets/1a3bc394-bc48-4d4e-9c9d-812cdafef608" />
+<img width="400" height="800" alt="image" src="https://github.com/user-attachments/assets/8a94e950-b0f5-4183-9f2d-cbf3b0dea9ed" />
 
 
 
