@@ -32,4 +32,13 @@ Após arrastar para cima e tocar no botão Solicitações Pendentes irá aparece
 
 
 
+**OBS 1:** Para a solicitação entrar na lista de Solicitações Pendentes, primeiro precisa estar habilitado a 
+Chamada a múltiplos prestadores, segundo ela precisa passar pelas três tentativas, por exemplo se seu sistema está configurado pra chamar 1 prestador na primeira tentativa, 3 na segunda tentativa e 5 na terceira tentativa, após essas três tentativas ele enviará para a lista de Solicitações Pendentes.
+
+**OBS 2:** As chamadas não irão aparecer para motoristas que estiverem esperando a resposta de alguma proposta enviadas pela Função Negocia.
+
+**OBS 3:** Ao ativar a Lista de Solicitações Pendentes os sistema irá ignorar a configuração de Tentativas Solicitação
+ configurada no menu>Configurações>Sistema, o sistema fará apenas 3 tentativas e caso nenhum prestador aceita nessas tentativas ai a solicitação será enviada para a Lista de Solicitações Pendentes. 
+
+
 
