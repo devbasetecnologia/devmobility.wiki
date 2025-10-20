@@ -97,8 +97,8 @@ Ao clicar no ícone correspondente a linha da "api" HERE, será necessário info
 
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/2d7b76d0-52f7-4a84-92d1-2ec055a82b38)
 
-- Além das 3 APIs pagas (HERE, Mapbox, e Google), está disponível também uma opção de Mapas Gratuito (o Devbase).   
-Esse mapa teve boa precisão nos nossos testes, o detalhe é apenas em relação ao tempo que é estimado. As APIs pagas são mais precisas, pois levam em consideração uma série de outros fatores (tempo, transito, obras, até acidentes na pista dependendo).  
+- Além das APIs pagas (HERE, Mapbox, TomTom e Google), está disponível também uma opção de Mapas Gratuito (o Devbase).   
+Esse mapa deve ser utilizado apenas como contingência, pois ele não é muito preciso e não calcula todas as variáveis que as APIs de mapas consideram. Além de não ser atualizado com frequência. As APIs pagas são mais precisas, pois levam em consideração uma série de outros fatores (tempo, transito, obras, até acidentes na pista dependendo).  
 Nessa opção gratuita, leva apenas um tempo médio de um ponto ao outro.  
 Não há opção de alteração de rota, ou melhora de tempo. Não temos como interferir nos resultados que esse mapa apresenta.  
 Se mesmo assim quiser testar fique a vontade, mas esteja ciente dessas orientações.  
