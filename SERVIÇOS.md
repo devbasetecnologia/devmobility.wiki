@@ -10,8 +10,8 @@ Nesta tela é possivel além de cadastrar novos tipos de serviços, também alte
 
 O caminho para acessar essa tela é: **Configurações > Serviços > Serviços**
 
-![image](https://user-images.githubusercontent.com/73498763/182933861-fcc5bca1-a9db-47e5-b6f6-a62e14bb4eba.png)
-![image](https://user-images.githubusercontent.com/73498763/182935105-d3fdb0db-61d1-4107-82e7-7ebc9c8b98d5.png)
+<img width="221" height="227" alt="image" src="https://github.com/user-attachments/assets/db619878-5d68-4dea-9d35-7d2bde299ba3" />
+<img width="1500" height="410" alt="image" src="https://github.com/user-attachments/assets/1a05a0e0-d445-492f-9a56-2edf52e9488c" />
 
 
 1- **ID**: Número identificador, gerado automaticamente pelo sistema.
@@ -31,8 +31,8 @@ O caminho para acessar essa tela é: **Configurações > Serviços > Serviços**
 
 8- **Mensagem**: Informe a mensagem referente ao serviço que deseja cadastrar. Pode ser uma explicação sobre o tipo de serviço (exemplo: "Carros completos" ou "Carros Básicos" ou "Serviço com menor custo", etc... ). Veja também "mensagem pop up" mais abaixo.
 
-<img src="./.attachments/image-2aabadf4-16e8-48a0-86c7-e727b38aa443.png" width="200">
-...
+<img width="360" height="263" alt="image" src="https://github.com/user-attachments/assets/d99ffa5f-1c20-4793-8fda-f9a22b51bdd6" />
+
 
 ## **Opçôes dos tipos de serviços**
 
@@ -61,7 +61,7 @@ O sistema permite configurar serviços (categorias) específicos para guincho. C
 Irá aparecer uma mensagem em cima dos ícones dos serviços disponíveis. 
 Quando o usuário clicar em cima do nome do serviço (X, nesse exemplo), será aberta uma janela PopUp com a mensagem que tiver cadastrada no parâmetro Mensagem.
 
-<img src="./.attachments/image-84a89d1d-c993-472a-9d08-66fb8033b1bd.png" width="250">
+<img width="354" height="743" alt="image" src="https://github.com/user-attachments/assets/ad30365a-870e-4f86-a813-51904a37f6c9" />
 
 
 17- **Gravar**: Após informar todos os campos (ou alterar os desejados), clique no botão "Gravar" para salvar o Serviço.
