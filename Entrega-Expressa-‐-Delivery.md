@@ -52,7 +52,7 @@ Para solicitar o serviço, basta acessar o Menu>Solicitações>Entregas>Nova Ent
 
 ### **Solicitando o serviço pelo app de passageiro/cliente.**
 
-Para solicitar a Entrega Expressa no app basta acessar o menu lateral Entrega>Nova Entrega, após isso selecionar o serviço de entrega que está como Entrega expressa, e depois basta informar o endereço para retirada e para entrega, após confirmar endereço e escolher a forma de pagamento e confirmar a solicitação o sistema já iniciará a chamada para os prestadores disponíveis.
+Para solicitar a Entrega Expressa no app basta acessar o menu lateral Entrega>Nova Entrega, após isso selecionar o serviço de entrega que está como Entrega expressa, e depois basta informar o endereço para retirada e para entrega, após confirmar endereço e escolher a forma de pagamento e confirmar a solicitação o sistema já iniciará a chamada para os prestadores disponíveis. Exemplos de como criar a solicitação pelo app nas imagens abaixo:
 
 <img width="700" height="600" alt="image" src="https://github.com/user-attachments/assets/b4d678f1-3784-41be-8e54-92a9dfa29bea" />
 
