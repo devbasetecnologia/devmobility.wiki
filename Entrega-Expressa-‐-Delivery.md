@@ -54,6 +54,9 @@ Para solicitar o serviço, basta acessar o Menu>Solicitações>Entregas>Nova Ent
 
 Para solicitar a Entrega Expressa no app basta acessar o menu lateral Entrega>Nova Entrega, após isso selecionar o serviço de entrega que está como Entrega expressa, e depois basta informar o endereço para retirada e para entrega, após confirmar endereço e escolher a forma de pagamento e confirmar a solicitação o sistema ja inciará a chamada para os prestadores disponíveis.
 
+<img width="359" height="638" alt="image" src="https://github.com/user-attachments/assets/259d246c-d311-4941-9ce3-9cd7c0e7fc1f" />
+<img width="355" height="631" alt="image" src="https://github.com/user-attachments/assets/ba7c8d2c-5519-4e45-af9d-83392e5e9651" />
+
 
 **OBS:** Lembrando que para o pagamento, ele precisa ser habilitado para entrega e definido se é pago na entrega ou coleta, no Menu>Financeiro>Tipo de Pagamento, por exemplo na imagem abaixo o tipo de pagamento Dinheiro está habilitado para entrega e definido para pagar na entrega. 
 
