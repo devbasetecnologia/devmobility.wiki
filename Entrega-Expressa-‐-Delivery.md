@@ -61,15 +61,16 @@ Para solicitar a Entrega Expressa no app basta acessar o menu lateral Entrega>No
 <img width="348" height="624" alt="image" src="https://github.com/user-attachments/assets/de5e27d7-4b1d-40aa-a833-ba8ec4742796" />
 
 
-Após a solicitação efetuada e algum prestador aceitar, é possível o passageiro/cliente acompanhar a solicitação pelo mapa no app, pode ser acomapnhada desde o aceite do prestador até a entrega.
+Após a solicitação efetuada e algum prestador aceitar, é possível o passageiro/cliente acompanhar a solicitação pelo mapa no app, pode ser acompanhada desde o aceite do prestador até a entrega.
 
 
 <img width="353" height="642" alt="image" src="https://github.com/user-attachments/assets/500cf29b-63f6-4088-8d0c-c13447388298" />
 <img width="355" height="644" alt="image" src="https://github.com/user-attachments/assets/08adc851-cc57-4c91-bc78-79190063a95b" />
 
 
-
-**OBS:** Lembrando que para o pagamento, ele precisa ser habilitado para entrega e definido se é pago na entrega ou coleta, no Menu>Financeiro>Tipo de Pagamento, por exemplo na imagem abaixo o tipo de pagamento Dinheiro está habilitado para entrega e definido para pagar na entrega. 
+**OBS 1:** Só é possível o passageiro/cliente acompanhar a solicitação criada pelo app, não é possível acompanhar as solicitação criada pelo Painel Web.
+ 
+**OBS 2:** Lembrando que para o pagamento, ele precisa ser habilitado para entrega e definido se é pago na entrega ou coleta, no Menu>Financeiro>Tipo de Pagamento, por exemplo na imagem abaixo o tipo de pagamento Dinheiro está habilitado para entrega e definido para pagar na entrega. 
 
 <img width="1200" height="328" alt="image" src="https://github.com/user-attachments/assets/5f2aa701-0f29-4cda-9db4-f13a20b07972" />
 
