@@ -42,6 +42,7 @@ Após estar habilitado nas configurações do sistema precisa ser criado o servi
 
 ### **Solicitando o serviço via Painel WEB.**  
 
-Para solicitar o serviço, basta acessar o Menu>Solicitações>Entregas>Nova Entrega Expressa, e seguir os mesmo passos utilizado para solicitações de entregas e viagens via Painel Web.
+Para solicitar o serviço, basta acessar o Menu>Solicitações>Entregas>Nova Entrega Expressa, e seguir os mesmo passos utilizado para solicitações de entregas e viagens via Painel Web, após todo o processo irá aparecer o botão **Criar Solicitação**.
 
-<img width="1200" height="551" alt="image" src="https://github.com/user-attachments/assets/aa5e78bd-d47c-4598-a7b5-71337ffe6b28" />
+<img width="1200" height="551" alt="image" src="https://github.com/user-attachments/assets/7dcc54f0-b218-4b90-afa4-778c43fea5e6" />
+
