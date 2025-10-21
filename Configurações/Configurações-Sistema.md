@@ -234,7 +234,8 @@ Se o passageiro marcar "Informar destino depois", não haverá destino informado
 
 - **Exibir Tipo Serviço Horizontal: Marcado**
 
-<img width="420" height="688" alt="image" src="https://github.com/user-attachments/assets/d0dc1fd5-5e1f-40e5-acca-ca3ab89507ff" /> 
+<img width="357" height="781" alt="image" src="https://github.com/user-attachments/assets/389c062b-07ac-4515-9087-4d3b656fcabd" />  
+
 
 - **Exibir Tipo Serviço Horizontal: Desmarcado**
 
