@@ -40,4 +40,8 @@ Após estar habilitado nas configurações do sistema precisa ser criado o servi
 9- Entrega Expressa: Marque essa opção para criar o tipo de serviço Entrega Expressa,
 
 
-### **Solicitando op serviço via Painel WEB.**  
+### **Solicitando o serviço via Painel WEB.**  
+
+Para solicitar o serviço, basta acessar o Menu>Solicitações>Entregas>Nova Entrega Expressa, e seguir os mesmo passos utilizado para solicitações de entregas e viagens via Painel Web.
+
+<img width="1200" height="551" alt="image" src="https://github.com/user-attachments/assets/aa5e78bd-d47c-4598-a7b5-71337ffe6b28" />
