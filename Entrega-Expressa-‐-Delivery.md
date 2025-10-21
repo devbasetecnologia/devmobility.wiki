@@ -56,6 +56,11 @@ Para solicitar a Entrega Expressa no app basta acessar o menu lateral Entrega>No
 
 <img width="700" height="600" alt="image" src="https://github.com/user-attachments/assets/b4d678f1-3784-41be-8e54-92a9dfa29bea" />
 
+<img width="360" height="638" alt="image" src="https://github.com/user-attachments/assets/55515489-fc7b-4d8d-8dc2-9dd0d6895a90" />
+
+<img width="348" height="624" alt="image" src="https://github.com/user-attachments/assets/de5e27d7-4b1d-40aa-a833-ba8ec4742796" />
+
+
 
 **OBS:** Lembrando que para o pagamento, ele precisa ser habilitado para entrega e definido se é pago na entrega ou coleta, no Menu>Financeiro>Tipo de Pagamento, por exemplo na imagem abaixo o tipo de pagamento Dinheiro está habilitado para entrega e definido para pagar na entrega. 
 
