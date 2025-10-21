@@ -5,7 +5,10 @@ Para utilizar o serviço de Entrega Expressam primeiro deve estar habilitado no 
 
 **OBS:** durante o período dessa entrega o cliente não poderá criar uma nova solicitação, seja de entrega ou de viagem, e para aparecer a opção de entrega no app do passageiro/cliente precisa estar habilitada a opção Utiliza Entrega no menu>Configurações>Sistema
 
-<img width="1744" height="763" alt="image" src="https://github.com/user-attachments/assets/fda9af67-87f7-4007-9dc0-7ec862637ec7" />
+
+
+<img width="1200" height="551" alt="image" src="https://github.com/user-attachments/assets/f42fe760-f62e-4023-affc-e6e5dd9c789c" />
+
 
 
 
