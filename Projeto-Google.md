@@ -1,5 +1,15 @@
 ### Orientações para criação de um Projeto Google, para utilização das APIs de mapas e demais funcionalidades necessárias para o funcionamento do sistema e plataforma.  
 
+Atenção:  
+Para a publicação dos aplicativos Android, é necessário que o proprietário do aplicativo crie o Projeto no Google Cloud.
+Esse projeto deve ser criado com o nome do seu aplicativo e, em seguida, você deverá adicionar nosso usuário para que possamos realizar as configurações e personalizações necessárias para a publicação.  
+
+📌Por gentileza, siga o passo a passo abaixo para criar o Projeto Google Cloud.📌  
+
+No mesmo material, também estão as instruções para criação da Conta de Faturamento, utilizada para o consumo do Google Maps — esta etapa pode ser concluída posteriormente.  
+
+**IMPORTANTE:** Caso trata-se de criação de um projeto "extra" para uma determinada Filial sua, o processo é o mesmo, porém o envio do convite para nosso email deve ser outro. Pergunte ao pessoal do suporte se necessário.   
+
 **Atenção: para seguir o passo a passo abaixo será necessário utilizar seu email "@gmail" (pode ser email pessoal ou criado para o aplicativo).**  
 
 Acesse o site abaixo com seu email Gmail para criar o Projeto da sua plataforma:  
