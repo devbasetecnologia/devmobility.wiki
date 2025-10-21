@@ -14,8 +14,9 @@ Para utilizar o serviço de Entrega Expressam primeiro deve estar habilitado no 
 
 
 
-Após estar habilitado nas configurações do sistema precisa ser criado o serviço do tipo Entrega Expressa, no menu>Configurações>Serviços>Serviços, basta selecionar o tipo de veiculo (Por exemplo Moto) para o serviço de Entrega Expressa, alterar o Status para Ativo e marcar a flag Entrega Expressa.
+Após estar habilitado nas configurações do sistema precisa ser criado o serviço do tipo Entrega Expressa, no menu>Configurações>Serviços>Serviços, assim como no exemplo da imagem abaixo:
 
+<img width="1200" height="517" alt="image" src="https://github.com/user-attachments/assets/c8988500-4d84-423b-97a7-5778c735f4b0" />
 
 
 
@@ -29,11 +30,14 @@ Após estar habilitado nas configurações do sistema precisa ser criado o servi
 
 5- Status: Informe o status que esse Serviço está na plataforma, Ativo ou Inativo. Caso queira desabilitar temporariamente um tipo de serviço, basta acessar o tipo de serviço e marcar como "Inativo", não sendo necessário apagá-lo.
 
-6- Ícone: Trata-se da imagem correspondente ao tipo de Serviço. Recomendamos sempre utilizar imagens pequenas, quadradas e "leves" para que não demore a ser apresentada na tela do cliente. Formato da imagem "PNG". Ex tamanho dos nossos ícones: 225x225 px. (pode criar até 300x300px e depois testar).
+6- Sequência: Defina a sequência que ele será apresentado na tela do app do solicitante (em números). Trata-se da ordem que os ícones de serviço aparecem no momento que o passageiro vai selecionar, "da esquerda para a direita". Por exemplo, você pode definir a sequência do mais solicitado para os menos.
 
-7- Mensagem: Informe a mensagem referente ao serviço que deseja cadastrar. Pode ser uma explicação sobre o tipo de serviço (exemplo: "Carros completos" ou "Entrega Rápida e Segura" ou "O melhor serviço de entrega", etc... ).
+7- Ícone: Trata-se da imagem correspondente ao tipo de Serviço. Recomendamos sempre utilizar imagens pequenas, quadradas e "leves" para que não demore a ser apresentada na tela do cliente. Formato da imagem "PNG". Ex tamanho dos nossos ícones: 225x225 px. (pode criar até 300x300px e depois testar).
 
-8- Entrega Expressa: Marque essa opção para criar o tipo de serviço Entrega Expressa,
+
+8- Mensagem: Informe a mensagem referente ao serviço que deseja cadastrar. Pode ser uma explicação sobre o tipo de serviço (exemplo: "Carros completos" ou "Entrega Rápida e Segura" ou "O melhor serviço de entrega", etc... ).
+
+9- Entrega Expressa: Marque essa opção para criar o tipo de serviço Entrega Expressa,
 
 
 
