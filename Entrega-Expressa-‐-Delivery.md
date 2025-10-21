@@ -24,20 +24,20 @@ Após estar habilitado nas configurações do sistema precisa ser criado o servi
 
 2- Data/Hora Cadastro: Data e hora do cadastro, gerado automaticamente pelo sistema. 
 
-3- Nome Serviço: Informe o nome do novo tipo de Serviço que deseja cadastrar.
+3- Nome Serviço: Informe o nome do novo tipo de Serviço que deseja cadastrar, Exemplo: "Entrega Expressa" ou "Entrega Rápida".
 
 4- Tipo de Veículo: Selecione nesse campo o tipo de veículo que será utilizado nesse serviço. O Tipo de veículo pode ser cadastrado em "Veículos>Tipo". 
 
-5- Status: Informe o status que esse Serviço está na plataforma, Ativo ou Inativo. Caso queira desabilitar temporariamente um tipo de serviço, basta acessar o tipo de serviço e marcar como "Inativo", não sendo necessário apagá-lo.
+5- Status: Informe o status que esse Serviço está na plataforma, Ativo ou Inativo. Caso queira desabilitar temporariamente o de serviço, basta acessar o tipo de serviço e marcar como "Inativo", não sendo necessário apagá-lo.
 
 6- Sequência: Defina a sequência que ele será apresentado na tela do app do solicitante (em números). Trata-se da ordem que os ícones de serviço aparecem no momento que o passageiro vai selecionar, "da esquerda para a direita". Por exemplo, você pode definir a sequência do mais solicitado para os menos.
 
 7- Ícone: Trata-se da imagem correspondente ao tipo de Serviço. Recomendamos sempre utilizar imagens pequenas, quadradas e "leves" para que não demore a ser apresentada na tela do cliente. Formato da imagem "PNG". Ex tamanho dos nossos ícones: 225x225 px. (pode criar até 300x300px e depois testar).
 
 
-8- Mensagem: Informe a mensagem referente ao serviço que deseja cadastrar. Pode ser uma explicação sobre o tipo de serviço (exemplo: "Carros completos" ou "Entrega Rápida e Segura" ou "O melhor serviço de entrega", etc... ).
+8- Mensagem: Informe a mensagem referente ao serviço que deseja cadastrar. Pode ser uma explicação sobre o tipo de serviço (exemplo: "Entrega Rápida e Segura" ou "O melhor serviço de entrega", etc... ).
 
-9- Entrega Expressa: Marque essa opção para criar o tipo de serviço Entrega Expressa,
+9- Entrega Expressa: Marque essa opção para criar o tipo de serviço Entrega Expressa.
 
 
 ### **Solicitando o serviço via Painel WEB.**  
