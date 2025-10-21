@@ -48,3 +48,6 @@ Para solicitar o serviço, basta acessar o Menu>Solicitações>Entregas>Nova Ent
 
 
 **OBS:** Caso não tenha prestadores com o serviço ativo e habilitado em seu cadastro e dentro do raio de atendimento o serviço não será exibido na área de  Serviços ao criar a solicitaçãom e o tipo de serviço Entrega Expressa, não permite agendamento.
+
+
+### **Solicitando o serviço pelo app de passageiro/cliente.**
