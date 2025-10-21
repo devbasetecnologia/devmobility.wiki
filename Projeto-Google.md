@@ -8,7 +8,7 @@ Esse projeto deve ser criado com o nome do seu aplicativo e, em seguida, você d
 
 No mesmo material, também estão as instruções para criação da Conta de Faturamento, utilizada para o consumo do Google Maps — esta etapa pode ser concluída posteriormente.  
 
-**IMPORTANTE:** Caso trata-se de criação de um projeto "extra" para uma determinada Filial sua, o processo é o mesmo, porém o envio do convite para nosso email deve ser outro. Pergunte ao pessoal do suporte se necessário.   
+**IMPORTANTE:** Caso esteja criando um projeto "extra" para uma determinada Filial sua, o processo é o mesmo, porém o envio do convite para nosso email deve ser outro. Pergunte ao pessoal do suporte se necessário.   
 
 **Atenção: para seguir o passo a passo abaixo será necessário utilizar seu email "@gmail" (pode ser email pessoal ou criado para o aplicativo).**  
 
