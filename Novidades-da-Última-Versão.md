@@ -18,10 +18,10 @@ Sugerimos sempre verificar se o app está atualizado no aparelho.
 - Função para permitir prestador iniciar a corrida quando ele for vinculado à corrida, independente do modo Assumir Agendamento; ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Configurações-Sistema#configurações-agendamento))  
 - Análise de rota para o perfil Admin Master do tipo EMPRESA;  
 - Tela de acompanhar viagens;  
-- Telas de viagens (acompanhar e agendadas), inserido caixa de seleção para selecionar e excluir e cancelar viagens em lote; ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Cancelamento-de-Viagens-em-Lote)  
+- Telas de viagens (acompanhar e agendadas), inserido caixa de seleção para selecionar e excluir e cancelar viagens em lote; ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Cancelamento-de-Viagens-em-Lote))  
 - Tela de solicitações, criado a opção duplicar espelho;  
 - Liberado o quadro "Histórico Do Status Da Solicitação" na tela de detalhe da solicitação para Admin Master do tipo EMPRESA;  
-- Campo para de inserir/selecionar o motivo do cancelamento da viagem por parte dos gestores da empresa;  
+- Campo para de inserir/selecionar o motivo do cancelamento da viagem por parte dos gestores da empresa;([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Motivos-de-Cancelamento))    
 - Tela de viagens agendadas, exibir o telefone do passageiro junto ao nome (configurável) quando o motorista assumir;  
 - Manter o prestador Agendamento ao duplicar solicitação;  
 - Cadastro inicial do motorista no APP, adicionado campo “POSSUI EAR” e “POSSUI CNPJ/MEI” para preenchimento do motorista e incluido esses campos na lista de prestadores no painel;  
