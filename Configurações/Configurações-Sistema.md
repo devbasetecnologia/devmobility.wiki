@@ -201,8 +201,9 @@ Para mais detalhes verifique na wiki de "Avaliações" ([Veja mais orientações
 6- **Exibe botão rota:** Exibe o botão redondo para abrir app de mapa ou janela para escolher entre eles (de acordo com config do aparelho);
 
 7- **Exibe celular do cliente:** Durante uma chamada, através do detalhe da solicitação em andamento, permite ao motorista ter acesso ao número de telefone do passageiro (veja abaixo);
+<img width="533" height="867" alt="image" src="https://github.com/user-attachments/assets/30d6e953-4675-4a18-885e-55884e8c2aee" />  
+<img width="525" height="833" alt="image" src="https://github.com/user-attachments/assets/4be602bd-245f-458f-918f-8c6bd00c9e92" />  
 
-<img width="420" height="688" alt="image" src="https://github.com/user-attachments/assets/ca34944f-0bd5-4453-ae66-00818f1c5601" />....<img width="420" height="688" alt="image" src="https://github.com/user-attachments/assets/256278f2-070f-426f-97b1-de5216816745" />
 
 **Atenção:** Após a atualização 7.8 o prestador também poderá ter acesso ao número de telefone do passageiro ao assumir um agendamento (veja abaixo):
 
