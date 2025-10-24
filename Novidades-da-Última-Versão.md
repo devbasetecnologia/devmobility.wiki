@@ -24,9 +24,9 @@ Sugerimos sempre verificar se o app está atualizado no aparelho.
 - Campo para de inserir/selecionar o motivo do cancelamento da viagem por parte dos gestores da empresa;([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Motivos-de-Cancelamento))    
 - Tela de viagens agendadas, exibir o telefone do passageiro junto ao nome (configurável) quando o motorista assumir; ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Configurações-Sistema#checks-diversos))    
 - Manter o prestador Agendamento ao duplicar solicitação;  
-- Cadastro inicial do motorista no APP, adicionado campo “POSSUI EAR” e “POSSUI CNPJ/MEI” para preenchimento do motorista e incluido esses campos na lista de prestadores no painel;  
-- Campo para Exibir idade (em anos) do veículo na lista de prestadores no painel;  
-- Não permitir iniciar/finalizar corrida com APP em status OFF-LINE;  
+- Cadastro inicial do motorista no APP, adicionado campo “POSSUI EAR” e “POSSUI CNPJ/MEI” para preenchimento do motorista e incluido esses campos na lista de prestadores no painel; ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Prestadores-‐-Listar))  
+- Campo para Exibir idade (em anos) do veículo na lista de prestadores no painel; ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Prestadores-‐-Listar))  
+- Não permitir iniciar/finalizar corrida com APP em status OFF-LINE; ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Configurações-Sistema#checks-diversos))  
 - Visualizador de documentos anexados dos motoristas sem precisar fazer download do arquivo;  
 - Visualizador de imagens na tela de serviços;  
 - Corrigido a configuração de Tolerância para iniciar viagem após agendamento;  
