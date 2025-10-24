@@ -13,12 +13,12 @@ Os apps precisam estar com a **versão 7.8.0 em diante**. Tanto passageiro, como
 Sugerimos sempre verificar se o app está atualizado no aparelho. 
 
 - Correções gerais e Melhorias de performance;  
-- Cadastro de vários administradores para cada empresa;  
-- Criação de administradores de empresas vinculados aos centros de custo;  
-- Função para permitir prestador iniciar a corrida quando ele for vinculado à corrida, independente do modo Assumir Agendamento;  
+- Cadastro de vários administradores para cada empresa; ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Administradores))  
+- Criação de administradores de empresas vinculados aos centros de custo;([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Administradores))  
+- Função para permitir prestador iniciar a corrida quando ele for vinculado à corrida, independente do modo Assumir Agendamento; ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Configurações-Sistema#configurações-agendamento))  
 - Análise de rota para o perfil Admin Master do tipo EMPRESA;  
 - Tela de acompanhar viagens;  
-- Telas de viagens (acompanhar e agendadas), inserido caixa de seleção para selecionar e excluir e cancelar viagens em lote;  
+- Telas de viagens (acompanhar e agendadas), inserido caixa de seleção para selecionar e excluir e cancelar viagens em lote; ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Cancelamento-de-Viagens-em-Lote)  
 - Tela de solicitações, criado a opção duplicar espelho;  
 - Liberado o quadro "Histórico Do Status Da Solicitação" na tela de detalhe da solicitação para Admin Master do tipo EMPRESA;  
 - Campo para de inserir/selecionar o motivo do cancelamento da viagem por parte dos gestores da empresa;  
