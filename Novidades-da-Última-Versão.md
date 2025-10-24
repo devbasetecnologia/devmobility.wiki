@@ -7,6 +7,16 @@
 - [**-Versão 7.1.***](#-versão-71)
 - [**-Versão 7.0.***](#-versão-70)
 
+# **-Versão 7.8.***  
+**Atenção:**  
+**Algumas funções abaixo apenas funcionarão após os apps estarem atualizados com a última versão na loja.**    
+Os apps precisam estar com a **versão 7.8.0 em diante**. Tanto passageiro, como também prestador.  
+PREVISÃO DE ATUALIZAÇÃO DOS APPS SOMENTE APÓS DIA 27/10/25, POR GENTILEZA AGUARDEM.  
+Sugerimos sempre verificar se o app está atualizado no aparelho. 
+
+
+
+
 
 # **-Versão 7.7.***  
 **Atenção:**  
