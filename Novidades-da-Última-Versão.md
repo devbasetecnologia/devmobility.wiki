@@ -11,7 +11,7 @@
 **Atenção:**  
 **Algumas funções abaixo apenas funcionarão após os apps estarem atualizados com a última versão na loja.**    
 Os apps precisam estar com a **versão 7.8.0 em diante**. Tanto passageiro, como também prestador.  
-PREVISÃO DE ATUALIZAÇÃO DOS APPS SOMENTE APÓS DIA 27/10/25, POR GENTILEZA AGUARDEM.  
+**PREVISÃO DE ATUALIZAÇÃO DOS APPS SOMENTE APÓS DIA 27/10/25, POR GENTILEZA AGUARDEM.**  
 Sugerimos sempre verificar se o app está atualizado no aparelho. 
 
 
