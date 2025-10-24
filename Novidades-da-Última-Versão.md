@@ -32,9 +32,9 @@ Sugerimos sempre verificar se o app está atualizado no aparelho.
 - Corrigido a configuração de Tolerância para iniciar viagem após agendamento;  
 - Relatório > Geração Excel > Rel 7 - Incluido Filtro por região;  
 - Sinalização no menu “Relacionamentos” a quantidade de novas ocorrências e SACs para facilitar admin;  
-- Incluido um campo para informar o número de corridas que tem que ser feitas para que o prêmio da indicação seja "PAGO";  
-- Tela de lista de gorjeta, com tela de detalhe onde é possível estornar (como na tela de acerto);  
-- Quadro de gorjeta dentro da tela de detalhe da solicitação;  
+- Incluido um campo para informar o número de corridas que tem que ser feitas para que o prêmio da indicação seja "PAGO"; ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Indicação))    
+- Tela de lista de gorjeta, com tela de detalhe onde é possível estornar (como na tela de acerto); ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Financeiro-Pagamentos-Gorjetas))  
+- Quadro de gorjeta dentro da tela de detalhe da solicitação; ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Financeiro-Pagamentos-Gorjetas))  
 - Tela para listar todas as transações de gateway, com origem do pagamento, tipo de pagamento (pix, cartão) e link para cliente, prestador, solicitação, recarga;  
 - Nova função "Negocia";   
 - Criado um tipo de solicitação específica para entregas delivery;   
