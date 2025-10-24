@@ -27,8 +27,8 @@ Sugerimos sempre verificar se o app está atualizado no aparelho.
 - Cadastro inicial do motorista no APP, adicionado campo “POSSUI EAR” e “POSSUI CNPJ/MEI” para preenchimento do motorista e incluido esses campos na lista de prestadores no painel; ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Prestadores-‐-Listar))  
 - Campo para Exibir idade (em anos) do veículo na lista de prestadores no painel; ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Prestadores-‐-Listar))  
 - Não permitir iniciar/finalizar corrida com APP em status OFF-LINE; ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Configurações-Sistema#checks-diversos))  
-- Visualizador de documentos anexados dos motoristas sem precisar fazer download do arquivo;  
-- Visualizador de imagens na tela de serviços;  
+- Visualizador de documentos anexados dos motoristas sem precisar fazer download do arquivo; ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Prestadores-‐-Listar))  
+- Visualizador de imagens na tela de serviços; ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/SERVIÇOS))    
 - Corrigido a configuração de Tolerância para iniciar viagem após agendamento;  
 - Relatório > Geração Excel > Rel 7 - Incluido Filtro por região;  
 - Sinalização no menu “Relacionamentos” a quantidade de novas ocorrências e SACs para facilitar admin;  
