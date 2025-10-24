@@ -35,13 +35,13 @@ Sugerimos sempre verificar se o app está atualizado no aparelho.
 - Incluido um campo para informar o número de corridas que tem que ser feitas para que o prêmio da indicação seja "PAGO"; ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Indicação))    
 - Tela de lista de gorjeta, com tela de detalhe onde é possível estornar (como na tela de acerto); ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Financeiro-Pagamentos-Gorjetas))  
 - Quadro de gorjeta dentro da tela de detalhe da solicitação; ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Financeiro-Pagamentos-Gorjetas))  
-- Tela para listar todas as transações de gateway, com origem do pagamento, tipo de pagamento (pix, cartão) e link para cliente, prestador, solicitação, recarga;  
-- Nova função "Negocia";   
-- Criado um tipo de solicitação específica para entregas delivery;   
+- Tela para listar todas as transações de gateway, com origem do pagamento, tipo de pagamento (pix, cartão) e link para cliente, prestador, solicitação, recarga; ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Financeiro-Transações-Gateway))  
+- Nova função "Negocia"; ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Funcao-Negocia))  
+- Criado um tipo de solicitação específica para entregas delivery; ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Entrega-Expressa-‐-Delivery))   
 - Ajustes na funcionalidade de entrega atual;  
-- Função para permitir vincular Centro de Custos no Cadastro do Cliente;  
-- Listagem de solicitações pendentes;  
-- Criado botão para solicitação de saque imediato;  
+- Função para permitir vincular Centro de Custos no Cadastro do Cliente; ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Clientes-Vincular-Centro-de-Custo))  
+- Listagem de solicitações pendentes; ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Solicita%C3%A7%C3%B5es-Pendentes))  
+- Criado botão para solicitação de saque imediato; ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Filiais-e-Regi%C3%B5es#op%C3%A7%C3%B5es-relacionadas-ao-saque))  
 - Integração IZA - Seguro para motos ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/IZA-Seguros))  
 
 
