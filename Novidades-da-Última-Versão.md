@@ -14,8 +14,37 @@
 Os apps precisam estar com a **versão 7.8.0 em diante**. Tanto passageiro, como também prestador.  
 Sugerimos sempre verificar se o app está atualizado no aparelho. 
 
-
-
+- Correções gerais e Melhorias de performance;  
+- Cadastro de vários administradores para cada empresa;  
+- Criação de administradores de empresas vinculados aos centros de custo;  
+- Função para permitir prestador iniciar a corrida quando ele for vinculado à corrida, independente do modo Assumir Agendamento;  
+- Análise de rota para o perfil Admin Master do tipo EMPRESA;  
+- Tela de acompanhar viagens;  
+- Telas de viagens (acompanhar e agendadas), inserido caixa de seleção para selecionar e excluir e cancelar viagens em lote;  
+- Tela de solicitações, criado a opção duplicar espelho;  
+- Liberado o quadro "Histórico Do Status Da Solicitação" na tela de detalhe da solicitação para Admin Master do tipo EMPRESA;  
+- Campo para de inserir/selecionar o motivo do cancelamento da viagem por parte dos gestores da empresa;  
+- Tela de viagens agendadas, exibir o telefone do passageiro junto ao nome (configurável) quando o motorista assumir;  
+- Manter o prestador Agendamento ao duplicar solicitação;  
+- Cadastro inicial do motorista no APP, adicionado campo “POSSUI EAR” e “POSSUI CNPJ/MEI” para preenchimento do motorista e incluido esses campos na lista de prestadores no painel;  
+- Campo para Exibir idade (em anos) do veículo na lista de prestadores no painel;  
+- Não permitir iniciar/finalizar corrida com APP em status OFF-LINE;  
+- Visualizador de documentos anexados dos motoristas sem precisar fazer download do arquivo;  
+- Visualizador de imagens na tela de serviços;  
+- Corrigido a configuração de Tolerância para iniciar viagem após agendamento;  
+- Relatório > Geração Excel > Rel 7 - Incluido Filtro por região;  
+- Sinalização no menu “Relacionamentos” a quantidade de novas ocorrências e SACs para facilitar admin;  
+- Incluido um campo para informar o número de corridas que tem que ser feitas para que o prêmio da indicação seja "PAGO";  
+- Tela de lista de gorjeta, com tela de detalhe onde é possível estornar (como na tela de acerto);  
+- Quadro de gorjeta dentro da tela de detalhe da solicitação;  
+- Tela para listar todas as transações de gateway, com origem do pagamento, tipo de pagamento (pix, cartão) e link para cliente, prestador, solicitação, recarga;  
+- Nova função "Negocia";   
+- Criado um tipo de solicitação específica para entregas delivery;   
+- Ajustes na funcionalidade de entrega atual;  
+- Função para permitir vincular Centro de Custos no Cadastro do Cliente;  
+- Listagem de solicitações pendentes;  
+- Criado botão para solicitação de saque imediato;  
+- Integração IZA - Seguro para motos ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/IZA-Seguros))  
 
 
 # **-Versão 7.7.***  
@@ -54,8 +83,6 @@ Sugerimos verificar se já estão disponíveis na loja antes de utilizar essa no
 
 **Atenção:**  
 **Algumas funções abaixo apenas funcionarão após os apps estarem atualizados com a última versão na loja.**    
-Os apps precisam estar com a **versão 7.4.13 em diante**. Tanto passageiro, como também prestador.   
-Sugerimos verificar se já estão disponíveis na loja antes de configurar/utilizar essas novas funções.     
 
 ### **Novidades nesta versão - App prestador, App cliente e Painel Web:**  
 
