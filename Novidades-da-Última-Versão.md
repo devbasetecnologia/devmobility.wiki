@@ -19,10 +19,8 @@ Sugerimos sempre verificar se o app está atualizado no aparelho.
 
 
 # **-Versão 7.7.***  
-**Atenção:**  
-**Algumas funções abaixo apenas funcionarão após os apps estarem atualizados com a última versão na loja.**    
-Os apps precisam estar com a **versão 7.7.0 em diante**. Tanto passageiro, como também prestador.   
-Sugerimos sempre verificar se o app está atualizado no aparelho. 
+
+**Algumas funções abaixo apenas funcionarão com os apps atualizados com a última versão na loja.**    
 
 - Correções gerais e Melhorias de performance;  
 - Criado uma "trava" para criação de solicitações que foram simuladas antes da entrada de Tarifa 2 (noturna) e criadas após horário das tarifas.   
