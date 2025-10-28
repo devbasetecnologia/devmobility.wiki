@@ -43,8 +43,7 @@ O passageiro tem um tempo para aceitar as ofertas dos prestadores, esse tempo é
 
 <img width="1081" height="550" alt="image" src="https://github.com/user-attachments/assets/70f5eee6-e48b-4e9f-87ca-54e1cc00ecc6" />
 
-
-
+**OBS 4:** Na função negocia, quando o prestador sugere um valor e o passageiro aceita, após a viagem iniciada o pasageiro não pode alterar a rota/trajeto para um outro endereço, e nessa função o sistema, não recalcula caso tenha um tempo ou distância maior que o estimado incialmente, sendo acrescentado apenas cobrança de tempo em espera.
 
 
 
