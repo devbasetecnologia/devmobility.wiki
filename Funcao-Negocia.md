@@ -8,7 +8,7 @@ Para liberar a função negocia em sua plataforma, antes de tudo é preciso ativ
 
 
 
-<img width="1081" height="350" alt="ShareX_smSJUa7bqt" src="https://github.com/user-attachments/assets/47076527-06df-48d5-b3d5-f9abbf564df8" />
+<img width="1081" height="450" alt="ShareX_smSJUa7bqt" src="https://github.com/user-attachments/assets/47076527-06df-48d5-b3d5-f9abbf564df8" />
 
 
 
