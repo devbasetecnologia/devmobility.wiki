@@ -63,3 +63,4 @@ Após criar a solicitação, o TAXÍMETRO irá ser apresentado assim que for INI
 
 ![image](https://github.com/user-attachments/assets/26fbff60-708a-498a-9fa4-16fdc6f1d640)
 
+**OBS:** Atenção a opção calcular espera/colocar a corrida em espera, não funciona quando é utilizado o taxímetro virtual.
