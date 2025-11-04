@@ -58,6 +58,19 @@ Cada alteração gera uma linha de histórico. Após acessar esse menu, você vi
 Exemplo de visualização de um histórico:  
 
 ![image](https://user-images.githubusercontent.com/73498763/236849865-529ca91c-5d65-44e5-9ede-6f093a6c5468.png)
+  
+## Como visualizar os termos direto pelo navegador Web
 
+Além dos APPs, também é possível visualizar os termos e políticas diretamente através do navegador de internet. Basta utilizar os links de exemplo abaixo, apenas alterando a parte "[NOME-DA-PLATAFORMA]" pelo nome da sua plataforma (mesmo nome que utiliza no painel admin).  
+  
+- Cliente:  
+https://paineladmin1.azurewebsites.net/[NOME-DA-PLATAFORMA]/politicadeprivacidadecliente  
+https://paineladmin1.azurewebsites.net/[NOME-DA-PLATAFORMA]/termosdeusocliente  
+  
+- Prestador:  
+https://paineladmin1.azurewebsites.net/[NOME-DA-PLATAFORMA]/politicadeprivacidadeprestador  
+https://paineladmin1.azurewebsites.net/[NOME-DA-PLATAFORMA]/termosdeusoprestador  
+
+.  
   
 
