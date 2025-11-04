@@ -1,3 +1,8 @@
+- [Alterando os Termos](#Conteúdo)  
+- [Após realizar alteração](#Conteúdo)  
+- [HISTÓRICO DE ALTERAÇÕES](#Conteúdo)  
+- [Visualizar os termos pelo navegador](#Conteúdo)  
+  
 ### Termos de uso e Políticas de Privacidade  
 
 Ambos os APPs (cliente e prestador) possuem os "Termos de uso" e "Política de privacidade", que o usuário ao se cadastrar precisa aceitar para conseguir finalizar seu cadastro e assim usar os APPs.  
