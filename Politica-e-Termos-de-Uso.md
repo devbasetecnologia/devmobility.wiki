@@ -1,4 +1,4 @@
-- [Alterando os Termos](#Conteúdo)  
+- [Alterando os Termos](#alterando-os-termos-e-políticas)  
 - [Após realizar alteração](#Conteúdo)  
 - [HISTÓRICO DE ALTERAÇÕES](#Conteúdo)  
 - [Visualizar os termos pelo navegador](#Conteúdo)  
