@@ -39,7 +39,7 @@ Obs: Para um envio de e-mails massivo indicamos a contratação da plataforma tr
 
 5- **Timeout Aceite Solicitação:** Tempo (em segundos) em que a solicitação aguarda uma resposta (se aceita ou rejeita) do prestador. Depois deste período, a solicitação é enviada para outro. OBS: NUNCA DEIXE ESTE CAMPO COM VALOR ABAIXO DE 15 SEGUNDOS;
 
-6- **TimeOut Aceite Proposta:** Tempo (em segundos) em que o Cliente/Motorista precisam Aceitar/Recusar/Aguardar a proposta de negociação. Depois desse período, a proposta é recusada e enviada para outro motorista.
+6- **TimeOut Aceite Proposta:** Tempo (em segundos) em que o Cliente precisa Aceitar ou Recusar a proposta de negociação e os Motoristas precisam aguardar após enviar sua proposta. Depois desse período sem ter a proposta aceita do motorista, é recusada e enviada para outro motorista.
  
 7- **Tempo Serviço WebJob:** Tempo (em segundos) em que o servidor verifica as solicitações existentes e as envia para os prestadores. OBS: NUNCA DEIXE ESTE CAMPO COM VALOR ABAIXO DE 10 SEGUNDOS;
 
