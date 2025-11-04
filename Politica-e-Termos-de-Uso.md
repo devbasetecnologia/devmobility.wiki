@@ -1,6 +1,6 @@
 - [Alterando os Termos](#alterando-os-termos-e-políticas)  
 - [Após realizar alteração](#após-realizar-alguma-alteração)  
-- [HISTÓRICO DE ALTERAÇÕES](#Conteúdo)  
+- [Histórico de alterações](#histórico-de-alterações)  
 - [Visualizar os termos pelo navegador](#Conteúdo)  
   
 ### Termos de uso e Políticas de Privacidade  
