@@ -1,5 +1,5 @@
 - [Alterando os Termos](#alterando-os-termos-e-políticas)  
-- [Após realizar alteração](#Conteúdo)  
+- [Após realizar alteração](#após-realizar-alguma-alteração)  
 - [HISTÓRICO DE ALTERAÇÕES](#Conteúdo)  
 - [Visualizar os termos pelo navegador](#Conteúdo)  
   
