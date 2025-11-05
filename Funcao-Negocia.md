@@ -45,7 +45,7 @@ Caso o prestador tenha enviado uma proposta, precisa aguardar esse tempo para re
 
 - **OBS 1:** Sugerirmos também o tempo de aceite para o prestador (Timeout Aceite Solicitação) no menu>Configurações>Sistema, não estar muito baixo, para ter tempo hábil no caso do prestador, tentar sugerir um valor de forma manual utilizando a quarta opção onde ele editar o valor de sugestão.
 
-- **OBS 2:** Atenção Corridas criadas através do Painel Web, **NÃO SE APLICA A FUNÇÃO NEGOCIA**.
+- **OBS 2:** Atenção Corridas criadas através do Painel Web, **NÃO SE APLICA A FUNÇÃO NEGOCIA** ou seja não é possível criar solicitações via Painel Web nos serviço que estiverem com a opção negocia ativa.
 
 - **OBS 3:** No menu: "Financeiro > Tipo de Pagamento", precisa estar habilitado a opção Permite Prestador Sugerir Valor, para os tipos de pagamentos em que serão permitidos o prestador sugerir o valor nas solicitações.  
 **Essa função não é permitida ser ativada no tipo de pagamento PIX ID 40 , devido ser pagamento instantâneo.**
