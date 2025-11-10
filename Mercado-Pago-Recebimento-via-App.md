@@ -24,7 +24,7 @@ Você pode verificar a taxa diretamente no site da Mercado Pago, ou com a equipe
 R: Através do link:  
 https://www.mercadopago.com.br/  
 - Opção: **"Abrir conta grátis"**  
-- Tipo de conta: **"CHECKOUT TRANSPARENTE"**
+- Tipo de Conta/Integração: **"CHECKOUT TRANSPARENTE"**
 
 **ATENÇÃO:** 
 - O tipo de conta necessária para a integração (CHECKOUT TRANSPARENTE) deve ser verificado diretamente no site deles, no momento que estiver informando os dados que eles solicitarem.  
@@ -33,15 +33,15 @@ Para configurar a conta como "CHECKOUT TRANSPARENTE" caso não apresente no mome
 
 <img width="224" height="228" alt="image" src="https://github.com/user-attachments/assets/415ec7fc-af5c-4900-b480-a595277e3bce" />
 
-<img width="1000" height="580" alt="image" src="https://github.com/user-attachments/assets/4672e8b8-f198-47b5-89d3-87c3f8fee2a0" />
+<img width="500" height="580" alt="image" src="https://github.com/user-attachments/assets/4672e8b8-f198-47b5-89d3-87c3f8fee2a0" />
 
-<img width="886" height="363" alt="image" src="https://github.com/user-attachments/assets/115e5164-054c-4a55-8d35-06e4b6c9663a" />
+<img width="500" height="363" alt="image" src="https://github.com/user-attachments/assets/115e5164-054c-4a55-8d35-06e4b6c9663a" />
 
-<img width="1023" height="308" alt="image" src="https://github.com/user-attachments/assets/ebc382e6-bf19-4ece-8a6d-dafaec0f1ff8" />
+<img width="500" height="308" alt="image" src="https://github.com/user-attachments/assets/ebc382e6-bf19-4ece-8a6d-dafaec0f1ff8" />
 
-<img width="986" height="541" alt="image" src="https://github.com/user-attachments/assets/2e7d033f-7afe-4b40-aadd-bdb0d5c4e291" />
+<img width="500" height="541" alt="image" src="https://github.com/user-attachments/assets/2e7d033f-7afe-4b40-aadd-bdb0d5c4e291" />
 
-<img width="921" height="456" alt="image" src="https://github.com/user-attachments/assets/0f4a9609-1654-4838-a1f1-b928e41b4efb" />
+<img width="500" height="456" alt="image" src="https://github.com/user-attachments/assets/0f4a9609-1654-4838-a1f1-b928e41b4efb" />
 
 <img width="867" height="416" alt="image" src="https://github.com/user-attachments/assets/d1afb329-abab-46f6-a574-8a0badb225fc" />
 
