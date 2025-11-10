@@ -45,8 +45,10 @@ Para configurar a conta como "CHECKOUT TRANSPARENTE" caso não apresente no mome
 
 <img width="867" height="416" alt="image" src="https://github.com/user-attachments/assets/d1afb329-abab-46f6-a574-8a0badb225fc" />
 
+
 - Caso tenha alguma dúvida, é possível contactar a equipe do Mercado Pago pelo Whatsapp. Provavelmente eles conseguirão auxiliar.  
 Abaixo tem um print de como conversar com eles:  
+
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/59ec0173-88b6-4458-b145-f09a4047a454)  
    
 
