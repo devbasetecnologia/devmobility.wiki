@@ -23,8 +23,11 @@ Você pode verificar a taxa diretamente no site da Mercado Pago, ou com a equipe
 ## **Como faço para criar uma conta no Mercado Pago?**
 R: Através do link:  
 https://www.mercadopago.com.br/  
-- Opção: **"Abrir conta grátis"**  
+- Opção: **"Conta Negocio > CheckOut para conta Virtual"**  
 - Tipo de Conta/Integração: **"CHECKOUT TRANSPARENTE"**
+
+<img width="885" height="552" alt="image" src="https://github.com/user-attachments/assets/b57fa5fd-7d76-4feb-9bf9-a49d07aeccb9" />
+
 
 **ATENÇÃO:** 
 - O tipo de conta necessária para a integração (CHECKOUT TRANSPARENTE) deve ser verificado diretamente no site deles, no momento que estiver informando os dados que eles solicitarem.  
