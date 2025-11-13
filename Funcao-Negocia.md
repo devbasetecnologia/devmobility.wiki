@@ -1,7 +1,7 @@
 - [**Ativação da função Negociar**](#Ativação-da-função-Negociar)
 - [**Funcionamento Negociar**](#Funcionamento-negociar)  
 
-**Atenção: a função negocia, não funciona para corridas feitas pela plataforma Web e nem para corridas via "Totem" (caso sua plataforma utilize). 
+**Atenção: a função negocia, não funciona para corridas feitas pela plataforma Web e nem para corridas via "Totem" (caso sua plataforma utilize).  
 Somente está disponível para solicitações feitas via APP do cliente/passageiro.**  
 
 # **Ativação da função Negociar**
