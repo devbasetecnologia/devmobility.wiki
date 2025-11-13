@@ -32,7 +32,8 @@ Após arrastar para cima e tocar no botão Solicitações Pendentes irá aparece
 
 
 
-**Observações Importantes** 
+## **Observações Importantes** 
+
 - Para a solicitação entrar na lista de Solicitações Pendentes, primeiro precisa estar habilitado a 
 Chamada a múltiplos prestadores, segundo ela precisa passar pelas três tentativas, por exemplo se seu sistema está configurado pra chamar 1 prestador na primeira tentativa, 3 na segunda tentativa e 5 na terceira tentativa, após essas três tentativas ele enviará para a lista de Solicitações Pendentes.
 
