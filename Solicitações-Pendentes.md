@@ -1,5 +1,6 @@
 
-- [**Exibição no app do prestador***](Solicitações-Pendentes#exibição-no-app-do-prestador)  
+- [**Exibição no app do prestador**](Solicitações-Pendentes#exibição-no-app-do-prestador)  
+- [**Observações Importantes**](#observações-importantes)  
 
 
 ## Solicitações Pendentes **Ativação**
