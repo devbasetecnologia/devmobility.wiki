@@ -1,3 +1,6 @@
+
+Solicitações-Pendentes#exibição-no-app-do-prestador
+
 ## Solicitações Pendentes **Ativação**
 
 Para que os prestadores possam utilizar a lista de solicitações pendetes, ela precisa ser habilitada no Menu>Configurações>Sistema e marcar a flag Utiliza Lista de Solicitações Pendentes, no campo Chamada a múltiplos prestadores. Exemplo na imagem abaixo:
