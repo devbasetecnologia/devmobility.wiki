@@ -4,7 +4,7 @@ No menu 'Configurações > APIs/Integrações > SMS API' é possível realizar a
 
 <img width="2250" height="250" alt="image" src="https://github.com/user-attachments/assets/97c1049b-62ad-427d-97ae-53b5f1cff1c8" />
 
-1-Nome: Nome da provedora. (Não alterar)
+1- Nome: Nome da provedora.
 
 2- Web Services User: Login fornecido pela provedora.
 
@@ -18,7 +18,7 @@ No menu 'Configurações > APIs/Integrações > SMS API' é possível realizar a
 
 7- Service ID: Manter o campo sempre em branco, a menos que realmente seja informado pela provedora.  
 
-8- Testar Configurações de Envio de SMS: Função para testar o envio de SMS utilizando um número próprio    
+8- Testar Configurações de Envio de SMS: Função para testar o envio de SMS utilizando um número próprio.      
 
 <img width="996" height="194" alt="image" src="https://github.com/user-attachments/assets/f5071cbd-cb83-4a4a-b7f7-b67cc5858ac2" />
   
