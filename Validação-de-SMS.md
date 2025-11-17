@@ -2,7 +2,7 @@ Dentro do sistema é possível realizar a validação de SMS, sendo necessário 
 
 No menu 'Configurações > APIs/Integrações > SMS API' é possível realizar a configuração da conta criada na MARKTEL.
 
-<img width="500" height="498" alt="image" src="https://github.com/user-attachments/assets/97c1049b-62ad-427d-97ae-53b5f1cff1c8" />
+<img width="2250" height="250" alt="image" src="https://github.com/user-attachments/assets/97c1049b-62ad-427d-97ae-53b5f1cff1c8" />
 
 1 - **Nome**: Referente ao nome da provedora (**NÃO ALTERAR**)
 
