@@ -18,4 +18,13 @@ No menu 'Configurações > APIs/Integrações > SMS API' é possível realizar a
 
 7- Service ID: Manter o campo sempre em branco, a menos que realmente seja informado pela provedora.  
 
-8- Testar Configurações de Envio de SMS: Função para testar o envio de SMS utilizando um número próprio  
+8- Testar Configurações de Envio de SMS: Função para testar o envio de SMS utilizando um número próprio    
+
+<img width="996" height="194" alt="image" src="https://github.com/user-attachments/assets/f5071cbd-cb83-4a4a-b7f7-b67cc5858ac2" />
+  
+Após configurar os campos fornecidos pela provedora, será possível utilizar os botões (veja imagem acima) conforme necessário.  
+
+1- Consultar: Trata-se do botão para realizar a consulta do saldo disponível diretamente na provedora contratada (desde que o tipo de conta e a provedora forneçam essa informação). Caso a empresa não disponibilize essa informação de forma automática ao consultar, é possível digitar manualmente apenas editando o campo através do botão "Editar".  
+
+2- Editar: Botão responsável para editar as informações referente a conta contratada.  
+
