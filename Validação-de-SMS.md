@@ -18,4 +18,4 @@ No menu 'Configurações > APIs/Integrações > SMS API' é possível realizar a
 
 7- Service ID: Manter o campo sempre em branco, a menos que realmente seja informado pela provedora.  
 
-Testar Configurações de Envio de SMS: Função para testar o envio de SMS utilizando um número próprio
+8- Testar Configurações de Envio de SMS: Função para testar o envio de SMS utilizando um número próprio  
