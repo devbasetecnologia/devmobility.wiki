@@ -4,18 +4,18 @@ No menu 'Configurações > APIs/Integrações > SMS API' é possível realizar a
 
 <img width="2250" height="250" alt="image" src="https://github.com/user-attachments/assets/97c1049b-62ad-427d-97ae-53b5f1cff1c8" />
 
-1 - **Nome**: Referente ao nome da provedora (**NÃO ALTERAR**)
+1- Nome: Nome da provedora. (Não alterar)
 
-2 - **Web Services User**: Login informado pela provedora.
+2- Web Services User: Login fornecido pela provedora.
 
-3 - **Web Services Senha**: Senha informado pela provedora.
+3- Web Services Senha: Senha fornecida pela provedora.
 
-4 - **Web Services Token**: Token informado pela provedora.
+4- Web Services Token: Token de autenticação fornecido pela provedora.
 
-5 - **Custo Por SMS**: Local para informar o custo por cada envio de SMS (**DEIXAR SEMPRE DEFINIDO COMO 0,00**)
+5- Custo por SMS: Valor do custo por envio de SMS. Esse campo trata-se do valor que é cobrado pela provedora, para que o adm da plataforma faço o controle do saldo. A cada consulta realizada pelos APPs, o valor desse campo será descontado do campo "saldo", até atingir o valor "zero". (Sugerimos manter o valor "0,00" caso não queira atualizar o campo saldo sempre que necessário)  
 
-6 - **Saldo**: Saldo referente ao que possui na provedora, necessário informar valor maior que 0,00.
+6- Saldo: Saldo disponível na provedora. É necessário informar um valor maior que 0,00. Sempre que uma validação (consulta) é realizado na provedora (seja por cadastro de cliente ou prestador via APP), o valor definido no campo "Custo" é descontado desse campo. Se o valor desse campo chegar a zero, as próximas consultas não serão realizadas, até que o valor seja novamente inserido, ou consultado pelo botão (desde que a empresa contratada forneça essa funcionalidade). (Por esse motivo, conforme explicado no campo acima, sugerimos deixar o valor do campo de custo como zero, para não diminuir o saldo)  
 
-7 - **Service ID*: ***DEIXAR O CAMPO SEMPRE EM BRANCO***.
+7- Service ID: Manter o campo sempre em branco, a menos que realmente seja informado pela provedora.  
 
-8 - **Testar Configurações Envio de SMS**: Local para testar o envio de SMS para um telefone proprio.
+Testar Configurações de Envio de SMS: Função para testar o envio de SMS utilizando um número próprio
