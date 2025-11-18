@@ -1,5 +1,6 @@
 - [Configuração de SMS](#configuração-de-sms)
 - [Consultar Saldo e Editar as informações](#consultar-saldo-e-editar-as-informações)
+- [Ativar a Validação](#ativar-a-validação)
 - [Funcionamento nos Aplicativos](#funcionamento-nos-aplicativos)
 
 
@@ -44,6 +45,19 @@ Após configurar os campos fornecidos pela provedora, será possível utilizar o
 1- Consultar: Trata-se do botão para realizar a consulta do saldo disponível diretamente na provedora contratada (desde que o tipo de conta e a provedora forneçam essa informação). Caso a empresa não disponibilize essa informação de forma automática ao consultar, é possível digitar manualmente apenas editando o campo através do botão "Editar".  
 
 2- Editar: Botão responsável para editar as informações referente a conta contratada.  
+
+# Ativar a Validação
+
+Para que a validação ocorra, além das configurações realizadas dentro do menu 'Configurações > APIs/Integrações > SMS API' é necessário também ativar duas opções dentro do menu "Configurações > Sistemas" sendo elas:
+
+1º - No campo de "Configuração Validação SMS > Empresa para Validação por SMS" é obrigatório estar definido a empresa que foi feita a configuração.
+
+<img width="1129" height="164" alt="image" src="https://github.com/user-attachments/assets/da5daf77-7fe5-4b79-929c-0e074a4a31c6" />
+
+2º - No campo de "Checks" é necessário que a flag de "Utiliza Validação por SMS" esteja marcada.
+
+- ***ATENÇÃO***: Caso qualquer uma dessas opções não estejam configuradas corretamente a validação de SMS não irá funcionar, não exigindo o código de validação para o passageiro/motorista durante o processo de cadastro.
+
 
 # Funcionamento nos Aplicativos
 
