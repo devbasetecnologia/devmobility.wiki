@@ -170,6 +170,7 @@ Veja exemplo abaixo, de como será apresentado o link e a tela após clicar:
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/976401fc-76ce-40ff-b726-7a4378888fbb)
 
 Em seguida o usuário precisará incluir o código de indicação no momento do cadastro para assim a indicação e as bonificações serem validas.
+
 <img width="367" height="358" alt="image" src="https://github.com/user-attachments/assets/e5bd3c1e-6522-4476-ae21-23a2e1dc6a0b" />
 
 
