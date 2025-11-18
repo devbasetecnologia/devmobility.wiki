@@ -49,7 +49,7 @@ Após configurar os campos fornecidos pela provedora, será possível utilizar o
 
 Ao realizar o cadastro tento no aplicativo de PASSAGEIRO quanto no aplicativo de MOTORISTA será apresentado uma tela para que o usuário possa incluir o código de verificação enviado para a caixa de mensagens do numero informado.
 
-<img width="523" height="721" alt="image" src="https://github.com/user-attachments/assets/048a900e-19ee-4339-8458-a1cff0f23d91" />
+<img width="523" height="721" alt="image" src="https://github.com/user-attachments/assets/048a900e-19ee-4339-8458-a1cff0f23d91" />     
 
 
 <img width="362" height="81" alt="image" src="https://github.com/user-attachments/assets/061a215b-33ae-497b-a0eb-4ccf60b350da" />
