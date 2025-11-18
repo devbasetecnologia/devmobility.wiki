@@ -1,6 +1,12 @@
 Dentro do sistema é possível realizar a validação de SMS, sendo necessário que o usuário informe um código para poder finalizar o cadastro, para isso é necessário realizar de conta junto a MARKTEL provedora do serviço de envio de SMS.
 
-No menu 'Configurações > APIs/Integrações > SMS API' é possível realizar a configuração da conta criada na MARKTEL.
+No menu 'Configurações > APIs/Integrações > SMS API' é possível realizar a configuração da conta criada na MARKTEL.  
+
+Após acessar o menu, basta clicar no ícone de "editar" (veja imagem abaixo), para inserir as informações fornecidas pela provedora contratada (Marktel por exemplo).  
+
+<img width="1012" height="192" alt="image" src="https://github.com/user-attachments/assets/4f4645f3-b32f-4847-91ed-5b2d495506a2" />
+
+Na tela seguinte, após clicar para editar, será apresentada a tela abaixo com os seguintes campos:  
 
 <img width="2250" height="250" alt="image" src="https://github.com/user-attachments/assets/97c1049b-62ad-427d-97ae-53b5f1cff1c8" />
 
