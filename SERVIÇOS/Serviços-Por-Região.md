@@ -71,7 +71,7 @@ Para incluir um novo registro, caso ele tenha sido excluído conforme explicado 
 
 9- **Distância para Finalizar Solicitações**: É a distância (em metros) que o prestador deve estar do endereço de destino para poder finalizar a solicitação, caso não esteja na distancia configurada, o prestador NÃO conseguirá finalizar a solicitação. (Caso esteja com "0,00" neste campo, ele será ignorado).
 
-10 - **Exibe Código Verificador**: Responsável por solicitar o código de confirmação para o cliente informar o prestador e ser iniciada a solicitação. Para mais detalhes acesse [Codigo para confirmar viagens, ou clique aqui.](https://github.com/devbasetecnologia/devmobility/wiki/Codigo-para-confirmar-viagens) 
+10 - **Exige Código Verificador**: Responsável por solicitar o código de confirmação para o cliente informar o prestador e ser iniciada a solicitação. Para mais detalhes acesse [Codigo para confirmar viagens, ou clique aqui.](https://github.com/devbasetecnologia/devmobility/wiki/Codigo-para-confirmar-viagens) 
 
 ![image](https://github.com/user-attachments/assets/ea06c6b8-84bb-4e0b-af88-4579c7a932ed)
 
