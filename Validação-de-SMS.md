@@ -1,3 +1,10 @@
+- [Configuração de SMS](#configuração-de-sms)
+- [Consultar Saldo e Editar as informações](#consultar-saldo-e-editar-as-informações)
+- [Funcionamento nos Aplicativos](#funcionamento-nos-aplicativos)
+
+
+# Configuração de SMS
+
 Dentro do sistema é possível realizar a validação de SMS, sendo necessário que o usuário informe um código para poder finalizar o cadastro, para isso é necessário realizar de conta junto a MARKTEL provedora do serviço de envio de SMS.
 
 No menu 'Configurações > APIs/Integrações > SMS API' é possível realizar a configuração da conta criada na MARKTEL.  
@@ -37,4 +44,12 @@ Após configurar os campos fornecidos pela provedora, será possível utilizar o
 1- Consultar: Trata-se do botão para realizar a consulta do saldo disponível diretamente na provedora contratada (desde que o tipo de conta e a provedora forneçam essa informação). Caso a empresa não disponibilize essa informação de forma automática ao consultar, é possível digitar manualmente apenas editando o campo através do botão "Editar".  
 
 2- Editar: Botão responsável para editar as informações referente a conta contratada.  
+
+# Funcionamento nos Aplicativos
+
+Ao realizar o cadastro tento no aplicativo de PASSAGEIRO quanto no aplicativo de MOTORISTA será apresentado uma tela para que o usuário possa incluir o código de verificação enviado para a caixa de mensagens do numero informado.
+
+<img width="523" height="721" alt="image" src="https://github.com/user-attachments/assets/048a900e-19ee-4339-8458-a1cff0f23d91" />
+
+<img width="362" height="81" alt="image" src="https://github.com/user-attachments/assets/061a215b-33ae-497b-a0eb-4ccf60b350da" />
 
