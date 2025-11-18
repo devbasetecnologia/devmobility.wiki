@@ -33,8 +33,7 @@ Na tela seguinte, após clicar para editar, será apresentada a tela abaixo com 
 7- Service ID: Manter o campo sempre em branco, a menos que realmente seja informado pela provedora.  
 
 8- Testar Configurações de Envio de SMS: Função para testar o envio de SMS utilizando um número próprio.  
-
--***Atenção***: Somente é possível realizar um teste de envio após informar todos os campos anteriores e GRAVAR as informações digitadas. Se algum campo estiver errado ou não informado, será apresentada uma mensagem de erro. Caso esteja tudo correto, será apresentado a mensagem de "sucesso no envio".         
+- ***Atenção***: Somente é possível realizar um teste de envio após informar todos os campos anteriores e GRAVAR as informações digitadas. Se algum campo estiver errado ou não informado, será apresentada uma mensagem de erro. Caso esteja tudo correto, será apresentado a mensagem de "sucesso no envio".         
 
 # Consultar Saldo e Editar as informações  
 
