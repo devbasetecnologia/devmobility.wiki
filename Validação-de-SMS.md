@@ -8,7 +8,8 @@ Após acessar o menu, basta clicar no ícone de "editar" (veja imagem abaixo), p
 
 Na tela seguinte, após clicar para editar, será apresentada a tela abaixo com os seguintes campos:  
 
-<img width="2250" height="250" alt="image" src="https://github.com/user-attachments/assets/97c1049b-62ad-427d-97ae-53b5f1cff1c8" />
+<img width="983" height="459" alt="image" src="https://github.com/user-attachments/assets/525c9e55-e0f6-4de5-a61e-333fb6f912ad" />
+  
 
 1- Nome: Nome da provedora.
 
@@ -24,7 +25,8 @@ Na tela seguinte, após clicar para editar, será apresentada a tela abaixo com 
 
 7- Service ID: Manter o campo sempre em branco, a menos que realmente seja informado pela provedora.  
 
-8- Testar Configurações de Envio de SMS: Função para testar o envio de SMS utilizando um número próprio.      
+8- Testar Configurações de Envio de SMS: Função para testar o envio de SMS utilizando um número próprio.  
+**Atenção**: Somente é possível realizar um teste de envio após informar todos os campos anteriores e GRAVAR as informações digitadas. Se algum campo estiver errado ou não informado, será apresentada uma mensagem de erro. Caso esteja tudo correto, será apresentado a mensagem de "sucesso no envio".         
 
 <img width="996" height="194" alt="image" src="https://github.com/user-attachments/assets/f5071cbd-cb83-4a4a-b7f7-b67cc5858ac2" />
   
