@@ -39,13 +39,13 @@ O administrador consegue fazer a cobrança do valor que faltou pela plataforma, 
 ![image](https://user-images.githubusercontent.com/73498763/128550969-94c152c7-60b5-4a5d-87ef-37277236d1f8.png)
 
 
-Administrador Coloque o valor que o Cliente pagou para o prestador;  
-O valor que faltar será debitado da carteira do cliente na plataforma e ele será cobrado da diferença na próxima solicitação que realizar.
-
-**OBS:** Caso o cliente possua saldo o suficiente na carteira o valor será descontado imediatamente, sem a necessidade de inclusão de um saldo negativo.
+O Administrador deve inserir o valor que foi pago pelo Cliente ao prestador:
 
 ![image](https://user-images.githubusercontent.com/73498763/168388799-2396921b-f0b2-426a-a9ca-944c990659e1.png)
 
+O valor que faltar será debitado da carteira do cliente na plataforma e ele será cobrado da diferença na próxima solicitação que realizar.
+
+**OBS:** Caso o cliente possua saldo o suficiente na carteira o valor será descontado imediatamente, sem a necessidade de inclusão de um saldo negativo.
 
 
 
