@@ -43,9 +43,9 @@ O Administrador deve inserir o valor que foi pago pelo Cliente ao prestador:
 
 ![image](https://user-images.githubusercontent.com/73498763/168388799-2396921b-f0b2-426a-a9ca-944c990659e1.png)
 
-O valor que faltar será debitado da carteira do cliente na plataforma e ele será cobrado da diferença na próxima solicitação que realizar.
+O valor que faltar será debitado da carteira do cliente na plataforma e o restante será cobrado na próxima solicitação.
 
-**OBS:** Caso o cliente possua saldo o suficiente na carteira o valor será descontado imediatamente, sem a necessidade de inclusão de um saldo negativo.
+**OBS:** Caso o cliente possua saldo suficiente na carteira o valor, será descontado imediatamente, sem a necessidade da inclusão de um saldo negativo.
 
 
 
