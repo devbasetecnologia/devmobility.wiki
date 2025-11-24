@@ -28,7 +28,7 @@ R: As taxas terão que ser negociadas direto com eles.
 ## **Como faço para criar uma conta na Pagar.Me?**
 R: Caso tenha interesse, basta criar uma conta nesse link abaixo:
 
-https://bit.ly/Indicacao_Pagarme_DevBase  
+https://indicacao.pagar.me/?partner=001Dn00000k5736IAA&platform=Devbase&logopartner=https://i.imgur.com/5c00z3P.jpg 
   
 ### **Atenção, abaixo segue informações importantes que devem ser avisadas para equipe da Pagar.me**:  
 (Caso contrário, a integração não funcionará em sua plataforma) 
