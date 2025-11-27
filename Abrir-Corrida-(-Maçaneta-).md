@@ -7,9 +7,10 @@
 
 O aplicativo do motorista permite que o prestador possa abrir corridas sem que um cliente tenha chamado, funcionalidade em alguns casos conhecida como "**Maçaneta**".
 
+Essa funcionalidade é liberada através da configuração de dois parâmetros na tela [Serviços por Região](./Serviços-Por-Região):  
+
 # **Funcionamento Corrida Maçaneta**
 
-Essa funcionalidade é liberada através da configuração de dois parâmetros na tela [Serviços por Região](./Serviços-Por-Região):  
 
 ![image](https://user-images.githubusercontent.com/73498763/232866024-07d44d37-0ae8-4722-9dc3-8e9cfad57cc8.png) 
 
