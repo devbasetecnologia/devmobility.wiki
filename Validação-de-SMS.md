@@ -33,8 +33,7 @@ Na tela seguinte, após clicar para editar, será apresentada a tela abaixo com 
  
 - **ATENÇÃO**: Caso possua ativo no menu 'Configurações > Sistemas' a "VALIDAÇÃO DE SMS" e dentro da configuração da API do SMS estiver com o SALDO = ZERO (R$0,00) será apresentado uma informação no menu 'Dashboard > Indicadores' semelhante a da imagem abaixo.
 
-<img width="2550" height="797" alt="image" src="https://github.com/user-attachments/assets/294ce6fe-aa89-419c-be47-e652a8d58c73" />
-
+<img width="2555" height="350" alt="image" src="https://github.com/user-attachments/assets/a97e8e3e-18cd-43e5-a358-90bb6e17e6ff" />
 
 7- Service ID: Manter o campo sempre em branco, a menos que realmente seja informado pela provedora.  
 
