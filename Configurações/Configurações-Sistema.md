@@ -177,7 +177,7 @@ Para mais detalhes verifique na wiki de "Avaliações" ([Veja mais orientações
   
 ![image](https://github.com/user-attachments/assets/86699d07-4a51-4fe1-a8a8-926d81331ca3)
 
-<img width="415" height="61" alt="image" src="https://github.com/user-attachments/assets/2a77e080-ab36-4727-adc7-8061c574cd9e" />    
+<img width="350" height="61" alt="image" src="https://github.com/user-attachments/assets/2a77e080-ab36-4727-adc7-8061c574cd9e" />    
 
 
 1- **Serviço Feminino:** Informa que o sistema possui serviço feminino para o aplicativo do prestador com gênero feminino ter a opção de atender somente serviços femininos ou não (ver documentação mais detalhada em [Serviço Feminino](/SERVIÇOS/Serviço-Feminino));
