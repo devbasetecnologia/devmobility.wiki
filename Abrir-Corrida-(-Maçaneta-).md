@@ -1,43 +1,46 @@
 - [**Introdução**](#introdução)
+- [**Funcionamento Corrida Maçaneta**](#funcionamento-corrida-maçaneta)
 - [**Taximetro Virtual**](#taximetro-virtual)
+- [**Configurações Adicionais**](#configurações-adicionais)
 
 # **Introdução**
 
 O aplicativo do motorista permite que o prestador possa abrir corridas sem que um cliente tenha chamado, funcionalidade em alguns casos conhecida como "**Maçaneta**".
 
+# **Funcionamento Corrida Maçaneta**
+
 Essa funcionalidade é liberada através da configuração de dois parâmetros na tela [Serviços por Região](./Serviços-Por-Região):  
 
 ![image](https://user-images.githubusercontent.com/73498763/232866024-07d44d37-0ae8-4722-9dc3-8e9cfad57cc8.png) 
 
- - 1 - Inclui o serviço por região em questão na lista de serviços (categorias) que podem ser iniciados pelo aplicativo do prestador. Basta clicar no botão superior na tela do mapa **"Abrir Corrida"**. Veja prints de exemplo abaixo:  
+1 - **Corrida Prestador**: Inclui o serviço por região em questão na lista de serviços (categorias) que podem ser iniciados pelo aplicativo do prestador. Basta clicar no botão superior na tela do mapa **"Abrir Corrida"**. Veja prints de exemplo abaixo:  
 
 <img src="./.attachments/image-5cfede8d-3231-4e73-b193-03be93a241e0.png" width="250">   
 
-Após clicar em "Abrir corrida", serão apresentados os serviços que ele pode utilizar para abrir uma corrida avulsa, conforme configurado pelo administrador na plataforma (em Serviços por Região, conforme explicado acima):  
+Após clicar em "Abrir corrida", serão apresentados os serviços que o motorista pode utilizar para abrir uma corrida avulsa, conforme configurado pelo administrador na plataforma (em Serviços por Região, conforme explicado acima):  
 
 <img src="./.attachments/image-9c23c520-d79b-4fa8-a980-de2bccaafa7e.png" width="250">  
 
- - 2 - A opção "Valor combinado", possibilita que o prestador possa informar qual será o valor da corrida, ou efetuar o calculo estimado.
+2 - **Valor Combinado**: Está opção possibilita que seja apresentado uma nova opção para que o motorista possa "Fixar" um valor na corrida, não sofrendo alteração durante o percurso. Com essa flag marcada no serviço por região é apresentado duas opções de seleção da corrida "Maçaneta", sendo, "**Calcular Valor**" e "**Valor Combinado**".
+
 Abaixo tem um Exemplo com a opção **"Desmarcada"**:  
 <img src="./.attachments/image-d11a1099-69d8-4ca6-822e-3585baa2b09a.png" width="250">   
 
- - Já com a opção **"Marcada"**: o aplicativo oferece duas opções para o prestador: o botão **Calcular o valor** que calcula o valor da corrida de acordo com os parâmetros configurados no [Serviço por Região](/SERVIÇOS/Serviços-Por-Região), e o botão **Valor combinado**, que permite que o prestador informe um valor acordado com o cliente.  
+Com a opção **"Marcada"**: o aplicativo oferece duas opções para o prestador: o botão ***Calcular o valor*** que calcula o valor da corrida de acordo com os parâmetros configurados no [Serviço por Região](/SERVIÇOS/Serviços-Por-Região), e o botão ***Valor combinado***, que permite que o prestador informe um valor acordado com o cliente.  
 
 <img src="./.attachments/image-015dec12-ad6f-4f3f-8493-288f257e3952.png" width="250">  
 
-Pelo botão **Calcular o valor** , o sistema calcula com base nos parâmetros configurados, e caso haja alguma alteração no tempo e distância, de acordo com o configurado, ao finalizar a solicitação passa pelas mesmas regras de recálculo de uma solicitação normal, feita pelo aplicativo do cliente.  
+- Pelo botão ***Calcular o valor*** , o sistema calcula com base nos parâmetros configurados, e caso haja alguma alteração no tempo e distância, de acordo com o configurado, ao finalizar a solicitação passa pelas mesmas regras de recálculo de uma solicitação normal, feita pelo aplicativo do cliente. 
 
-<img src="./.attachments/image-135db6f6-e466-406d-9863-72999e119809.png" width="250">  
+<img src="./.attachments/image-135db6f6-e466-406d-9863-72999e119809.png" width="250"> 
 
-
-Pelo botão **Valor combinado**, a solicitação ignora as regras de recálculo, e o valor final, independente de qualquer configuração, será sempre o valor informado pelo motorista ao fazer a solicitação.  
+- Pelo botão ***Valor combinado***, a solicitação ignora as regras de recálculo, e o valor final, independente de qualquer configuração, será sempre o valor informado pelo motorista ao fazer a solicitação.  
 
 <img src="./.attachments/image-d509cfb9-53b1-47b0-ad11-986bf39d0320.png" width="250"> <img src="./.attachments/image-b827a3f7-0bba-4907-b36b-58af782cc27f.png" width="250">  
 
-
 **Os pedidos gerados por esta funcionalidade são gravados com o cliente padrão configurado no sistema, geralmente Central {nome do app}.**  
 
-***ATENÇÃO***: As solicitações realizadas com a Corrida Maçaneta, caso o prestador esteja localizado em outra Região/Cidade de sua configuração, os valores continuaram sendo cobrados conforme a região que o prestador esta configurado. NÃO é cobrado com base na tarifa que o prestador está no local e SIM a que ele esta configurado no menu "Prestadores > Listar".
+- ***ATENÇÃO***: As solicitações realizadas com a Corrida Maçaneta, caso o prestador esteja localizado em outra Região/Cidade de sua configuração, os valores continuaram sendo cobrados conforme a região que o prestador esta configurado. NÃO é cobrado com base na tarifa que o prestador está no local e SIM a que ele esta configurado no menu "Prestadores > Listar".
 
 
 # **Taximetro Virtual**
@@ -64,3 +67,8 @@ Após criar a solicitação, o TAXÍMETRO irá ser apresentado assim que for INI
 ![image](https://github.com/user-attachments/assets/26fbff60-708a-498a-9fa4-16fdc6f1d640)
 
 **OBS:** Atenção a opção calcular espera/colocar a corrida em espera, não funciona quando é utilizado o taxímetro virtual.
+
+
+# **Configurações Adicionais**
+
+Possui algumas configurações adicionais para a Corrida Maçaneta que pode ajudar/facilitar o seu funcionamento com base em sua operação.
