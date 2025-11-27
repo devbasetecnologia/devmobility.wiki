@@ -29,7 +29,12 @@ Na tela seguinte, após clicar para editar, será apresentada a tela abaixo com 
 
 5- Custo por SMS: Valor do custo por envio de SMS. Esse campo trata-se do valor que é cobrado pela provedora, para que o adm da plataforma faço o controle do saldo. A cada consulta realizada pelos APPs, o valor desse campo será descontado do campo "saldo", até atingir o valor "zero". (Sugerimos manter o valor "0,00" caso não queira atualizar o campo saldo sempre que necessário)  
 
-6- Saldo: Saldo disponível na provedora. É necessário informar um valor maior que 0,00. Sempre que uma validação (consulta) é realizado na provedora (seja por cadastro de cliente ou prestador via APP), o valor definido no campo "Custo" é descontado desse campo. Se o valor desse campo chegar a zero, as próximas consultas não serão realizadas, até que o valor seja novamente inserido, ou consultado pelo botão (desde que a empresa contratada forneça essa funcionalidade). (Por esse motivo, conforme explicado no campo acima, sugerimos deixar o valor do campo de custo como zero, para não diminuir o saldo)  
+6- Saldo: Saldo disponível na provedora. É necessário informar um valor maior que 0,00. Sempre que uma validação (consulta) é realizado na provedora (seja por cadastro de cliente ou prestador via APP), o valor definido no campo "Custo" é descontado desse campo. Se o valor desse campo chegar a zero, as próximas consultas não serão realizadas, até que o valor seja novamente inserido, ou consultado pelo botão (desde que a empresa contratada forneça essa funcionalidade). (Por esse motivo, conforme explicado no campo acima, sugerimos deixar o valor do campo de custo como zero, para não diminuir o saldo) 
+ 
+- **ATENÇÃO**: Caso possua ativo no menu 'Configurações > Sistemas' a "VALIDAÇÃO DE SMS" e dentro da configuração da API do SMS estiver com o SALDO = ZERO (R$0,00) será apresentado uma informação no menu 'Dashboard > Indicadores' semelhante a da imagem abaixo.
+
+<img width="600" height="797" alt="image" src="https://github.com/user-attachments/assets/294ce6fe-aa89-419c-be47-e652a8d58c73" />
+
 
 7- Service ID: Manter o campo sempre em branco, a menos que realmente seja informado pela provedora.  
 
