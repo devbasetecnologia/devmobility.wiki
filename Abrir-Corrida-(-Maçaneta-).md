@@ -75,3 +75,7 @@ Após criar a solicitação, o TAXÍMETRO irá ser apresentado assim que for INI
 # **Configurações Adicionais**
 
 Possui algumas configurações adicionais para a Corrida Maçaneta que pode ajudar/facilitar o seu funcionamento com base em sua operação.
+
+- É possível que motoristas possam realizar a criação da CORRIDA MAÇANETA (abrir corrida) mesmo estando offline, para isso dentro do menu "Configurações > Sistemas" você pode ativar a opção de "Permite modo Offline para Abrir e durante corrida", segue link para mais informações a respeito, campo 58. [Configurações Sistemas](https://github.com/devbasetecnologia/devmobility/wiki/Configurações-Sistema#checks-diversos)
+
+- Dentro do Serviço por Região possui a flag de "Corrida Prestador Exclusivo Região", com essa flag ativa, caso o prestador que esteja configurado em uma REGIÃO X, vá para a REGIÃO Y que dentro da REGIÃO Y possua a flag ativa, este prestador da Região X não poderá abrir uma corrida maçaneta. Segue link para mais informações a respeito, campo 26. [Serviço por Região](https://github.com/devbasetecnologia/devmobility/wiki/Serviços-Por-Região#gravar-serviço-por-região)
