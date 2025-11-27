@@ -52,7 +52,7 @@ No menu "Configurações > Sistemas" é possível o administrador realizar a ati
 
 Menu "Configurações > Sistemas":
 
-![image](https://github.com/user-attachments/assets/171f121a-524c-4f0a-81f9-2038a8fbee5c)
+<img width="384" height="57" alt="image" src="https://github.com/user-attachments/assets/434cdfab-5a73-4b62-b7e3-e302b107c2a0" />
 
 Menu "Configurações > Serviços > Serviço por Região":
 
