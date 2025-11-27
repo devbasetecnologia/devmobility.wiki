@@ -350,7 +350,7 @@ A validação é feita por empresa terceira (NewDbase), mas a contratação é d
 
 - **Caso esteja DESMARCADO**, ocorrerá a consulta inicial normalmente, porém durante o caminho do motorista até o cliente ocorrerá outras consultas de Directions para redesenhar a linha presente no aplicativo do passageiro, e também o cliente poderá "forçar" a atualização da rota ao clicar no icone de "refresh", realizando outra consulta de Directions com base na posição do motorista.
 
-58 - **Permite ficar off-line durante corrida**: Está flag está relacionada ao botão de ONLINE/OFFLINE do aplicativo do motorista, caso esta opção esteja MARCADA, o motorista poderá ABRIR CORRIDA (Maçaneta) e também poderá ficar OFFLINE durante o andamento de uma solicitação (tanto que aceitou, quanto corridas abertas pela Maçaneta). Caso esta opção esteja DESMARCADA, o motorista não poderá ABRIR CORRIDA (Maçaneta) e ficar OFFLINE durante a solicitação, apresando a mensagem do print abaixo:
+58 - **Permite modo Offline para Abrir e durante corrida**: Está flag está relacionada ao botão de ONLINE/OFFLINE do aplicativo do motorista, caso esta opção esteja MARCADA, o motorista poderá ABRIR CORRIDA (Maçaneta) e também poderá ficar OFFLINE durante o andamento de uma solicitação (tanto que aceitou, quanto corridas abertas pela Maçaneta). Caso esta opção esteja DESMARCADA, o motorista não poderá ABRIR CORRIDA (Maçaneta) e ficar OFFLINE durante a solicitação, apresando a mensagem do print abaixo:
 
 <img width="551" height="381" alt="image" src="https://github.com/user-attachments/assets/b5257087-4cab-4ef1-89ea-bec7e41436bd" />
 
