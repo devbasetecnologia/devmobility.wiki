@@ -25,6 +25,7 @@ Após clicar em "Abrir corrida", serão apresentados os serviços que o motorist
 2 - **Valor Combinado**: Está opção possibilita que seja apresentado uma nova opção para que o motorista possa "Fixar" um valor na corrida, não sofrendo alteração durante o percurso. Com essa flag marcada no serviço por região é apresentado duas opções de seleção da corrida "Maçaneta", sendo, "**Calcular Valor**" e "**Valor Combinado**".
 
 Abaixo tem um Exemplo com a opção **"Desmarcada"**:  
+
 <img src="./.attachments/image-d11a1099-69d8-4ca6-822e-3585baa2b09a.png" width="250">   
 
 Com a opção **"Marcada"**: o aplicativo oferece duas opções para o prestador: o botão ***Calcular o valor*** que calcula o valor da corrida de acordo com os parâmetros configurados no [Serviço por Região](/SERVIÇOS/Serviços-Por-Região), e o botão ***Valor combinado***, que permite que o prestador informe um valor acordado com o cliente.  
@@ -34,6 +35,7 @@ Com a opção **"Marcada"**: o aplicativo oferece duas opções para o prestador
 - Pelo botão ***CALCULAR VALOR*** , o sistema calcula com base nos parâmetros configurados, e caso haja alguma alteração no tempo e distância, de acordo com o configurado, ao finalizar a solicitação passa pelas mesmas regras de recálculo de uma solicitação normal, feita pelo aplicativo do cliente. 
 
 <img src="./.attachments/image-135db6f6-e466-406d-9863-72999e119809.png" width="250"> 
+
 
 - Pelo botão ***VALOR COMBINADO***, a solicitação ignora as regras de recálculo, e o valor final, independente de qualquer configuração, será sempre o valor informado pelo motorista ao fazer a solicitação.  
 
