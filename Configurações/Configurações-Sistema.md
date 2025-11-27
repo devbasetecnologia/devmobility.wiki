@@ -177,13 +177,13 @@ Para mais detalhes verifique na wiki de "Avaliações" ([Veja mais orientações
   
 ![image](https://github.com/user-attachments/assets/86699d07-4a51-4fe1-a8a8-926d81331ca3)
 
-<img width="350" height="61" alt="image" src="https://github.com/user-attachments/assets/2a77e080-ab36-4727-adc7-8061c574cd9e" />    
+<img width="615" height="61" alt="image" src="https://github.com/user-attachments/assets/2a77e080-ab36-4727-adc7-8061c574cd9e" />    
 
 
 1- **Serviço Feminino:** Informa que o sistema possui serviço feminino para o aplicativo do prestador com gênero feminino ter a opção de atender somente serviços femininos ou não (ver documentação mais detalhada em [Serviço Feminino](/SERVIÇOS/Serviço-Feminino));
 - **Atenção:** Deixar essa opção **desmarcada**, NÃO afeta os serviços femininos (Ex.: Pink, Mulheres, etc). Somente não será apresentado na tela das prestadoras, a opção de atender "Apenas mulheres", conforme imagem abaixo.
 
-<img width="615" height="688" alt="image" src="https://github.com/user-attachments/assets/c12b6a14-50dd-4e0c-bed3-a0faf6d60be1" />
+<img width="350" height="688" alt="image" src="https://github.com/user-attachments/assets/c12b6a14-50dd-4e0c-bed3-a0faf6d60be1" />
 
 
 2- **Valor Visível Andamento**: Com está flag ativa é possivel o prestador verificar o Valor Total da solicitação nos detalhes durante a corrida. Com esta flag ativa também irá aparecer quando prestador iniciar a solicitação logo acima do campo "finalizar viagem". Caso esteja desativado não irá aparecer o Valor Total nos detalhes da solicitação e nem na parte superior durante a viagem.
