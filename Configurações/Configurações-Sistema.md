@@ -116,7 +116,7 @@ Se o número de prestadores online nessa região e raio informado for menor do q
 
 <img width="795" height="106" alt="image" src="https://github.com/user-attachments/assets/ab574f0e-1023-49ea-8b45-d41c816cbe48" />
 
-- **Raio de prestadores Próximos:** O número informado nesse campo, representa o raio de distancia em KMs, baseado na origem da solicitação, que as imagens dos veículos serão apresentados no mapa do aplicativo do passageiro.
+- **Raio prestadores Próximos:** O número informado nesse campo, representa o raio de distancia em KMs, baseado na origem da solicitação, que as imagens dos veículos serão apresentados no mapa do aplicativo do passageiro.
 (Novamente recomendamos não definir um valor muito alto nesse campo, para não gerar lentidão nos aparelhos dos passageiros ao consultar).
 **Sugerimos não ultrapassar de 5 kms.**
 
