@@ -52,7 +52,7 @@ Para acessar a tela de cadastro de promoção, menu "Marketing > Promoções.
 
 14- **Quantidade de Uso**: Campo para definir quantidade de vezes que o cupom gerado poderá ser utilizado. Caso este campo seja informado o mesmo cupom poderá ser utilizado a quantidade de vezes informado neste campo.  
 
-15- **Hora Inicio Vigência**: Horário de inicio da vigência do uso do cupom. Este horário define a partir de que hora do "dia" que aquele cupom poderá ser aplicado. Ou seja, se definir "8" por exemplo, **o sistema considerará a o horário de inicio a partir das "08:00:00"** (diferente da "Hora FIM vigência", veja abaixo).  
+15- **Hora Inicio Vigência**: Horário de inicio da vigência do uso do cupom. Este horário define a partir de que hora do "dia" que aquele cupom poderá ser aplicado. Ou seja, se definir "8" por exemplo, **o sistema considerará o horário de inicio a partir das "08:00:00"** (diferente da "Hora FIM vigência", veja abaixo).  
 
 16- **Hora Fim Vigência**: Horário do fim da vigência do uso do cupom. Este horário define até que hora do "dia" que aquele cupom poderá ser aplicado. O valor informado nesse campo considera a hora "cheia", ou seja, se definir "18" por exemplo, **o sistema considerará a vigência até as "18:59:59"**.    
 - **Obs: Os campos de vigência definem o intervalo de tempo de inicio e fim durante AQUELE dia ao qual poderá ser aplicado o cupom.**     
