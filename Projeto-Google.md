@@ -50,6 +50,9 @@ Figure 4 - Clicar em Permitir Acesso
 • 2- Papel: Proprietário  
 • 3- Clicar em “Salvar”  
 
+**Atenção: Caso você já possua a plataforma ativa e está criando um projeto para uma nova filial, o e-mail adicionado para permissão deve ser o suporte@devbase.com.br**
+
+
 <img width="991" height="471" alt="image" src="https://github.com/user-attachments/assets/1412d35d-9fa2-47f3-a38f-9623f85c5e49" />  
 
 Figure 5 - Adicionar email e papel, e clicar em salvar    
