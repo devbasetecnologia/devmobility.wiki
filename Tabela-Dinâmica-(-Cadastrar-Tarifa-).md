@@ -106,16 +106,19 @@ Sendo assim, usamos os seguintes valores no exemplo:
 
 # Exemplo aplicativo do cliente/passageiro.
 
-Quando um cliente (passageiro) solicitar uma corrida, e ele estiver no raio de verificação configurado, o sistema irá cálcular a tabela dinâmica para aquele raio, no tempo de verificação também configurado. 
-Se houver um fator em vigor o aplicativo do passageiro apresentará as seguintes informações:
-- 1- Ao selecionar o tipo de serviço, será apresentado um simbolo (uma pequena chama), ao lado desse serviço, representando que a tarifa dinâmica está aplicada naquele momento. (veja imagem abaixo)
+Quando um cliente (passageiro) solicitar uma corrida, e ele estiver dentro do raio de verificação configurado, o sistema irá calcular a tabela dinâmica para aquele raio, no tempo de verificação também configurado. 
 
-<img src="./.attachments/image-0be4fdf7-6dc7-431b-828b-070f6160a7ea.png" width="350">
+
+Se houver um fator multiplicador em vigor o aplicativo do passageiro apresentará as seguintes informações:
+
+- 1- Ao selecionar o tipo de serviço, será apresentado um símbolo (uma pequena chama), ao lado desse serviço, representando que a tarifa dinâmica está aplicada naquele momento. (veja imagem abaixo)
+
+<img src="./.attachments/image-0be4fdf7-6dc7-431b-828b-070f6160a7ea.png" width="350">                   
 
 - 2- Ao clicar em "Confirmar" para fazer a solicitação, o aplicativo apresentará uma mensagem na tela (veja imagem abaixo), informando sobre o preço dinâmico que será aplicado com uma explicação. O cliente terá a opção de "Cancelar" ou "Aceitar" (clicando em "Ok, Continuar"). 
 Atenção: essa opção pode ser ligada ou desligada pelo administrador da plataforma, na tela de "Configurações > Sistema", opção "Janela Tarifa Dinâmica".
 
-<img width="1774" height="270" alt="image" src="https://github.com/user-attachments/assets/3da70a31-d71d-40ed-8577-22862bed3292" />
+<img width="468" height="262" alt="image" src="https://github.com/user-attachments/assets/29371fd1-9454-4de5-b759-718d8b787ba8" />
 
 Com a opção marcada, a tela será apresentada para o cliente conforme abaixo:
 
