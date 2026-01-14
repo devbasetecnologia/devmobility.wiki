@@ -22,7 +22,7 @@ O sistema Dev Mobility conta com a funcionalidade de configuração de precifica
 
 - Menu "Configurações > Serviços > Serviço por Região":
 
-<img width="1081" height="250" alt="image" src="https://github.com/user-attachments/assets/8f76214e-7504-48ae-a212-c73c28822c8f" />
+<img width="1081" height="400" alt="image" src="https://github.com/user-attachments/assets/8f76214e-7504-48ae-a212-c73c28822c8f" />
 
 
 # **Configuração**
