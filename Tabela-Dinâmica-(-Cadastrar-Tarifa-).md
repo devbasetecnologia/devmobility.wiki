@@ -1,6 +1,6 @@
 - [**Tabela - Tarifa Dinâmica**](#tabela---tarifa-dinâmica)
-- [**Introdução**](#1-introdução)
-- [**Configuração**](#2-configuração)
+- [**Introdução**](#introdução)
+- [**Configuração**](#configuração)
   * [1 - Região para qual a tabela dinâmica valerá:](#1---região-para-qual-a-tabela-dinâmica-valerá)
   * [2 - Raio de Verificação em quilômetros:](#2---raio-de-verificação-em-quilômetros)
   * [3 - Tempo de Verificação e Duração:](#3---tempo-de-verificação-e-tempo-de-duração)
@@ -18,14 +18,14 @@
 Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/LFx_PaMDtLY)
 
 
-# **1. Introdução**
+# **Introdução**
 
 O sistema Dev Mobility conta com a funcionalidade de configuração de precificação dinâmica, que permite que os preços sejam alterados de acordo com uma certa quantidade de solicitações em um raio (distância em KM) de verificação definido OU por **demanda** versus **oferta**. 
 - **Atenção:** Para ativar a "Tarifa Dinâmica" na sua plataforma, primeiramente acesse o menu "Configurações > Sistema" e marque a opção "Utiliza Tarifa Dinâmica". Após marcar, clique em "Gravar" mais abaixo.
 
-<img src="./.attachments/image-f4fd14fa-f667-45cb-8ea4-cd0377c32b24.png">
+<img width="450" height="366" alt="image" src="https://github.com/user-attachments/assets/b1c0238a-d201-4cd4-babe-131924c5397d" />
 
-# **2. Configuração**
+# **Configuração**
 
 
 A configuração da **Dinâmica** é feita através da tela: **Configurações > Tabela Dinâmica > Cadastrar**
