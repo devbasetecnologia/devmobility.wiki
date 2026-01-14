@@ -38,14 +38,12 @@ Nesta tela deverão ser definidas as regras e fatores de multiplicação que ser
 
 1- **Região:** Uma tabela dinâmica pertencerá a uma região inteira, que pode conter uma ou mais cidades. Ex: Central São Paulo, Central Jundiaí. Em outras palavras, esta mesma configuração valerá para todos os serviços dentro desta região, como **X**, **Select**, **Black** e etc.
 
-- ***Dúvidas***: 
-
--- **Posso configurar uma tabela dinâmica para o Serviço por região **X** e outra para o **Select** dentro da mesma região?**  
+- ***Dúvida 1***: **Posso configurar uma tabela dinâmica para o Serviço por região **X** e outra para o **Select** dentro da mesma região?**  
 R: Não é possível. A tabela dinâmica é cadastrada por "Região" (e NÃO por "Serviço").  
 Ou seja, é possível habilitar o Serviço por Região em questão para utilizar a Tabela Dinâmica ou não.  
 Serviços conveniados por exemplo, poderão ter a tabela dinâmica desabilitada, para que os valores contratados não sejam alterados. Assim como Serviços VIP, que já possuem preços mais altos, para que não fiquem ainda mais altos.  
 
--- **A tabela dinâmica funcionará para corridas abertas pelo prestador (Maçaneta)**  
+- ***Dúvida 2***: **A tabela dinâmica funcionará para corridas abertas pelo prestador (Maçaneta)**  
 R: **SIM!**. Caso tenha um tabela dinâmica ATIVA configurada na região, e consequentemente no endereço de origem que o prestador informar na abertura da solicitação, o sistema irá considerar o valor da dinâmica, desde que os serviço que ele escolher também esteja configurado para usar a dinâmica.  
 
 2- **Raio de Verificação** (em quilômetros): Raio onde irá ocorrer a verificação de solicitações que foram realizadas para aplicar os fatores multiplicadores da tabela em questão;
