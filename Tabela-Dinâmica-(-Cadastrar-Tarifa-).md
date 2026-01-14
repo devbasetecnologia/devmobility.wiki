@@ -16,11 +16,11 @@ Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/LF
 O sistema Dev Mobility conta com a funcionalidade de configuração de precificação dinâmica, que permite que os preços sejam alterados de acordo com uma certa quantidade de solicitações em um raio (distância em KM) de verificação definido OU por **demanda** versus **oferta**. 
 - **Atenção:** Para ativar a "Tarifa Dinâmica" na sua plataforma, primeiramente acesse o menu "Configurações > Sistema" e marque a opção "Utiliza Tarifa Dinâmica". Também é necessário realizar a ativação dentro do SERVIÇO POR REGIÃO que poderá aplicar o fator multiplicador da dinamica. Após marcar, clique em "Gravar".
 
-Menu "Configurações > Sistemas":
+- Menu "Configurações > Sistemas":
 
 <img width="1760" height="200" alt="image" src="https://github.com/user-attachments/assets/b1c0238a-d201-4cd4-babe-131924c5397d" />
 
-Menu "Configurações > Serviços > Serviço por Região":
+- Menu "Configurações > Serviços > Serviço por Região":
 
 <img width="1081" height="300" alt="image" src="https://github.com/user-attachments/assets/8f76214e-7504-48ae-a212-c73c28822c8f" />
 
