@@ -160,9 +160,9 @@ A imagem abaixo, representa um modelo de exemplo simples, para servir de ponto i
 As explicações de cada campo encontram-se mais acima, nesta mesma página.
 
 Configuração:
-Tempo de Verificação - 5 minutos.
-Tempo de Duração - 10 minutos.
-Configuração de Fatores - 3 solicitações ativar o primeiro fator de 1,10x / 6 solicitações ativar o fator de 1,20x / 10 solicitações ativa o fator 1,30x
+- **Tempo de Verificação** - 5 minutos.
+- **Tempo de Duração** - 10 minutos.
+- **Configuração de Fatores** - 3 solicitações ativar o primeiro fator de 1,10x / 6 solicitações ativar o fator de 1,20x / 10 solicitações ativa o fator 1,30x
 
   
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/1c5a5e5a-85d5-482d-b68f-db8928a4bf9c)
