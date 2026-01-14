@@ -1,10 +1,10 @@
 - [**Tabela - Tarifa Dinâmica**](#tabela---tarifa-dinâmica)
 - [**Introdução**](#introdução)
 - [**Configuração**](#configuração)
-- [Ativar Tabela Dinâmica no Sistema](#3-ativar-tabela-dinâmica-no-sistema)
-- [Tabela Dinâmica no aplicativo do cliente/passageiro](#4-tabela-dinâmica-no-aplicativo-do-clientepassageiro)
-- [Tabela Dinâmica no aplicativo do prestador/motorista](#5-tabela-dinâmica-no-aplicativo-do-prestadormotorista)
-- [Exemplo de uma configuração inicial na Tabela Dinâmica](#6-exemplo-de-uma-configuração-inicial-na-tabela-dinâmica)
+- [Funcionamento Oferta X Demanda](#funcionamento-oferta-x-demanda)
+- [Exemplo aplicativo do cliente/passageiro](#exemplo-aplicativo-do-clientepassageiro)
+- [Exemplo aplicativo do prestador/motorista](#exemplo-aplicativo-do-prestadormotorista)
+- [Funcionamento Tabela Dinâmica](#funcionamento-tabela-dinâmica)
 
 # **Tabela - Tarifa Dinâmica**
 
@@ -58,7 +58,7 @@ Caso seja aplicado um fator, ele ficará ativo durante o tempo de DURAÇÃO que 
 
 4- **Raio de Visão** (em quilômetros): Neste campo é definido a distancia que o motorista precisa estar para visualizar o circulo vermelho com o fator multiplicador no aplicativo, caso tenha configurado 15km neste campo e o motorista estiver a 16km da dinamica, ele não conseguirá visualizar, mas se estiver a 7km da dinamica já conseguirá verificar, pois está dentro dos 15km definidos.
 
-5- **Quantidade de Solicitações Base**: Caso preenchido, o cálculo será feito de acordo com o percentual configurado na tabela de configuração de fatores (informação "7").
+5- **Quantidade de Solicitações Base**: Caso preenchido, o cálculo será feito de acordo com o percentual configurado na tabela de configuração de fatores (passo "7").
 
 - O cálculo é feito da seguinte maneira:
 Percentual = ((**{Quantidade de Solicitações}** * 100) / **{Quantidade de solicitações base}**) - 100;
@@ -73,9 +73,14 @@ EX:  ((**15** * 100) / **3**) - 100 **=** 400
 <img src="./.attachments/image-d10f3275-0194-4ac9-a308-0015018a8d32.png">
 
 
-## 6 - Demanda versus Oferta:
-Faz o cálculo de acordo com a **{Quantidade de Solicitações "Média"}** versus **{Quantidade de Prestadores Disponíveis}** no raio de verificação (passo 2).
-**Caso preenchido**, o cálculo utilizará a **"Contagem de solicitações"** (no tempo e raio configurado) dividido pela **"Quantidade de prestadores disponíveis"** para chegar ao número de **{Quantidade de Solicitações Média}**, que deverá ser utilizado no cálculo.
+6- **Demanda versus Oferta:** Faz o cálculo de acordo com a **{Quantidade de Solicitações "Média"}** versus **{Quantidade de Prestadores Disponíveis}** no raio de verificação (passo 2). Verifique mais informações a respeito do funcionamento no ["Funcionamento Oferta X Demanda"](https://github.com/devbasetecnologia/devmobility/wiki/funcionamento-oferta-x-demanda) 
+
+7- **Configuração dos Fatores**: Tabela utilizada no cálculo para definição de qual fator deverá ser aplicado.
+
+
+# Funcionamento Oferta X Demanda.
+
+**Caso a flag seja ATIVA**, o cálculo utilizará a **"Contagem de solicitações"** (no tempo e raio configurado) dividido pela **"Quantidade de prestadores disponíveis"** para chegar ao número de **{Quantidade de Solicitações Média}**, que deverá ser utilizado no cálculo. 
 
 Ex:  
 (**{Contagem de Solicitações}** / **{Quantidade de Prestadores Disponíveis}**) = **{Quantidade de Solicitações MÉDIA}**  
@@ -83,10 +88,8 @@ Ex:
 Seguindo esse exemplo:  
 **Contagem de Solicitações** (no tempo de verificação e com endereço de origem no raio configurado) = **15**;
 **Quantidade de Prestadores Disponíveis** (Com endereço de origem no raio configurado) = **3**;
-
 (**15** / **3**) = **5**;
-
-- Portando Chegamos no resultado **"5"**
+Portando Chegamos no resultado **"5"**
 
 Agora, com esse cenário, e levando em consideração que o campo **Quantidade de Solicitações BASE** esteja preenchido com o valor "3", o cálculo seria o seguinte:  
 (({Quantidade de Solicitações MÉDIA} * 100) / {Quantidade de Prestadores Disponíveis}) - 100   
@@ -94,24 +97,14 @@ Agora, com esse cenário, e levando em consideração que o campo **Quantidade d
 Sendo assim, usamos os seguintes valores no exemplo:  
 ((**5** * 100) / **3**) - 100 **=** 66.666...  
 
-**Considerando o resultado desse exemplo, o fator aplicado seria 1.65 conforme foi configurado na tabela de fatores (veja abaixo)**  
+**Considerando o resultado desse exemplo, o fator aplicado seria 1.65x conforme foi configurado na tabela de fatores (veja abaixo)**  
 
 <img src="./.attachments/image-f14aca0e-514c-4d8d-bb90-b0ce9b6ebcaa.png">
 
+- ***ATENÇÃO***: Não recomendamos a ativação dessa opção pois o calculo pode variar de acordo com a quantidade de motoristas no local, e caso possua prestadores na extremidade do raio, pode entrar e sair do calculo a todo momento.
 
 
-
-## 7 - Tabela de configuração de fatores:
-Tabela utilizada no cálculo para definição de qual fator deverá ser aplicado.
-
-
-# 3. Ativar Tabela Dinâmica no Sistema
-Para ativar ou desativar a funcionalidade de tabela dinâmica no sistema de forma geral, existe um parâmetro na tela Menu > Configurações > Sistema:
-
-<img src="./.attachments/image-de23b275-dcda-4340-ae83-b066f2a563d9.png">
-
-
-# 4. Tabela Dinâmica no aplicativo do cliente/passageiro
+# Exemplo aplicativo do cliente/passageiro.
 
 Quando um cliente (passageiro) solicitar uma corrida, e ele estiver no raio de verificação configurado, o sistema irá cálcular a tabela dinâmica para aquele raio, no tempo de verificação também configurado. 
 Se houver um fator em vigor o aplicativo do passageiro apresentará as seguintes informações:
@@ -128,7 +121,7 @@ Com a opção marcada, a tela será apresentada para o cliente conforme abaixo:
 
 <img src="./.attachments/image-3ed532d9-be09-4344-a5cc-5feef5a2173e.png" width="350">
 
-# 5. Tabela Dinâmica no aplicativo do prestador/motorista
+# Exemplo aplicativo do prestador/motorista
 
 Quando um prestador (motorista) receber uma solicitação, de uma área em que a Tabela Dinâmica estiver ativa no momento, o aplicativo avisará ele através da tela de aceite de corrida, conforme imagem abaixo.
 
