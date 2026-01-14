@@ -14,9 +14,16 @@ Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/LF
 # **Introdução**
 
 O sistema Dev Mobility conta com a funcionalidade de configuração de precificação dinâmica, que permite que os preços sejam alterados de acordo com uma certa quantidade de solicitações em um raio (distância em KM) de verificação definido OU por **demanda** versus **oferta**. 
-- **Atenção:** Para ativar a "Tarifa Dinâmica" na sua plataforma, primeiramente acesse o menu "Configurações > Sistema" e marque a opção "Utiliza Tarifa Dinâmica". Após marcar, clique em "Gravar" mais abaixo.
+- **Atenção:** Para ativar a "Tarifa Dinâmica" na sua plataforma, primeiramente acesse o menu "Configurações > Sistema" e marque a opção "Utiliza Tarifa Dinâmica". Também é necessário realizar a ativação dentro do SERVIÇO POR REGIÃO que poderá aplicar o fator multiplicador da dinamica. Após marcar, clique em "Gravar".
+
+Menu "Configurações > Sistemas":
 
 <img width="1760" height="200" alt="image" src="https://github.com/user-attachments/assets/b1c0238a-d201-4cd4-babe-131924c5397d" />
+
+Menu "Configurações > Serviços > Serviço por Região":
+
+<img width="1081" height="300" alt="image" src="https://github.com/user-attachments/assets/8f76214e-7504-48ae-a212-c73c28822c8f" />
+
 
 # **Configuração**
 
@@ -29,8 +36,7 @@ Nesta tela deverão ser definidas as regras e fatores de multiplicação que ser
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/2386d40f-cddc-4171-a2df-972a62e82ec4)  
 
 
-1- **Região:** Uma tabela dinâmica pertencerá a uma região inteira, que pode conter uma ou mais cidades. Ex: Central São Paulo, Central Jundiaí. Em outras palavras, esta mesma configuração valerá para todos os serviços dentro desta região, como **X**, **Select**, **Black** e etc... E para que as regras de precificação desta tabela sejam aplicadas aos [Serviços por Região](/SERVIÇOS/Serviços-Por-Região), uma configuração dentro do serviço por região deverá ser marcada, como na imagem abaixo:
-<img src="./.attachments/image-39ade80b-458d-4e85-8a4b-0aa5ecb8d71e.png">
+1- **Região:** Uma tabela dinâmica pertencerá a uma região inteira, que pode conter uma ou mais cidades. Ex: Central São Paulo, Central Jundiaí. Em outras palavras, esta mesma configuração valerá para todos os serviços dentro desta região, como **X**, **Select**, **Black** e etc.
 
 - ***Dúvidas***: 
 
@@ -42,22 +48,17 @@ Serviços conveniados por exemplo, poderão ter a tabela dinâmica desabilitada,
 -- **A tabela dinâmica funcionará para corridas abertas pelo prestador (Maçaneta)**  
 R: **SIM!**. Caso tenha um tabela dinâmica ATIVA configurada na região, e consequentemente no endereço de origem que o prestador informar na abertura da solicitação, o sistema irá considerar o valor da dinâmica, desde que os serviço que ele escolher também esteja configurado para usar a dinâmica.  
 
+2- **Raio de Verificação** (em quilômetros): Raio onde irá ocorrer a verificação de solicitações que foram realizadas para aplicar os fatores multiplicadores da tabela em questão;
 
-
-## 2 - Raio de Verificação em quilômetros:
-Raio onde a verificação de demanda ou quantidade deverá pesquisar para aplicar as regras da tabela em questão;
-
-## 3 - Tempo de Verificação e Tempo de Duração: 
-Atenção: Os tempos definidos nesses campos são em MINUTOS. Os valores máximos nesses campos são de 30 minutos.
-- **Tempo de verificação:** Defina aqui "de quanto em quanto" tempo será feito a verificação do raio de atendimento para novos cálculos.  
-- **Tempo de Duração:** Trata-se do tempo de duração que a tarifa dinâmica ficará aplicada, após realizar os cálculos de verificação. Esse tempo de duração é considerado para cada fator que tenha sido configurado mais abaixo (caso tenho mais de um).  
+3- **Tempo de Verificação** e **Tempo de Duração*: Atenção: Os tempos definidos nesses campos são em MINUTOS. Os valores máximos nesses campos são de 30 minutos.
+- **Tempo de verificação:** Defina aqui "de quanto em quanto" tempo será feito a verificação das solicitações realizadas dentro do raio de verificação para novos cálculos.  
+- **Tempo de Duração:** Trata-se do tempo de duração que o fator multiplicado da tabela dinâmica ficará aplicada, após realizar os cálculos de verificação. Esse tempo de duração é considerado para cada fator que tenha sido configurado mais abaixo (caso tenho mais de um).  
   
 Resumindo de forma prática:   
 Considerando que tenha uma tabela dinâmica cadastrada, a cada solicitação que entrar no sistema (dentro da região informada), o sistema irá verificar dentro do raio e durante o tempo de VERIFICAÇÃO cadastrado a quantidade de solicitações que ocorreram, para aplicar (ou não) o fator que estiver configurado.  
 Caso seja aplicado um fator, ele ficará ativo durante o tempo de DURAÇÃO que estiver configurado. Somente após finalizar esse tempo de duração é que o sistema fará uma nova verificação para aplicar ou não um novo fator nesse mesmo raio.
 
-## 4 - Raio de visão em quilômetros onde o aplicativo do prestador irá pesquisar se há precificação dinâmica em vigor:
-E exibirá um círculo com o fator de multiplicação, para que o prestador possa se deslocar até o local para receber solicitações com os valores multiplicados pelo fator exibido;
+4- **Raio de Visão** (em quilômetros): Neste campo é definido a distancia que o motorista precisa estar para visualizar o circulo vermelho com o fator multiplicador no aplicativo, caso tenha configurado 15km neste campo e o motorista estiver a 16km da dinamica, ele não conseguirá visualizar, mas se estiver a 7km da dinamica já conseguirá verificar, pois está dentro dos 15km definidos.
 
 ## 5 - Quantidade de solicitações base para a ativação da dinâmica:
 **Caso preenchido**, o cálculo será feito de acordo com o percentual configurado na tabela de configuração de fatores (passo 7).
