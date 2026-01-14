@@ -60,22 +60,18 @@ Caso seja aplicado um fator, ele ficará ativo durante o tempo de DURAÇÃO que 
 
 5- **Quantidade de Solicitações Base**: Caso preenchido, o cálculo será feito de acordo com o percentual configurado na tabela de configuração de fatores (informação "7").
 
-> - O cálculo é feito da seguinte maneira:
-> Percentual = ((**{Quantidade de Solicitações}** * 100) / **{Quantidade de solicitações base}**) - 100;
-> EX:  ((**15** * 100) / **3**) - 100 **=** 400
-> (no exemplo a quantidade de solicitações está 400% maior que a definida (nos últimos minutos (passo 3), dentro do raio de verificação (passo 2), houveram 15 solicitações e a quantidade base definida era 3, logo o fator aplicado será 1,40 (passo 7), considerando a tabela de configuração de fatores abaixo:
+- O cálculo é feito da seguinte maneira:
+Percentual = ((**{Quantidade de Solicitações}** * 100) / **{Quantidade de solicitações base}**) - 100;
+EX:  ((**15** * 100) / **3**) - 100 **=** 400
+(no exemplo a quantidade de solicitações está 400% maior que a definida (nos últimos minutos (passo 3), dentro do raio de verificação (passo 2), houveram 15 solicitações e a quantidade base definida era 3, logo o fator aplicado será 1,40 (passo 7), considerando a tabela de configuração de fatores abaixo:
 
+- Caso preenchido, segue print abaixo:
 <img src="./.attachments/image-61c208dd-06a4-44a2-8788-26169e7935af.png">
 
-> **Caso NÃO preenchido**, o cálculo será feito de acordo com o quantidade configurada na tabela de configuração de fatores (passo 7).
 
-> Em caso de quantidade, nenhum cálculo é efetuado, o sistema apenas busca o primeiro registro de quantidade da tabela de configuração de fatores menor ou igual a quantidade de solicitações.
+- Caso NÃO Preenchido, nenhum cálculo é efetuado será feito de acordo com o quantidade configurada na tabela de configuração de fatores (passo 7), buscando o primeiro registro de quantidade da tabela de configuração de fatores menor ou igual a quantidade de solicitações. ***Exemplo***, se tiver tido 15 solicitações, o fator aplicado seria 1,70x, conforme print abaixo:
+<img src="./.attachments/image-d10f3275-0194-4ac9-a308-0015018a8d32.png">
 
-> Exemplo de tabela por quantidade:  
-
-> <img src="./.attachments/image-d10f3275-0194-4ac9-a308-0015018a8d32.png">
->   
-> Utilizando a mesma quantidade do exemplo anterior, de 15 solicitações, e com a tabela de configuração de fatores da imagem acima, o fator aplicado seria 1,70.
 
 ## 6 - Demanda versus Oferta:
 Faz o cálculo de acordo com a **{Quantidade de Solicitações "Média"}** versus **{Quantidade de Prestadores Disponíveis}** no raio de verificação (passo 2).
