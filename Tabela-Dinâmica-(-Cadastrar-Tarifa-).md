@@ -4,7 +4,7 @@
 - [**Funcionamento Oferta X Demanda**](#funcionamento-oferta-x-demanda)
 - [**Exemplo aplicativo do cliente/passageiro**](#exemplo-aplicativo-do-clientepassageiro)
 - [**Exemplo aplicativo do prestador/motorista**](#exemplo-aplicativo-do-prestadormotorista)
-- [**Funcionamento Tabela Dinâmica**](#funcionamento-tabela-dinâmica)
+- [**Funcionamento Tabela Dinâmica Automatica**](#funcionamento-tabela-dinâmica-automatica)
 
 # **Tabela - Tarifa Dinâmica**
 
@@ -153,20 +153,25 @@ Com a opção marcada, a tela será exibida conforme a imagem abaixo:
 
 <img src="./.attachments/image-e5f97c41-cf14-4793-96f5-754b4bfd767a.png" width="350">
 
-# 6. Exemplo de uma configuração inicial na Tabela Dinâmica
+# Funcionamento Tabela Dinâmica Automatica
 
-A imagem abaixo, representa um modelo de exemplo simples, para servir de ponto inicial para configurar uma Tabela Dinâmica numa determinada região. Esse modelo, não utiliza o Cálculo por Demanda e Oferta, justamente para facilitar a compreensão. 
+A imagem abaixo, representa um modelo de exemplo simples, para servir de ponto inicial para configurar uma Tabela Dinâmica numa determinada região. Esse modelo, não utiliza o Cálculo por Demanda e Oferta, e a quantidade de Solicitações Base está definida como "zero", pois assim o sistema tomará como base os valores informados na tabela abaixo, justamente para facilitar a compreensão. 
 
 As explicações de cada campo encontram-se mais acima, nesta mesma página.
 
-A quantidade de Solicitações Base está definida como "zero", pois assim o sistema tomará como base os valores informados na tabela abaixo, ou seja, nesse caso a partir de 3 solicitações, o sistema aplicará o fator "1,10" em cima dos valores das próximas corridas que ocorrerem nessa região informada (conforme definido no Raio de Verificação).
+Configuração:
+Tempo de Verificação - 5 minutos.
+Tempo de Duração - 10 minutos.
+Configuração de Fatores - 3 solicitações ativar o primeiro fator de 1,10x / 6 solicitações ativar o fator de 1,20x / 10 solicitações ativa o fator 1,30x
 
-A partir de 6 solicitações, o fator será "1,20". E assim por diante conforme informado na tabela.
   
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/1c5a5e5a-85d5-482d-b68f-db8928a4bf9c)
 
 
+Funcionamento:
+- Cliente realizou 3 Solicitação dentro dos 5 minutos (tempo de verificação) que configurou, assim ativando a primeira dinâmica de 1,10x. Esta dinâmica ficará ativa durante o Tempo de Duração que configurou no caso 10 minutos. APÓS o termino do TEMPO DE DURAÇÃO será realizado a verificação (com base nos 5 minutos do tempo de verificação) das ultimas solicitações realizadas para verificar se teve a quantidade necessária para a ativação da dinâmica (podendo ser o mesmo fator, ou um fator maior com base na quantidade realizada).
 
+Caso tenha tido apenas 3 solicitações irá aplicar novamente o fator de 1,10x nas solicitações durante 10 minutos (tempo de duração) e realizar a verificação novamente, caso tenha tido 6 solicitações irá aplicar um novo fator de 1,20x, e caso tenha tido 10 solicitações irá aplicar o fator de 1,30x. 
 
 
 - **É possível adicionar uma dinâmica em toda a cidade?**
