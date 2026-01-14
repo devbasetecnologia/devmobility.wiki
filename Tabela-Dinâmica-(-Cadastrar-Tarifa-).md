@@ -173,10 +173,9 @@ Funcionamento:
 - Cliente realizou 3 Solicitação dentro dos 5 minutos (tempo de verificação) que configurou, assim ativando a primeira dinâmica de 1,10x. Esta dinâmica ficará ativa durante o Tempo de Duração que configurou no caso 10 minutos. APÓS o termino do TEMPO DE DURAÇÃO será realizado a verificação (com base nos 5 minutos do tempo de verificação) das ultimas solicitações realizadas para verificar se teve a quantidade necessária para a ativação da dinâmica (podendo ser o mesmo fator, ou um fator maior com base na quantidade realizada). Caso tenha tido apenas 3 solicitações irá aplicar novamente o fator de 1,10x nas solicitações durante 10 minutos (tempo de duração) e realizar a verificação novamente, caso tenha tido 6 solicitações irá aplicar um novo fator de 1,20x, e caso tenha tido 10 solicitações irá aplicar o fator de 1,30x. 
 
 
-- **É possível adicionar uma dinâmica em toda a cidade?**
+**É possível adicionar uma dinâmica em toda a cidade?**
 
-Sim! Você pode cadastrar uma Tarifa Dinâmica na região da cidade deseja, e NÃO definir (cadastrar) fatores, apenas deixar cadastrada uma tabela na região (sem fatores), e após isso ir para a outra tela de CÁLCULOS da dinâmica. Escolha um endereço "no centro da cidade" (por exemplo) e um "raio" que abranja praticamente toda a cidade. 
-Veja mais orientações sobre essa tela na wiki de [**Tabela Dinâmica CÁLCULOS**, ou clique aqui para ser redirecionado.](https://github.com/devbasetecnologia/devmobility/wiki/Tabela-Din%C3%A2mica-(-C%C3%81LCULOS-))
+- Sim! Você pode cadastrar uma Tarifa Dinâmica na região da cidade deseja, e NÃO definir (cadastrar) fatores, apenas deixar cadastrada uma tabela na região (sem fatores), e após isso ir para a outra tela de CÁLCULOS da dinâmica. Escolha um endereço "no centro da cidade" (por exemplo) e um "raio" que abranja praticamente toda a cidade. Veja mais orientações sobre essa tela na wiki de [**Tabela Dinâmica CÁLCULOS**, ou clique aqui para ser redirecionado.](https://github.com/devbasetecnologia/devmobility/wiki/Tabela-Din%C3%A2mica-(-C%C3%81LCULOS-))
 
 
 
