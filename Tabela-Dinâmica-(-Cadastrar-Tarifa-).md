@@ -168,8 +168,9 @@ Configuração de Fatores - 3 solicitações ativar o primeiro fator de 1,10x / 
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/1c5a5e5a-85d5-482d-b68f-db8928a4bf9c)
 
 
-Funcionamento:
-- Cliente realizou 3 Solicitação dentro dos 5 minutos (tempo de verificação) que configurou, assim ativando a primeira dinâmica de 1,10x. Esta dinâmica ficará ativa durante o Tempo de Duração que configurou no caso 10 minutos. APÓS o termino do TEMPO DE DURAÇÃO será realizado a verificação (com base nos 5 minutos do tempo de verificação) das ultimas solicitações realizadas para verificar se teve a quantidade necessária para a ativação da dinâmica (podendo ser o mesmo fator, ou um fator maior com base na quantidade realizada).
+- Funcionamento:
+
+Cliente realizou 3 Solicitação dentro dos 5 minutos (tempo de verificação) que configurou, assim ativando a primeira dinâmica de 1,10x. Esta dinâmica ficará ativa durante o Tempo de Duração que configurou no caso 10 minutos. APÓS o termino do TEMPO DE DURAÇÃO será realizado a verificação (com base nos 5 minutos do tempo de verificação) das ultimas solicitações realizadas para verificar se teve a quantidade necessária para a ativação da dinâmica (podendo ser o mesmo fator, ou um fator maior com base na quantidade realizada).
 
 Caso tenha tido apenas 3 solicitações irá aplicar novamente o fator de 1,10x nas solicitações durante 10 minutos (tempo de duração) e realizar a verificação novamente, caso tenha tido 6 solicitações irá aplicar um novo fator de 1,20x, e caso tenha tido 10 solicitações irá aplicar o fator de 1,30x. 
 
