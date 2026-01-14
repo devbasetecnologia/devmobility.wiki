@@ -18,11 +18,11 @@ O sistema Dev Mobility conta com a funcionalidade de configuração de precifica
 
 - Menu "Configurações > Sistemas":
 
-<img width="1760" height="300" alt="image" src="https://github.com/user-attachments/assets/b1c0238a-d201-4cd4-babe-131924c5397d" />
+<img width="1760" height="350" alt="image" src="https://github.com/user-attachments/assets/b1c0238a-d201-4cd4-babe-131924c5397d" />
 
 - Menu "Configurações > Serviços > Serviço por Região":
 
-<img width="1081" height="600" alt="image" src="https://github.com/user-attachments/assets/8f76214e-7504-48ae-a212-c73c28822c8f" />
+<img width="1081" height="550" alt="image" src="https://github.com/user-attachments/assets/8f76214e-7504-48ae-a212-c73c28822c8f" />
 
 
 # **Configuração**
@@ -115,7 +115,7 @@ Se houver um fator em vigor o aplicativo do passageiro apresentará as seguintes
 - 2- Ao clicar em "Confirmar" para fazer a solicitação, o aplicativo apresentará uma mensagem na tela (veja imagem abaixo), informando sobre o preço dinâmico que será aplicado com uma explicação. O cliente terá a opção de "Cancelar" ou "Aceitar" (clicando em "Ok, Continuar"). 
 Atenção: essa opção pode ser ligada ou desligada pelo administrador da plataforma, na tela de "Configurações > Sistema", opção "Janela Tarifa Dinâmica".
 
-<img width="1774" height="265" alt="image" src="https://github.com/user-attachments/assets/3da70a31-d71d-40ed-8577-22862bed3292" />
+<img width="1774" height="350" alt="image" src="https://github.com/user-attachments/assets/3da70a31-d71d-40ed-8577-22862bed3292" />
 
 Com a opção marcada, a tela será apresentada para o cliente conforme abaixo:
 
