@@ -1,13 +1,6 @@
 - [**Tabela - Tarifa Dinâmica**](#tabela---tarifa-dinâmica)
 - [**Introdução**](#introdução)
 - [**Configuração**](#configuração)
-  * [1 - Região para qual a tabela dinâmica valerá:](#1---região-para-qual-a-tabela-dinâmica-valerá)
-  * [2 - Raio de Verificação em quilômetros:](#2---raio-de-verificação-em-quilômetros)
-  * [3 - Tempo de Verificação e Duração:](#3---tempo-de-verificação-e-tempo-de-duração)
-  * [4 - Raio em quilômetros onde o aplicativo do prestador irá pesquisar se há precificação dinâmica em vigor:](#4---raio-em-quilômetros-onde-o-aplicativo-do-prestador-irá-pesquisar-se-há-precificação-dinâmica-em-vigor)
-  * [5 - Quantidade de solicitações base para a ativação da dinâmica:](#5---quantidade-de-solicitações-base-para-a-ativação-da-dinâmica)
-  * [6 - Demanda versus Oferta:](#6---demanda-versus-oferta)
-  * [7 - Tabela de configuração de fatores:](#7---tabela-de-configuração-de-fatores)
 - [Ativar Tabela Dinâmica no Sistema](#3-ativar-tabela-dinâmica-no-sistema)
 - [Tabela Dinâmica no aplicativo do cliente/passageiro](#4-tabela-dinâmica-no-aplicativo-do-clientepassageiro)
 - [Tabela Dinâmica no aplicativo do prestador/motorista](#5-tabela-dinâmica-no-aplicativo-do-prestadormotorista)
@@ -27,27 +20,25 @@ O sistema Dev Mobility conta com a funcionalidade de configuração de precifica
 
 # **Configuração**
 
+A configuração da **Tabela Dinâmica** é feita através da tela: **Configurações > Tabela Dinâmica > Cadastrar**
 
-A configuração da **Dinâmica** é feita através da tela: **Configurações > Tabela Dinâmica > Cadastrar**
+<img width="278" height="298" alt="image" src="https://github.com/user-attachments/assets/48bcde82-9529-46da-b2c1-479f5388683e" />
 
-<img src="./.attachments/image-2c85c74c-5ebc-4927-831e-74440e187b74.png" width="200">
-
-Nesta tela deverão ser definidas as regras e fatores de multiplicação que serão aplicadas nas localizações onde a precificação deverá ser alterada dinamicamente:
+Nesta tela deverão ser definidas as regras e fatores de multiplicação que serão aplicadas de forma AUTÓMATICA nos locais onde os usuários realizaram solicitações, vale ressaltar que as dinamicas ativas de forma automática somente serão de ORIGEM (ou seja, ativando o fator multiplicador caso o endereço de ORIGEM das corridas estejam dentro do raio de verificação da dinamica ativa):
 
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/2386d40f-cddc-4171-a2df-972a62e82ec4)  
 
 
-## 1 - Região para qual a tabela dinâmica valerá:
-Uma tabela dinâmica pertencerá a uma região inteira, que pode conter uma ou mais cidades. Ex: Central São Paulo, Central Jundiaí. Em outras palavras, esta mesma configuração valerá para todos os serviços dentro desta região, como **X**, **Select**, **Black** e etc... E para que as regras de precificação desta tabela sejam aplicadas aos [Serviços por Região](/SERVIÇOS/Serviços-Por-Região), uma configuração dentro do serviço por região deverá ser marcada, como na imagem abaixo:
+1- **Região:** Uma tabela dinâmica pertencerá a uma região inteira, que pode conter uma ou mais cidades. Ex: Central São Paulo, Central Jundiaí. Em outras palavras, esta mesma configuração valerá para todos os serviços dentro desta região, como **X**, **Select**, **Black** e etc... E para que as regras de precificação desta tabela sejam aplicadas aos [Serviços por Região](/SERVIÇOS/Serviços-Por-Região), uma configuração dentro do serviço por região deverá ser marcada, como na imagem abaixo:
 <img src="./.attachments/image-39ade80b-458d-4e85-8a4b-0aa5ecb8d71e.png">
 
-### Dúvidas:  
-- **Posso configurar uma tabela dinâmica para o Serviço por região **X** e outra para o **Select** dentro da mesma região?**  
+- ***Dúvidas***: 
+-- **Posso configurar uma tabela dinâmica para o Serviço por região **X** e outra para o **Select** dentro da mesma região?**  
 R: Não é possível. A tabela dinâmica é cadastrada por "Região" (e NÃO por "Serviço").  
 Ou seja, é possível habilitar o Serviço por Região em questão para utilizar a Tabela Dinâmica ou não.  
 Serviços conveniados por exemplo, poderão ter a tabela dinâmica desabilitada, para que os valores contratados não sejam alterados. Assim como Serviços VIP, que já possuem preços mais altos, para que não fiquem ainda mais altos.  
 
-- **A tabela dinâmica funcionará para corridas abertas pelo prestador (Maçaneta)**  
+-- **A tabela dinâmica funcionará para corridas abertas pelo prestador (Maçaneta)**  
 R: **SIM!**. Caso tenha um tabela dinâmica ATIVA configurada na região, e consequentemente no endereço de origem que o prestador informar na abertura da solicitação, o sistema irá considerar o valor da dinâmica, desde que os serviço que ele escolher também esteja configurado para usar a dinâmica.  
 
 
