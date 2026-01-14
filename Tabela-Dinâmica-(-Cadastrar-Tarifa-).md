@@ -1,10 +1,10 @@
 - [**Tabela - Tarifa Dinâmica**](#tabela---tarifa-dinâmica)
 - [**Introdução**](#introdução)
 - [**Configuração**](#configuração)
-- [Funcionamento Oferta X Demanda](#funcionamento-oferta-x-demanda)
-- [Exemplo aplicativo do cliente/passageiro](#exemplo-aplicativo-do-clientepassageiro)
-- [Exemplo aplicativo do prestador/motorista](#exemplo-aplicativo-do-prestadormotorista)
-- [Funcionamento Tabela Dinâmica](#funcionamento-tabela-dinâmica)
+- [**Funcionamento Oferta X Demanda**](#funcionamento-oferta-x-demanda)
+- [**Exemplo aplicativo do cliente/passageiro**](#exemplo-aplicativo-do-clientepassageiro)
+- [**Exemplo aplicativo do prestador/motorista**](#exemplo-aplicativo-do-prestadormotorista)
+- [**Funcionamento Tabela Dinâmica**](#funcionamento-tabela-dinâmica)
 
 # **Tabela - Tarifa Dinâmica**
 
