@@ -115,7 +115,7 @@ Se houver um fator em vigor o aplicativo do passageiro apresentará as seguintes
 - 2- Ao clicar em "Confirmar" para fazer a solicitação, o aplicativo apresentará uma mensagem na tela (veja imagem abaixo), informando sobre o preço dinâmico que será aplicado com uma explicação. O cliente terá a opção de "Cancelar" ou "Aceitar" (clicando em "Ok, Continuar"). 
 Atenção: essa opção pode ser ligada ou desligada pelo administrador da plataforma, na tela de "Configurações > Sistema", opção "Janela Tarifa Dinâmica".
 
-<img src="./.attachments/image-bc1dec27-e0b5-4310-a458-352be090bf0d.png" width="500">
+<img width="1774" height="265" alt="image" src="https://github.com/user-attachments/assets/3da70a31-d71d-40ed-8577-22862bed3292" />
 
 Com a opção marcada, a tela será apresentada para o cliente conforme abaixo:
 
