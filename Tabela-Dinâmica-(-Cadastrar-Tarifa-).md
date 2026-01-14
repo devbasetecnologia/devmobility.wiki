@@ -128,10 +128,10 @@ Com a opção marcada, a tela será apresentada para o cliente conforme abaixo:
 
 Quando um prestador (motorista) receber uma solicitação, de uma área em que a Tabela Dinâmica estiver ativa no momento, o aplicativo avisará ele através da tela de aceite de corrida, conforme imagem abaixo.
 
-- É apresentado o simbolo de uma pequena chama (representando a tarifa Dinâmica), com o valor aplicado por essa tarifa ao lado.
-Atenção: essa opção pode ser ligada ou desligada pelo administrador da plataforma, na tela de "Configurações > Sistema", opção "Tarifa Dinâmica na tela de Aceitar".
+- É apresentado o símbolo de uma pequena chama (representando a tarifa Dinâmica), com o valor aplicado por essa tarifa ao lado.
+Atenção: essa opção pode ser ligada ou desligada pelo administrador da plataforma, na tela de "Configurações > Serviços > Serviço por Região", opção "Tarifa Dinâmica na tela de Aceitar".
 
-<img src="./.attachments/image-a2fc3c9b-844a-44ef-ad87-92886250eb8b.png" width="500">
+<img width="363" height="139" alt="image" src="https://github.com/user-attachments/assets/2d32d74e-7d09-4ac9-879b-c87ddb4babe9" />
 
 Com a opção marcada, a tela será exibida conforme a imagem abaixo:
 
