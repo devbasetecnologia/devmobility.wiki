@@ -33,6 +33,7 @@ Nesta tela deverão ser definidas as regras e fatores de multiplicação que ser
 <img src="./.attachments/image-39ade80b-458d-4e85-8a4b-0aa5ecb8d71e.png">
 
 - ***Dúvidas***: 
+
 -- **Posso configurar uma tabela dinâmica para o Serviço por região **X** e outra para o **Select** dentro da mesma região?**  
 R: Não é possível. A tabela dinâmica é cadastrada por "Região" (e NÃO por "Serviço").  
 Ou seja, é possível habilitar o Serviço por Região em questão para utilizar a Tabela Dinâmica ou não.  
