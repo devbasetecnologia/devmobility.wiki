@@ -3,7 +3,8 @@
 Através a plataforma, é possível acompanhar algumas das melhorias previstas que estão em andamento pela equipe de desenvolvimento.  
 Basta clicar sobre o ícone que fica no canto superior direito da tela, com um símbolo de uma pequena lâmpada.  
 
-![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/059d4912-146b-4635-a939-8fb0a0d8392e)
+<img width="1202" height="380" alt="image" src="https://github.com/user-attachments/assets/0cc99caa-c62a-4a06-a873-ab7c618e4b29" />
+
   
 
 Após clicar sobre o ícone, será apresentada uma aba lateral conforme a imagem abaixo:  
