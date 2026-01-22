@@ -3,7 +3,7 @@
 Através a plataforma, é possível acompanhar algumas das melhorias previstas que estão em andamento pela equipe de desenvolvimento.  
 Basta clicar sobre o ícone que fica no canto superior direito da tela, com um símbolo de uma pequena lâmpada.  
 
-<img width="1202" height="380" alt="image" src="https://github.com/user-attachments/assets/0cc99caa-c62a-4a06-a873-ab7c618e4b29" />
+<img width="997" height="344" alt="image" src="https://github.com/user-attachments/assets/fe9ee954-893e-4fdb-a56b-1d41f680c7ab" />
 
   
 
