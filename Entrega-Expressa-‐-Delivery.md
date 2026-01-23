@@ -1,7 +1,7 @@
 #####  **Entrega Expressa - Delivery**  
 
 
-Para utilizar o serviço de Entrega Expressam primeiro deve estar habilitado no Menu>Configurações>Sistemas, marcado a flag Utiliza Entrega Expressa, utilizando a entrega expressa será possível o cliente acompanhar no app todo o processo de entrega desde o aceite do entregado/prestador até a entrega. 
+Para utilizar o serviço de Entrega Expressa primeiro deve estar habilitado no Menu>Configurações>Sistemas, marcado a flag Utiliza Entrega Expressa, utilizando a entrega expressa será possível o cliente acompanhar no app todo o processo de entrega desde o aceite do entregado/prestador até a entrega. 
 
 **OBS:** durante o período dessa entrega o cliente não poderá criar uma nova solicitação, seja de entrega ou de viagem, e para aparecer a opção de entrega no app do passageiro/cliente precisa estar habilitada a opção Utiliza Entrega no menu>Configurações>Sistema
 
