@@ -97,7 +97,7 @@ No menu "Cliente > Listar", localizando o cliente que desejar e clicando no bot�
 Para editar o pagamento, o administrador deve escolher a solicitação que deseja alterar através do menu "Solicitações > Viagem > Todas", clique em "Ações > Detalhe". Dentro dos detalhes é possivel localizar o campo "Pagamentos", basta expandir clicando no icone de "mais" "+" e em seguida no ícone de "lápis" localizado arrastando o campo para a direito. 
 Você verá três campos para alteração, coloque os valores desejados e clique no check verde, os novos valores serão gravados e os saldos do prestador e cliente serão alterados caso necessário.
 
-![opera_um4fgVp3RL](https://github.com/user-attachments/assets/7d03f0f4-17c3-4739-8005-eb0a7dc1f4a7)
+![opera_nZSdYl8et6](https://github.com/user-attachments/assets/0d497a3a-95bc-4faf-911c-ee6d174fb331)
 
 # **Recarga**
 Para que clientes e prestadores realizem recargas direto pelo aplicativo, é necessário possuir um Gateway de pagamento, entre eles "Cielo", "Pagar.me ou "GetNet", além disso, dentro do sistema possui algumas configurações para definir quais os tipos de pagamento (Cartão de Credito ou Pix) o cliente ou o prestador poderão utilizar para realizar as recarga e os valores apresentados.
