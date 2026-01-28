@@ -23,7 +23,7 @@ Após entrar na conta no aba lateral será necessário entrar no menu 'Configura
 
 <img width="1314" height="734" alt="image" src="https://github.com/user-attachments/assets/86ac60d8-41c8-446b-a77e-fbbab552ffff" />
 
-- Precisará incluir TODAS AS IPs informadas acima neste campo, basta copiar (CTRL + C) e depois colar (CTRL + V).
+- Precisará incluir TODAS AS IPs informadas acima neste campo, basta copiar todas as IPs juntas conforme formato acima (CTRL + C) e depois colar (CTRL + V) que já irá ser estruturado corretamente conforme o print:
 
 <img width="1219" height="495" alt="image" src="https://github.com/user-attachments/assets/e5ee450d-d8eb-44a6-ae31-ba4d574b5c2b" />
 
