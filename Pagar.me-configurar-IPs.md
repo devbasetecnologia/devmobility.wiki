@@ -11,4 +11,22 @@ Abaixo segue a lista de IPs necessárias para a inclusão na conta (basta copiar
 
 Para realizar a configuração das IPs é necessário que a conta esteja na V2 (Dashboard 2.0, API 5.0 da pagar.me) em seguida realizar o acesso em sua conta "https://id.pagar.me/signin".
 
-<img width="643" height="455" alt="image" src="https://github.com/user-attachments/assets/d338813c-9f33-4463-b404-ea7abf567287" />
+Após entrar na conta no aba lateral será necessário entrar no menu 'Configurações > Conta'.
+
+<img width="241" height="885" alt="image" src="https://github.com/user-attachments/assets/2190e666-d5e8-4d7f-ad1a-0a330d8723e0" />
+
+Em seguida, precisará localizar o campo de "CONTA" e clicar em 'Editar'.
+
+<img width="1240" height="372" alt="image" src="https://github.com/user-attachments/assets/7acb5597-75a2-4719-b2ad-3861b5064d46" />
+
+Após liberar a Edição das informações precisará encontrar o campo de "IPs permitidos" presente no local do print abaixo:
+
+<img width="1314" height="734" alt="image" src="https://github.com/user-attachments/assets/86ac60d8-41c8-446b-a77e-fbbab552ffff" />
+
+Precisará incluir TODAS AS IPs informadas acima neste campo, basta copiar (CTRL + C) e depois colar (CTRL + V).
+
+<img width="1219" height="495" alt="image" src="https://github.com/user-attachments/assets/e5ee450d-d8eb-44a6-ae31-ba4d574b5c2b" />
+
+Por último, é necessário descer um pouco a página, incluir a SENHA e SALVAR ALTERAÇÕES.
+
+<img width="1354" height="197" alt="image" src="https://github.com/user-attachments/assets/02dc471f-2faf-4cc4-a5fe-f92e39b063eb" />
