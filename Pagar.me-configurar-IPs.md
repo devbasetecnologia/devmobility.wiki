@@ -19,7 +19,7 @@ Após entrar na conta no aba lateral será necessário entrar no menu 'Configura
 
 <img width="1240" height="372" alt="image" src="https://github.com/user-attachments/assets/7acb5597-75a2-4719-b2ad-3861b5064d46" />
 
-- Após liberar a Edição das informações precisará encontrar o campo de "IPs permitidos" presente no local do print abaixo:
+- Após liberar a Edição das informações precisará encontrar o campo de "IPs permitidos" presente no local do print abaixo. Caso possua QUALQUER IP já configurada, basta clicar no icone de "X" de todas as IPs e depois incluir as listadas acima.
 
 <img width="1314" height="734" alt="image" src="https://github.com/user-attachments/assets/86ac60d8-41c8-446b-a77e-fbbab552ffff" />
 
