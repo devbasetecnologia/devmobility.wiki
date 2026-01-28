@@ -1,7 +1,7 @@
 - [**IPs**](#ips)
 - [**Passo a Passo**](#passo-a-passo)
 
-Para realizar a configuração das IPs é necessário que a conta esteja na V2 (Dashboard 2.0, API 5.0 da pagar.me) em seguida realizar o acesso em sua conta "https://id.pagar.me/signin".
+Para realizar a configuração das IPs é necessário que a conta esteja na V2 (Dashboard 2.0, API 5.0 da pagar.me) em seguida realizar o acesso em sua conta "https://id.pagar.me/signin". Após isso realizar os procedimentos listados no tópico "Passo a Passo".
 
 
 ## IPs
