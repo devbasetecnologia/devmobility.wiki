@@ -19,13 +19,17 @@ Após entrar na conta no aba lateral será necessário entrar no menu 'Configura
 
 <img width="1240" height="372" alt="image" src="https://github.com/user-attachments/assets/7acb5597-75a2-4719-b2ad-3861b5064d46" />
 
-- Após liberar a Edição das informações precisará encontrar o campo de "IPs permitidos" presente no local do print abaixo. Caso possua QUALQUER IP já configurada, basta clicar no icone de "X" de todas as IPs e depois incluir as listadas acima.
+- Após liberar a Edição das informações precisará encontrar o campo de "IPs permitidos" presente no local do print abaixo.
 
 <img width="1314" height="734" alt="image" src="https://github.com/user-attachments/assets/86ac60d8-41c8-446b-a77e-fbbab552ffff" />
 
 - Precisará incluir TODAS AS IPs informadas acima neste campo, basta copiar todas as IPs juntas conforme formato acima (CTRL + C) e depois colar (CTRL + V) que já irá ser estruturado corretamente conforme o print:
 
 <img width="1183" height="463" alt="image" src="https://github.com/user-attachments/assets/9124f4d6-9309-4bef-ba1d-47ab4250cf9f" />
+
+- Caso possua QUALQUER IP que já estava configurada antes, basta clicar no icone de "X" de todas as IPs e depois incluir as listadas acima.
+<img width="898" height="116" alt="image" src="https://github.com/user-attachments/assets/61fbd679-b484-4989-9b6f-af8bcf75560a" />
+
 
 - Por último, é necessário descer um pouco a página, incluir a SENHA e SALVAR ALTERAÇÕES.
 
