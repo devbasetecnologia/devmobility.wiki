@@ -37,7 +37,7 @@ Sugerimos sempre verificar se o app está atualizado no aparelho.
 - Quadro de gorjeta dentro da tela de detalhe da solicitação; ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Financeiro-Pagamentos-Gorjetas))  
 - Tela para listar todas as transações de gateway, com origem do pagamento, tipo de pagamento (pix, cartão) e link para cliente, prestador, solicitação, recarga; ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Financeiro-Transações-Gateway))  
 - Nova função "Negocia"; ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Funcao-Negocia))  
-- Criado um tipo de solicitação específica para entregas delivery; ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Entrega-Expressa))   
+- Criado um tipo de solicitação específica para Entregas Expressa; ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Entrega-Expressa))   
 - Ajustes na funcionalidade de entrega atual;  
 - Função para permitir vincular Centro de Custos no Cadastro do Cliente; ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Clientes-Vincular-Centro-de-Custo))  
 - Listagem de solicitações pendentes; ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Solicita%C3%A7%C3%B5es-Pendentes))  
