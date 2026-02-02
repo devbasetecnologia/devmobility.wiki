@@ -11,7 +11,7 @@ Dentro do menu 'Cadastros > Delivery > Config. Repasse Plataforma' é possível 
 
 Neste menu é possível realizar a criação de Repasses separados por Tipo de Estabelecimento e também para cada Estabelecimento. 
 
-<img width="2269" height="350" alt="image" src="https://github.com/user-attachments/assets/5ca832a7-8745-495e-a483-f6bba5cf67a4" />
+<img src="https://github.com/user-attachments/assets/5ca832a7-8745-495e-a483-f6bba5cf67a4" />
 
 1- **Tipo Estabelecimento:** 
 
