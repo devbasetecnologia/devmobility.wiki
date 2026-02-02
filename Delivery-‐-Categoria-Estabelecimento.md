@@ -1,0 +1,5 @@
+## Categoria Estabelecimento do Delivery  
+  
+.  
+.  
+.  
