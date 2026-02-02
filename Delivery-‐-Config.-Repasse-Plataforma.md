@@ -1,8 +1,8 @@
-- [**Configuração do Repasse Plataforma**](#configuração-do-repasse-plataforma)
+- [**Configuração Repasse Plataforma**](#configuração-repasse-plataforma)
 - [**Funcionalidade**](#funcionalidade)
 
 
-# Configuração do Repasse Plataforma  
+# Configuração Repasse Plataforma  
 
 Dentro do menu 'Cadastros > Delivery > Config. Repasse Plataforma' é possível realizar a criação de REPASSES que serão direcionados a você "PLATAFORMA". 
 
