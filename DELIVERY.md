@@ -1,5 +1,13 @@
 [EM DESENVOLVIMENTO!]
 
+O Módulo de Delivery foi criado para permitir que sua plataforma ofereça serviços de entrega de produtos, alimentos e mercadorias, de forma simples, prática e totalmente integrada ao aplicativo.
+
+Com esse módulo, o usuário poderá acessar uma área exclusiva de delivery, visualizar os estabelecimentos disponíveis, escolher produtos, montar seu carrinho, realizar o pagamento pelo app e acompanhar todo o andamento do pedido, desde a compra até a entrega.
+
+Os estabelecimentos contam com um painel próprio para gerenciar pedidos, organizar a preparação dos produtos e controlar o status das entregas. A entrega pode ser realizada tanto por entregadores próprios do estabelecimento quanto por prestadores disponíveis na própria plataforma.
+
+Abaixo você encontrará os links referentes a cada menu do módulo de Delivery e como realizar suas respectivas configurações.
+
 ## Página principal sobre o MÓDULO DELIVERY 
 
 
