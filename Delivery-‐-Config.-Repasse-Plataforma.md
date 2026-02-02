@@ -13,14 +13,14 @@ Neste menu é possível realizar a criação de Repasses separados por Tipo de E
 
 <img src="https://github.com/user-attachments/assets/36d5e6df-f03c-42ff-8a5c-7fbcfcf260db" />
 
-1- **Tipo Estabelecimento:** 
+1- **Tipo Estabelecimento (Obrigatório):** Este campo é definido para qual Tipo de Estabelecimento "Restaurante" ou "Mercado" que será configurado o repasse.
 
-2- **Estabelecimento:**
+2- **Estabelecimento:** Este campo é definido qual Estabelecimento (Hamburgueria X, Pizzaria Y, Mercado Z etc) que será configurado o repasse, podendo possui repasses diferentes para cada estabelecimento se desejar.
 
-3- **Lista de Configuração Repasse Plataforma:**
+3- **Lista de Configuração Repasse Plataforma:** É apresentado a lista de todos os repasses criados.
+- OBS: Os repasses ID 1 e ID 2 referente ao Tipo Estabelecimento "Restaurante" e "Mercado" não podem ser excluídos, pois os Estabelecimentos precisam possuir pelo menos uma configuração de repasse plataforma definida.
 
-4- **Editar:**
-
+4- **Editar:** Ao clicar em editar 
 
 
 # Funcionalidade
