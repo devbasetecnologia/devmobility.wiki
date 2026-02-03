@@ -1,0 +1,1 @@
+**No menu> Cadastros>Delivery>Administardores Deliverym ficará registrado os administardores de cada delivery ou pode ser criado e também editado um administrador para o delivery.** 
