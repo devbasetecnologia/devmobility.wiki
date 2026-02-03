@@ -130,7 +130,7 @@ Se o passageiro marcar "Informar destino depois", não haverá destino informado
 
 ## **Opções relacionadas ao Saque**
 
-<img width="1319" height="168" alt="image" src="https://github.com/user-attachments/assets/e07e526a-1339-47fe-bf59-3f8b9adae67e" />
+<img src="https://github.com/user-attachments/assets/e07e526a-1339-47fe-bf59-3f8b9adae67e" />
 
 
 1- **Exibe Retirar Saldo (Prestador)**: No aplicativo do prestador, no menu financeiro será exibida a opção SOLICITAR RETIRADA DO SALDO onde o prestador pode enviar um alerta para a plataforma informando que gostaria de sacar o seu saldo. O administrador consegue verificar esses pedidos através do painel no menu Financeiro > Pedidos de Saque. É possível também adicionar uma descrição informando as condições do saque.
@@ -139,7 +139,7 @@ Se o passageiro marcar "Informar destino depois", não haverá destino informado
 
 Abaixo uma imagem de como o saque e o saque imediato são exibidos no aplicativo do prestador:
 
-<img width="353" height="660" alt="image" src="https://github.com/user-attachments/assets/101e612a-b306-4b4d-b0ca-753087a98d48" />
+<img src="https://github.com/user-attachments/assets/101e612a-b306-4b4d-b0ca-753087a98d48" />
 
 **Atenção: O processo de transferência para o prestador deve ser feito manualmente pelo Administrador, a solicitação de saque gera somente um alerta para a plataforma.**
 
