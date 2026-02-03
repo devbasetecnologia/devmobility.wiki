@@ -27,7 +27,7 @@ Ele poderá sugerir três opções de valores já pré configurados, a primeira 
 Também existe a opção do prestador editar, clicando no ícone do lápis na tela de aceite e adicionando/alterando o valor de forma manual, que ele deseja  sugerir. Lembrando que o prestador não pode sugerir um valor maior que o dobro do valor inicial. Por exemplo: se a solicitação for de R$ 91,32, ele poderá sugerir no máximo o valor de R$ 182,64. Veja imagem abaixo:
 
 
-<img width="901" height="790" alt="image" src="https://github.com/user-attachments/assets/b64c0003-79f4-4cbb-b8ff-439a2ed1bc74" />
+<img src="https://github.com/user-attachments/assets/b64c0003-79f4-4cbb-b8ff-439a2ed1bc74" />
 
 **1 - Ícone Editar:** Clicando nesse ícone o prestador consegue sugerir o valor de forma manual.  
 
@@ -35,7 +35,7 @@ Após o prestador enviar a sua oferta ela aparecerá na tela para o passageiro c
 
 
 
-<img width="901" height="790" alt="image" src="https://github.com/user-attachments/assets/2e8746a3-d02d-4358-aaef-dda58b21dec2" />
+<img src="https://github.com/user-attachments/assets/2e8746a3-d02d-4358-aaef-dda58b21dec2" />
 
 
 
@@ -53,7 +53,7 @@ Caso o prestador tenha enviado uma proposta, precisa aguardar esse tempo para re
 - **OBS 3:** No menu: "Financeiro > Tipo de Pagamento", precisa estar habilitado a opção Permite Prestador Sugerir Valor, para os tipos de pagamentos em que serão permitidos o prestador sugerir o valor nas solicitações.  
 **Essa função não é permitida ser ativada no tipo de pagamento PIX ID 40 , devido ser pagamento instantâneo.**
 
-<img width="1081" height="350" alt="image" src="https://github.com/user-attachments/assets/70f5eee6-e48b-4e9f-87ca-54e1cc00ecc6" />
+<img src="https://github.com/user-attachments/assets/70f5eee6-e48b-4e9f-87ca-54e1cc00ecc6" />
 
 - **OBS 4:** Na função negocia, quando o prestador sugere um valor e o passageiro aceita, após a viagem iniciada o pasageiro não pode alterar a rota/trajeto para um outro endereço, e nessa função o sistema, não recalcula caso tenha um tempo ou distância maior que o estimado incialmente, sendo acrescentado apenas cobrança de tempo em espera.
 
