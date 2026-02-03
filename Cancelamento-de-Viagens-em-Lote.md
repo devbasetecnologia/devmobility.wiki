@@ -6,7 +6,7 @@ Dentro do sistema é possível realizar o Cancelamento e Exclusão de solicitaç
 
 Nos menus possuem a opção de "Seleção de Corridas" podendo selecionar TODAS as corridas da PAGINA, ou marcar uma por uma para realizar a operação.
 
-<img width="1532" height="250" alt="image" src="https://github.com/user-attachments/assets/810ef396-c535-4a3b-bfda-39a7cd31318f" />
+<img src="https://github.com/user-attachments/assets/810ef396-c535-4a3b-bfda-39a7cd31318f" />
 
 
 # **Cancelamento de Viagens em Lote**
