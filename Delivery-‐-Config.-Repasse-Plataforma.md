@@ -25,6 +25,22 @@ Neste menu é possível realizar a criação de Repasses separados por Tipo de E
 
 ## Config Repasse - Editar
 
+Nos detalhes do "Editar" será possível realizar a criação das configurações de Repasse para cada estabelecimento, a quantidade de repasses são ilimitados, podendo ter diversas "regras" de aplicação.
+
+<img src="https://github.com/user-attachments/assets/ac25b3fe-173d-4a46-8e04-e10626c469da" />
+
+1- **Faixas Repasse Plataforma:**
+
+2- **Tipo de Repasse:**
+
+3- **Limite Valor:**
+
+4- **Valor do Repasse Plataforma:**
+
+5- **Faixa Repasse Tecnologia:**
+
+6- **Lista Faixas Repasse Plataforma:**
+
 
 # Funcionalidade
 
