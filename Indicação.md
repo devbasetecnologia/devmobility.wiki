@@ -23,7 +23,7 @@ Trata-se da funcionalidade para possibilitar a indicação de novos usuários pa
 
 **Para ativar a função em sua plataforma**, primeiramente é necessário acessar o menu **"Configurações > Sistema"**, e marcar a opção **"Utiliza Indicação"** e depois clicar em "Gravar", conforme imagem abaixo:  
 
-<img width="1594" height="545" alt="image" src="https://github.com/user-attachments/assets/b13e17b0-b6b2-4e61-88f1-33c8380166c7" />
+<img src="https://github.com/user-attachments/assets/b13e17b0-b6b2-4e61-88f1-33c8380166c7" />
 
 ## **Menu Indicação**
 
