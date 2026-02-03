@@ -29,17 +29,17 @@ Nos detalhes do "Editar" será possível realizar a criação das configuraçõe
 
 <img src="https://github.com/user-attachments/assets/ac25b3fe-173d-4a46-8e04-e10626c469da" />
 
-1- **Faixas Repasse Plataforma:**
+1- **Faixas Repasse Plataforma:** Neste campo será o local para realizar a configuração de repasse que será cobrado do Estabelecimento em cada pedido.
 
-2- **Tipo de Repasse:**
+2- **Tipo de Repasse:** Campo para definir entre "Porcentagem" (%) ou "Valor Fixo" dos repasses.
 
-3- **Limite Valor:**
+3- **Limite Valor:** Campo para definir até que valor será cobrado o repasse que está configurando. Ao definir Limite Valor = R$50,00 somente será aplicado em Pedidos com valor até R$50,00 se passar, não irá aplicar está Faixa.
 
-4- **Valor do Repasse Plataforma:**
+4- **Valor do Repasse Plataforma:** Neste campo irá definir qual o Valor do repasse que irá mudar com base no TIPO DE REPASSE configurado. Por Exemplo, se incluir 5,00 neste campo e o Tipo Repasse for "Porcentagem" o repasse será cobrado de 5%; Se incluir 5,00 e o Tipo Repasse for "Valor Fixo" o repasse será cobrado R$5,00.
 
-5- **Faixa Repasse Tecnologia:**
+5- **Faixa Repasse Tecnologia:** Neste campo é possível visualizar o valor do Repasse Tecnologia, sendo o Repasse direcionado a DevBase conforme Termo de Uso da aplicação. Este valor será somado também junto ao repasse da Plataforma nos pedidos do Estabelecimento.
 
-6- **Lista Faixas Repasse Plataforma:**
+6- **Lista Faixas Repasse Plataforma:** Nele é possível visualizar todas as Faixas que configurou.
 
 
 # Funcionalidade
