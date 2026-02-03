@@ -1,5 +1,5 @@
 - [**Configuração Repasse Plataforma**](#configuração-repasse-plataforma)
--- [**Config Repasse - Editar**](#config-repasse-editar)
+  * [**Config Repasse - Editar**](#config-repasse-editar)
 - [**Funcionalidade**](#funcionalidade)
 
 
