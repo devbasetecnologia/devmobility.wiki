@@ -33,7 +33,7 @@ Após arrastar para cima e tocar no botão Solicitações Pendentes irá aparece
 
 
 
-<img src="https://github.com/user-attachments/assets/a3784954-5c41-4e14-9846-b1c2687a4531" />
+<img src="https://github.com/user-attachments/assets/b275d608-8b52-4d1b-a54e-9180537c2524" />
 
 
 
