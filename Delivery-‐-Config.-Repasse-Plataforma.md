@@ -1,4 +1,5 @@
 - [**Configuração Repasse Plataforma**](#configuração-repasse-plataforma)
+-- [**Config Repasse - Editar**](#config-repasse-editar)
 - [**Funcionalidade**](#funcionalidade)
 
 
@@ -20,7 +21,9 @@ Neste menu é possível realizar a criação de Repasses separados por Tipo de E
 3- **Lista de Configuração Repasse Plataforma:** É apresentado a lista de todos os repasses criados.
 - OBS: Os repasses ID 1 e ID 2 referente ao Tipo Estabelecimento "Restaurante" e "Mercado" não podem ser excluídos, pois os Estabelecimentos precisam possuir pelo menos uma configuração de repasse plataforma definida.
 
-4- **Editar:** Ao clicar em editar 
+4- **Editar:** Ao clicar em editar será apresentado novas opções para que possa configurar os repasses dos estabelecimento.
+
+## Config Repasse - Editar
 
 
 # Funcionalidade
