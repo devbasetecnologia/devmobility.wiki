@@ -3,12 +3,12 @@
 Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/xZnmJ7118N8) :tv:
 
 - **Menu - "Cadastros > Administradores" e "Config. Permissão > Cadastrar Perfis".**
-<img width="234" height="434" alt="image" src="https://github.com/user-attachments/assets/58c8e9c4-d6a5-42d7-8267-3104e3364cd9" />
+<img src="https://github.com/user-attachments/assets/58c8e9c4-d6a5-42d7-8267-3104e3364cd9" />
 
 
 ## **Cadastrar Administradores**
 
-<img width="1920" height="500" alt="image" src="https://github.com/user-attachments/assets/f1e6e020-dd1d-483e-9f42-9835843da5bc" />
+<img src="https://github.com/user-attachments/assets/f1e6e020-dd1d-483e-9f42-9835843da5bc" />
 
 1 - **Icone:** Local para incluir um icone para identificação do administrador que será apresentado tanto ao editar o administrador tanto ao logar no acesso dele será possível verificar icone na barra lateral. Dimensões recomendadas: 512x512px ou 1024x1024px.
 
@@ -36,7 +36,7 @@ Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/xZ
 
 11 - **Empresa:** Ao criar o administrador é possível definir ele para uma EMPRESA especifica assim ele tendo acesso exclusivamente as informações dessa empresa. Por padrão o PRIMEIRO administrador da empresa é criado juntamente no menu 'Empresas > Cadastrar' ao definir o E-MAIL na criação da empresa. Porém caso desejar possuir mais de um administrador (com permissões diferentes ou iguais) você pode criar o administrador da empresa vinculando ela neste campo.
 
-<img width="923" height="159" alt="image" src="https://github.com/user-attachments/assets/8245e916-2388-4d25-aa9e-cd505873afe1" />
+<img src="https://github.com/user-attachments/assets/8245e916-2388-4d25-aa9e-cd505873afe1" />
 
 - **CENTRO DE CUSTO:** Ao definir a empresa do administrador é possível vincular ele a um Centro de Custo da propria empresa, ao realizar este vinculo o administrador terá visualização somente as informações referente a este centro de custo. (solicitações, criação de corrida etc).
 
