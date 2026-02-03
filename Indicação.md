@@ -36,7 +36,7 @@ Para acessar essa tela, utilize o menu: **"Marketing > Indicação > Campanha"**
 
 Após acessar esse menu, será apresentado a seguinte tela, para criação de uma campanha de indicação:
 
-<img width="1658" height="484" alt="image" src="https://github.com/user-attachments/assets/a92fca34-c836-4501-8c2b-f013c7653336" /> 
+<img  src="https://github.com/user-attachments/assets/a92fca34-c836-4501-8c2b-f013c7653336" /> 
 
 1- ***ID:** Identificação. Campo preenchido de forma automática pelo sistema após finalizar (gravar) a campanha.
 
@@ -171,7 +171,7 @@ Veja exemplo abaixo, de como será apresentado o link e a tela após clicar:
 
 Em seguida o usuário precisará incluir o código de indicação no momento do cadastro para assim a indicação e as bonificações serem validas.
 
-<img width="367" height="358" alt="image" src="https://github.com/user-attachments/assets/e5bd3c1e-6522-4476-ae21-23a2e1dc6a0b" />
+<img src="https://github.com/user-attachments/assets/e5bd3c1e-6522-4476-ae21-23a2e1dc6a0b" />
 
 
 # Histórico de Indicações  
