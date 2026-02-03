@@ -9,7 +9,7 @@ Para que os prestadores possam utilizar a lista de solicitações pendentes, pri
 
 
 
-<img width="1081" height="391" alt="image" src="https://github.com/user-attachments/assets/3202fe08-fb9b-424b-9eae-57f2beb1188a" />
+<img src="https://github.com/user-attachments/assets/3202fe08-fb9b-424b-9eae-57f2beb1188a" />
 
 
 
@@ -23,9 +23,9 @@ Para que os prestadores possam utilizar a lista de solicitações pendentes, pri
 A Lista de solicitações Pendetes, será exibida acessando o menu logo acima da faixa onde aparece a mensagem de Você está ON-LINE, tocando e arrastando para cima será exibido Solicitações Pendentes, assim como na imagem abaixo:
 
 
-<img width="359" height="635" alt="image" src="https://github.com/user-attachments/assets/c9096ed7-cf54-464f-9b3b-eff1bb58773d" />
+<img src="https://github.com/user-attachments/assets/c9096ed7-cf54-464f-9b3b-eff1bb58773d" />
 
-<img width="359" height="635" alt="image" src="https://github.com/user-attachments/assets/ed21e50d-624f-4d55-a5f9-071114c4e20d" />
+<img src="https://github.com/user-attachments/assets/ed21e50d-624f-4d55-a5f9-071114c4e20d" />
 
 
 
@@ -33,7 +33,7 @@ Após arrastar para cima e tocar no botão Solicitações Pendentes irá aparece
 
 
 
-<img width="359" height="635" alt="image" src="https://github.com/user-attachments/assets/a3784954-5c41-4e14-9846-b1c2687a4531" />
+<img src="https://github.com/user-attachments/assets/a3784954-5c41-4e14-9846-b1c2687a4531" />
 
 
 
