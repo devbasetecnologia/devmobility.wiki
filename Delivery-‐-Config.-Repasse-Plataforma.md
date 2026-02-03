@@ -44,6 +44,9 @@ Nos detalhes do "Editar" será possível realizar a criação das configuraçõe
 
 # Funcionalidade
 
+A configuração de Faixa de Repasse permite ter uma grande flexibilidade com o valor a ser cobrado de cada Estabelecimento.
+
+
 Por exemplo:
 - Caso queira criar um repasse de 5% para os TODOS os estabelecimentos que possuem o "tipo de estabelecimento" definido como "Restaurantes", é possível definir o filtro apenas com "Tipo Estabelecimento".
 - Caso queira criar um repasse de 2%, ficando diferente para um Estabelecimento especifico ("Hamburgueria X") é possível configurar o Tipo Estabelecimento ao qual ela pertence e em seguida definir o "Estabelecimento".
