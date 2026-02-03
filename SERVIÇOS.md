@@ -10,8 +10,8 @@ Nesta tela é possivel além de cadastrar novos tipos de serviços, também alte
 
 O caminho para acessar essa tela é: **Configurações > Serviços > Serviços**
 
-<img width="221" height="227" alt="image" src="https://github.com/user-attachments/assets/db619878-5d68-4dea-9d35-7d2bde299ba3" />
-<img width="1500" height="400" alt="image" src="https://github.com/user-attachments/assets/1a05a0e0-d445-492f-9a56-2edf52e9488c" />
+<img src="https://github.com/user-attachments/assets/db619878-5d68-4dea-9d35-7d2bde299ba3" />
+<img  src="https://github.com/user-attachments/assets/1a05a0e0-d445-492f-9a56-2edf52e9488c" />
 
 
 1- **ID**: Número identificador, gerado automaticamente pelo sistema.
@@ -31,13 +31,13 @@ O caminho para acessar essa tela é: **Configurações > Serviços > Serviços**
 
 8- **Mensagem**: Informe a mensagem referente ao serviço que deseja cadastrar. Pode ser uma explicação sobre o tipo de serviço (exemplo: "Carros completos" ou "Carros Básicos" ou "Serviço com menor custo", etc... ). Veja também "mensagem pop up" mais abaixo.
 
-<img width="360" height="263" alt="image" src="https://github.com/user-attachments/assets/d99ffa5f-1c20-4793-8fda-f9a22b51bdd6" />
+<img src="https://github.com/user-attachments/assets/d99ffa5f-1c20-4793-8fda-f9a22b51bdd6" />
 
 
 ## **Opções dos tipos de serviços**
 
 
-<img width="1535" height="145" alt="image" src="https://github.com/user-attachments/assets/b187be08-0697-4cd3-ad9b-082c6cd86b19" />
+<img  src="https://github.com/user-attachments/assets/b187be08-0697-4cd3-ad9b-082c6cd86b19" />
 
 9- **Viagem**: Marque essa opção se esse serviço será do tipo "Viagem". Trata-se do tipo tradicional, em que o cliente solicita uma corrida, de um ponto a outro, sendo possível fazer paradas adicionais caso necessário.
 
@@ -63,7 +63,7 @@ O sistema permite configurar serviços (categorias) específicos para guincho. C
 Irá aparecer uma mensagem em cima dos ícones dos serviços disponíveis. 
 Quando o usuário clicar em cima do nome do serviço (X, nesse exemplo), será aberta uma janela PopUp com a mensagem que tiver cadastrada no parâmetro Mensagem.
 
-<img width="354" height="743" alt="image" src="https://github.com/user-attachments/assets/ad30365a-870e-4f86-a813-51904a37f6c9" />
+<img  src="https://github.com/user-attachments/assets/ad30365a-870e-4f86-a813-51904a37f6c9" />
 
 
 18- **Gravar**: Após informar todos os campos (ou alterar os desejados), clique no botão "Gravar" para salvar o Serviço.
