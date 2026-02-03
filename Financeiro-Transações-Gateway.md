@@ -5,14 +5,14 @@
 
 Dentro do menu "Financeiro > Transações de Gateway" é possível verificar todas as movimentações financeiras que utilizaram o Gateway de Pagamento. (Cartão de Credito e Pix).
 
-<img width="248" height="726" alt="image" src="https://github.com/user-attachments/assets/9b4fbc50-0eb7-40b5-8174-e71590739bfe" />    
+<img src="https://github.com/user-attachments/assets/9b4fbc50-0eb7-40b5-8174-e71590739bfe" />    
 
 
 # **Lista Transações Gateway**
 
 Ao acessar o menu será possível verificar uma lista de todas as transações que foram realizadas no gateway (caso possua configurado em sua plataforma) no periodo filtrado.
 
-<img width="1000" height="350" alt="image" src="https://github.com/user-attachments/assets/b19df65d-e40d-4f66-ba1e-479cfabd8704" />
+<img src="https://github.com/user-attachments/assets/b19df65d-e40d-4f66-ba1e-479cfabd8704" />
 
 1 - **Tipo Transação:** Neste campo é possível visualizar 3 tipos de transações referente a qual local foi feito a transação, sendo:
 - "**Solicitação**": para as Corridas, possível localizar no menu "Solicitações > Viagem > Todas".
