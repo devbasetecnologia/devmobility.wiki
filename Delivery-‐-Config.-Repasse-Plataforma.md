@@ -47,7 +47,7 @@ Nos detalhes do "Editar" será possível realizar a criação das configuraçõe
 A configuração de Faixa de Repasse permite ter uma flexibilidade com o valor a ser cobrado de cada Estabelecimento, podendo ter uma configuração GERAL que será aplicado para os Estabelecimentos que estiverem definidos no mesmo Tipo Estabelecimento, ou configurar um Repasse especifico para cada Estabelecimento utilizando do filtro de mesmo nome na criação da regra de repasse. Junto a isso também é possível criar diversas faixas de repasse para aumentar (ou diminuir) o valor que será cobrado com base no VALOR do Pedido.
 
 **Exemplo 1:**
-- Caso queira criar um repasse para os TODOS os estabelecimentos que possuem o "tipo de estabelecimento" definido como "Restaurantes" ou "Mercado", é possível definir o filtro apenas com "Tipo Estabelecimento", conforme exemplo do print abaixo:
+- Caso queira criar um repasse para os TODOS os estabelecimentos que possuem o mesmo "tipo de estabelecimento" (1) definido como "Restaurantes" ou "Mercado", é possível definir apenas o campo "Tipo Estabelecimento", conforme exemplo do print abaixo:
 
 <img src="https://github.com/user-attachments/assets/058b62a3-a5b7-473f-ac5d-fc57e56355e1" />
 
