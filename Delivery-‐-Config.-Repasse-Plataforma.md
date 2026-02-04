@@ -54,4 +54,4 @@ A configuração de Faixa de Repasse permite ter uma flexibilidade com o valor a
 **Exemplo 2:**
 - Caso queira criar um repasse diferente para um Estabelecimento especifico ("Burguer") é possível configurar o Tipo Estabelecimento (1) ao qual ela pertence e em seguida definir o "Estabelecimento" (2).
 
-<img width="1527" height="245" alt="image" src="https://github.com/user-attachments/assets/f0ba1058-34da-4987-93d4-5587c464474a" />
+<img src="https://github.com/user-attachments/assets/f0ba1058-34da-4987-93d4-5587c464474a" />
