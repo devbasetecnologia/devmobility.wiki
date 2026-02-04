@@ -67,8 +67,9 @@ Na configuração de FAIXA DE REPASSE PLATAFORMA é possível configurar diversa
 
 **Exemplo 2 REPASSE PLATAFORMA:**
 - Caso queira cobrar valores DIFERENTES de repasse Plataforma com base no valor do pedido, é possível definir conforme exemplo do print abaixo, que funcionará da seguinte forma; 
-Em Pedidos de R$0,01 até R$30,00 irá cobrar 3% de repasse Plataforma;
-Em Pedidos de R$30,01 até R$100,00 irá cobrar 5% de repasse Plataforma;
-Em Pedidos acima de R$100,01 irá cobrar 10% de repasse Plataforma;
+
+- Em Pedidos de R$0,01 até R$30,00 irá cobrar 3% de repasse Plataforma;
+- Em Pedidos de R$30,01 até R$100,00 irá cobrar 5% de repasse Plataforma;
+- Em Pedidos acima de R$100,01 irá cobrar 10% de repasse Plataforma;
 
 <img src="https://github.com/user-attachments/assets/be7edf17-4663-4014-8c50-b2afcb1c3b79" />
