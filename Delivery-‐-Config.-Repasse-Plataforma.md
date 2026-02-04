@@ -44,7 +44,7 @@ Nos detalhes do "Editar" será possível realizar a criação das configuraçõe
 
 # Funcionalidade
 
-A configuração de Faixa de Repasse permite ter uma flexibilidade com o valor a ser cobrado de cada Estabelecimento, podendo ter uma configuração GERAL que será aplicado para os Estabelecimentos que estiverem definidos no mesmo Tipo Estabelecimento, ou configurar um Repasse especifico para cada Estabelecimento utilizando do filtro de mesmo nome na criação da regra de repasse. Junto a isso também é possível criar diversas faixas de repasse para aumentar (ou diminuir) o valor que será cobrado com base no VALOR do Pedido.
+A configuração de Repasse da Plataforma permite ter uma flexibilidade com o valor a ser cobrado de cada Estabelecimento, podendo ter uma configuração GERAL que será aplicado para os Estabelecimentos que estiverem definidos no mesmo Tipo Estabelecimento, ou configurar um Repasse especifico para cada Estabelecimento utilizando do filtro de mesmo nome na criação da regra de repasse. Junto a isso também é possível criar diversas faixas de repasse para aumentar (ou diminuir) o valor que será cobrado com base no VALOR do Pedido.
 
 **Exemplo 1:**
 - Caso queira criar um repasse para os TODOS os estabelecimentos que possuem o mesmo "tipo de estabelecimento" (1) definido como "Restaurantes" ou "Mercado", é possível definir apenas o campo "Tipo Estabelecimento", conforme exemplo do print abaixo:
@@ -55,3 +55,20 @@ A configuração de Faixa de Repasse permite ter uma flexibilidade com o valor a
 - Caso queira criar um repasse diferente para um Estabelecimento especifico ("Burguer") é possível configurar o Tipo Estabelecimento (1) ao qual ela pertence e em seguida definir o "Estabelecimento" (2).
 
 <img src="https://github.com/user-attachments/assets/f0ba1058-34da-4987-93d4-5587c464474a" />
+
+
+Na configuração de FAIXA DE REPASSE PLATAFORMA é possível configurar diversas linhas com configurações diferentes para cada Valor do Pedido do estabelecimento, ou também uma configuração geral que será cobrado em todos os pedidos.
+- ***ATENÇÃO:*** A FAIXA DE REPASSE PLATAFORMA é somada a FAIXA DE REPASSE TECNOLOGIA que for definida. Supondo que seja configurado um REPASSE PLATAFORMA de 5% e um REPASSE TECNOLOGIA de 3%, o valor que será cobrado de repasse do pedido do Estabelecimento será de 8%. Ou seja, em uma solicitação de R$100,00 o valor do estabelecimento será R$92,00, R$8,00 será passado R$5,00 para a PLATAFORMA e R$3,00 para TECNOLOGIA.
+
+
+**Exemplo 1 REPASSE PLATAFORMA:**
+- Caso queira cobrar um valor de repasse plataforma sempre de 5% independente do valor do pedido, pode confirmar com o limite zerado, ou um valor alto que dificilmente chegará um pedido.
+<img src="https://github.com/user-attachments/assets/d5f64c03-e20d-4ed4-91a7-7a52411837f3" />
+
+**Exemplo 2 REPASSE PLATAFORMA:**
+- Caso queira cobrar valores DIFERENTES de repasse Plataforma com base no valor do pedido, é possível definir conforme exemplo do print abaixo, que funcionará da seguinte forma; 
+Em Pedidos de R$0,01 até R$30,00 irá cobrar 3% de repasse Plataforma;
+Em Pedidos de R$30,01 até R$100,00 irá cobrar 5% de repasse Plataforma;
+Em Pedidos acima de R$100,01 irá cobrar 10% de repasse Plataforma;
+
+<img src="https://github.com/user-attachments/assets/be7edf17-4663-4014-8c50-b2afcb1c3b79" />
