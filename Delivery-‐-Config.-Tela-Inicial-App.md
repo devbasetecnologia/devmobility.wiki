@@ -11,14 +11,16 @@ Dentro do menu 'Cadastros > Delivery > Config. Tela Inicial App' é possível re
 
 Ao acessar o menu será possível criar novas configurações de Tela Inicial App ou editar as já existentes.
 
-<img src="https://github.com/user-attachments/assets/9742d57a-92e5-41bd-be23-80b5d7bf779f" />
+<img src="https://github.com/user-attachments/assets/c5231e55-29d0-4ff3-a803-271fade3aacb" />
 
 1- **Descrição:** Neste campo é possível incluir a descrição da configuração de Tela Inicial App para identificação da configuração, podendo ser o nome da Filial/Região ou um nome qualquer para ajudar no seu entendimento de qual configuração é.
 
 2- **Gravar:** Ao pressionar será salvo uma NOVA Configuração de Tela Inicial App.
 
-3- **Lista de Tela Inicial App:** Neste local será apresentado a
+3- **Lista Tela Inicial App:** Neste local será apresentado a Lista de todas as configurações de Tela Inicial App que configurou no sistema.
 
-4- **Editar:**
+4- **Editar:** Ao clicar em editar será apresentado mais opções de configuração de cada uma das Telas Iniciais.
 
-5- **Excluir:**
+5- **Excluir:** Exclui a configuração realizadas.
+
+## Configuração Tela Inicial App - Editar
