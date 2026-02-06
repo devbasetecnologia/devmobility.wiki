@@ -48,6 +48,13 @@ Ao acessar a edição da tela inicial será possível visualizar inicialmente as
 
 8- **Cor Fundo da Imagem:** Campo para configurar a cor do fundo da Imagem (imagem incluída no campo 9 abaixo).
 
+- ***ATENÇÃO:*** Para a configuração de CORES é necessário clicar no "Quadrado" ao lado de cada campo, em seguida selecionar a cor desejada, ou se já possuir o Hexadecimal é possível incluir no campo em destaque do print abaixo, em seguida é necessário clicar em "OK".
+
+<img src="https://github.com/user-attachments/assets/d542f04e-24dd-4a8c-aa89-8fb8d55250e0" />
+
+
 9- **Imagem:** Neste campo é possível incluir a imagem desejada para representar a modalidade configurada, recomendamos que seja uma imagem leve e no formato ".PNG". A dimensão pode variar de acordo com o TAMANHO configurado para a modalidade, podendo verificar como ficará a imagem no "Preview" ao lado.
 
 10- **Preview como ficará App:** Neste campo é possível visualizar como será apresentado a Tela Inicial nos clientes da Região configurada, facilitando na definição de cada um dos campos.
+
+<img src="https://github.com/user-attachments/assets/051b38f4-4a82-449e-ada7-1f5e04774c6e" />
