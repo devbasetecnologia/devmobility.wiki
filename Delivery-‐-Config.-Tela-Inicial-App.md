@@ -32,22 +32,22 @@ Ao acessar a edição da tela inicial será possível visualizar inicialmente as
 <img src="https://github.com/user-attachments/assets/5feacba2-9eb0-48cf-81f1-b2281c618a45" />
 
 
-1- **Regiões:**
+1- **Regiões:** Neste campo é possível definir todas as Regiões que deseja que seja apresentado a Configuração de Tela Inicial. É possível criar diversas Configurações de Tela Inicial podendo adaptar para cada região incluindo em destaque a modalidade que mais possui demanda, ou configurando somente para apresentar uma, duas ou até as três modalidades do aplicativo (Mobilidade, Entrega e Delivery). 
 
-2- **Sequência:**
+2- **Sequência:** Define a ordem que irá apresentar as modalidades, se configurar a sequencia "MOBILIDADE" (Viagem) como "1" ela será o primeiro "bloco" a apresentar na tela inicial.
 
-3- **Modalidade:**
+3- **Modalidade:** Neste campo é possível selecionar os três tipos de modalidade do aplicativo, sendo "Mobilidade" (Viagem), "Entrega" ou "Delivery".
 
-4- **Tamanho:**
+4- **Tamanho:** Neste campo é possível definir o tamanho do "bloco" da mobilidade que irá apresentar na tela inicial, podendo ser "Pequeno", "Médio" ou "Grande", com suas dimensões já pré-definidas.
 
-5- **Descrição:**
+5- **Descrição:** O Texto que irá apresentar dentro do "bloco" da modalidade, por exemplo, ao configurar a modalidade como "Mobilidade" é possível incluir para os clientes visualizarem como 'Viagem', caso seja a forma mais comum de se referir na sua operação.
 
-6- **Cor Letras:**
+6- **Cor Letras:** Campo para configurar a cor da letra em HEXADECIMAL (texto configurado no campo "Descrição").
 
-7- **Cor Fundo Texto:**
+7- **Cor Fundo Texto:** Campo para configurar a cor do fundo do texto em HEXADECIMAL.
 
-8- **Cor Fundo da Imagem:**
+8- **Cor Fundo da Imagem:** Campo para configurar a cor do fundo da Imagem (imagem incluída no campo 9 abaixo).
 
-9- **Imagem:**
+9- **Imagem:** Neste campo é possível incluir a imagem desejada para representar a modalidade configurada, recomendamos que seja uma imagem leve e no formato ".PNG". A dimensão pode variar de acordo com o TAMANHO configurado para a modalidade, podendo verificar como ficará a imagem no "Preview" ao lado.
 
-10- **Preview como ficará App:**
+10- **Preview como ficará App:** Neste campo é possível visualizar como será apresentado a Tela Inicial nos clientes da Região configurada, facilitando na definição de cada um dos campos.
