@@ -24,3 +24,30 @@ Ao acessar o menu será possível criar novas configurações de Tela Inicial Ap
 5- **Excluir:** Exclui a configuração realizadas.
 
 ## Configuração Tela Inicial App - Editar
+
+Ao acessar a edição da tela inicial será possível visualizar inicialmente as informações de qual o ID da tela que está configurando, junto as informações conforme abaixo:
+
+<img src="https://github.com/user-attachments/assets/476e91c1-bf30-41de-b402-173a2dba1cd6" />
+
+<img src="https://github.com/user-attachments/assets/5feacba2-9eb0-48cf-81f1-b2281c618a45" />
+
+
+1- **Regiões:**
+
+2- **Sequência:**
+
+3- **Modalidade:**
+
+4- **Tamanho:**
+
+5- **Descrição:**
+
+6- **Cor Letras:**
+
+7- **Cor Fundo Texto:**
+
+8- **Cor Fundo da Imagem:**
+
+9- **Imagem:**
+
+10- **Preview como ficará App:**
