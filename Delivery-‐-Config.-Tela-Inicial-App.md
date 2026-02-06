@@ -1,7 +1,5 @@
 - [**Configuração Tela Inicial App**](#configuração-tela-inicial-app)
   * [**Configuração Tela Inicial App - Editar**](#config-tela-inicial-app-editar)
-- [**Funcionalidade**](#funcionalidade)
-
 
 # Configuração Tela Inicial App
 
