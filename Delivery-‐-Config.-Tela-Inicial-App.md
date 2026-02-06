@@ -25,7 +25,7 @@ Ao acessar o menu será possível criar novas configurações de Tela Inicial Ap
 
 Ao acessar a edição da tela inicial será possível visualizar inicialmente as informações de qual o ID da tela que está configurando, junto as informações conforme abaixo:
 
-<img src="https://github.com/user-attachments/assets/476e91c1-bf30-41de-b402-173a2dba1cd6" />
+<img src="https://github.com/user-attachments/assets/1d7a302c-c68e-4eb4-b917-4fbfb1a3b3f5" />
 
 <img src="https://github.com/user-attachments/assets/5feacba2-9eb0-48cf-81f1-b2281c618a45" />
 
