@@ -56,4 +56,5 @@ Ao acessar a edição da tela inicial será possível visualizar inicialmente as
 10- **Preview como ficará App:** Neste campo é possível visualizar como será apresentado a Tela Inicial nos clientes da Região configurada, facilitando na definição de cada um dos campos.
 
 Exemplo:
+
 <img src="https://github.com/user-attachments/assets/1267e569-d927-4c9d-989e-a8dbf1e67e54" />
