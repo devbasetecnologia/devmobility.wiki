@@ -1,7 +1,7 @@
 
 Está disponível a opção de pagamento via PIX para pagamento de solicitações. Porém existem algumas particularidades para utilização.
 
-Primeiramente, essa função foi desenvolvida para plataformas que utilizam o gateway de pagamento da "Pagar.me". A Cielo já disponibilizou a função de pix para plataforma, porém algumas particularidades podem funcionar um pouco diferente no painel deles.  
+Essa função foi desenvolvida para plataformas que utilizam o gateway que aceita a utilização de pagamento por PIX. Até onde sabemos, todos já aceitam, porém algumas particularidades podem funcionar um pouco diferente no painel deles (gateway). No sistema da Devbase é indiferente isso, funciona igual para todos.  
 
 Algumas particularidades: 
 - Sempre é cobrado ao criar a corrida, nunca ao final da corrida; 
