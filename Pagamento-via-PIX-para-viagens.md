@@ -5,7 +5,7 @@ Primeiramente, essa função foi desenvolvida para plataformas que utilizam o ga
 
 Algumas particularidades: 
 - Sempre é cobrado ao criar a corrida, nunca ao final da corrida; 
-- Por esse motivo, não existe recálculo algum para corridas com Pix, independentemente das outras configurações, ou seja, a corrida não pode ser alterada o destino;
+- Por esse motivo, não existe recálculo algum para corridas com Pix, independentemente das outras configurações, ou seja, a corrida não pode ser alterada o destino, e também não pode ser criada SEM destino pois nesse caso será cobrado o valor mínimo da corrida;
 - Não pode ser incluído paradas adicionais, após a solicitação ter sido feita (chamado o prestador), pelo mesmo motivo de não ter recálculos;
 - Corrida em PIX que for cancelada. Se estiver configurado a "taxa por cancelamento" de clientes (multa) e o valor da multa for MENOR que o valor da corrida (valor que já foi cobrado do cliente), é feito um estorno parcial do PIX, ou seja, é devolvido o que o cliente pagou "excedente" (em relação ao valor da multa). Por exemplo: se a corrida foi cobrado "R$ 10,00", o cliente cancelou e teve multa para o cliente, de "R$ 3,00", será estornado R$ 7,00 (para a conta do cliente), e sobrará R$ 3,00 da transação do "pix" na conta do seu gateway de pagamento.  
 - Se a corrida for cancelada e não houver multa, todo o valor da corrida é estornado para a conta do cliente
