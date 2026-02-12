@@ -20,18 +20,18 @@ Ao acessar o menu será possível criar novas Empresas Delivery ou editar as já
 
 3- **E-mail:** Neste campo é informado o e-mail que será utilizado pela empresa para acesso na plataforma. Ao incluir o e-mail da Empresa é gerado um ADMINISTRADOR dela de forma automática, que será possível verificar no menu "Cadastros > Delivery > Administradores Delivery". [Administradores Delivery](https://github.com/devbasetecnologia/devmobility/wiki/Delivery-‐-Administradores-Delivery) 
 
-4- **Telefone:**
+4- **Telefone:** Campo para informar o Telefone da Empresa.
 
-5- **Filial:**
+5- **Filial:** Neste campo é possível definir um filtro de FILIAL para a Empresa. Caso inclua este filtro ela terá acesso limitado apenas as informações dessa Filial.
 
-6- **Região:**
+6- **Região:** Neste campo é possível definir um filtro de REGIÃO para a Empresa (Podendo ser configurado somente após definir uma filtro de Filial). Caso inclua este filtro ela terá acesso limitado apenas as informações da REGIÃO incluída e as cidades pertencentes a ela.
 
-7- **Ativo:**
+7- **Ativo:** Informa se a empresa está ativa, ou não. Caso esteja inativa (desmarque a opção) algumas outras configurações do sistema de Estabelecimento não serão possíveis realizar ou acessar.
 
-8- **Foto:**
+8- **Foto:** Foto de referencia da empresa.
 
-9- **Lista de Empresa Delivery:**
+9- **Lista de Empresa Delivery:** Neste local é apresentado a lista de todas as empresas configuradas no sistema.
 
-10- **Editar:**
+10- **Editar:** Caso desejar alterar algum campo da empresa, basta editar clicando no ícone em destaque.
 
-11- **Excluir:**
+11- **Excluir:** Nesta opção é possível excluir a Empresa configurada. OBS: Caso possua alguma vinculo com OUTRA TABELA, NÃO será possível excluir.
