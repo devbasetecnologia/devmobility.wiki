@@ -1,4 +1,6 @@
-## Cadastro de Empresas Delivery  
+- [**Cadastro de Empresas Delivery**](#cadastro-de-empresas-delivery)
+
+# Cadastro de Empresas Delivery  
 
 No menu "Cadastros > Delivery > Empresas Delivery' será o local onde realizará a criação das Empresas que serão responsáveis pelos Estabelecimentos, cada empresa pode possuir 1 ou mais Estabelecimentos. Todo estabelecimento precisa possuir uma EMPRESA vinculada a ele, a Empresa seria por exemplo a "dona" do restaurante, por exemplo: Caso uma empresa possua o Restaurante "Hamburguer X" e o restaurante "Hamburguer Y" é possível vincular os dois estabelecimentos (restaurantes) nesta empres.
 
