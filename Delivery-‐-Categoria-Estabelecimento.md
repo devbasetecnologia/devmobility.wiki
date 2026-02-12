@@ -1,4 +1,4 @@
-## Categoria Estabelecimento do Delivery  
+## Categoria de Estabelecimento do Delivery  
   
 No menu 'Cadastros > Delivery > Categoria Estabelecimento' é possível realizar o cadastro das categorias de estabelecimento que irão trabalhar na plataforma através do módulo de delivery.
 
