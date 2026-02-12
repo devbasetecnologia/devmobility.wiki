@@ -1,5 +1,0 @@
-## Cadastro de Administradores Delivery  
-  
-.  
-.  
-.  
