@@ -14,11 +14,11 @@ Ao acessar o menu será possível criar novas Empresas Delivery ou editar as já
 
 <img src="https://github.com/user-attachments/assets/3a4635e2-9d85-4b83-a8d0-682a1520448d" />
 
-1- **Nome:** Neste campo é informado o nome da empresa.
+1- **Nome:** Neste campo é informado o nome da Empresa.
 
-2- **Documento:**
+2- **Documento:** Campo numérico para inclusão do CNPJ/CPF da Empresa.
 
-3- **E-mail:**
+3- **E-mail:** Neste campo é informado o e-mail que será utilizado pela empresa para acesso na plataforma. Ao incluir o e-mail da Empresa é gerado um ADMINISTRADOR dela de forma automática, que será possível verificar no menu "Cadastros > Delivery > Administradores Delivery". [Administradores Delivery](https://github.com/devbasetecnologia/devmobility/wiki/Delivery-‐-Administradores Delivery) 
 
 4- **Telefone:**
 
