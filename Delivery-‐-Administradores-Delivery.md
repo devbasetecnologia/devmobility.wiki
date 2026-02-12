@@ -7,18 +7,18 @@
 <img width="1620" height="501" alt="image" src="https://github.com/user-attachments/assets/59401f0c-75a5-41b0-aa91-929212e6ac0f" />
 
 
-**1-** Imagem do administrador.
+**1-Foto:** Imagem do administrador.
 
-**2-** Empresa do delivery que o administrador faz parte.
+**2-Empresa Delivery:** Empresa do delivery que o administrador faz parte.
 
-**3-** Estabelecimento que o administrador terá acesso.
+**3-Estabelecimento:** Estabelecimento que o administrador terá acesso.
 
-**4-** Nome do administrador.
+**4-Nome:** Nome do administrador.
 
-**5-** Documento do administrador (por exemplo CPF).
+**5-Documento:** Documento do administrador (por exemplo CPF).
 
-**6-** Endereço de e-mail do administrador ( onde será enviado a senha de adm).
+**6-E-mail:** Endereço de e-mail do administrador ( onde será enviado a senha de adm).
 
-**7-** Status do adminstrador (ativo ou inativo)
+**7-Status:** Status do adminstrador (ativo ou inativo)
 
-**-8** Botão para gravar.
+**8-Botões Gravar e Cancelar:** Botão para gravar as informações ou cancelar a ação.
