@@ -25,7 +25,7 @@
   * [**Em Aberto**](#em-aberto)
 - [**Financeiro**](#Financeiro)
   * [**Pix - Histórico**](#pix---histórico)
-  * [**Hist. Saldo Estabelecimento**](#hist.-saldo-estabelecimento)
+  * [**Hist. Saldo Estabelecimento**](#hist-saldo-estabelecimento)
   * [**Saldo Devedor**](#saldo-devedor)
 - [**Relacionamentos**](#relacionamentos)
   * [**Ocorrências**](#ocorrências)
