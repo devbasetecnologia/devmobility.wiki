@@ -46,7 +46,7 @@
 # Meus Dados
 # Dashboards
 
-# Cadastros
+# **Cadastros**
 ### Meu Cadastro
 ## Área Estabelecimento
 ## Cardápio
