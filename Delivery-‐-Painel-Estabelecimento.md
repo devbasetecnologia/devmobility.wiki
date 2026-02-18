@@ -47,7 +47,7 @@
 # Dashboards
 
 # Cadastros
-## Meu Cadastro
+### Meu Cadastro
 ## Área Estabelecimento
 ## Cardápio
 ## Categoria Produtos
