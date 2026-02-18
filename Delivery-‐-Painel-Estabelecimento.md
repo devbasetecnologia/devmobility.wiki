@@ -46,43 +46,43 @@
 # Meus Dados
 # Dashboards
 
-# **Cadastros**
+# Cadastros
 ### Meu Cadastro
-## Área Estabelecimento
-## Cardápio
-## Categoria Produtos
-## Grupo de Complementos
-## Complementos
-## Produtos
-## Destacar Produtos
-## Pesquisas Produtos
+### Área Estabelecimento
+### Cardápio
+### Categoria Produtos
+### Grupo de Complementos
+### Complementos
+### Produtos
+### Destacar Produtos
+### Pesquisas Produtos
 
 # Pedidos Delivery
-## Recebidos
-## Comandas
-## Novo Pedido
+### Recebidos
+### Comandas
+### Novo Pedido
 
 # Pedidos Histórico
-## Todos
-## Concluídos
-## Em Andamento
-## Cancelados
-## Recusados
-## Com Ocorrência
-## Em Aberto
+### Todos
+### Concluídos
+### Em Andamento
+### Cancelados
+### Recusados
+### Com Ocorrência
+### Em Aberto
 
 # Financeiro
-## Pix - Histórico
-## Hist. Saldo Estabelecimento
-## Saldo Devedor
+### Pix - Histórico
+### Hist. Saldo Estabelecimento
+### Saldo Devedor
 
 # Relacionamentos
-## Ocorrências
-## Avaliações
-## BlackList
+### Ocorrências
+### Avaliações
+### BlackList
 
 # Relatórios
-## Pedidos Delivery
-## Pedidos Produtos
-## Pedidos Completos
-## Geração Excel
+### Pedidos Delivery
+### Pedidos Produtos
+### Pedidos Completos
+### Geração Excel
