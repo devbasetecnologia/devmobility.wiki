@@ -37,10 +37,52 @@
   * [**Pedidos Completos**](#pedidos-completos)
   * [**Geração Excel**](#geracao-excel)
 
-## Painel do Estabelecimento do Delivery  
+# Painel do Estabelecimento do Delivery  
   
    
 <img width="247" height="311" alt="image" src="https://github.com/user-attachments/assets/d0c3c046-8673-41e7-a246-398c9611f542" />
   
 
+# Meus Dados
+# Dashboards
 
+# Cadastros
+## Meu Cadastro
+## Área Estabelecimento
+## Cardápio
+## Categoria Produtos
+## Grupo de Complementos
+## Complementos
+## Produtos
+## Destacar Produtos
+## Pesquisas Produtos
+
+# Pedidos Delivery
+## Recebidos
+## Comandas
+## Novo Pedido
+
+# Pedidos Histórico
+## Todos
+## Concluídos
+## Em Andamento
+## Cancelados
+## Recusados
+## Com Ocorrência
+## Em Aberto
+
+# Financeiro
+## Pix - Histórico
+## Hist. Saldo Estabelecimento
+## Saldo Devedor
+
+# Relacionamentos
+## Ocorrências
+## Avaliações
+## BlackList
+
+# Relatórios
+## Pedidos Delivery
+## Pedidos Produtos
+## Pedidos Completos
+## Geração Excel
