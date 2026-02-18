@@ -26,7 +26,16 @@
 - [**Financeiro**](#Financeiro)
   * [**Pix - Histórico**](#pix-historico)
   * [**Hist. Saldo Estabelecimento**](#hist-saldo-estabelecimento)
-  * [*Saldo Devedor**](#saldo-devedor)
+  * [**Saldo Devedor**](#saldo-devedor)
+- [**Relacionamentos**](#relacionamentos)
+  * [**Ocorrências**](#ocorrencias)
+  * [**Avaliações**](#avaliacoes)
+  * [**BlackList**](#blacklist)
+- [**Relatórios**](#relatorios)
+  * [**Pedidos Delivery**](#pedidos-delivery)
+  * [**Pedidos Produtos**](#pedidos-produtos)
+  * [**Pedidos Completos**](#pedidos-completos)
+  * [**Geração Excel**](#geracao-excel)
 
 ## Painel do Estabelecimento do Delivery  
   
