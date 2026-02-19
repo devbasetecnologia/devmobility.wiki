@@ -43,6 +43,8 @@ Toda EMPRESA que possuir um Estabelecimento criado terá acesso ao PAINEL ESTABE
 
 Nesta wiki possui todas as informações sobre os menus do Painel Estabelecimento, assim como uma visão de como ficará no aplicativo de cliente certas configurações realizadas.
 
+<img src="https://github.com/user-attachments/assets/d0c3c046-8673-41e7-a246-398c9611f542" />
+
 Dentro do Painel Estabelecimento é possível verificar na parte superior esquerda alguns campos conforme print abaixo:
 
 <img src="https://github.com/user-attachments/assets/fa5fb46e-4587-47b6-9ab9-c22de5b6f29f" />
@@ -50,7 +52,7 @@ Dentro do Painel Estabelecimento é possível verificar na parte superior esquer
 
 1/2- ***Tempo Pedido Mínimo/Máximo:***
 <details>
-<summary>📌**Clique aqui para mais informações.**</summary>
+<summary>📌Clique aqui para mais informações.</summary>
 Neste campo é possível definir um tempo que pode levar até que o pedido fique pronto, possuindo uma opção de Tempo Mínimo (1) e Tempo Máximo (2). Esta informação irá apresentar no aplicativo do cliente quando acessar a loja, o tempo apresentado para ele será o configurado neste campo mais (+) o definido no menu "Cadastros > Área Estabelecimento" com base na localização/distância do cliente.
 
 - Exemplo: Tempo Pedido Mínimo = 30minutos. Tempo Pedido Máximo = 50mintuos. No campo de ARÉA ESTABELECIMENTO foi definido para a distancia do usuário mínimo = 10minutos e máximo = 20minutos. Dessa forma apresentando conforme print abaixo ao cliente:
@@ -60,13 +62,13 @@ Neste campo é possível definir um tempo que pode levar até que o pedido fique
 
 3- ***Editar Tempo Pedido:***
 <details>
-<summary>📌**Clique aqui para mais informações.**</summary>
+<summary>📌Clique aqui para mais informações.</summary>
 Neste campo é possível clicar para editar o tempo Mínimo e Máximo do pedido.<br>
 </details>
 
 4- ***Status Estabelecimento:***
 <details>
-<summary>📌**Clique aqui para mais informações.**</summary>
+<summary>📌Clique aqui para mais informações.</summary>
 Neste campo é possível definir se o estabelecimento está "ABERTO" ou "FECHADO", caso marcado como "ABERTO" irá apresentar para os clientes realizarem o pedido, caso esteja marcado como "FECHADO" irá informar ao cliente que a loja está FECHADA no aplicativo.
 
 <table>
@@ -86,8 +88,24 @@ Neste campo é possível definir se o estabelecimento está "ABERTO" ou "FECHADO
 
 </details>
 
-<img src="https://github.com/user-attachments/assets/d0c3c046-8673-41e7-a246-398c9611f542" />
-  
+5- ***Alertas:***
+<details>
+<summary>📌Clique aqui para mais informações.</summary>
+Neste campo é apresentado todos os alertas gerados para o Estabelecimento.
+</details>
+
+6- ***Chat:***
+<details>
+<summary>📌Clique aqui para mais informações.</summary>
+Neste campo é possível o Estabelecimento entrar em contato com o Cliente que realizou o pedido assim como receber mensagens do usuário.
+</details>
+
+7- ***Logout:***
+<details>
+<summary>📌Clique aqui para mais informações.</summary>
+Nesta opção o Estabelecimento consegue deslogar do painel estabelecimento, voltando para tela inicial de login, para incluir o E-mail e Senha de acesso.
+</details>
+ 
 
 # Meus Dados
 # Dashboards
