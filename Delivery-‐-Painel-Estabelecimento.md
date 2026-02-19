@@ -43,16 +43,18 @@ Toda EMPRESA que possuir um Estabelecimento criado terá acesso ao PAINEL ESTABE
 
 Nesta wiki possui todas as informações sobre os menus do Painel Estabelecimento, assim como uma visão de como ficará no aplicativo de cliente certas configurações realizadas.
 
-<table>
 Dentro do Painel Estabelecimento é possível verificar na parte superior esquerda alguns campos conforme print abaixo:
 
 <img src="https://github.com/user-attachments/assets/fa5fb46e-4587-47b6-9ab9-c22de5b6f29f" />
 
+<details>
 1/2- **Tempo Pedido Mínimo/Máximo**: Neste campo é possível definir um tempo que pode levar até que o pedido fique pronto, possuindo uma opção de Tempo Mínimo (1) e Tempo Máximo (2). Esta informação irá apresentar no aplicativo do cliente quando acessar a loja, o tempo apresentado para ele será o configurado neste campo mais (+) o definido no menu "Cadastros > Área Estabelecimento" com base na localização/distância do cliente.
 
 - Exemplo: Tempo Pedido Mínimo = 30minutos. Tempo Pedido Máximo = 50mintuos. No campo de ARÉA ESTABELECIMENTO foi definido para a distancia do usuário mínimo = 10minutos e máximo = 20minutos. Dessa forma apresentando conforme print abaixo ao cliente:
 
-<img alt="image" src="https://github.com/user-attachments/assets/dfefa519-04d2-4c11-ac1f-2cd8793280a0" /><br>
+<img alt="image" src="https://github.com/user-attachments/assets/dfefa519-04d2-4c11-ac1f-2cd8793280a0" />
+
+</details>
 
 3- **Editar Tempo Pedido**: Neste campo é possível clicar para editar o tempo Mínimo e Máximo do pedido.<br>
 
