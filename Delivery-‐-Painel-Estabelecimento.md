@@ -108,6 +108,14 @@ Nesta opção o Estabelecimento consegue deslogar do painel estabelecimento, vol
  
 
 # Meus Dados
+
+Este menu contem as informações dos dados de Nome, Documento e E-mail do administrador do estabelecimento, podendo ser alterado e também sendo possível a inclusão de uma nova senha ao acessar o campo de "Alterar Senha", basta incluir a senha atual e a nova senha desejada, em seguida clicar em "Alterar Senha".
+
+<img src="https://github.com/user-attachments/assets/de5be6b1-e61f-467a-9726-5664544ca23a" />
+
+<img src="https://github.com/user-attachments/assets/5df9c0e1-0060-44f5-948c-a12a3c0ea217" />
+
+
 # Dashboards
 
 # Cadastros
