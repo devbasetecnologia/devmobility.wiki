@@ -1,9 +1,10 @@
 - [**Painel Estabelecimento Delivery**](#painel-estabelecimento-delivery)
 - [**Meus Dados**](#meus-dados)
 - [**Dashboards**](#dashboards)
-- [**Cadastros**](#cadastros)
+
 <details>
-<summary>📌Clique aqui para mais informações.</summary>
+<summary>📌Cadastros</summary>
+- [**Cadastros**](#cadastros)
   * [**Meu Cadastro**](#meu-cadastro)
   * [**Área Estabelecimento**](#área-estabelecimento)
   * [**Cardápio**](#cardápio)
