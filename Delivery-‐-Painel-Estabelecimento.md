@@ -28,10 +28,11 @@
 
 </details>
 
-- [**Pedidos Histórico**](#pedidos-histórico)
-  * </details>
-<summary>📌Clique aqui para mais informações.</summary>
 
+<details>
+<summary>Pedidos Histórico</summary>
+
+- [**Pedidos Histórico**](#pedidos-histórico)
   * [**Todos**](#todos)
   * [**Concluídos**](#concluídos)
   * [**Em Andamento**](#em-andamento)
@@ -39,21 +40,39 @@
   * [**Recusados**](#recusados)
   * [**Com Ocorrência**](#com-ocorrência)
   * [**Em Aberto**](#em-aberto)
+
 </details>
+
+<details>
+<summary>Financeiro</summary>
 
 - [**Financeiro**](#Financeiro)
   * [**Pix - Histórico**](#pix---histórico)
   * [**Hist. Saldo Estabelecimento**](#hist-saldo-estabelecimento)
   * [**Saldo Devedor**](#saldo-devedor)
+
+</details>
+
+<details>
+<summary>Relacionamentos</summary>
+
 - [**Relacionamentos**](#relacionamentos)
   * [**Ocorrências**](#ocorrências)
   * [**Avaliações**](#avaliações)
   * [**BlackList**](#blacklist)
+
+</details>
+
+<details>
+<summary>Relatórios</summary>
+
 - [**Relatórios**](#relatórios)
   * [**Pedidos Delivery**](#pedidos-delivery)
   * [**Pedidos Produtos**](#pedidos-produtos)
   * [**Pedidos Completos**](#pedidos-completos)
   * [**Geração Excel**](#geração-excel)
+
+</details>
 
 # Painel Estabelecimento Delivery  
 
