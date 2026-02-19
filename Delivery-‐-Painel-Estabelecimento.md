@@ -43,6 +43,8 @@ Toda EMPRESA que possuir um Estabelecimento criado terá acesso ao PAINEL ESTABE
 
 Nesta wiki possui todas as informações sobre os menus do Painel Estabelecimento, assim como uma visão de como ficará no aplicativo de cliente certas configurações realizadas.
 
+<br>
+
 Dentro do Painel Estabelecimento é possível verificar na parte superior esquerda alguns campos conforme print abaixo:
 
 <img src="https://github.com/user-attachments/assets/fa5fb46e-4587-47b6-9ab9-c22de5b6f29f" />
@@ -53,7 +55,7 @@ Dentro do Painel Estabelecimento é possível verificar na parte superior esquer
 
 <img alt="image" src="https://github.com/user-attachments/assets/dfefa519-04d2-4c11-ac1f-2cd8793280a0" />
 
-<br><br>
+<br>
 
 3- **Editar Tempo Pedido**: Neste campo é possível clicar para editar o tempo Mínimo e Máximo do pedido.
 
