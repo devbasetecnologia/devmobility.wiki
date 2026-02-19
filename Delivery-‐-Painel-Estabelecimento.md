@@ -60,11 +60,9 @@ Exemplo: Tempo Pedido Mínimo = 30minutos. Tempo Pedido Máximo = 50mintuos. No 
 
 
 Aberto: 
-
 <img src="https://github.com/user-attachments/assets/de74780c-b4cd-476d-af39-6ab95c35a732" />
 
 Fechado:
-
 <img src="https://github.com/user-attachments/assets/80ca123b-1f85-462b-b83c-22f4e3c93b99" />
 
    
