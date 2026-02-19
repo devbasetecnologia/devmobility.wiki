@@ -50,7 +50,7 @@ Dentro do Painel Estabelecimento é possível verificar na parte superior esquer
 
 1/2- **Tempo Pedido Mínimo/Máximo:**
 <details>
-<summary>📌<b>Clique aqui para mais informações.</b></summary>
+<summary>📌***Clique aqui para mais informações.***</summary>
 Neste campo é possível definir um tempo que pode levar até que o pedido fique pronto, possuindo uma opção de Tempo Mínimo (1) e Tempo Máximo (2). Esta informação irá apresentar no aplicativo do cliente quando acessar a loja, o tempo apresentado para ele será o configurado neste campo mais (+) o definido no menu "Cadastros > Área Estabelecimento" com base na localização/distância do cliente.
 
 - Exemplo: Tempo Pedido Mínimo = 30minutos. Tempo Pedido Máximo = 50mintuos. No campo de ARÉA ESTABELECIMENTO foi definido para a distancia do usuário mínimo = 10minutos e máximo = 20minutos. Dessa forma apresentando conforme print abaixo ao cliente:
@@ -60,13 +60,13 @@ Neste campo é possível definir um tempo que pode levar até que o pedido fique
 
 3- **Editar Tempo Pedido**:
 <details>
-<summary>📌<b>Clique aqui para mais informações.</b></summary>
+<summary>📌***Clique aqui para mais informações.***</summary>
 Neste campo é possível clicar para editar o tempo Mínimo e Máximo do pedido.<br>
 </details>
 
 4- **Status Estabelecimento:**
 <details>
-<summary>📌<b>Clique aqui para mais informações.</b></summary>
+<summary>📌***Clique aqui para mais informações.***</summary>
 Neste campo é possível definir se o estabelecimento está "ABERTO" ou "FECHADO", caso marcado como "ABERTO" irá apresentar para os clientes realizarem o pedido, caso esteja marcado como "FECHADO" irá informar ao cliente que a loja está FECHADA no aplicativo.
 
 <table>
