@@ -1,10 +1,10 @@
 - [**Painel Estabelecimento Delivery**](#painel-estabelecimento-delivery)
 - [**Meus Dados**](#meus-dados)
 - [**Dashboards**](#dashboards)
-
-<details>
-<summary>📌Cadastros</summary>
 - [**Cadastros**](#cadastros)
+<details>
+<summary>📌Clique aqui para mais informações.</summary>
+
   * [**Meu Cadastro**](#meu-cadastro)
   * [**Área Estabelecimento**](#área-estabelecimento)
   * [**Cardápio**](#cardápio)
@@ -14,18 +14,23 @@
   * [**Produtos**](#produtos)
   * [**Destacar Produtos**](#destacar-produtos)
   * [**Pesquisas Produtos**](#pesquisas-produtos)
+
 </details>
 
 - [**Pedidos Delivery**](#pedidos-delivery)
 <details>
 <summary>📌Clique aqui para mais informações.</summary>
+
   * [**Recebidos**](#recebidos)
   * [**Comandas**](#comandas)
   * [**Novo Pedido**](#novo-pedido)
+
 </details>
+
 - [**Pedidos Histórico**](#pedidos-histórico)
   * </details>
 <summary>📌Clique aqui para mais informações.</summary>
+
   * [**Todos**](#todos)
   * [**Concluídos**](#concluídos)
   * [**Em Andamento**](#em-andamento)
@@ -34,6 +39,7 @@
   * [**Com Ocorrência**](#com-ocorrência)
   * [**Em Aberto**](#em-aberto)
 </details>
+
 - [**Financeiro**](#Financeiro)
   * [**Pix - Histórico**](#pix---histórico)
   * [**Hist. Saldo Estabelecimento**](#hist-saldo-estabelecimento)
