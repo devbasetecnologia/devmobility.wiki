@@ -17,9 +17,14 @@
 
 **5- Valor:** Valor cobrado pelo período de destaque do estabelecimento (Lembranbdo que esse valor é apenas para seu controle não gera cobrança automática para o estabelecimento).
 
-**6- Data Início:**
-**7- Data Fim:**
-**8- Flaga Ativo:**
-**9- Destacar de Aberto:**
-**10- Foto:**
-**11- Botões Gravar e Cancelar:**
+**6- Data Início:** Data de ínicio do período de destaque do estabelecimento.
+
+**7- Data Fim:** Data final do período de destaque do estabelecimento.
+
+**8- Flag Ativo:** Caso esteja marcada o destaque está ativo (Obs: leva em consideração a data inicio e fim do detaque), caso esteja desmacada a flag o destaque estará inativo.
+ 
+**9- Destacar de Aberto:** Se esta flag estiver marcada o estabelecimento só será destacado no app se estiver como aberto, na opção do painel do estabelecimento, se estiver fechado não será destacado.
+
+**10- Foto:** Imagem do destaque que aparecerá no app.
+
+**11- Botões Gravar e Cancelar:** Botão para gravar as informações ou cancelar a ação
