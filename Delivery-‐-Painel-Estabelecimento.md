@@ -41,9 +41,7 @@
 
 Toda EMPRESA que possuir um Estabelecimento criado terá acesso ao PAINEL ESTABELECIMENTO do sistema para administrar toda a operação do Delivery, podendo configurar o cardápio, complementos e administrar os pedidos recebidos.
 
-Nesta wiki possui todas as informações sobre os menus do Painel Estabelecimento, assim como uma visão de como ficará no aplicativo de cliente certas configurações realizadas.
-
-<br>
+Nesta wiki possui todas as informações sobre os menus do Painel Estabelecimento, assim como uma visão de como ficará no aplicativo de cliente certas configurações realizadas.<br><br>
 
 Dentro do Painel Estabelecimento é possível verificar na parte superior esquerda alguns campos conforme print abaixo:
 
@@ -53,9 +51,7 @@ Dentro do Painel Estabelecimento é possível verificar na parte superior esquer
 
 <b>Exemplo:</b> Tempo Pedido Mínimo = 30minutos. Tempo Pedido Máximo = 50mintuos. No campo de ARÉA ESTABELECIMENTO foi definido para a distancia do usuário mínimo = 10minutos e máximo = 20minutos. Dessa forma apresentando conforme print abaixo ao cliente:
 
-<img alt="image" src="https://github.com/user-attachments/assets/dfefa519-04d2-4c11-ac1f-2cd8793280a0" />
-
-<br>
+<img alt="image" src="https://github.com/user-attachments/assets/dfefa519-04d2-4c11-ac1f-2cd8793280a0" /><br><br>
 
 3- **Editar Tempo Pedido**: Neste campo é possível clicar para editar o tempo Mínimo e Máximo do pedido.
 
