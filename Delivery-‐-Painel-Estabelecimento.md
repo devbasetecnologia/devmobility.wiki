@@ -41,7 +41,7 @@
 
 Toda EMPRESA que possuir um Estabelecimento criado terá acesso ao PAINEL ESTABELECIMENTO do sistema para administrar toda a operação do Delivery, podendo configurar o cardápio, complementos e administrar os pedidos recebidos.
 
-Nesta wiki possui todas as informações sobre os menus do Painel Estabelecimento, assim como uma visão de como ficará no aplicativo de cliente certas configurações realizadas.<br><br>
+Nesta wiki possui todas as informações sobre os menus do Painel Estabelecimento, assim como uma visão de como ficará no aplicativo de cliente certas configurações realizadas.
 
 Dentro do Painel Estabelecimento é possível verificar na parte superior esquerda alguns campos conforme print abaixo:
 
@@ -53,7 +53,7 @@ Dentro do Painel Estabelecimento é possível verificar na parte superior esquer
 
 <img alt="image" src="https://github.com/user-attachments/assets/dfefa519-04d2-4c11-ac1f-2cd8793280a0" /><br><br>
 
-3- **Editar Tempo Pedido**: Neste campo é possível clicar para editar o tempo Mínimo e Máximo do pedido.
+3- **Editar Tempo Pedido**: Neste campo é possível clicar para editar o tempo Mínimo e Máximo do pedido.<br><br>
 
 4- **Status Estabelecimento**: Neste campo é possível definir se o estabelecimento está "ABERTO" ou "FECHADO", caso marcado como "ABERTO" irá apresentar para os clientes realizarem o pedido, caso esteja marcado como "FECHADO" irá informar ao cliente que a loja está FECHADA no aplicativo.
 
