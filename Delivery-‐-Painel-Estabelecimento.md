@@ -1,3 +1,6 @@
+<details>
+<summary><b>Índice</b></summary>
+
 - [**Painel Estabelecimento Delivery**](#painel-estabelecimento-delivery)
 - [**Meus Dados**](#meus-dados)
 - [**Dashboards**](#dashboards)
@@ -71,6 +74,8 @@
   * [**Pedidos Produtos**](#pedidos-produtos)
   * [**Pedidos Completos**](#pedidos-completos)
   * [**Geração Excel**](#geração-excel)
+
+</details>
 
 </details>
 
