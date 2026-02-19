@@ -37,7 +37,7 @@
   * [**Pedidos Completos**](#pedidos-completos)
   * [**Geração Excel**](#geração-excel)
 
-# Painel do Estabelecimento do Delivery  
+# Painel Estabelecimento Delivery  
 
 Toda EMPRESA que possuir um Estabelecimento criado terá acesso ao PAINEL ESTABELECIMENTO do sistema para administrar toda a operação do Delivery, podendo configurar o cardápio, complementos e administrar os pedidos recebidos.
 
