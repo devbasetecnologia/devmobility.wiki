@@ -1,8 +1,10 @@
 <details>
 <summary><b>Painel Estabelecimento</b></summary>
+
 - [**Painel Estabelecimento Delivery**](#painel-estabelecimento-delivery)
 - [**Meus Dados**](#meus-dados)
 - [**Dashboards**](#dashboards)
+
 </details>
 
 <details>
