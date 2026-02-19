@@ -2,7 +2,7 @@
 - [**Meus Dados**](#meus-dados)
 - [**Dashboards**](#dashboards)
 - [**Cadastros**](#cadastros)
-  * [<details>
+  * <details>
 <summary>📌Clique aqui para mais informações.</summary>
   * [**Meu Cadastro**](#meu-cadastro)
   * [**Área Estabelecimento**](#área-estabelecimento)
@@ -13,12 +13,18 @@
   * [**Produtos**](#produtos)
   * [**Destacar Produtos**](#destacar-produtos)
   * [**Pesquisas Produtos**](#pesquisas-produtos)
-</details>]
+</details>
+
 - [**Pedidos Delivery**](#pedidos-delivery)
+  * <details>
+<summary>📌Clique aqui para mais informações.</summary>
   * [**Recebidos**](#recebidos)
   * [**Comandas**](#comandas)
   * [**Novo Pedido**](#novo-pedido)
+</details>
 - [**Pedidos Histórico**](#pedidos-histórico)
+  * </details>
+<summary>📌Clique aqui para mais informações.</summary>
   * [**Todos**](#todos)
   * [**Concluídos**](#concluídos)
   * [**Em Andamento**](#em-andamento)
@@ -26,6 +32,7 @@
   * [**Recusados**](#recusados)
   * [**Com Ocorrência**](#com-ocorrência)
   * [**Em Aberto**](#em-aberto)
+</details>
 - [**Financeiro**](#Financeiro)
   * [**Pix - Histórico**](#pix---histórico)
   * [**Hist. Saldo Estabelecimento**](#hist-saldo-estabelecimento)
