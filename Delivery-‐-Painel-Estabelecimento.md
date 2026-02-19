@@ -2,7 +2,7 @@
 - [**Meus Dados**](#meus-dados)
 - [**Dashboards**](#dashboards)
 - [**Cadastros**](#cadastros)
-  * <details>
+<details>
 <summary>📌Clique aqui para mais informações.</summary>
   * [**Meu Cadastro**](#meu-cadastro)
   * [**Área Estabelecimento**](#área-estabelecimento)
@@ -16,7 +16,7 @@
 </details>
 
 - [**Pedidos Delivery**](#pedidos-delivery)
-  * <details>
+<details>
 <summary>📌Clique aqui para mais informações.</summary>
   * [**Recebidos**](#recebidos)
   * [**Comandas**](#comandas)
