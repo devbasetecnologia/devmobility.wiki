@@ -1,4 +1,4 @@
-- [**Painel Estabelecimento Delivery**](painel-estabelecimento-delivery)
+- [**Painel Estabelecimento Delivery**](#painel-estabelecimento-delivery)
 - [**Meus Dados**](#meus-dados)
 - [**Dashboards**](#dashboards)
 - [**Cadastros**](#cadastros)
