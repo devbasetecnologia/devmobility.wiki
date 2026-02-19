@@ -2,6 +2,8 @@
 - [**Meus Dados**](#meus-dados)
 - [**Dashboards**](#dashboards)
 - [**Cadastros**](#cadastros)
+<details>
+<summary>📌Clique aqui para mais informações.</summary>
   * [**Meu Cadastro**](#meu-cadastro)
   * [**Área Estabelecimento**](#área-estabelecimento)
   * [**Cardápio**](#cardápio)
@@ -11,6 +13,7 @@
   * [**Produtos**](#produtos)
   * [**Destacar Produtos**](#destacar-produtos)
   * [**Pesquisas Produtos**](#pesquisas-produtos)
+</details>
 - [**Pedidos Delivery**](#pedidos-delivery)
   * [**Recebidos**](#recebidos)
   * [**Comandas**](#comandas)
