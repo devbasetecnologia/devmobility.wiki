@@ -58,12 +58,20 @@ Exemplo: Tempo Pedido Mínimo = 30minutos. Tempo Pedido Máximo = 50mintuos. No 
 
 4- **Status Estabelecimento**: Neste campo é possível definir se o estabelecimento está "ABERTO" ou "FECHADO", caso marcado como "ABERTO" irá apresentar para os clientes realizarem o pedido, caso esteja marcado como "FECHADO" irá informar ao cliente que a loja está FECHADA no aplicativo.
 
-
-Aberto: 
-<img src="https://github.com/user-attachments/assets/de74780c-b4cd-476d-af39-6ab95c35a732" />
-
-Fechado:
-<img src="https://github.com/user-attachments/assets/80ca123b-1f85-462b-b83c-22f4e3c93b99" />
+<table>
+  <tr>
+    <th align="center">ABERTO</th>
+    <th align="center">FECHADO</th>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/de74780c-b4cd-476d-af39-6ab95c35a732" width="300"/>
+    </td>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/80ca123b-1f85-462b-b83c-22f4e3c93b99" width="300"/>
+    </td>
+  </tr>
+</table>
 
    
 <img src="https://github.com/user-attachments/assets/d0c3c046-8673-41e7-a246-398c9611f542" />
