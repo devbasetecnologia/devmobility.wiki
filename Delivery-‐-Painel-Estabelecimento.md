@@ -1,10 +1,11 @@
 - [**Painel Estabelecimento Delivery**](#painel-estabelecimento-delivery)
 - [**Meus Dados**](#meus-dados)
 - [**Dashboards**](#dashboards)
-- [**Cadastros**](#cadastros)
-<details>
-<summary>📌Clique aqui para mais informações.</summary>
 
+<details>
+<summary>Cadastros</summary>
+
+- [**Cadastros**](#cadastros)
   * [**Meu Cadastro**](#meu-cadastro)
   * [**Área Estabelecimento**](#área-estabelecimento)
   * [**Cardápio**](#cardápio)
@@ -17,10 +18,10 @@
 
 </details>
 
-- [**Pedidos Delivery**](#pedidos-delivery)
 <details>
-<summary>📌Clique aqui para mais informações.</summary>
+<summary>Pedidos Delivery</summary>
 
+- [**Pedidos Delivery**](#pedidos-delivery)
   * [**Recebidos**](#recebidos)
   * [**Comandas**](#comandas)
   * [**Novo Pedido**](#novo-pedido)
