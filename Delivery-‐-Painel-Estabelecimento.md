@@ -38,9 +38,12 @@
   * [**Geração Excel**](#geração-excel)
 
 # Painel do Estabelecimento do Delivery  
-  
+
+Toda EMPRESA que possuir um Estabelecimento criado terá acesso ao PAINELESTABELECIMENTO do sistema para administrar toda a operação do Delivery, podendo configurar o cardápio, complementos e administrar os pedidos recebidos.
+
+Nesta wiki possui todas as informações sobre os menus do PainelEstabelecimento, assim como uma visão de como ficará no aplicativo de cliente certas configurações realizadas.
    
-<img width="247" height="311" alt="image" src="https://github.com/user-attachments/assets/d0c3c046-8673-41e7-a246-398c9611f542" />
+<img src="https://github.com/user-attachments/assets/d0c3c046-8673-41e7-a246-398c9611f542" />
   
 
 # Meus Dados
