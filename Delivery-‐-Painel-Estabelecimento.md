@@ -43,6 +43,7 @@ Toda EMPRESA que possuir um Estabelecimento criado terá acesso ao PAINEL ESTABE
 
 Nesta wiki possui todas as informações sobre os menus do Painel Estabelecimento, assim como uma visão de como ficará no aplicativo de cliente certas configurações realizadas.
 
+<table>
 Dentro do Painel Estabelecimento é possível verificar na parte superior esquerda alguns campos conforme print abaixo:
 
 <img src="https://github.com/user-attachments/assets/fa5fb46e-4587-47b6-9ab9-c22de5b6f29f" />
@@ -72,7 +73,7 @@ Dentro do Painel Estabelecimento é possível verificar na parte superior esquer
   </tr>
 </table>
 
-   
+</table>  
 <img src="https://github.com/user-attachments/assets/d0c3c046-8673-41e7-a246-398c9611f542" />
   
 
