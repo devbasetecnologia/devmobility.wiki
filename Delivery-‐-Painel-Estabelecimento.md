@@ -3,7 +3,7 @@
 - [**Dashboards**](#dashboards)
 
 <details>
-<summary>Cadastros</summary>
+<summary><b>Cadastros</b></summary>
 
 - [**Cadastros**](#cadastros)
   * [**Meu Cadastro**](#meu-cadastro)
@@ -19,7 +19,7 @@
 </details>
 
 <details>
-<summary>Pedidos Delivery</summary>
+<summary><b>Pedidos Delivery</b></summary>
 
 - [**Pedidos Delivery**](#pedidos-delivery)
   * [**Recebidos**](#recebidos)
@@ -30,7 +30,7 @@
 
 
 <details>
-<summary>Pedidos Histórico</summary>
+<summary><b>Pedidos Histórico</b></summary>
 
 - [**Pedidos Histórico**](#pedidos-histórico)
   * [**Todos**](#todos)
@@ -44,7 +44,7 @@
 </details>
 
 <details>
-<summary>Financeiro</summary>
+<summary><b>Financeiro</b></summary>
 
 - [**Financeiro**](#Financeiro)
   * [**Pix - Histórico**](#pix---histórico)
@@ -54,7 +54,7 @@
 </details>
 
 <details>
-<summary>Relacionamentos</summary>
+<summary><b>Relacionamentos</b></summary>
 
 - [**Relacionamentos**](#relacionamentos)
   * [**Ocorrências**](#ocorrências)
@@ -64,7 +64,7 @@
 </details>
 
 <details>
-<summary>Relatórios</summary>
+<summary><b>Relatórios</b></summary>
 
 - [**Relatórios**](#relatórios)
   * [**Pedidos Delivery**](#pedidos-delivery)
