@@ -39,14 +39,39 @@
 
 # Painel do Estabelecimento do Delivery  
 
-Toda EMPRESA que possuir um Estabelecimento criado terá acesso ao PAINELESTABELECIMENTO do sistema para administrar toda a operação do Delivery, podendo configurar o cardápio, complementos e administrar os pedidos recebidos.
+Toda EMPRESA que possuir um Estabelecimento criado terá acesso ao PAINEL ESTABELECIMENTO do sistema para administrar toda a operação do Delivery, podendo configurar o cardápio, complementos e administrar os pedidos recebidos.
 
-Nesta wiki possui todas as informações sobre os menus do PainelEstabelecimento, assim como uma visão de como ficará no aplicativo de cliente certas configurações realizadas.
+Nesta wiki possui todas as informações sobre os menus do Painel Estabelecimento, assim como uma visão de como ficará no aplicativo de cliente certas configurações realizadas.
+
+Dentro do Painel Estabelecimento é possível verificar na parte superior esquerda alguns campos conforme print abaixo:
+
+<img src="https://github.com/user-attachments/assets/fa5fb46e-4587-47b6-9ab9-c22de5b6f29f" />
+
+1/2- **Tempo Pedido Mínimo/Máximo**: Neste campo é possível definir um tempo que pode levar até que o pedido fique pronto, possuindo uma opção de Tempo Mínimo (1) e Tempo Máximo (2). Esta informação irá apresentar no aplicativo do cliente quando acessar a loja, o tempo apresentado para ele será o configurado neste campo mais (+) o definido no menu "Cadastros > Área Estabelecimento" com base na localização/distância do cliente.
+
+Exemplo: Tempo Pedido Mínimo = 30minutos. Tempo Pedido Máximo = 50mintuos. No campo de ARÉA ESTABELECIMENTO foi definido para a distancia do usuário mínimo = 10minutos e máximo = 20minutos. Dessa forma apresentando conforme print abaixo ao cliente:
+
+<img alt="image" src="https://github.com/user-attachments/assets/dfefa519-04d2-4c11-ac1f-2cd8793280a0" />
+
+
+3- **Editar Tempo Pedido**: Neste campo é possível clicar para editar o tempo Mínimo e Máximo do pedido.
+
+4- **Status Estabelecimento**: Neste campo é possível definir se o estabelecimento está "ABERTO" ou "FECHADO", caso marcado como "ABERTO" irá apresentar para os clientes realizarem o pedido, caso esteja marcado como "FECHADO" irá informar ao cliente que a loja está FECHADA no aplicativo.
+
+
+Aberto: 
+
+<img src="https://github.com/user-attachments/assets/de74780c-b4cd-476d-af39-6ab95c35a732" />
+
+Fechado:
+
+<img src="https://github.com/user-attachments/assets/80ca123b-1f85-462b-b83c-22f4e3c93b99" />
+
    
 <img src="https://github.com/user-attachments/assets/d0c3c046-8673-41e7-a246-398c9611f542" />
   
 
-# 1 Meus Dados
+# Meus Dados
 # Dashboards
 
 # Cadastros
