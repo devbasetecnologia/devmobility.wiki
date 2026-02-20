@@ -131,7 +131,9 @@ Dessa forma apresentando conforme print abaixo ao cliente:
 3- ***Editar Tempo Pedido:***
 <details>
 <summary>📌Clique aqui para mais informações.</summary>
-<br>Neste campo é possível clicar para editar o tempo Mínimo e Máximo do pedido.<br>
+<br>Neste campo é possível clicar para editar o tempo Mínimo e Máximo do pedido.
+
+<br>
 </details>
 
 4- ***Status Estabelecimento:***
@@ -286,7 +288,9 @@ Este menu contem as informações dos dados de Nome, Documento e E-mail do admin
 <br>
 
 6- ***Total Desconto:***
+
 <br>
+
 </details>
 
 
