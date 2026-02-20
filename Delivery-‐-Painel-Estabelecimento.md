@@ -126,17 +126,13 @@ Máximo = 20minutos.
 Dessa forma apresentando conforme print abaixo ao cliente:
 
 <img alt="image" src="https://github.com/user-attachments/assets/dfefa519-04d2-4c11-ac1f-2cd8793280a0" />
-<br>
-
-</details>
+</details><br>
 
 3- ***Editar Tempo Pedido:***
 <details>
 <summary>📌Clique aqui para mais informações.</summary>
 <br>Neste campo é possível clicar para editar o tempo Mínimo e Máximo do pedido.
-<br>
-
-</details>
+</details><br>
 
 4- ***Status Estabelecimento:***
 <details>
@@ -157,32 +153,25 @@ Dessa forma apresentando conforme print abaixo ao cliente:
     </td>
   </tr>
 </table>
-<br>
-
-</details>
+</details><br>
 
 5- ***Alertas:***
 <details>
 <summary>📌Clique aqui para mais informações.</summary>
 <br>Neste campo é apresentado todos os alertas gerados para o Estabelecimento.
-<br>
-
-</details>
+</details><br>
 
 6- ***Chat:***
 <details>
 <summary>📌Clique aqui para mais informações.</summary>
 <br>Neste campo é possível o Estabelecimento entrar em contato com o Cliente que realizou o pedido assim como receber mensagens do usuário.
-</details>
+</details><br>
 
 7- ***Logout:***
 <details>
 <summary>📌Clique aqui para mais informações.</summary>
 <br>Nesta opção o Estabelecimento consegue deslogar do painel estabelecimento, voltando para tela inicial de login, para incluir o E-mail e Senha de acesso.
-<br>
-
-</details>
- 
+</details> 
 
 # Meus Dados
 
@@ -202,87 +191,75 @@ Este menu contem as informações dos dados de Nome, Documento e E-mail do admin
 1- ***Estabelecimento:***
 <details>
 <summary>📌Clique aqui para mais informações.</summary>
-<br>X<br>
-
-</details>
+<br>X
+</details><br>
 
 2- ***Data "De":***
 <details>
 <summary>📌Clique aqui para mais informações.</summary>
-<br>X<br>
-
-</details>
+<br>X
+</details><br>
 
 3- ***Data "Até":***
 <details>
 <summary>📌Clique aqui para mais informações.</summary>
-<br>X<br>
-
-</details>
+<br>X
+</details><br>
 
 4- ***Pesquisa "Lupa":***
 <details>
 <summary>📌Clique aqui para mais informações.</summary>
-<br>X<br>
-
-</details>
+<br>X
+</details><br>
 
 5- ***Média Avaliação:***
 <details>
 <summary>📌Clique aqui para mais informações.</summary>
-<br>X<br>
-
-</details>
+<br>X
+</details><br>
 
 6- ***Total Solicitações:***
 <details>
 <summary>📌Clique aqui para mais informações.</summary>
-<br>X<br>
-
-</details>
+<br>X
+</details><br>
 
 7- ***% Sol. Concluídas:***
 <details>
 <summary>📌Clique aqui para mais informações.</summary>
-<br>X<br>
-
-</details>
+<br>X
+</details><br>
 
 8- ***Qtde. Concluídas:***
 <details>
 <summary>📌Clique aqui para mais informações.</summary>
-<br>X<br>
-
-</details>
+<br>X
+</details><br>
 
 9- ***Qtde. Canceladas:***
 <details>
 <summary>📌Clique aqui para mais informações.</summary>
-<br>X<br>
-
-</details>
+<br>X
+</details><br>
 
 10- ***Qtde. Pedidos Recusados:***
 <details>
 <summary>📌Clique aqui para mais informações.</summary>
-<br>X<br>
-
-</details>
+<br>X
+</details><br>
 
 11- ***Qtde. Solic. de Entregas:***
 <details>
 <summary>📌Clique aqui para mais informações.</summary>
-<br>X<br>
-
-</details>
+<br>X
+</details><br>
 
 
 12- ***Qtde. Solic. Entregas Finalizadas:***
 <details>
 <summary>📌Clique aqui para mais informações.</summary>
-<br>X<br>
-
-</details>
+<br>X
+</details><br>
 
 13- ***Indicadores Financeiros:***
 <details>
@@ -307,53 +284,45 @@ Este menu contem as informações dos dados de Nome, Documento e E-mail do admin
 <br>
 
 6- ***Total Desconto:***
-<br>
-
-</details>
+</details><br>
 
 
 14- ***Pedidos X Status:***
 <details>
 <summary>📌Clique aqui para mais informações.</summary>
-<br>X<br>
-
-</details>
+<br>X
+</details><br>
 
 15- ***Pedidos X Tipo Pagto:***
 <details>
 <summary>📌Clique aqui para mais informações.</summary>
-<br>X<br>
-
-</details>
+<br>X
+</details><br>
 
 16- ***Qtde Vencido X Categoria Produto:***
 <details>
 <summary>📌Clique aqui para mais informações.</summary>
-<br>X<br>
-
-</details>
+<br>X
+</details><br>
 
 
 17- ***Valor Vendido X Categoria Produto:***
 <details>
 <summary>📌Clique aqui para mais informações.</summary>
-<br>X<br>
-
-</details>
+<br>X
+</details><br>
 
 
 18- ***Pedidos X Estabelecimentos:***
 <details>
 <summary>📌Clique aqui para mais informações.</summary>
-<br>X<br>
-
-</details>
+<br>X
+</details><br>
 
 19- ***Gráfico Totais de Pedidos:***
 <details>
 <summary>📌Clique aqui para mais informações.</summary>
-<br>X<br>
-
+<br>X
 </details>
 
 # Cadastros
