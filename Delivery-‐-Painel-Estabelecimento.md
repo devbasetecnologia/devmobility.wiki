@@ -107,7 +107,9 @@ Caso esteja acessando o PainelEstabelecimento com um administrador de ESTABELECI
 1/2- ***Tempo Pedido Mínimo/Máximo:***
 <details>
 <summary>📌Clique aqui para mais informações.</summary>
-Neste campo é possível definir um tempo que pode levar até que o pedido fique pronto, possuindo uma opção de Tempo Mínimo (1) e Tempo Máximo (2). Esta informação irá apresentar no aplicativo do cliente quando acessar a loja, o tempo apresentado para ele será o configurado neste campo mais (+) o definido no menu "Cadastros > Área Estabelecimento" com base na localização/distância do cliente. [Área Estabelecimento](https://github.com/devbasetecnologia/devmobility/wiki/Delivery-‐-Painel-Estabelecimento#área-estabelecimento)
+<br>Neste campo é possível definir um tempo que pode levar até que o pedido fique pronto, possuindo uma opção de Tempo Mínimo (1) e Tempo Máximo (2). Esta informação irá apresentar no aplicativo do cliente quando acessar a loja, o tempo apresentado para ele será o configurado neste campo mais (+) o definido no menu "Cadastros > Área Estabelecimento" com base na localização/distância do cliente. 
+
+[Área Estabelecimento](https://github.com/devbasetecnologia/devmobility/wiki/Delivery-‐-Painel-Estabelecimento#área-estabelecimento)
 
 Exemplo: 
 
@@ -129,13 +131,13 @@ Dessa forma apresentando conforme print abaixo ao cliente:
 3- ***Editar Tempo Pedido:***
 <details>
 <summary>📌Clique aqui para mais informações.</summary>
-Neste campo é possível clicar para editar o tempo Mínimo e Máximo do pedido.<br>
+<br>Neste campo é possível clicar para editar o tempo Mínimo e Máximo do pedido.<br>
 </details>
 
 4- ***Status Estabelecimento:***
 <details>
 <summary>📌Clique aqui para mais informações.</summary>
-Neste campo é possível definir se o estabelecimento está "ABERTO" ou "FECHADO", caso marcado como "ABERTO" irá apresentar para os clientes realizarem o pedido, caso esteja marcado como "FECHADO" irá informar ao cliente que a loja está FECHADA no aplicativo.
+<br>Neste campo é possível definir se o estabelecimento está "ABERTO" ou "FECHADO", caso marcado como "ABERTO" irá apresentar para os clientes realizarem o pedido, caso esteja marcado como "FECHADO" irá informar ao cliente que a loja está FECHADA no aplicativo.
 
 <table>
   <tr>
@@ -157,19 +159,19 @@ Neste campo é possível definir se o estabelecimento está "ABERTO" ou "FECHADO
 5- ***Alertas:***
 <details>
 <summary>📌Clique aqui para mais informações.</summary>
-Neste campo é apresentado todos os alertas gerados para o Estabelecimento.
+<br>Neste campo é apresentado todos os alertas gerados para o Estabelecimento.
 </details>
 
 6- ***Chat:***
 <details>
 <summary>📌Clique aqui para mais informações.</summary>
-Neste campo é possível o Estabelecimento entrar em contato com o Cliente que realizou o pedido assim como receber mensagens do usuário.
+<br>Neste campo é possível o Estabelecimento entrar em contato com o Cliente que realizou o pedido assim como receber mensagens do usuário.
 </details>
 
 7- ***Logout:***
 <details>
 <summary>📌Clique aqui para mais informações.</summary>
-Nesta opção o Estabelecimento consegue deslogar do painel estabelecimento, voltando para tela inicial de login, para incluir o E-mail e Senha de acesso.
+<br>Nesta opção o Estabelecimento consegue deslogar do painel estabelecimento, voltando para tela inicial de login, para incluir o E-mail e Senha de acesso.
 </details>
  
 
@@ -184,7 +186,128 @@ Este menu contem as informações dos dados de Nome, Documento e E-mail do admin
 
 # Dashboards
 
+<img src="https://github.com/user-attachments/assets/d937ecc0-f2c9-4705-80bd-d0b20def3ecb" />
 
+<img src="https://github.com/user-attachments/assets/6558057d-783d-4ce8-8ec4-7f272258a065" />
+
+1- ***X***
+<details>
+<summary>📌Clique aqui para mais informações.</summary>
+<br>X<br>
+</details>
+
+2- ***X***
+<details>
+<summary>📌Clique aqui para mais informações.</summary>
+<br>X<br>
+</details>
+
+3- ***X***
+<details>
+<summary>📌Clique aqui para mais informações.</summary>
+<br>X<br>
+</details>
+
+4- ***X***
+<details>
+<summary>📌Clique aqui para mais informações.</summary>
+<br>X<br>
+</details>
+
+5- ***X***
+<details>
+<summary>📌Clique aqui para mais informações.</summary>
+<br>X<br>
+</details>
+
+6- ***X***
+<details>
+<summary>📌Clique aqui para mais informações.</summary>
+<br>X<br>
+</details>
+
+7- ***X***
+<details>
+<summary>📌Clique aqui para mais informações.</summary>
+<br>X<br>
+</details>
+
+8- ***X***
+<details>
+<summary>📌Clique aqui para mais informações.</summary>
+<br>X<br>
+</details>
+
+9- ***X***
+<details>
+<summary>📌Clique aqui para mais informações.</summary>
+<br>X<br>
+</details>
+
+10- ***X***
+<details>
+<summary>📌Clique aqui para mais informações.</summary>
+<br>X<br>
+</details>
+
+11- ***X***
+<details>
+<summary>📌Clique aqui para mais informações.</summary>
+<br>X<br>
+</details>
+
+
+12- ***X***
+<details>
+<summary>📌Clique aqui para mais informações.</summary>
+<br>X<br>
+</details>
+
+13- ***X***
+<details>
+<summary>📌Clique aqui para mais informações.</summary>
+<br>X<br>
+</details>
+
+
+14- ***X***
+<details>
+<summary>📌Clique aqui para mais informações.</summary>
+<br>X<br>
+</details>
+
+15- ***X***
+<details>
+<summary>📌Clique aqui para mais informações.</summary>
+<br>X<br>
+</details>
+
+
+16- ***X***
+<details>
+<summary>📌Clique aqui para mais informações.</summary>
+<br>X<br>
+</details>
+
+
+17- ***X***
+<details>
+<summary>📌Clique aqui para mais informações.</summary>
+<br>X<br>
+</details>
+
+
+18- ***X***
+<details>
+<summary>📌Clique aqui para mais informações.</summary>
+<br>X<br>
+</details>
+
+19- ***X***
+<details>
+<summary>📌Clique aqui para mais informações.</summary>
+<br>X<br>
+</details>
 
 # Cadastros
 ### Meu Cadastro
