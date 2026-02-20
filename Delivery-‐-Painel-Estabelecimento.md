@@ -92,7 +92,14 @@ Nesta wiki possui todas as informações sobre os menus do Painel Estabeleciment
 
 <img src="https://github.com/user-attachments/assets/d0c3c046-8673-41e7-a246-398c9611f542" />
 
-Dentro do Painel Estabelecimento é possível verificar na parte superior esquerda alguns campos conforme print abaixo:
+Dentro do Painel Estabelecimento é possível verificar na parte superior esquerda alguns campos conforme prints abaixo:
+
+Caso esteja acessando o PainelEstabelecimento com um administrador de EMPRESA poderá verificar a informação de "Lojas Vinculadas" podendo visualizar se estão abertas ou fechadas:
+
+<img src="https://github.com/user-attachments/assets/a88887c8-c883-4660-be6a-3d36be445211" />
+<br>
+
+Caso esteja acessando o PainelEstabelecimento com um administrador de ESTABELECIMENTO poderá visualizar as informações conforme abaixo:
 
 <img src="https://github.com/user-attachments/assets/fa5fb46e-4587-47b6-9ab9-c22de5b6f29f" />
 
