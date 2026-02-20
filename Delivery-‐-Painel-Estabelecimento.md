@@ -107,7 +107,9 @@ Caso esteja acessando o PainelEstabelecimento com um administrador de ESTABELECI
 1/2- ***Tempo Pedido Mínimo/Máximo:***
 <details>
 <summary>📌Clique aqui para mais informações.</summary>
-<br>Neste campo é possível definir um tempo que pode levar até que o pedido fique pronto, possuindo uma opção de Tempo Mínimo (1) e Tempo Máximo (2). Esta informação irá apresentar no aplicativo do cliente quando acessar a loja, o tempo apresentado para ele será o configurado neste campo mais (+) o definido no menu "Cadastros > Área Estabelecimento" com base na localização/distância do cliente. Para mais informações sobre a configuração de Área Estabelecimento clique aqui: ([Área Estabelecimento](https://github.com/devbasetecnologia/devmobility/wiki/Delivery-‐-Painel-Estabelecimento#área-estabelecimento))
+<br>Neste campo é possível definir um tempo que pode levar até que o pedido fique pronto, possuindo uma opção de Tempo Mínimo (1) e Tempo Máximo (2). Esta informação irá apresentar no aplicativo do cliente quando acessar a loja, o tempo apresentado para ele será o configurado neste campo mais (+) o definido no menu "Cadastros > Área Estabelecimento" com base na localização/distância do cliente. Para mais informações sobre a configuração de Área Estabelecimento clique aqui:   
+
+([Área Estabelecimento](https://github.com/devbasetecnologia/devmobility/wiki/Delivery-‐-Painel-Estabelecimento#área-estabelecimento))
 
 Exemplo: 
 
@@ -188,120 +190,140 @@ Este menu contem as informações dos dados de Nome, Documento e E-mail do admin
 
 <img src="https://github.com/user-attachments/assets/6558057d-783d-4ce8-8ec4-7f272258a065" />
 
-1- ***X***
+1- ***Estabelecimento:***
 <details>
 <summary>📌Clique aqui para mais informações.</summary>
 <br>X<br>
 </details>
 
-2- ***X***
+2- ***Data "De":***
 <details>
 <summary>📌Clique aqui para mais informações.</summary>
 <br>X<br>
 </details>
 
-3- ***X***
+3- ***Data "Até":***
 <details>
 <summary>📌Clique aqui para mais informações.</summary>
 <br>X<br>
 </details>
 
-4- ***X***
+4- ***Pesquisa "Lupa":***
 <details>
 <summary>📌Clique aqui para mais informações.</summary>
 <br>X<br>
 </details>
 
-5- ***X***
+5- ***Média Avaliação:***
 <details>
 <summary>📌Clique aqui para mais informações.</summary>
 <br>X<br>
 </details>
 
-6- ***X***
+6- ***Total Solicitações:***
 <details>
 <summary>📌Clique aqui para mais informações.</summary>
 <br>X<br>
 </details>
 
-7- ***X***
+7- ***% Sol. Concluídas:***
 <details>
 <summary>📌Clique aqui para mais informações.</summary>
 <br>X<br>
 </details>
 
-8- ***X***
+8- ***Qtde. Concluídas:***
 <details>
 <summary>📌Clique aqui para mais informações.</summary>
 <br>X<br>
 </details>
 
-9- ***X***
+9- ***Qtde. Canceladas:***
 <details>
 <summary>📌Clique aqui para mais informações.</summary>
 <br>X<br>
 </details>
 
-10- ***X***
+10- ***Qtde. Pedidos Recusados:***
 <details>
 <summary>📌Clique aqui para mais informações.</summary>
 <br>X<br>
 </details>
 
-11- ***X***
-<details>
-<summary>📌Clique aqui para mais informações.</summary>
-<br>X<br>
-</details>
-
-
-12- ***X***
-<details>
-<summary>📌Clique aqui para mais informações.</summary>
-<br>X<br>
-</details>
-
-13- ***X***
+11- ***Qtde. Solic. de Entregas:***
 <details>
 <summary>📌Clique aqui para mais informações.</summary>
 <br>X<br>
 </details>
 
 
-14- ***X***
+12- ***Qtde. Solic. Entregas Finalizadas:***
 <details>
 <summary>📌Clique aqui para mais informações.</summary>
 <br>X<br>
 </details>
 
-15- ***X***
+13- ***Indicadores Financeiros:***
+<details>
+<summary>📌Clique aqui para mais informações.</summary>
+<br>Neste campo é possível verificar detalhadamente as receitas geradas no Estabelecimento de cordo com os pedidos.
+
+<img src="https://github.com/user-attachments/assets/638abee0-c307-4bfe-bb26-b00a07d40f85" />
+
+1- ***Receita Total:***
+<br>
+
+2- ***Receita Estabelecimento:***
+<br>
+
+3- ***Receita Plataforma:***
+<br>
+
+4- ***Total Mercadoria:***
+<br>
+
+5- ***Total Frete:***
+<br>
+
+6- ***Total Desconto:***
+<br>
+</details>
+
+
+14- ***Pedidos X Status:***
+<details>
+<summary>📌Clique aqui para mais informações.</summary>
+<br>X<br>
+</details>
+
+15- ***Pedidos X Tipo Pagto:***
 <details>
 <summary>📌Clique aqui para mais informações.</summary>
 <br>X<br>
 </details>
 
 
-16- ***X***
+16- ***Qtde Vencido X Categoria Produto:***
 <details>
 <summary>📌Clique aqui para mais informações.</summary>
 <br>X<br>
 </details>
 
 
-17- ***X***
+17- ***Valor Vendido X Categoria Produto:***
 <details>
 <summary>📌Clique aqui para mais informações.</summary>
 <br>X<br>
 </details>
 
 
-18- ***X***
+18- ***Pedidos X Estabelecimentos:***
 <details>
 <summary>📌Clique aqui para mais informações.</summary>
 <br>X<br>
 </details>
 
-19- ***X***
+19- ***Gráfico Totais de Pedidos:***
 <details>
 <summary>📌Clique aqui para mais informações.</summary>
 <br>X<br>
