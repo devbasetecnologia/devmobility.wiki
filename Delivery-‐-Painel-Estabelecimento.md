@@ -12,6 +12,7 @@
 
 - [**Cadastros**](#cadastros)
   * [**Meu Cadastro**](#meu-cadastro)
+  * [**Estabelecimento**](#estabelecimento)
   * [**Área Estabelecimento**](#área-estabelecimento)
   * [**Cardápio**](#cardápio)
   * [**Categoria Produtos**](#categoria-cadastro)
@@ -81,7 +82,11 @@
 
 # Painel Estabelecimento Delivery  
 
-Toda EMPRESA que possuir um Estabelecimento criado terá acesso ao PAINEL ESTABELECIMENTO do sistema para administrar toda a operação do Delivery, podendo configurar o cardápio, complementos e administrar os pedidos recebidos.
+Toda EMPRESA criada pode acessar o PAINEL ESTABELECIMENTO para verificar as informações de cada um dos Estabelecimentos vinculados a ela e também criar novos estabelecimento, tudo isso com os dados de LOGIN e SENHA criado na EMPRESA.
+
+Todo Estabelecimento também possui seu próprio acesso, limitado a visualizações somente do Estabelecimento em questão, assim terá acesso ao PAINEL ESTABELECIMENTO do sistema para administrar toda a operação do Delivery, podendo configurar o cardápio, complementos e administrar os pedidos recebidos.
+
+- Exemplo: Se uma empresa tiver 3 estabelecimentos, com o acesso da EMPRESA poderá visualizar os 3 estabelecimentos com seu login e senha. Porém cada um dos 3 estabelecimentos terão um administrador que terá acesso separado, visualizando somente as informações do seu respectivo estabelecimento.
 
 Nesta wiki possui todas as informações sobre os menus do Painel Estabelecimento, assim como uma visão de como ficará no aplicativo de cliente certas configurações realizadas.
 
@@ -95,9 +100,21 @@ Dentro do Painel Estabelecimento é possível verificar na parte superior esquer
 1/2- ***Tempo Pedido Mínimo/Máximo:***
 <details>
 <summary>📌Clique aqui para mais informações.</summary>
-Neste campo é possível definir um tempo que pode levar até que o pedido fique pronto, possuindo uma opção de Tempo Mínimo (1) e Tempo Máximo (2). Esta informação irá apresentar no aplicativo do cliente quando acessar a loja, o tempo apresentado para ele será o configurado neste campo mais (+) o definido no menu "Cadastros > Área Estabelecimento" com base na localização/distância do cliente.
+Neste campo é possível definir um tempo que pode levar até que o pedido fique pronto, possuindo uma opção de Tempo Mínimo (1) e Tempo Máximo (2). Esta informação irá apresentar no aplicativo do cliente quando acessar a loja, o tempo apresentado para ele será o configurado neste campo mais (+) o definido no menu "Cadastros > Área Estabelecimento" com base na localização/distância do cliente. [Área Estabelecimento](https://github.com/devbasetecnologia/devmobility/wiki/Delivery-‐-Painel-Estabelecimento#área-estabelecimento)
 
-- Exemplo: Tempo Pedido Mínimo = 30minutos. Tempo Pedido Máximo = 50mintuos. No campo de ARÉA ESTABELECIMENTO foi definido para a distancia do usuário mínimo = 10minutos e máximo = 20minutos. Dessa forma apresentando conforme print abaixo ao cliente:
+Exemplo: 
+
+Tempo Pedido Mínimo = 30minutos. 
+
+Tempo Pedido Máximo = 50mintuos. 
+
+No campo de ARÉA ESTABELECIMENTO foi definido para a distancia do usuário:
+
+Mínimo = 10minutos.
+
+Máximo = 20minutos. 
+
+Dessa forma apresentando conforme print abaixo ao cliente:
 
 <img alt="image" src="https://github.com/user-attachments/assets/dfefa519-04d2-4c11-ac1f-2cd8793280a0" />
 </details>
@@ -160,8 +177,11 @@ Este menu contem as informações dos dados de Nome, Documento e E-mail do admin
 
 # Dashboards
 
+
+
 # Cadastros
 ### Meu Cadastro
+### Estabelecimento
 ### Área Estabelecimento
 ### Cardápio
 ### Categoria Produtos
