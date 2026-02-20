@@ -157,7 +157,7 @@ Quando o parâmetro estiver marcado, o aplicativo do prestador apresentará um b
 
 23- **Utiliza Tabela Dinâmica**: Marque essa opção, caso tenha configurado uma Tarifa dinâmica para essa região, e queira ativá-la nesse serviço por região. Trata-se das regras de precificação que podem ser cadastradas. Para mais informações, consulte as orientações sobre [Tabela Dinâmica, ou clique aqui.](https://github.com/devbasetecnologia/devmobility/wiki/Tabela-Din%C3%A2mica-(-Cadastrar-Tarifa-))  
 
-24- **Calcular Faixa Segmento**: Marque essa opção, caso desejar definir se nas solicitações que possuam mais de um destino, calcule o valor da Faixa de Preço (se tiver configurada) para cada um desses destinos.
+24- **Calcular Faixa Segmento**: Marque essa opção, caso desejar definir se nas solicitações que possuam mais de um destino, calcule o valor da Faixa de Preço por KM (se tiver configurada) para cada um desses destinos.
 
 25- **Permitir Cliente Sugerir Valor**: Com esta flag ativa permite que o Passageiro sugira um preço maior na corrida. Para mais detalhes verifique na wiki [Passageiro sugerir valor, ou clique aqui.](https://github.com/devbasetecnologia/devmobility/wiki/Passageiro-sugerir-valor) 
 
