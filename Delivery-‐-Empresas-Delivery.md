@@ -4,7 +4,7 @@
 
 No menu "Cadastros > Delivery > Empresas Delivery' será o local onde realizará a criação das Empresas que serão responsáveis pelos Estabelecimentos, cada empresa pode possuir 1 ou mais Estabelecimentos. Todo estabelecimento precisa possuir uma EMPRESA vinculada a ele, a Empresa seria por exemplo a "dona" do restaurante, por exemplo: Caso uma empresa possua o Restaurante "Hamburguer X" e o restaurante "Hamburguer Y" é possível vincular os dois estabelecimentos (restaurantes) nesta empres.
 
-Em seguida você pode realizar a criação dos estabelecimentos no menu "Cadastros > Delivery > Estabelecimento" [Estabelecimento](https://github.com/devbasetecnologia/devmobility/wiki/Delivery-‐-Estabelecimento) 
+Em seguida você pode realizar a criação dos estabelecimentos no menu "Cadastros > Delivery > Estabelecimento". ([Estabelecimento](https://github.com/devbasetecnologia/devmobility/wiki/Delivery-‐-Estabelecimento))
 
 <img src="https://github.com/user-attachments/assets/c2fb23e6-eefd-4f7d-9106-ddce1034a5d1" />
 
