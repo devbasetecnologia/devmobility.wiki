@@ -126,14 +126,16 @@ Máximo = 20minutos.
 Dessa forma apresentando conforme print abaixo ao cliente:
 
 <img alt="image" src="https://github.com/user-attachments/assets/dfefa519-04d2-4c11-ac1f-2cd8793280a0" />
+<br>
+
 </details>
 
 3- ***Editar Tempo Pedido:***
 <details>
 <summary>📌Clique aqui para mais informações.</summary>
 <br>Neste campo é possível clicar para editar o tempo Mínimo e Máximo do pedido.
-
 <br>
+
 </details>
 
 4- ***Status Estabelecimento:***
@@ -155,6 +157,7 @@ Dessa forma apresentando conforme print abaixo ao cliente:
     </td>
   </tr>
 </table>
+<br>
 
 </details>
 
@@ -162,6 +165,8 @@ Dessa forma apresentando conforme print abaixo ao cliente:
 <details>
 <summary>📌Clique aqui para mais informações.</summary>
 <br>Neste campo é apresentado todos os alertas gerados para o Estabelecimento.
+<br>
+
 </details>
 
 6- ***Chat:***
@@ -174,6 +179,8 @@ Dessa forma apresentando conforme print abaixo ao cliente:
 <details>
 <summary>📌Clique aqui para mais informações.</summary>
 <br>Nesta opção o Estabelecimento consegue deslogar do painel estabelecimento, voltando para tela inicial de login, para incluir o E-mail e Senha de acesso.
+<br>
+
 </details>
  
 
@@ -196,66 +203,77 @@ Este menu contem as informações dos dados de Nome, Documento e E-mail do admin
 <details>
 <summary>📌Clique aqui para mais informações.</summary>
 <br>X<br>
+
 </details>
 
 2- ***Data "De":***
 <details>
 <summary>📌Clique aqui para mais informações.</summary>
 <br>X<br>
+
 </details>
 
 3- ***Data "Até":***
 <details>
 <summary>📌Clique aqui para mais informações.</summary>
 <br>X<br>
+
 </details>
 
 4- ***Pesquisa "Lupa":***
 <details>
 <summary>📌Clique aqui para mais informações.</summary>
 <br>X<br>
+
 </details>
 
 5- ***Média Avaliação:***
 <details>
 <summary>📌Clique aqui para mais informações.</summary>
 <br>X<br>
+
 </details>
 
 6- ***Total Solicitações:***
 <details>
 <summary>📌Clique aqui para mais informações.</summary>
 <br>X<br>
+
 </details>
 
 7- ***% Sol. Concluídas:***
 <details>
 <summary>📌Clique aqui para mais informações.</summary>
 <br>X<br>
+
 </details>
 
 8- ***Qtde. Concluídas:***
 <details>
 <summary>📌Clique aqui para mais informações.</summary>
 <br>X<br>
+
 </details>
 
 9- ***Qtde. Canceladas:***
 <details>
 <summary>📌Clique aqui para mais informações.</summary>
 <br>X<br>
+
 </details>
 
 10- ***Qtde. Pedidos Recusados:***
 <details>
 <summary>📌Clique aqui para mais informações.</summary>
 <br>X<br>
+
 </details>
 
 11- ***Qtde. Solic. de Entregas:***
 <details>
 <summary>📌Clique aqui para mais informações.</summary>
 <br>X<br>
+
 </details>
 
 
@@ -263,6 +281,7 @@ Este menu contem as informações dos dados de Nome, Documento e E-mail do admin
 <details>
 <summary>📌Clique aqui para mais informações.</summary>
 <br>X<br>
+
 </details>
 
 13- ***Indicadores Financeiros:***
@@ -288,7 +307,6 @@ Este menu contem as informações dos dados de Nome, Documento e E-mail do admin
 <br>
 
 6- ***Total Desconto:***
-
 <br>
 
 </details>
@@ -298,19 +316,21 @@ Este menu contem as informações dos dados de Nome, Documento e E-mail do admin
 <details>
 <summary>📌Clique aqui para mais informações.</summary>
 <br>X<br>
+
 </details>
 
 15- ***Pedidos X Tipo Pagto:***
 <details>
 <summary>📌Clique aqui para mais informações.</summary>
 <br>X<br>
-</details>
 
+</details>
 
 16- ***Qtde Vencido X Categoria Produto:***
 <details>
 <summary>📌Clique aqui para mais informações.</summary>
 <br>X<br>
+
 </details>
 
 
@@ -318,6 +338,7 @@ Este menu contem as informações dos dados de Nome, Documento e E-mail do admin
 <details>
 <summary>📌Clique aqui para mais informações.</summary>
 <br>X<br>
+
 </details>
 
 
@@ -325,12 +346,14 @@ Este menu contem as informações dos dados de Nome, Documento e E-mail do admin
 <details>
 <summary>📌Clique aqui para mais informações.</summary>
 <br>X<br>
+
 </details>
 
 19- ***Gráfico Totais de Pedidos:***
 <details>
 <summary>📌Clique aqui para mais informações.</summary>
 <br>X<br>
+
 </details>
 
 # Cadastros
