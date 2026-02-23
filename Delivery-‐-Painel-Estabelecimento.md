@@ -191,49 +191,80 @@ Este menu contem as informações dos dados de Nome, Documento e E-mail do admin
 1- ***Estabelecimento:***
 <details>
 <summary>📌Clique aqui para mais informações.</summary>
-<br>X
+<br> <i><b>ATENÇÃO:</b> Campo exclusivo para ADM EMPRESA.</i>
+
+Caso seja um administrador de EMPRESA realizando o acesso ao menu "PainelEstabelecimento" será possível selecionar qual o filtro de Estabelecimento, assim tendo a informação especifica somente desse estabelecimento. Caso não inclua nenhum filtro, a informação que será apresentada será baseada no calculo de TODOS os estabelecimentos.
 </details><br>
 
 2- ***Data "De":***
 <details>
 <summary>📌Clique aqui para mais informações.</summary>
-<br>X
+<br> Neste campo é possível definir a DATA INICIAL para o filtro.
+
+Ao entrar na tela sempre irá puxar o dia ATUAL. Se deseja puxar informações de outros dias precisará alterar os campos "DE" e "ATÉ".
+Exemplo de filtro: Data atual = 16/02/2026. Caso queira filtrar do começo do mês até hoje precisará definir "DE = 01/02/2026; ATÉ = 16/02/2026".
+
+<b><i>ATENÇÃO:</i></b> Você pode filtrar de 3 em 3 meses, não esta limitado apenas 3 meses, Janeiro até Março, depois de Abril até Junho. Este limite de 3 em 3 meses é para melhor desempenho e performance da plataforma.
+
 </details><br>
 
 3- ***Data "Até":***
 <details>
 <summary>📌Clique aqui para mais informações.</summary>
-<br>X
+<br> Neste campo é possível definir a DATA FINAL para o filtro.
+
+Ao entrar na tela sempre irá puxar o dia ATUAL. Se deseja puxar informações de outros dias precisará alterar os campos "DE" e "ATÉ".
+Exemplo de filtro: Data atual = 16/02/2026. Caso queira filtrar do começo do mês até hoje precisará definir "DE = 01/02/2026; ATÉ = 16/02/2026".
+
+<b><i>ATENÇÃO:</i></b> Você pode filtrar de 3 em 3 meses, não esta limitado apenas 3 meses, Janeiro até Março, depois de Abril até Junho. Este limite de 3 em 3 meses é para melhor desempenho e performance da plataforma.
+
 </details><br>
 
 4- ***Pesquisa "Lupa":***
 <details>
 <summary>📌Clique aqui para mais informações.</summary>
-<br>X
+<br> Após preencher os campos "DE" e "PARA" é necessário clicar na LUPA para atualizar as informações e aplicar o filtro do período incluído.
 </details><br>
 
 5- ***Média Avaliação:***
 <details>
 <summary>📌Clique aqui para mais informações.</summary>
-<br>X
+<br> Calculo da média de avaliações realizadas no estabelecimento dentro do período "DE" e "PARA" incluído.
 </details><br>
 
 6- ***Total Solicitações:***
 <details>
 <summary>📌Clique aqui para mais informações.</summary>
-<br>X
+<br> Calculo do total de solicitações que foram realizadas no estabelecimento dentro do período "DE" e "PARA" incluído. 
+
+Ao clicar no campo "Mais info" é direcionado para o menu "Pedidos Histórico > Todos" já com o filtro "DE" e "PARA" selecionados no DASHBOARD onde é apresentado todas as solicitações realizadas.
+
 </details><br>
 
 7- ***% Sol. Concluídas:***
 <details>
 <summary>📌Clique aqui para mais informações.</summary>
-<br>X
+<br> Calculo em % de todas as solicitações que foram CONCLUÍDAS (finalizadas) no estabelecimento dentro do período "DE" e "PARA" incluído. 
+
+O calculo de % é feita com base em todas as solicitações já criadas e a quantidade de solicitações que foram realmente concluídas. 
+
+Por exemplo: Caso tenham tido 10 Solicitações/Pedidos porém desses 10 somente 7 foram concluídas. Dessa forma será apresentado somente 70%.
+
+Ao clicar no campo "Mais info" é direcionado para o menu "Pedidos Histórico > Concluídos" já com o filtro "DE" e "PARA" selecionados no DASHBOARD onde é apresentado todas as solicitações realizadas.
+
+
 </details><br>
 
 8- ***Qtde. Concluídas:***
 <details>
 <summary>📌Clique aqui para mais informações.</summary>
-<br>X
+<br>Informação referente a QUANTIDADE de solicitações que foram CONCLUÍDAS (finalizadas) no estabelecimento dentro do período "DE" e "PARA" incluído. 
+
+A verificação é feita com base em todas as solicitações já criadas e a quantidade de solicitações que foram realmente concluídas. 
+
+Por exemplo: Caso tenham tido 10 Solicitações/Pedidos, porém desses 10 somente 7 foram concluídas. Dessa forma será apresentado a informação de "7" no campo.
+
+Ao clicar no campo "Mais info" é direcionado para o menu "Pedidos Histórico > Concluídos" já com o filtro "DE" e "PARA" selecionados no DASHBOARD onde é apresentado todas as solicitações realizadas.
 </details><br>
 
 9- ***Qtde. Canceladas:***
