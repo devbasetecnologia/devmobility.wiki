@@ -12,7 +12,6 @@
 
 - [**Cadastros**](#cadastros)
   * [**Meu Cadastro**](#meu-cadastro)
-  * [**Estabelecimento**](#estabelecimento)
   * [**Área Estabelecimento**](#área-estabelecimento)
   * [**Cardápio**](#cardápio)
   * [**Categoria Produtos**](#categoria-cadastro)
@@ -417,7 +416,10 @@ No administrador EMPRESA possui um ícone DIFERENTE do administrador de ESTABELE
 <summary>📌 Administrador Empresa</summary>
 <br><img src="https://github.com/user-attachments/assets/eaa0407e-515e-4602-aac0-f2d6e0e164e5" />
 
-Gravar Empresa Delivery
+<br>2- ***Meu Cadastro***
+<details>
+<summary>📌Clique aqui para mais informações.</summary>
+<br>Gravar Empresa Delivery
 <br><img src="https://github.com/user-attachments/assets/18557a50-f43d-4e5e-b5d2-59a5e2959164" />
 
 Com o acesso de Administrador EMPRESA é possível visualizar as informações detalhadas sobre o seu administrador da Empresa, e também criar novos administrador.
@@ -428,6 +430,14 @@ Administradores
 Novo administrador:
 <img src="https://github.com/user-attachments/assets/2b2f5c2c-caaa-449a-b5b2-b129aec3067f" />
 
+</details>
+
+<br>3- ***Estabelecimento***
+<details>
+<summary>📌Clique aqui para mais informações.</summary>
+<br>X
+</details><br>
+
 </details><br>
 
 <details>
@@ -435,8 +445,6 @@ Novo administrador:
 <br>X
 </details><br>
 
-
-## Estabelecimento
 ## Área Estabelecimento
 ## Cardápio
 ## Categoria Produtos
