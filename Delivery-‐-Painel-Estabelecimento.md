@@ -191,16 +191,16 @@ Este menu contem as informações dos dados de Nome, Documento e E-mail do admin
 1- ***Estabelecimento:***
 <details>
 <summary>📌Clique aqui para mais informações.</summary>
-<br> <i><b>ATENÇÃO:</b> Campo exclusivo para ADM EMPRESA.</i>
-
+<br> <i><b>ATENÇÃO:</b> Campo exclusivo para ADM EMPRESA.</i>  
+ 
 Caso seja um administrador de EMPRESA realizando o acesso ao menu "PainelEstabelecimento" será possível selecionar qual o filtro de Estabelecimento, assim tendo a informação especifica somente desse estabelecimento. Caso não inclua nenhum filtro, a informação que será apresentada será baseada no calculo de TODOS os estabelecimentos.
 </details><br>
 
 2- ***Data "De":***
 <details>
 <summary>📌Clique aqui para mais informações.</summary>
-<br> Neste campo é possível definir a DATA INICIAL para o filtro.
-
+<br> Neste campo é possível definir a DATA INICIAL para o filtro. 
+ 
 Ao entrar na tela sempre irá puxar o dia ATUAL. Se deseja puxar informações de outros dias precisará alterar os campos "DE" e "ATÉ".
 Exemplo de filtro: Data atual = 16/02/2026. Caso queira filtrar do começo do mês até hoje precisará definir "DE = 01/02/2026; ATÉ = 16/02/2026".
 
@@ -211,8 +211,8 @@ Exemplo de filtro: Data atual = 16/02/2026. Caso queira filtrar do começo do m�
 3- ***Data "Até":***
 <details>
 <summary>📌Clique aqui para mais informações.</summary>
-<br> Neste campo é possível definir a DATA FINAL para o filtro.
-
+<br> Neste campo é possível definir a DATA FINAL para o filtro. 
+ 
 Ao entrar na tela sempre irá puxar o dia ATUAL. Se deseja puxar informações de outros dias precisará alterar os campos "DE" e "ATÉ".
 Exemplo de filtro: Data atual = 16/02/2026. Caso queira filtrar do começo do mês até hoje precisará definir "DE = 01/02/2026; ATÉ = 16/02/2026".
 
@@ -270,19 +270,41 @@ Ao clicar no campo "Mais info" é direcionado para o menu "Pedidos Histórico > 
 9- ***Qtde. Canceladas:***
 <details>
 <summary>📌Clique aqui para mais informações.</summary>
-<br>X
+<br>Informação referente a QUANTIDADE de solicitações que foram CANCELADAS no estabelecimento dentro do período "DE" e "PARA" incluído. 
+
+A verificação é feita com base em todas as solicitações já criadas e a quantidade de solicitações que foram realmente canceladas. 
+
+Por exemplo: Caso tenham tido 10 Solicitações/Pedidos, porém desses 10 somente 4 foram cancelados. Dessa forma será apresentado a informação de "4" no campo.
+
+Ao clicar no campo "Mais info" é direcionado para o menu "Pedidos Histórico > Canceladas" já com o filtro "DE" e "PARA" selecionados no DASHBOARD onde é apresentado todas as solicitações realizadas.
 </details><br>
 
 10- ***Qtde. Pedidos Recusados:***
 <details>
 <summary>📌Clique aqui para mais informações.</summary>
-<br>X
+<br>Informação referente a QUANTIDADE de solicitações que foram RECUSADAS no estabelecimento dentro do período "DE" e "PARA" incluído. 
+
+A verificação é feita com base em todas as solicitações já criadas e a quantidade de solicitações que foram realmente recusadas. 
+
+Por exemplo: Caso tenham tido 10 Solicitações/Pedidos, porém desses 10 somente 2 foram recusados. Dessa forma será apresentado a informação de "2" no campo.
+
+Ao clicar no campo "Mais info" é direcionado para o menu "Pedidos Histórico > Recusados" já com o filtro "DE" e "PARA" selecionados no DASHBOARD onde é apresentado todas as solicitações realizadas.
 </details><br>
 
 11- ***Qtde. Solic. de Entregas:***
 <details>
 <summary>📌Clique aqui para mais informações.</summary>
-<br>X
+<br>Este campo somente é apresentado caso o estabelecimento esteja com a opção de "Entrega" ativa pelo administrador da PLATAFORMA.
+
+Informação referente a QUANTIDADE de solicitações de ENTREGA que foram feitas no estabelecimento dentro do período "DE" e "PARA" incluído.
+
+As solicitações de Entrega são referente as entregas feitas pelos motoristas da PLATAFORMA.
+
+A verificação é feita com base em todas as solicitações já criadas e a quantidade de solicitações que foram realmente recusadas. 
+
+Por exemplo: Caso tenham tido 10 Solicitações/Pedidos, porém desses 10 somente 2 foram recusados. Dessa forma será apresentado a informação de "2" no campo.
+
+Ao clicar no campo "Mais info" é direcionado para o menu "Pedidos Histórico > Recusados" já com o filtro "DE" e "PARA" selecionados no DASHBOARD onde é apresentado todas as solicitações realizadas.
 </details><br>
 
 
