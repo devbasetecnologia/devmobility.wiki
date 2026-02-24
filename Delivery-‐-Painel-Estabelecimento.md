@@ -326,22 +326,40 @@ A verificação é feita com base em todas as solicitações já criadas e a qua
 
 <img src="https://github.com/user-attachments/assets/638abee0-c307-4bfe-bb26-b00a07d40f85" />
 
-1- ***Receita Total:***
-<br>
+<br>1- ***Receita Total:*** O valor apresentado neste campo é referente a soma GERAL do valor TOTAL (somando o valor do pedido, frete etc) de todos os pedidos feitos pelos clientes dentro do período "DE" e "PARA" incluído.
 
-2- ***Receita Estabelecimento:***
-<br>
+<b><i>Por exemplo:</i></b> Caso tenham tido 1 pedido no valor total de R$50,00 irá apresentar somente R$50,00 no campo, porém caso possua 3 solicitações dentro do período onde uma teve o valor de R$50,00 a segunda teve o valor de R$30,00 e a terceira o valor de R$20,00 irá apresentar a RECEITA TOTAL = R$100,00.
 
-3- ***Receita Plataforma:***
-<br>
+<em>Ao clicar no campo "Mais info" é direcionado para o menu "Relatórios > Pedidos Delivery" somente com o filtro da DATA ATUAL</em>
 
-4- ***Total Mercadoria:***
-<br>
+<br>2- ***Receita Estabelecimento:*** O valor apresentado neste campo é referente ao valor que será destinado ao estabelecimento DESCONTANDO o REPASSE que é necessário passar para a PLATAFORMA (configurado pelo administrador da PLATAFORMA) de todos os pedidos feitos pelos clientes dentro do período "DE" e "PARA" incluído.
 
-5- ***Total Frete:***
-<br>
+<b><i>Por exemplo:</i></b> Caso tenham tido 1 pedido no valor total de R$50,00 e possua um repasse de 10% configurado irá apresentar somente R$45,00 no campo [R$50,00 - R$5,00 (10%) = R$45,00)], porém caso possua 3 solicitações dentro do período onde uma teve o valor de R$50,00 (-> R$45,00) a segunda teve o valor de R$30,00 (-> R$27,00) e a terceira o valor de R$20,00 (-> R$18,00) irá apresentar a RECEITA ESTABELECIMENTO = R$90,00 (R$45 + R$27 + R$18).
 
-6- ***Total Desconto:***
+<em>Ao clicar no campo "Mais info" é direcionado para o menu "Relatórios > Pedidos Delivery" somente com o filtro da DATA ATUAL</em>
+
+<br>3- ***Receita Plataforma:*** O valor apresentado neste campo é referente ao valor que será destinado a PLATAFORMA (ou seja o REPASSE da PLATAFORMA calculado nos pedidos, configurado pelo administrador da PLATAFORMA) de todos os pedidos feitos pelos clientes dentro do período "DE" e "PARA" incluído.
+
+<b><i>Por exemplo:</i></b> Caso tenham tido 1 pedido no valor total de R$50,00 e possua um repasse de 10% configurado irá apresentar somente R$5,00 no campo (R$50,00 * 10% = R$5,00), porém caso possua 3 solicitações dentro do período onde uma teve o valor de R$50,00 * 10% = R$5,00) a segunda teve o valor de R$30,00 * 10% = R$3,00) e a terceira o valor de (R$20,00 * 10% = R$2,00) irá apresentar a RECEITA ESTABELECIMENTO = R$10,00 (R$5,00 + R$3,00 + R$2,00).
+
+<em>Ao clicar no campo "Mais info" é direcionado para o menu "Relatórios > Pedidos Delivery" somente com o filtro da DATA ATUAL</em>
+
+<br>4- ***Total Mercadoria:*** O valor apresentado neste campo é referente ao valor do PRODUTO (sem considerar frete) de todos os pedidos feitos pelos clientes dentro do período "DE" e "PARA" incluído.
+
+<b><i>Por exemplo:</i></b> Caso tenham tido 1 pedido no valor total de R$50,00 porém deste valor está sendo calculado R$4,00 de FRETE, no campo de TOTAL MERCADORIA irá apresentar o valor de R$46,00 (R$50,00 - R$4,00 do frete). Mas caso tenham tido 3 pedidos onde o primeiro foi de R$50,00 o segundo R$30,00 e o terceiro R$20,00 e em todas cobrou R$4,00 de frete irá apresentar o TOTAL MERCADORIA = R$88,00 (R$46,00 + R$26,00 + R$16,00).
+
+<em>Ao clicar no campo "Mais info" é direcionado para o menu "Relatórios > Pedidos Delivery" somente com o filtro da DATA ATUAL</em>
+
+<br>5- ***Total Frete:*** O valor apresentado neste campo é referente ao valor do FRETE (sem considerar o valor do PRODUTO/MERCADORIA) de todos os pedidos feitos pelos clientes dentro do período "DE" e "PARA" incluído.
+
+<b><i>Por exemplo:</i></b> Caso tenham tido 1 pedido no valor total de R$50,00 porém deste valor somente foi cobrado R$4,00 de frete e o restante é do pedido (R$46,00), no campo de TOTAL FRETE irá apresentar o valor de R$4,00 (R$50,00 - R$46,00 do produto). Mas caso tenham tido 3 pedidos onde o primeiro foi de R$50,00 o segundo R$30,00 e o terceiro R$20,00 e em todas cobrou R$4,00 de frete irá apresentar o TOTAL MERCADORIA = R$12,00.
+
+<em>Ao clicar no campo "Mais info" é direcionado para o menu "Relatórios > Pedidos Delivery" somente com o filtro da DATA ATUAL</em>
+
+<br>6- ***Total Desconto:*** O valor apresentado neste campo é referente ao valor de DESCONTO de todos os pedidos feitos pelos clientes dentro do período "DE" e "PARA" incluído.
+
+<em>Ao clicar no campo "Mais info" é direcionado para o menu "Relatórios > Pedidos Delivery" somente com o filtro da DATA ATUAL</em>
+
 </details><br>
 
 
