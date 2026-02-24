@@ -75,7 +75,7 @@
 - [**Relatórios**](#relatórios)
   * [**Pedidos Delivery**](#pedidos-delivery)
   * [**Pedidos Produtos**](#pedidos-produtos)
-  * [**Pedidos Completos**](#pedidos-completos)
+  * [**Pedidos Complementos**](#pedidos-complementos)
   * [**Geração Excel**](#geração-excel)
 
 </details>
@@ -402,43 +402,76 @@ A verificação é feita com base em todas as solicitações já criadas e a qua
 </details>
 
 # Cadastros
-### Meu Cadastro
-### Estabelecimento
-### Área Estabelecimento
-### Cardápio
-### Categoria Produtos
-### Grupo de Complementos
-### Complementos
-### Produtos
-### Destacar Produtos
-### Pesquisas Produtos
+
+O menu Lateral "CADASTROS" é o local onde o administrador poderá verificar as informações do seu estabelecimento, realizar a inclusão das configurações do Estabelecimento como os locais de atendimento, valores dos fretes, a configuração geral de todos os PRODUTOS que serão disponibilizados para que os usuários possam comprar e também o complementos que será possível incluir junto dos pedidos.
+
+
+## Meu Cadastro
+
+Neste menu é possível visualizar as informações referente ao cadastro do administrador, porém sendo apresentado informações diferentes para cada tipo de acesso (Administrador da EMPRESA / Administrador do ESTABELECIMENTO)
+
+No administrador EMPRESA possui um ícone DIFERENTE do administrador de ESTABELECIMENTO, pois no acesso da EMPRESA é possível visualizar as informações SEPARADAS de cada Estabelecimento pelo outro menu 'ESTABELECIMENTO'.
+
+***Acesso como:***
+<details>
+<summary>📌 Administrador Empresa</summary>
+<br><img src="https://github.com/user-attachments/assets/eaa0407e-515e-4602-aac0-f2d6e0e164e5" />
+
+Gravar Empresa Delivery
+<br><img src="https://github.com/user-attachments/assets/18557a50-f43d-4e5e-b5d2-59a5e2959164" />
+
+Com o acesso de Administrador EMPRESA é possível visualizar as informações detalhadas sobre o seu administrador da Empresa, e também criar novos administrador.
+
+Administradores
+<img src="https://github.com/user-attachments/assets/65973530-3387-4691-9007-5b42ba6d40f9" />
+
+Novo administrador:
+<img src="https://github.com/user-attachments/assets/2b2f5c2c-caaa-449a-b5b2-b129aec3067f" />
+
+</details><br>
+
+<details>
+<summary>📌 Administrador Estabelecimento</summary>
+<br>X
+</details><br>
+
+
+## Estabelecimento
+## Área Estabelecimento
+## Cardápio
+## Categoria Produtos
+## Grupo de Complementos
+## Complementos
+## Produtos
+## Destacar Produtos
+## Pesquisas Produtos
 
 # Pedidos Delivery
-### Recebidos
-### Comandas
-### Novo Pedido
+## Recebidos
+## Comandas
+## Novo Pedido
 
 # Pedidos Histórico
-### Todos
-### Concluídos
-### Em Andamento
-### Cancelados
-### Recusados
-### Com Ocorrência
-### Em Aberto
+## Todos
+## Concluídos
+## Em Andamento
+## Cancelados
+## Recusados
+## Com Ocorrência
+## Em Aberto
 
 # Financeiro
-### Pix - Histórico
-### Hist. Saldo Estabelecimento
-### Saldo Devedor
+## Pix - Histórico
+## Hist. Saldo Estabelecimento
+## Saldo Devedor
 
 # Relacionamentos
-### Ocorrências
-### Avaliações
-### BlackList
+## Ocorrências
+## Avaliações
+## BlackList
 
 # Relatórios
-### Pedidos Delivery
-### Pedidos Produtos
-### Pedidos Completos
-### Geração Excel
+## Pedidos Delivery
+## Pedidos Produtos
+## Pedidos Complementos
+## Geração Excel
