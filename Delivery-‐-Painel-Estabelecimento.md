@@ -419,23 +419,53 @@ Neste menu é possível visualizar as informações referente ao cadastro do adm
 <br>1- ***Meu Cadastro***
 <details>
 <summary>📌Clique aqui para mais informações.</summary>
-<br>Com o acesso de Administrador EMPRESA é possível visualizar as informações detalhadas sobre o seu administrador da Empresa, realizar alterações caso desejar e também criar novos administrador.
+<br>Com o acesso de Administrador EMPRESA é possível visualizar as informações detalhadas sobre o SEU administrador da Empresa que está acessando, realizar alterações caso desejar e também criar novos administrador.
 
-<br>Gravar Empresa Delivery:
+<details>
+<summary>🔻Gravar Empresa Delivery:</summary>
 <br><img src="https://github.com/user-attachments/assets/18557a50-f43d-4e5e-b5d2-59a5e2959164" />
 
-1- **x***
+1- **Ativo:** Caso marcado este campo o administrador está ATIVO, podendo realizar o acesso normalmente, caso deixe desmarcado o mesmo não conseguirá realizar o acesso ao painel.
 
-1- **x***
-1- **x***
-1- **x***
-1- **x***
+2- **Nome:** Nome do Administrador que irá apresentar no menu lateral e também na listagem de administradores.
 
-Administradores
+3- **Documento:** CPF ou CNPJ do administrador.
+
+4- **E-mail:** E-mail utilizado para realizar o acesso ao painel.
+
+5- **Telefone:** Telefone do administrador.
+
+6- **Filial:** Neste campo é possível incluir o filtro de Filial ao administrador assim ele tendo acesso limitado as informações da Filial especifica. Por exemplo: Caso possua 2 filiais separando a operação (franquias) e o administrador da empresa tenha este filtro de Filial ele terá acesso somente as informações referente a uma das Filiais.
+
+7- **Região:** Neste campo é possível incluir o filtro de Região ao administrador assim ele tendo acesso limitado as informações da Região (que possui vinculado a ela uma ou mais cidades) especifica. Por exemplo: Caso possua 4 regiões separando a operação e o administrador da empresa tenha este filtro de Região ele terá acesso somente as informações referente a uma das Regiões e as cidades vinculadas nela.
+
+8- **Foto:** Local para incluir a imagem do administrador (recomendado a imagem no padrão 256x256px ou 512x512px em .png ou .jpg) 
+
+</details>
+
+<details>
+<summary>🔻Administradores:</summary>
+<br>Na parte inferior do menu é possível verificar a lista de administradores presentes na empresa, juntamente a opção para criar um novo administrador (1) ou editar o administrador já existente (2).
 <img src="https://github.com/user-attachments/assets/65973530-3387-4691-9007-5b42ba6d40f9" />
 
-Novo administrador:
+
+<br>Novo Administrador/Editar:
+Ao selecionar qualquer uma das opções será apresentado as informações conforme abaixo, caso seja um NOVO ADMINISTRADOR todos os campos estarão vazios, caso seja um administrador já existente irá apresentar com os dados incluídos.
 <img src="https://github.com/user-attachments/assets/2b2f5c2c-caaa-449a-b5b2-b129aec3067f" />
+
+1- **Nome:** Nome do Administrador que irá apresentar no menu lateral e também na listagem de administradores.
+
+2- **Documento:** CPF ou CNPJ do administrador.
+
+3- **E-mail:** E-mail utilizado para realizar o acesso ao painel.
+
+4- **Ativo:** Caso marcado este campo o administrador está ATIVO, podendo realizar o acesso normalmente, caso deixe desmarcado o mesmo não conseguirá realizar o acesso ao painel.
+
+5- **Senha:** Telefone do administrador.
+
+6- **Operador:** Ao marcar ou estar com a flag marcada o administrador em questão o usuário terá acesso limitado as informações do Painel Estabelecimento, não tendo a visualização de diversos menus do sistema.
+
+</details>
 
 </details>
 
