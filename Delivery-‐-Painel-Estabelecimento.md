@@ -409,14 +409,14 @@ O menu Lateral "CADASTROS" é o local onde o administrador poderá verificar as 
 
 Neste menu é possível visualizar as informações referente ao cadastro do administrador, porém sendo apresentado informações diferentes para cada tipo de acesso (Administrador da EMPRESA / Administrador do ESTABELECIMENTO)
 
-No administrador EMPRESA possui um ícone DIFERENTE do administrador de ESTABELECIMENTO, pois no acesso da EMPRESA é possível visualizar as informações SEPARADAS de cada Estabelecimento pelo outro menu 'ESTABELECIMENTO'.
-
 ***Acesso como:***
 <details>
 <summary>📌 Administrador Empresa</summary>
-<br><img src="https://github.com/user-attachments/assets/eaa0407e-515e-4602-aac0-f2d6e0e164e5" />
+<br>No administrador EMPRESA possui informações e ícones DIFERENTES do administrador de ESTABELECIMENTO, pois no acesso da EMPRESA é possível visualizar as informações SEPARADAS, sendo um menu destinado aos Administrador da EMPRESA e o outro para os Estabelecimentos.
 
-<br>2- ***Meu Cadastro***
+<img src="https://github.com/user-attachments/assets/34d03383-937c-4d96-a66d-e59c56580b90" />
+
+<br>1- ***Meu Cadastro***
 <details>
 <summary>📌Clique aqui para mais informações.</summary>
 <br>Gravar Empresa Delivery
@@ -432,7 +432,7 @@ Novo administrador:
 
 </details>
 
-<br>3- ***Estabelecimento***
+<br>2- ***Estabelecimento***
 <details>
 <summary>📌Clique aqui para mais informações.</summary>
 <br>X
@@ -442,7 +442,10 @@ Novo administrador:
 
 <details>
 <summary>📌 Administrador Estabelecimento</summary>
-<br>X
+<br>
+
+<img width="237" height="70" alt="image" src="https://github.com/user-attachments/assets/42e78b07-0aec-46a9-860b-717318ecabe4" />
+
 </details><br>
 
 ## Área Estabelecimento
