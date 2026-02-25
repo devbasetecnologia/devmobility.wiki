@@ -214,7 +214,11 @@ A seguir, será apresentada uma descrição detalhada de cada um dos parâmetros
 
 6- **Taxa Fixa**: Valor definido aqui também será adicionado ao valor total no cálculo do valor da viagem. Útil para adicionar valores como impostos, que será adicionado ao valor final do corrida, e consequentemente somado ao repasse da plataforma (se houver repasse configurado). O valor informado nesse campo será repassado totalmente para a plataforma, ou seja, não entrará no cálculo do valor do prestador.
 
+***OBS***: Após atualização do painel no dia **25/02/2026** o valor da taxa será descontado do saldo do prestador mesmo ele estando com o tipo de acerto ***PRÉ PAGO PERÍODO!***
+
 7- **Taxa Percentual**: Semelhante à Taxa Fixa, porém é um percentual a ser aplicado em cima do valor total da viagem (gerando um novo valor total) que será adicionado ao valor final do corrida, e consequentemente somado ao repasse da plataforma (se houver repasse configurado). O valor informado nesse campo será repassado totalmente para a plataforma, ou seja, não entrará no cálculo do valor do prestador.
+
+***OBS***: Após atualização do painel no dia **25/02/2026** o valor da taxa será descontado do saldo do prestador mesmo ele estando com o tipo de acerto ***PRÉ PAGO PERÍODO!***
 
 8- **Taxa Adicional Prestadores Favoritos**: O valor que for incluído neste campo irá ser adicionado ao calculo da solicitação para o caso do cliente realizar a criação da corrida utilizando apenas os motoristas da lista de "favoritos" dele.
 - ***OBS***: O valor NÃO é somado junto a TARIFA MINIMA. 
