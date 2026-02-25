@@ -414,15 +414,22 @@ Neste menu é possível visualizar as informações referente ao cadastro do adm
 <summary>📌 Administrador Empresa</summary>
 <br>No administrador EMPRESA possui informações e ícones DIFERENTES do administrador de ESTABELECIMENTO, pois no acesso da EMPRESA é possível visualizar as informações SEPARADAS, sendo um menu destinado aos Administrador da EMPRESA e o outro para os Estabelecimentos.
 
-<img src="https://github.com/user-attachments/assets/34d03383-937c-4d96-a66d-e59c56580b90" />
+<br><img src="https://github.com/user-attachments/assets/34d03383-937c-4d96-a66d-e59c56580b90" />
 
 <br>1- ***Meu Cadastro***
 <details>
 <summary>📌Clique aqui para mais informações.</summary>
-<br>Gravar Empresa Delivery
+<br>Com o acesso de Administrador EMPRESA é possível visualizar as informações detalhadas sobre o seu administrador da Empresa, realizar alterações caso desejar e também criar novos administrador.
+
+<br>Gravar Empresa Delivery:
 <br><img src="https://github.com/user-attachments/assets/18557a50-f43d-4e5e-b5d2-59a5e2959164" />
 
-Com o acesso de Administrador EMPRESA é possível visualizar as informações detalhadas sobre o seu administrador da Empresa, e também criar novos administrador.
+1- **x***
+
+1- **x***
+1- **x***
+1- **x***
+1- **x***
 
 Administradores
 <img src="https://github.com/user-attachments/assets/65973530-3387-4691-9007-5b42ba6d40f9" />
