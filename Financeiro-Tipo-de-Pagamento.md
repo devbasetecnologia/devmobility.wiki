@@ -19,6 +19,8 @@ Dessa forma a plataforma "deixará" de receber esse valor (no caso receberá "a 
 
 ![image](https://user-images.githubusercontent.com/73498763/207431961-6655a957-b2e7-4991-8606-767b658d93e9.png) 
 
+- **OBS:** Em virtude de uma atualização do dia **25/02/2026** o valor da taxa fixa e/ou percentual será cobrado do prestador mesmo ele estando com o tipo de acerto **PRÉ PAGO PERÍODO!**
+
 4- **Taxa Percentual**: funciona da mesma forma que a **Taxa Fixa**, porém o valor não será fixo e sim um valor percentual da corrida. Pode ser utilizado em tipos de solicitações de "Entrega".
 
 5- **Posse Pagamento:** define quem terá a posse do pagamento (e precisará fazer o  repasse, caso ele exista) quando o cliente realizar o pagamento.
