@@ -472,7 +472,9 @@ Ao selecionar qualquer uma das opções será apresentado as informações confo
 <br>2- ***Estabelecimento***
 <details>
 <summary>📌Clique aqui para mais informações.</summary>
-<br>X
+<br> Neste menu é possível realizar o cadastro de um NOVO ESTABELECIMENTO ou também verificar e editar todos os ESTABELECIMENTOS que possuem configurados na EMPRESA.
+
+~Incluir aqui a parte da wiki "estabelecimento"~
 </details><br>
 
 </details><br>
@@ -482,6 +484,8 @@ Ao selecionar qualquer uma das opções será apresentado as informações confo
 <br>
 
 <img width="237" height="70" alt="image" src="https://github.com/user-attachments/assets/42e78b07-0aec-46a9-860b-717318ecabe4" />
+
+~Incluir aqui a parte da wiki "estabelecimento"~
 
 </details><br>
 
