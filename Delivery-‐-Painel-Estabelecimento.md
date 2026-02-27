@@ -523,36 +523,46 @@ Ao acessar a opção de "Nova Área Estabelecimento" será possível criar a Ár
 <summary>🔻Exemplo no aplicativo:</summary>
 <br>
 Abaixo segue exemplo de como irá apresentar ao cliente caso ele esteja localizado dentro da Área Verde do Estabelecimento PEDRO PIZZA, utilizado como ponto central o MÁXI SHOPPING JUNDIAÍ (mesma "área verde" do print mais acima)
-<br>
 <table>
   <tr>
-    <th align="center"></th>
-    <th align="center">Dentro da Área</th>
-    <th align="center">Fora da Área</th>
+    <th colspan="2" align="center">DENTRO DA ÁREA</th>
   </tr>
   <tr>
-    <th align="center">   Local Cliente   </th>
-    <td align="center">
-      <img src="https://github.com/user-attachments/assets/6660de2b-a3b4-4cae-8691-2cfc695573c2" width="600"/>
-    </td>
-    <td align="center">
-      <img src="https://github.com/user-attachments/assets/0aa6140b-369d-4e56-921e-390e0b557cca" width="600"/>
-    </td>
+  <tr>
+    <th align="center">Local Cliente</th>
+    <th align="center">Aplicativo</th>
   </tr>
   <tr>
-    <th align="center">   Aplicativo   </th>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/6660de2b-a3b4-4cae-8691-2cfc695573c2" width="400"/>
+    </td>
     <td align="center">
       <img src="https://github.com/user-attachments/assets/d5e128e8-7e90-4a78-9aff-c0ad22459dad" width="400"/>
+    </td>
+  </tr>
+</table><br>
+
+<table>
+  <tr>
+    <th colspan="2" align="center">FORA DA ÁREA</th>
+  </tr>
+  <tr>
+  <tr>
+    <th align="center">Local Cliente</th>
+    <th align="center">Aplicativo</th>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/0aa6140b-369d-4e56-921e-390e0b557cca" width="400"/>
     </td>
     <td align="center">
       <img src="https://github.com/user-attachments/assets/b3b98a23-0809-4f86-9556-f0e70d444155" width="400"/>
     </td>
   </tr>
 </table>
-</details>
-
 
 </details>
+
 
 <br>4- **Editar Faixa Área:**
 
