@@ -79,6 +79,8 @@
 
 </details>
 
+> ***ATENÇÃO:*** NESTA WIKI POSSUI DIVERSAS EXPLICAÇÕES QUE PRECISA EXPANDIR PARA APRESENTAR, BASTA CLICAR NA LINHA DO ICONE "📌" OU "🔻".
+
 # Painel Estabelecimento Delivery  
 
 Toda EMPRESA criada pode acessar o PAINEL ESTABELECIMENTO para verificar as informações de cada um dos Estabelecimentos vinculados a ela e também criar novos estabelecimento, tudo isso com os dados de LOGIN e SENHA criado na EMPRESA.
@@ -100,12 +102,15 @@ Caso esteja acessando o PainelEstabelecimento com um administrador de EMPRESA po
 
 Caso esteja acessando o PainelEstabelecimento com um administrador de ESTABELECIMENTO poderá visualizar as informações conforme abaixo:
 
-<img src="https://github.com/user-attachments/assets/fa5fb46e-4587-47b6-9ab9-c22de5b6f29f" />
+<img src="https://github.com/user-attachments/assets/fa5fb46e-4587-47b6-9ab9-c22de5b6f29f" /><br>
 
 
-1/2- ***Tempo Pedido Mínimo/Máximo:***
 <details>
-<summary>📌Clique aqui para mais informações.</summary>
+<summary>📌Abaixo segue mais orientações sobre a configuração</summary>
+<br>
+
+<details>
+<summary>🔻1/2 - Tempo Pedido Mínimo/Máximo:</summary>
 <br>Neste campo é possível definir um tempo que pode levar até que o pedido fique pronto, possuindo uma opção de Tempo Mínimo (1) e Tempo Máximo (2). Esta informação irá apresentar no aplicativo do cliente quando acessar a loja, o tempo apresentado para ele será o configurado neste campo mais (+) o definido no menu "Cadastros > Área Estabelecimento" com base na localização/distância do cliente. Para mais informações sobre a configuração de Área Estabelecimento clique aqui:   
 
 ([Área Estabelecimento](https://github.com/devbasetecnologia/devmobility/wiki/Delivery-‐-Painel-Estabelecimento#área-estabelecimento))
@@ -125,17 +130,16 @@ Máximo = 20minutos.
 Dessa forma apresentando conforme print abaixo ao cliente:
 
 <img alt="image" src="https://github.com/user-attachments/assets/dfefa519-04d2-4c11-ac1f-2cd8793280a0" />
-</details><br>
 
-3- ***Editar Tempo Pedido:***
+</details>
+
 <details>
-<summary>📌Clique aqui para mais informações.</summary>
+<summary>🔻3 - Editar Tempo Pedido:</summary>
 <br>Neste campo é possível clicar para editar o tempo Mínimo e Máximo do pedido.
-</details><br>
+</details>
 
-4- ***Status Estabelecimento:***
 <details>
-<summary>📌Clique aqui para mais informações.</summary>
+<summary>🔻4 - Status Estabelecimento:</summary>
 <br>Neste campo é possível definir se o estabelecimento está "ABERTO" ou "FECHADO", caso marcado como "ABERTO" irá apresentar para os clientes realizarem o pedido, caso esteja marcado como "FECHADO" irá informar ao cliente que a loja está FECHADA no aplicativo.
 
 <table>
@@ -152,25 +156,26 @@ Dessa forma apresentando conforme print abaixo ao cliente:
     </td>
   </tr>
 </table>
-</details><br>
+</details>
 
-5- ***Alertas:***
 <details>
-<summary>📌Clique aqui para mais informações.</summary>
+<summary>🔻5 - Alertas:</summary>
 <br>Neste campo é apresentado todos os alertas gerados para o Estabelecimento.
-</details><br>
+</details>
 
-6- ***Chat:***
 <details>
-<summary>📌Clique aqui para mais informações.</summary>
+<summary>🔻6 - Chat:</summary>
 <br>Neste campo é possível o Estabelecimento entrar em contato com o Cliente que realizou o pedido assim como receber mensagens do usuário.
-</details><br>
+</details>
 
-7- ***Logout:***
 <details>
-<summary>📌Clique aqui para mais informações.</summary>
+<summary>🔻7 - Logout:</summary>
 <br>Nesta opção o Estabelecimento consegue deslogar do painel estabelecimento, voltando para tela inicial de login, para incluir o E-mail e Senha de acesso.
 </details> 
+
+
+</details>
+
 
 # Meus Dados
 
@@ -185,19 +190,22 @@ Este menu contem as informações dos dados de Nome, Documento e E-mail do admin
 
 <img src="https://github.com/user-attachments/assets/d937ecc0-f2c9-4705-80bd-d0b20def3ecb" />
 
-<img src="https://github.com/user-attachments/assets/6558057d-783d-4ce8-8ec4-7f272258a065" />
+<img src="https://github.com/user-attachments/assets/6558057d-783d-4ce8-8ec4-7f272258a065" /><br>
 
-1- ***Estabelecimento:***
+
 <details>
-<summary>📌Clique aqui para mais informações.</summary>
+<summary>📌Abaixo segue mais orientações sobre a configuração</summary>
+<br>
+
+<details>
+<summary>🔻1 - Estabelecimento:</summary>
 <br><i><b>ATENÇÃO:</b> Campo exclusivo para ADM EMPRESA.</i>  
  
 <br>Caso seja um administrador de EMPRESA realizando o acesso ao menu "PainelEstabelecimento" será possível selecionar qual o filtro de Estabelecimento, assim tendo a informação especifica somente desse estabelecimento. Caso não inclua nenhum filtro, a informação que será apresentada será baseada no calculo de TODOS os estabelecimentos.
-</details><br>
+</details>
 
-2- ***Data "De":***
 <details>
-<summary>📌Clique aqui para mais informações.</summary>
+<summary>🔻2 - Data "De":</summary>
 <br>Neste campo é possível definir a DATA INICIAL para o filtro. 
  
 <br>Ao entrar na tela sempre irá puxar o dia ATUAL. Se deseja puxar informações de outros dias precisará alterar os campos "DE" e "ATÉ".
@@ -205,11 +213,11 @@ Exemplo de filtro: Data atual = 16/02/2026. Caso queira filtrar do começo do m�
 
 <b><i>ATENÇÃO:</i></b> Você pode filtrar de 3 em 3 meses, não esta limitado apenas 3 meses, Janeiro até Março, depois de Abril até Junho. Este limite de 3 em 3 meses é para melhor desempenho e performance da plataforma.
 
-</details><br>
+</details>
 
-3- ***Data "Até":***
+
 <details>
-<summary>📌Clique aqui para mais informações.</summary>
+<summary>🔻3 - Data "Até":</summary>
 <br>Neste campo é possível definir a DATA FINAL para o filtro. 
  
 <br>Ao entrar na tela sempre irá puxar o dia ATUAL. Se deseja puxar informações de outros dias precisará alterar os campos "DE" e "ATÉ".
@@ -217,32 +225,32 @@ Exemplo de filtro: Data atual = 16/02/2026. Caso queira filtrar do começo do m�
 
 <b><i>ATENÇÃO:</i></b> Você pode filtrar de 3 em 3 meses, não esta limitado apenas 3 meses, Janeiro até Março, depois de Abril até Junho. Este limite de 3 em 3 meses é para melhor desempenho e performance da plataforma.
 
-</details><br>
+</details>
 
-4- ***Pesquisa "Lupa":***
+
 <details>
-<summary>📌Clique aqui para mais informações.</summary>
+<summary>🔻4 - Pesquisa "Lupa":</summary>
 <br>Após preencher os campos "DE" e "PARA" é necessário clicar na LUPA para atualizar as informações e aplicar o filtro do período incluído.
-</details><br>
+</details>
 
-5- ***Média Avaliação:***
+
 <details>
-<summary>📌Clique aqui para mais informações.</summary>
+<summary>🔻5 - Média Avaliação:</summary>
 <br>Calculo da média de avaliações realizadas no estabelecimento dentro do período "DE" e "PARA" incluído.
-</details><br>
+</details>
 
-6- ***Total Solicitações:***
+
 <details>
-<summary>📌Clique aqui para mais informações.</summary>
+<summary>🔻6 - Total Solicitações:</summary>
 <br>Calculo do total de solicitações que foram realizadas no estabelecimento dentro do período "DE" e "PARA" incluído. 
 
 <br><em>Ao clicar no campo "Mais info" é direcionado para o menu "Pedidos Histórico > Todos" já com o filtro "DE" e "PARA" selecionados no DASHBOARD onde é apresentado todas as solicitações realizadas.</em>
 
-</details><br>
+</details>
 
-7- ***% Sol. Concluídas:***
+
 <details>
-<summary>📌Clique aqui para mais informações.</summary>
+<summary>🔻7 - % Sol. Concluídas:</summary>
 <br>Calculo em % de todas as solicitações que foram CONCLUÍDAS (finalizadas) no estabelecimento dentro do período "DE" e "PARA" incluído. 
 
 O calculo de % é feita com base em todas as solicitações já criadas e a quantidade de solicitações que foram realmente concluídas. 
@@ -251,11 +259,11 @@ O calculo de % é feita com base em todas as solicitações já criadas e a quan
 
 <em>Ao clicar no campo "Mais info" é direcionado para o menu "Pedidos Histórico > Concluídos" já com o filtro "DE" e "PARA" selecionados no DASHBOARD onde é apresentado todas as solicitações realizadas.</em>
 
-</details><br>
+</details>
 
-8- ***Qtde. Concluídas:***
+
 <details>
-<summary>📌Clique aqui para mais informações.</summary>
+<summary>🔻8 - Qtde. Concluídas:</summary>
 <br>Informação referente a QUANTIDADE de solicitações que foram CONCLUÍDAS (finalizadas) no estabelecimento dentro do período "DE" e "PARA" incluído. 
 
 A verificação é feita com base em todas as solicitações já criadas e a quantidade de solicitações que foram realmente concluídas. 
@@ -263,11 +271,10 @@ A verificação é feita com base em todas as solicitações já criadas e a qua
 <b><i>Por exemplo:</i></b> Caso tenham tido 10 Solicitações/Pedidos, porém desses 10 somente 7 foram concluídas. Dessa forma será apresentado a informação de "7" no campo.
 
 <em>Ao clicar no campo "Mais info" é direcionado para o menu "Pedidos Histórico > Concluídos" já com o filtro "DE" e "PARA" selecionados no DASHBOARD onde é apresentado todas as solicitações realizadas.</em>
-</details><br>
+</details>
 
-9- ***Qtde. Canceladas:***
 <details>
-<summary>📌Clique aqui para mais informações.</summary>
+<summary>🔻9 - Qtde. Canceladas:</summary>
 <br>Informação referente a QUANTIDADE de solicitações que foram CANCELADAS no estabelecimento dentro do período "DE" e "PARA" incluído. 
 
 A verificação é feita com base em todas as solicitações já criadas e a quantidade de solicitações que foram realmente canceladas. 
@@ -275,11 +282,11 @@ A verificação é feita com base em todas as solicitações já criadas e a qua
 <b><i>Por exemplo:</i></b> Caso tenham tido 10 Solicitações/Pedidos, porém desses 10 somente 4 foram cancelados. Dessa forma será apresentado a informação de "4" no campo.
 
 <em>Ao clicar no campo "Mais info" é direcionado para o menu "Pedidos Histórico > Canceladas" já com o filtro "DE" e "PARA" selecionados no DASHBOARD onde é apresentado todas as solicitações realizadas.</em>
-</details><br>
+</details>
 
-10- ***Qtde. Pedidos Recusados:***
+
 <details>
-<summary>📌Clique aqui para mais informações.</summary>
+<summary>🔻10 - Qtde. Pedidos Recusados:</summary>
 <br>Informação referente a QUANTIDADE de solicitações que foram RECUSADAS no estabelecimento dentro do período "DE" e "PARA" incluído. 
 
 A verificação é feita com base em todas as solicitações já criadas e a quantidade de solicitações que foram realmente recusadas. 
@@ -287,11 +294,11 @@ A verificação é feita com base em todas as solicitações já criadas e a qua
 <b><i>Por exemplo:</i></b> Caso tenham tido 10 Solicitações/Pedidos, porém desses 10 somente 2 foram recusados. Dessa forma será apresentado a informação de "2" no campo.
 
 <em>Ao clicar no campo "Mais info" é direcionado para o menu "Pedidos Histórico > Recusados" já com o filtro "DE" e "PARA" selecionados no DASHBOARD onde é apresentado todas as solicitações realizadas.</em>
-</details><br>
+</details>
 
-11- ***Qtde. Solic. de Entregas:***
+
 <details>
-<summary>📌Clique aqui para mais informações.</summary>
+<summary>🔻11 - Qtde. Solic. de Entregas:</summary>
 <br>Este campo somente é apresentado caso o estabelecimento esteja com a opção de "Habilitado Entrega" selecionado pelo administrador da PLATAFORMA nas configurações do Estabelecimento.
 
 <br>Informação referente a QUANTIDADE de solicitações de ENTREGA que foram feitas no estabelecimento dentro do período "DE" e "PARA" incluído.
@@ -299,12 +306,12 @@ A verificação é feita com base em todas as solicitações já criadas e a qua
 As solicitações de Entrega são referente as entregas feitas pelos motoristas da PLATAFORMA.
 
 <em>Ao clicar no campo "Mais info" é direcionado para o menu "Pedidos Histórico > Entregas > Todas" já com o filtro "DE" e "PARA" selecionados no DASHBOARD onde é apresentado todas as solicitações realizadas.</em>
-</details><br>
+</details>
 
 
-12- ***Qtde. Solic. Entregas Finalizadas:***
+
 <details>
-<summary>📌Clique aqui para mais informações.</summary>
+<summary>🔻12 - Qtde. Solic. Entregas Finalizadas:</summary>
 <br>Este campo somente é apresentado caso o estabelecimento esteja com a opção de "Habilitado Entrega" selecionado pelo administrador da PLATAFORMA nas configurações do Estabelecimento.
 
 <br>Informação referente a QUANTIDADE de solicitações de ENTREGA que foram FINALIZADAS (status "Viagem Finalizada") no estabelecimento dentro do período "DE" e "PARA" incluído.
@@ -316,11 +323,11 @@ A verificação é feita com base em todas as solicitações já criadas e a qua
 <b><i>Por exemplo:</i></b> Caso tenham tido 10 Solicitações de Entregas, porém desses 10 somente 8 foram FINALIZADOS. Dessa forma será apresentado a informação de "8" no campo.
 
 <em>Ao clicar no campo "Mais info" é direcionado para o menu "Pedidos Histórico > Entregas > Concluídas" já com o filtro "DE" e "PARA" selecionados no DASHBOARD onde é apresentado todas as solicitações realizadas.</em>
-</details><br>
+</details>
 
-13- ***Indicadores Financeiros:***
+
 <details>
-<summary>📌Clique aqui para mais informações.</summary>
+<summary>🔻13 - Indicadores Financeiros:</summary>
 <br>Neste campo é possível verificar detalhadamente as receitas geradas no Estabelecimento de cordo com os pedidos.
 
 <img src="https://github.com/user-attachments/assets/638abee0-c307-4bfe-bb26-b00a07d40f85" />
@@ -359,46 +366,49 @@ A verificação é feita com base em todas as solicitações já criadas e a qua
 
 <em>Ao clicar no campo "Mais info" é direcionado para o menu "Relatórios > Pedidos Delivery" somente com o filtro da DATA ATUAL</em>
 
-</details><br>
+</details>
 
 
-14- ***Pedidos X Status:***
+
 <details>
-<summary>📌Clique aqui para mais informações.</summary>
-<br>X
-</details><br>
-
-15- ***Pedidos X Tipo Pagto:***
-<details>
-<summary>📌Clique aqui para mais informações.</summary>
-<br>X
-</details><br>
-
-16- ***Qtde Vencido X Categoria Produto:***
-<details>
-<summary>📌Clique aqui para mais informações.</summary>
-<br>X
-</details><br>
-
-
-17- ***Valor Vendido X Categoria Produto:***
-<details>
-<summary>📌Clique aqui para mais informações.</summary>
-<br>X
-</details><br>
-
-
-18- ***Pedidos X Estabelecimentos:***
-<details>
-<summary>📌Clique aqui para mais informações.</summary>
-<br>X
-</details><br>
-
-19- ***Gráfico Totais de Pedidos:***
-<details>
-<summary>📌Clique aqui para mais informações.</summary>
+<summary>🔻14- Pedidos X Status:</summary>
 <br>X
 </details>
+
+
+<details>
+<summary>🔻15 - Pedidos X Tipo Pagto:</summary>
+<br>X
+</details>
+
+
+<details>
+<summary>🔻16 - Qtde Vencido X Categoria Produto:</summary>
+<br>X
+</details>
+
+
+
+<details>
+<summary>🔻17 - Valor Vendido X Categoria Produto:</summary>
+<br>X
+</details>
+
+
+
+<details>
+<summary>🔻18 - Pedidos X Estabelecimentos:</summary>
+<br>X
+</details>
+
+
+<details>
+<summary>🔻19 - Gráfico Totais de Pedidos:</summary>
+<br>X
+</details>
+
+</details>
+
 
 # Cadastros
 
@@ -474,8 +484,8 @@ Ao selecionar qualquer uma das opções será apresentado as informações confo
 <summary>📌Clique aqui para mais informações.</summary>
 <br> Neste menu é possível realizar o cadastro de um NOVO ESTABELECIMENTO ou também verificar e editar todos os ESTABELECIMENTOS que possuem configurados na EMPRESA.
 
-~Incluir aqui a parte da wiki "estabelecimento"~
-</details><br>
+~Incluir aqui a parte da wiki "estabelecimento"
+</details>
 
 </details><br>
 
@@ -485,11 +495,69 @@ Ao selecionar qualquer uma das opções será apresentado as informações confo
 
 <img width="237" height="70" alt="image" src="https://github.com/user-attachments/assets/42e78b07-0aec-46a9-860b-717318ecabe4" />
 
-~Incluir aqui a parte da wiki "estabelecimento"~
+~Incluir aqui a parte da wiki "estabelecimento"
 
 </details><br>
 
 ## Área Estabelecimento
+Aqui será o local onde poderá definir o local de atividade do estabelecimento (verde) e também o Raio de entrega (circulo vermelho). Ao acessar o menu será apresentado duas informações, sendo a opção para criar uma "NOVA ÁREA ESTABELECIMENTO" (1) e a LISTA DE ÁREA ESTABELECIMENTO (2).
+
+<img src="https://github.com/user-attachments/assets/4e8acf32-5afb-4c2f-8cd8-cb444ba5be08" />
+
+Ao acessar a opção de "Nova Área Estabelecimento" será possível criar a Área de atividade do estabelecimento, podendo criar diversas áreas centralizadas em locais específicos ou apenas uma afetando a cidade como um todo.
+
+<br>
+<details>
+<summary>📌Abaixo segue mais orientações sobre a configuração</summary>
+
+Ao clicar em "Nova Área Estabelecimento" será possível verificar as informações conforme abaixo e também o MAPA centralizado no endereço cadastrado no estabelecimento.
+
+<img src="https://github.com/user-attachments/assets/424fac1b-466e-4688-ba5a-d21f9aa4640a" />
+
+1- **Ativo:** Está flag indica se está área do estabelecimento está ativa ou não, podendo atualizar o status quando desejar.
+
+2- **Nome:** Nome da Área Estabelecimento, podendo incluir o nome para alguma Região ou até mesmo tenha criado para algum evento. Este nome é apenas informativo para o administrador.
+
+3- **Reposicionar:** Ao acessar o menu será possível verificar o MAPA na parte inferior da tela, nele já será "pré-definido" uma ÁREA em "VERDE" centralizada no endereço definido para o estabelecimento. Está ÁREA VERDE é referente ao local onde o ESTABELECIMENTO será apresentado nos aplicativos de cliente, podendo expandir essa área verde através dos pontos destacados como "1", "2", "3" e também os pontos nas laterais das retas (indicado com a seta)
+
+<img src="https://github.com/user-attachments/assets/4f441b49-95d3-44ac-8341-fa52ea58f0b4" />
+
+<br>
+<details>
+<summary>🔻Exemplo no aplicativo:</summary>
+
+
+
+</details>
+
+<br>4- **Editar Faixa Área:**
+
+
+
+<br>5- **FUNCIONAMENTO:**
+
+<details>
+<summary>📌Abaixo segue exemplos do funcionamento e efeito nos aplicativos:</summary>
+<br>
+<details>
+<summary>🔻Exemplo 1:</summary>
+ 1 área
+
+</details>
+
+<br>
+<details>
+<summary>🔻Exemplo 2:</summary>
+2 área
+
+</details>
+
+</details>
+
+
+
+</details>
+
 ## Cardápio
 ## Categoria Produtos
 ## Grupo de Complementos
