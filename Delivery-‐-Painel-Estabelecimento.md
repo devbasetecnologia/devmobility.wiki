@@ -493,39 +493,63 @@ Ao selecionar qualquer uma das opções será apresentado as informações confo
 <summary>📌 Administrador Estabelecimento</summary>
 <br>
 
-<img width="237" height="70" alt="image" src="https://github.com/user-attachments/assets/42e78b07-0aec-46a9-860b-717318ecabe4" />
+<img  src="https://github.com/user-attachments/assets/42e78b07-0aec-46a9-860b-717318ecabe4" />
 
 ~Incluir aqui a parte da wiki "estabelecimento"
 
 </details><br>
 
 ## Área Estabelecimento
-Aqui será o local onde poderá definir o local de atividade do estabelecimento (verde) e também o Raio de entrega (circulo vermelho). Ao acessar o menu será apresentado duas informações, sendo a opção para criar uma "NOVA ÁREA ESTABELECIMENTO" (1) e a LISTA DE ÁREA ESTABELECIMENTO (2).
+Aqui será o local onde poderá definir o local de atividade do estabelecimento (verde) e também o Raio de Entrega (circulo vermelho). Ao acessar o menu será apresentado duas informações, sendo a opção para criar uma "NOVA ÁREA ESTABELECIMENTO" (1) e a LISTA DE ÁREA ESTABELECIMENTO (2) podendo editar uma já criada.
 
 <img src="https://github.com/user-attachments/assets/4e8acf32-5afb-4c2f-8cd8-cb444ba5be08" />
 
-Ao acessar a opção de "Nova Área Estabelecimento" será possível criar a Área de atividade do estabelecimento, podendo criar diversas áreas centralizadas em locais específicos ou apenas uma afetando a cidade como um todo.
+Ao acessar a opção de "Nova Área Estabelecimento" será possível criar a Área de atividade do estabelecimento, podendo criar diversas áreas centralizadas em locais específicos ou apenas uma afetando a cidade como um todo. Este mesmo menu também é apresentado caso esteja EDITANDO uma Área Estabelecimento que já foi criada e configurada anteriormente.
 
+<img src="https://github.com/user-attachments/assets/424fac1b-466e-4688-ba5a-d21f9aa4640a" />
+
+<img src="https://github.com/user-attachments/assets/fc09eb41-641d-4c8f-8cd4-6224fc2da2eb" width="500" />
 <br>
 <details>
 <summary>📌Abaixo segue mais orientações sobre a configuração</summary>
-
-Ao clicar em "Nova Área Estabelecimento" será possível verificar as informações conforme abaixo e também o MAPA centralizado no endereço cadastrado no estabelecimento.
-
-<img src="https://github.com/user-attachments/assets/424fac1b-466e-4688-ba5a-d21f9aa4640a" />
 
 1- **Ativo:** Está flag indica se está área do estabelecimento está ativa ou não, podendo atualizar o status quando desejar.
 
 2- **Nome:** Nome da Área Estabelecimento, podendo incluir o nome para alguma Região ou até mesmo tenha criado para algum evento. Este nome é apenas informativo para o administrador.
 
-3- **Reposicionar:** Ao acessar o menu será possível verificar o MAPA na parte inferior da tela, nele já será "pré-definido" uma ÁREA em "VERDE" centralizada no endereço definido para o estabelecimento. Está ÁREA VERDE é referente ao local onde o ESTABELECIMENTO será apresentado nos aplicativos de cliente, podendo expandir essa área verde através dos pontos destacados como "1", "2", "3" e também os pontos nas laterais das retas (indicado com a seta)
-
-<img src="https://github.com/user-attachments/assets/4f441b49-95d3-44ac-8341-fa52ea58f0b4" />
-
+3- **Reposicionar:** Ao acessar o menu será possível verificar o MAPA na parte inferior da tela, nele já será "pré-definido" uma ÁREA em "VERDE" centralizada no endereço definido para o estabelecimento. Está ÁREA VERDE é referente ao local onde o ESTABELECIMENTO será apresentado nos aplicativos de cliente, podendo expandir essa área verde através dos pontos destacados como "5", "6", "7" e também os pontos nas laterais das retas (indicado com a seta)
 <br>
 <details>
 <summary>🔻Exemplo no aplicativo:</summary>
-
+<br>
+Abaixo segue exemplo de como irá apresentar ao cliente caso ele esteja localizado dentro da Área Verde do Estabelecimento PEDRO PIZZA, utilizado como ponto central o MÁXI SHOPPING JUNDIAÍ (mesma "área verde" do print mais acima)
+<br>
+<table>
+  <tr>
+    <th align="center"></th>
+    <th align="center">Dentro da Área</th>
+    <th align="center">Fora da Área</th>
+  </tr>
+  <tr>
+    <th align="center">   Local Cliente   </th>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/6660de2b-a3b4-4cae-8691-2cfc695573c2" width="600"/>
+    </td>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/0aa6140b-369d-4e56-921e-390e0b557cca" width="600"/>
+    </td>
+  </tr>
+  <tr>
+    <th align="center">   Aplicativo   </th>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/d5e128e8-7e90-4a78-9aff-c0ad22459dad" width="400"/>
+    </td>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/b3b98a23-0809-4f86-9556-f0e70d444155" width="400"/>
+    </td>
+  </tr>
+</table>
+</details>
 
 
 </details>
@@ -534,11 +558,14 @@ Ao clicar em "Nova Área Estabelecimento" será possível verificar as informaç
 
 
 
-<br>5- **FUNCIONAMENTO:**
+</details>
+
+</details>
 
 <details>
-<summary>📌Abaixo segue exemplos do funcionamento e efeito nos aplicativos:</summary>
+<summary>🔻FUNCIONAMENTO</summary>
 <br>
+
 <details>
 <summary>🔻Exemplo 1:</summary>
  1 área
@@ -551,10 +578,6 @@ Ao clicar em "Nova Área Estabelecimento" será possível verificar as informaç
 2 área
 
 </details>
-
-</details>
-
-
 
 </details>
 
