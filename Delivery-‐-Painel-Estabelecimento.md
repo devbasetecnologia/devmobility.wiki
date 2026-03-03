@@ -564,32 +564,35 @@ Abaixo segue exemplo de como irá apresentar ao cliente caso ele esteja localiza
 </details>
 
 
-<br>4- **Editar Faixa Área:**
+<br>4- **Editar Faixa Área:** Ao clicar neste campo irá ser apresentado uma nova janela de configuração sendo neste local onde irá definir a Área de Entrega do estabelecimento e também o FRETE com base na distância do endereço do cliente.
+- ***ATENÇÃO:*** É necessário para o funcionamento da ÁREA que SALVE a configuração de "TAXA E TEMPO".
 
-
-
-</details>
-
-</details>
-
-<details>
-<summary>🔻FUNCIONAMENTO</summary>
-<br>
-
-<details>
-<summary>🔻Exemplo 1:</summary>
- 1 área
-
-</details>
+<img width="572" height="390" alt="image" src="https://github.com/user-attachments/assets/6c38215f-2cdd-4573-b99a-004d57532ea4" />
 
 <br>
 <details>
-<summary>🔻Exemplo 2:</summary>
-2 área
+<summary>🔻1 MINHA ÁREA:</summary>
+<br> Na primeira aba será possível verificar o campo de "MINHA ÁREA", nele poderá ser configurado o RAIO de entrega do estabelecimento, tendo como ponto central o endereço cadastrado no estabelecimento, cada "circulo vermelho" representa 1km de RAIO. No exemplo abaixo foi definido 5km de raio, dessa forma apresentando 5 círculos vermelhos em volta do endereço definido no estabelecimento.
 
+<img src="https://github.com/user-attachments/assets/2b109a24-1147-46b6-8348-d0854bf32fb8" width="600"/>
+<img src="https://github.com/user-attachments/assets/5e6257a4-3b7b-4acb-ab9d-8b95e5c4e9e1" width="400"/>
+</details>
+
+<details>
+<summary>🔻2 TAXA E TEMPO:</summary>
+<br> Na segunda aba será possível verificar o campo de "TAXA E TEMPO", nele poderá ser configurado o tempo e o valor do frete separado para cada distância (raio), tendo efeito no valor de frente que será apresentado ao cliente com base no endereço que ele está.
+<br>
+<img src="https://github.com/user-attachments/assets/d764f54a-ad2d-4059-88be-01b063becbf4" width="400"/>
+
+- ***Exemplo***: Caso o cliente esteja localizado a 1km do estabelecimento o valor do frete será de R$2,00 e o tempo de entrega levará em consideração o tempo do pedido (configurado na aba superior do painel estabelecimento) + Tempo de Entrega. Ou seja, se o tempo mínimo definido para o PEDIDO for de 20 minutos e o tempo mínimo da ENTREGA for de 10 minutos irá apresentar ao cliente 30 minutos no aplicativo.
+
+<img src="https://github.com/user-attachments/assets/5861a0fb-db9a-4b53-803c-446934b65045" width="600"/>
 </details>
 
 </details>
+
+</details>
+
 
 ## Cardápio
 ## Categoria Produtos
