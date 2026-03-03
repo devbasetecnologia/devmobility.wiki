@@ -9,7 +9,9 @@ O sistema permite que seja consultado os cálculos realizados por uma Tabela Din
 
 - **ATENÇÃO 1:** Caso possua 2 dinâmicas ativas de "ORIGEM", ou 2 dinâmicas de "DESTINO" próximas uma da outra, NÃO são somadas, a dinâmica que prevalece é a que estiver mais próxima do ponto de origem da solicitação. (Origem / Origem) (Destino / Destino).
 
-- **ATENÇÃO 2:** Caso possua 2 dinâmicas ativas sendo uma de "ORIGEM" e outra de "DESTINO" e a solicitação estiver dentro do raio da verificação da dinamica de "ORIGEM" e com o endereço de destino referente a uma dinamica de "DESTINO" configurado neste endereço, será somada o fator da dinamica. (Origem / Destino).
+- **ATENÇÃO 2:** Caso possua 2 dinâmicas ativas sendo uma de "ORIGEM" e outra de "DESTINO" e a solicitação estiver dentro do raio da verificação da dinâmica de "ORIGEM" e com o endereço de destino referente a uma dinâmica de "DESTINO" configurado neste endereço, será somada o fator da dinâmica. (Origem / Destino).
+
+- 🛑 Dentro do sistema possui uma Limpeza automática nas dinâmicas criadas, está limpeza ocorre caso a Tabela Dinâmica (tanto criada de forma Automática quanto Manual) esteja configurada com um TEMPO DE DURAÇÃO diferente de 0 e também caso a DATA/HORA dela seja maior que 1 mês. 
 
 Para consultar esse cálculos (ou cadastrar um novo), acesse o Menu "Configurações > Tabela Dinâmica > Cálculos".
 
