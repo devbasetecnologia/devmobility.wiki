@@ -500,27 +500,38 @@ Ao selecionar qualquer uma das opções será apresentado as informações confo
 </details><br>
 
 ## Área Estabelecimento
-Aqui será o local onde poderá definir o local de atividade do estabelecimento (verde) e também o Raio de Entrega (circulo vermelho). Ao acessar o menu será apresentado duas informações, sendo a opção para criar uma "NOVA ÁREA ESTABELECIMENTO" (1) e a LISTA DE ÁREA ESTABELECIMENTO (2) podendo editar uma já criada.
+Aqui será o local onde poderá definir o local de atividade do estabelecimento (verde) e também o Raio de Entrega (circulo vermelho). Ao acessar o menu será apresentado duas informações, sendo a opção para criar uma "NOVA ÁREA ESTABELECIMENTO" (1) e a LISTA DE ÁREA ESTABELECIMENTO (2), podendo editar a já criada.
 
-<img src="https://github.com/user-attachments/assets/4e8acf32-5afb-4c2f-8cd8-cb444ba5be08" />
+- ***OBS:*** Se já tiver uma ÁREA ESTABELECIMENTO criado a opção de "NOVA ÁREA ESTABELECIMENTO (1) não irá mais ser apresentado, podendo somente editar a já criada.
 
-Ao acessar a opção de "Nova Área Estabelecimento" será possível criar a Área de atividade do estabelecimento, podendo criar diversas áreas centralizadas em locais específicos ou apenas uma afetando a cidade como um todo. Este mesmo menu também é apresentado caso esteja EDITANDO uma Área Estabelecimento que já foi criada e configurada anteriormente.
+<img src="https://github.com/user-attachments/assets/ec0ab79b-f8b3-494f-9a0c-6fa8f97522a9" width="500" />
+<img src="https://github.com/user-attachments/assets/c11cc437-ac10-481c-857c-e4a68956de6e"/>
+<br>
+<details>
+<summary>📌Abaixo segue mais orientações sobre a configuração</summary>
+<br>
+Ao acessar a opção de "Nova Área Estabelecimento" será possível criar a Área de atividade do estabelecimento. As mesmas informações também são apresentadas caso esteja EDITANDO uma Área Estabelecimento que já foi criada e configurada anteriormente.
 
 <img src="https://github.com/user-attachments/assets/424fac1b-466e-4688-ba5a-d21f9aa4640a" />
 
 <img src="https://github.com/user-attachments/assets/fc09eb41-641d-4c8f-8cd4-6224fc2da2eb" width="500" />
+
+<details>
+<summary>🔻1 - Ativo:</summary>
+<br>Está flag indica se está área do estabelecimento está ativa ou não, podendo atualizar o status quando desejar.
+</details>
+
+<details>
+<summary>🔻2 - Nome:</summary>
+<br>Nome da Área Estabelecimento, podendo incluir o nome para alguma Região ou até mesmo tenha criado para algum evento. Este nome é apenas informativo para o administrador.
+</details>
+
+<details>
+<summary>🔻3 - Reposicionar:</summary>
+<br>Ao acessar o menu será possível verificar o MAPA na parte inferior da tela, nele já será "pré-definido" uma ÁREA em "VERDE" centralizada no endereço definido para o estabelecimento. Está ÁREA VERDE é referente ao local onde o ESTABELECIMENTO será apresentado nos aplicativos de cliente, podendo expandir essa área verde através dos pontos destacados como "5", "6", "7" e também os pontos nas laterais das retas (indicado com a seta)
 <br>
 <details>
-<summary>📌Abaixo segue mais orientações sobre a configuração</summary>
-
-1- **Ativo:** Está flag indica se está área do estabelecimento está ativa ou não, podendo atualizar o status quando desejar.
-
-2- **Nome:** Nome da Área Estabelecimento, podendo incluir o nome para alguma Região ou até mesmo tenha criado para algum evento. Este nome é apenas informativo para o administrador.
-
-3- **Reposicionar:** Ao acessar o menu será possível verificar o MAPA na parte inferior da tela, nele já será "pré-definido" uma ÁREA em "VERDE" centralizada no endereço definido para o estabelecimento. Está ÁREA VERDE é referente ao local onde o ESTABELECIMENTO será apresentado nos aplicativos de cliente, podendo expandir essa área verde através dos pontos destacados como "5", "6", "7" e também os pontos nas laterais das retas (indicado com a seta)
-<br>
-<details>
-<summary>🔻Exemplo no aplicativo:</summary>
+<summary>📌Exemplo no aplicativo:</summary>
 <br>
 Abaixo segue exemplo de como irá apresentar ao cliente caso ele esteja localizado dentro da Área Verde do Estabelecimento PEDRO PIZZA, utilizado como ponto central o MÁXI SHOPPING JUNDIAÍ (mesma "área verde" do print mais acima)
 <table>
@@ -562,24 +573,27 @@ Abaixo segue exemplo de como irá apresentar ao cliente caso ele esteja localiza
 </table>
 
 </details>
+<br>
+</details>
 
-
-<br>4- **Editar Faixa Área:** Ao clicar neste campo irá ser apresentado uma nova janela de configuração sendo neste local onde irá definir a Área de Entrega do estabelecimento e também o FRETE com base na distância do endereço do cliente.
+<details>
+<summary>🔻4 - Editar Faixa Área:</summary>
+<br> Ao clicar neste campo irá ser apresentado uma nova janela de configuração sendo neste local onde irá definir a Área de Entrega do estabelecimento e também o FRETE com base na distância do endereço do cliente.
 - ***ATENÇÃO:*** É necessário para o funcionamento da ÁREA que SALVE a configuração de "TAXA E TEMPO".
 
 <img width="572" height="390" alt="image" src="https://github.com/user-attachments/assets/6c38215f-2cdd-4573-b99a-004d57532ea4" />
 
 <br>
 <details>
-<summary>🔻1 MINHA ÁREA:</summary>
+<summary>📌1 MINHA ÁREA:</summary>
 <br> Na primeira aba será possível verificar o campo de "MINHA ÁREA", nele poderá ser configurado o RAIO de entrega do estabelecimento, tendo como ponto central o endereço cadastrado no estabelecimento, cada "circulo vermelho" representa 1km de RAIO. No exemplo abaixo foi definido 5km de raio, dessa forma apresentando 5 círculos vermelhos em volta do endereço definido no estabelecimento.
-
+<br>
 <img src="https://github.com/user-attachments/assets/2b109a24-1147-46b6-8348-d0854bf32fb8" width="600"/>
 <img src="https://github.com/user-attachments/assets/5e6257a4-3b7b-4acb-ab9d-8b95e5c4e9e1" width="400"/>
 </details>
 
 <details>
-<summary>🔻2 TAXA E TEMPO:</summary>
+<summary>📌2 TAXA E TEMPO:</summary>
 <br> Na segunda aba será possível verificar o campo de "TAXA E TEMPO", nele poderá ser configurado o tempo e o valor do frete separado para cada distância (raio), tendo efeito no valor de frente que será apresentado ao cliente com base no endereço que ele está.
 <br>
 <img src="https://github.com/user-attachments/assets/d764f54a-ad2d-4059-88be-01b063becbf4" width="400"/>
@@ -587,6 +601,8 @@ Abaixo segue exemplo de como irá apresentar ao cliente caso ele esteja localiza
 - ***Exemplo***: Caso o cliente esteja localizado a 1km do estabelecimento o valor do frete será de R$2,00 e o tempo de entrega levará em consideração o tempo do pedido (configurado na aba superior do painel estabelecimento) + Tempo de Entrega. Ou seja, se o tempo mínimo definido para o PEDIDO for de 20 minutos e o tempo mínimo da ENTREGA for de 10 minutos irá apresentar ao cliente 30 minutos no aplicativo.
 
 <img src="https://github.com/user-attachments/assets/5861a0fb-db9a-4b53-803c-446934b65045" width="600"/>
+</details>
+
 </details>
 
 </details>
