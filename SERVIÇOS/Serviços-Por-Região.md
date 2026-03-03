@@ -67,7 +67,7 @@ Para incluir um novo registro, caso ele tenha sido excluído conforme explicado 
 - Caso tenha um prestador vinculado na solicitação, ela tocará somente para ele (Ex. quando um prestador assume uma corrida agendada, ou quando um admin cria uma corrida agendada pela plataforma e já define um prestador para atendê-la).  
 - Caso não tenha prestador vinculado a solicitação em questão, o sistema enviará a corrida para o prestador mais próximo do ponto de origem.
 
-8- **Raio Atendimento**: Permite definir a distância do raio de atendimento em KMs. Esse raio é baseado na origem da solicitação (passageiro). Sempre que é feita uma solicitação, o sistema procura os motoristas on-line disponíveis no raio de atendimento definido nesse campo. Caso não encontre, o status da solicitação ficará como "Fora do raio de atendimento". Esse raio é medido em linha reta em relação a origem.
+8- **Raio Atendimento**: Permite definir a distância do raio de atendimento em KMs. Esse raio é baseado na origem da solicitação (passageiro). Sempre que é feita uma solicitação, o sistema procura os motoristas on-line disponíveis no raio de atendimento definido nesse campo. Caso não encontre, o status da solicitação ficará como "Fora do raio de atendimento". Esse raio é medido em linha reta em relação a origem. O campo do "raido de atendimento" é limitado em 10 kms.  
 
 9- **Distância para Finalizar Solicitações**: É a distância (em metros) que o prestador deve estar do endereço de destino para poder finalizar a solicitação, caso não esteja na distancia configurada, o prestador NÃO conseguirá finalizar a solicitação. (Caso esteja com "0,00" neste campo, ele será ignorado).
 
