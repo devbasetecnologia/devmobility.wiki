@@ -611,6 +611,23 @@ Abaixo segue exemplo de como irá apresentar ao cliente caso ele esteja localiza
 
 
 ## Cardápio
+
+No menu "Cadastros > Cardápio" é o local onde poderá realizar toda a criação dos produtos que ficarão disponíveis em seu Estabelecimento, podendo criar Categorias Principais, Subcategorias e organizar a apresentação dos produtos no aplicativo conforme as definições das Categorias. 
+
+Nos menus mais abaixo é possível configurar de forma separada alguns campos presente no menu 'Cardápio', porém neste menu você consegue realizar a criação/configuração de todos os campos.
+
+<img src="https://github.com/user-attachments/assets/52d05c88-ac00-41fc-9113-0616460e36c8" />
+
+Ao acessar o menu pela primeira vez será apresentado um menu "vazio" somente com as informações do print abaixo, sendo necessário clicar em "Adicionar Categoria" para iniciar a criação de uma Nova Categoria.
+
+<img src="https://github.com/user-attachments/assets/680437d4-e8fa-463a-995e-81611a4ed7b2" />
+
+<details>
+<summary>📌Clique aqui para mais informações.</summary>
+<br>
+</details>
+
+
 ## Categoria Produtos
 ## Grupo de Complementos
 ## Complementos
