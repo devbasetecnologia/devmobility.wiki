@@ -625,6 +625,49 @@ Ao acessar o menu pela primeira vez será apresentado um menu "vazio" somente co
 <details>
 <summary>📌Clique aqui para mais informações.</summary>
 <br>
+
+<details>
+<summary>🔻Exemplo de configuração 1:</summary>
+<br>
+<img src="https://github.com/user-attachments/assets/14044498-ed96-47b7-9b35-15a3c8a994a9" width="500" />
+
+Neste exemplo foi criado um estabelecimento de LACHES, com uma estrutura de categorias e produtos semelhante ao "mapa mental" acima, nele foi criado 3 Categorias principais (Categorias Pai):
+
+- ***"Hamburguer", "Lanche Natural" e "Bebidas"***.
+
+Essas sendo as categorias de destaque que irão apresentar com um texto maior e mais chamativo, em seguida dentro de cada categoria é possível configurar as categorias Filhos, no caso desse exemplo foi criado somente dentro da Categoria Pai "Hambuguer":
+
+- ***"Carne" e "Frango"***.
+
+Em seguida foi criado os PRODUTOS, sendo eles destinados dentro de sua respectiva CATEGORIA PAI e CATEGORIA FILHO.
+
+- ***OBS 1:*** Como foi criado 2 CATEGORIA FILHOS (Carne e Frango) para separação dos HAMBURUGER, os PRODUTOS foram todos cadastrados somente dentro das CATEGORIAS FILHOS, não foi realizado nenhum cadastro dentro da CATEGORIA PAI.
+
+- ***OBS 2:*** Nada impede que realize a criação de CATEGORIA FILHO para separação das BEBIDAS, por exemplo "Refrigerante", "Suco" etc. Está configuração de Categorias disponibiliza a flexibilidade de cadastro caso desejar para melhor organização e apresentação aos clientes.
+
+<details>
+<summary>🔻Exemplo da configuração dentro do PAINEL ESTABELECIMENTO:</summary>
+<br>
+<img src="https://github.com/user-attachments/assets/c90e97b1-6dd3-4a75-a90c-96c7121eb75c" width="1000"/><br>
+<img src="https://github.com/user-attachments/assets/e3a3cf23-fc92-430f-8cbe-e63e70e226a8" width="1000"/><br>
+<img src="https://github.com/user-attachments/assets/5ed61b0f-3ff2-44f3-b78a-8cde6c2eb1a4" width="1000"/><br>
+<img src="https://github.com/user-attachments/assets/fb6a56ec-755a-4a4d-94e2-9537e3fc4fad" width="1000"/>
+</details>
+
+<details>
+<summary>🔻Exemplo de apresentação no APLICATIVO:</summary>
+<br>
+<img src="https://github.com/user-attachments/assets/edcb974e-0678-4890-a00e-c140c90a9a7a" width="400"/>
+<img src="https://github.com/user-attachments/assets/28d04545-49d4-4bed-9398-791d9e9dea55" width="700"/>
+</details>
+
+
+
+
+
+
+</details>
+
 </details>
 
 
