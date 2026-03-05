@@ -92,7 +92,7 @@ Nesse caso de pontuação, o sistema assumirá a seguinte situação:
 ![image](https://user-images.githubusercontent.com/73498763/190914888-2afd7bd5-df5b-4bf5-93fc-32d2a2a43284.png)
 
 
-Resumindo, dessa forma que está configurado, o prestador será punido quando "Cancelar" e "Não aceitar" as solicitação. Não ganhará pontos ao apenas aceitar, e somente ganhará 2 ponto ao finalizar uma solicitação. Ou seja, se ele cancelar uma solicitação (4 pontos negativos), ele terá que Finalizar pelo menos 4 solicitações para "compensar" esse cancelamento e "recuperar" a sua pontuação.
+Resumindo, dessa forma que está configurado, o prestador será punido quando "Cancelar" e "Não aceitar" as solicitação. Não ganhará pontos ao apenas aceitar, e somente ganhará 2 ponto ao finalizar uma solicitação. Ou seja, se ele cancelar uma solicitação (4 pontos negativos), ele terá que Finalizar pelo menos 2 solicitações para "compensar" esse cancelamento e "recuperar" a sua pontuação.
 **Lembrando**, conforme explicado mais acima, o sistema NÃO punirá o prestador que "Cancelar" ou "Não aceitar" uma solicitação, caso ele já esteja "em andamento" em outra solicitação.
 
 # **Pontos do prestador**
