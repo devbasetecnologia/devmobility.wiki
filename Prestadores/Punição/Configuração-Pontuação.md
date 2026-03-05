@@ -83,7 +83,7 @@ Nesse caso de pontuação, o sistema assumirá a seguinte situação:
 - Solicitações Canceladas (4 pontos negativos): serão subtraídos 4 pontos do prestador para solicitações que ele cancelar.
 - Solicitações "Não aceitas" (3 pontos negativos): serão subtraídos 3 pontos do prestador para solicitações que tocar para ele, e "não aceitar" ou "não responder".
 - Solicitações "Aceitas" (0 pontos): nada será feito com solicitações "aceitas" pelo prestador, pois o valor definido aqui foi "zero".
-- Solicitações Finalizadas (1 ponto positivo): será adicionado 1 ponto para o prestador, por solicitações que ele "aceite" e "Finalize".
+- Solicitações Finalizadas (2 ponto positivo): será adicionado 2 ponto para o prestador, por solicitações que ele "aceite" e "Finalize".
 - Filial e Região: Essa pontuação abrangerá somente os prestadores dessa filial e região. 
 
 <!--     ANTIGO   <img src="./.attachments/image-85f22fc4-0ac7-41bc-9097-14aad910d8d6.png">-->
@@ -92,7 +92,7 @@ Nesse caso de pontuação, o sistema assumirá a seguinte situação:
 ![image](https://user-images.githubusercontent.com/73498763/190914888-2afd7bd5-df5b-4bf5-93fc-32d2a2a43284.png)
 
 
-Resumindo, dessa forma que está configurado, o prestador será punido quando "Cancelar" e "Não aceitar" as solicitação. Não ganhará pontos ao apenas aceitar, e somente ganhará 1 ponto ao finalizar uma solicitação. Ou seja, se ele cancelar uma solicitação (4 pontos negativos), ele terá que Finalizar pelo menos 4 solicitações para "compensar" esse cancelamento e "recuperar" a sua pontuação.
+Resumindo, dessa forma que está configurado, o prestador será punido quando "Cancelar" e "Não aceitar" as solicitação. Não ganhará pontos ao apenas aceitar, e somente ganhará 2 ponto ao finalizar uma solicitação. Ou seja, se ele cancelar uma solicitação (4 pontos negativos), ele terá que Finalizar pelo menos 4 solicitações para "compensar" esse cancelamento e "recuperar" a sua pontuação.
 **Lembrando**, conforme explicado mais acima, o sistema NÃO punirá o prestador que "Cancelar" ou "Não aceitar" uma solicitação, caso ele já esteja "em andamento" em outra solicitação.
 
 # **Pontos do prestador**
