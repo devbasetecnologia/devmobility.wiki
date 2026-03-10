@@ -662,11 +662,51 @@ Nos menus mais abaixo é possível configurar de forma separada alguns campos pr
 
 Ao acessar o menu pela primeira vez será apresentado um menu "vazio" somente com as informações do print abaixo, sendo necessário clicar em "Adicionar Categoria" para iniciar a criação de uma Nova Categoria.
 
-<img src="https://github.com/user-attachments/assets/680437d4-e8fa-463a-995e-81611a4ed7b2" />
+<img src="https://github.com/user-attachments/assets/680437d4-e8fa-463a-995e-81611a4ed7b2"  width="800"/>
+
+<img src="https://github.com/user-attachments/assets/3793a80e-931d-4efc-b10d-fdbfcfbfe105"  width="800"/>
 
 <details>
-<summary>📌Clique aqui para mais informações.</summary>
+<summary>📌Gravar Categoria dos Produtos</summary>
 <br>
+
+<details>
+<summary>🔻1 - Descrição:</summary>
+<br> Campo destinado para o nome da Categoria.
+</details>
+
+<details>
+<summary>🔻2 - Observação:</summary>
+<br> Local para que o administrador possa colocar algumas informações sobre a categoria.
+</details>
+
+<details>
+<summary>🔻3 - Categoria Produto Pai:</summary>
+<br> Caso está nova categoria seja a PRINCIPAL (PAI) não precisa definir nenhuma informação neste campo. Caso queira vincular a nova categoria dentro de OUTRA, sendo essa nova a categoria SECUNDARIA (FILHO) é possível vincular ela dentro de uma categoria PAI.
+OBS: No sistema é possível criar diversas categorias em até 3 níveis diferentes. Sendo: 
+- "Categoria PAI" -> "Categoria FILHO" -> "SubCategoria".
+
+Exemplo: 
+- Categoria PAI = Hamburguer. 
+- Categoria FILHO = Carne e Frango. Precisa definir neste campo a Categoria PAI (Hamburguer).
+- SubCategoria = Carne Vegana, Carne Bovina e Carne Suína.
+
+A distribuição e visualização das categorias no aplicativo do cliente irá seguir conforme print de exemplo abaixo:
+-> CATEGORIA PAI = "HAMBURGUER" (em azul escuro).
+-> CATEGORIA FILHO = "CARNE" (em azul claro).
+-> SUBCATEGORIA = "CARNE VEGANA", "CARNE BOVINA" e "CARNE SUÍNA". (em verde).
+
+<img src="https://github.com/user-attachments/assets/34e044c7-96cc-4370-92c9-23ca3d1f1992" width="530"/>
+</details>
+
+<details>
+<summary>🔻4 - Ativo:</summary>
+<br> Define se a categoria estará ativa e apresentará ao cliente, ou não.
+</details>
+
+</details>
+
+Após a criação das Categorias é possível dentro de cada categoria realizar a criação dos PRODUTOS.
 
 <details>
 <summary>🔻Exemplo de configuração 1:</summary>
@@ -710,7 +750,7 @@ Em seguida foi criado os PRODUTOS, sendo eles destinados dentro de sua respectiv
 
 </details>
 
-</details>
+
 
 
 ## Categoria Produtos
