@@ -7,7 +7,7 @@ No menu> Cadastros>Delivery>Motivos Canc. delivery é possível cadastrar os mot
 <img width="1574" height="665" alt="image" src="https://github.com/user-attachments/assets/45736fde-31eb-4341-a388-6e846d0b8d17" />
 
 
-*1- ID:* Código identificador gerado automaticamente pelo sistema após cadastrado o motivo do cancelamento.
+**1- ID:** Código identificador gerado automaticamente pelo sistema após cadastrado o motivo do cancelamento.
 
 *2- Entidade:* 
 
