@@ -9,23 +9,23 @@ No menu> Cadastros>Delivery>Motivos Canc. delivery é possível cadastrar os mot
 
 **1- ID:** Código identificador gerado automaticamente pelo sistema após cadastrado o motivo do cancelamento.
 
-*2- Entidade:* 
+**2- Entidade:** 
 
 
-*3- Descrição:*
+**3- Descrição:**
 
 
-*4- Seguência:*
+**4- Seguência:**
 
 
-*5- Restaurante:*
+**5- Restaurante:**
 
-*6- Mercado:*
-
-
-*7- Flag Ativo:* Caso esteja marcada o motivo de cancelamento está ativo, caso esteja desmacada a flag motivo de cancelamento estará inativo.
+**6- Mercado:**
 
 
-*8 - Botões Gravar e Cancelar:  Botão para gravar as informações ou cancelar a ação.
+**7- Flag Ativo:** Caso esteja marcada o motivo de cancelamento está ativo, caso esteja desmacada a flag motivo de cancelamento estará inativo.
 
-*9 - Lista de motivos de cancelamento:* 
+
+**8 - Botões Gravar e Cancelar:**  Botão para gravar as informações ou cancelar a ação.
+
+**9 - Lista de motivos de cancelamento:** 
