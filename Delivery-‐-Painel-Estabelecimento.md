@@ -95,6 +95,28 @@ Nesta wiki possui todas as informações sobre os menus do Painel Estabeleciment
 
 Dentro do Painel Estabelecimento é possível verificar na parte superior esquerda alguns campos conforme prints abaixo:
 
+No acesso será possível verificar a informação referente a "Serviço de Impressão", este sendo necessário para que possa imprimir as informações dos pedidos.
+
+<img src="https://github.com/user-attachments/assets/ae3d6fc4-450d-4532-8656-d6741c126bf1" width="400"/>
+
+<details>
+<summary>📌Abaixo segue mais orientações sobre a configuração</summary>
+<br> No inicio o status irá apresentar como "CLOSED" sendo necessário realizar o download de um aplicativo no computador para que ocorra o funcionamento adequando das impressões. Ao clicar no serviço de impressão ou tentar realizar uma impressão irá apresentar o aviso abaixo:
+
+<br><img src="https://github.com/user-attachments/assets/e8a47036-81d6-48ae-8649-a07d9b0afe57" width="500"/>
+
+Sendo necessário realizar o download do programa "JSPrintManager Client App", localizado também no link ([JSPrintManager](https://www.neodynamic.com/downloads/jspm/))
+
+Após isso será apresentado conforme imagem abaixo:
+<br><img src="https://github.com/user-attachments/assets/17e6046c-497c-41f6-91ac-e6b54816b048" width="500"/>
+
+- <i><b>ATENÇÃO</b></i>: Caso mesmo com o aplicativo baixado no computador ainda estiver com a informação "CLOSED" recomendamos que resete o aplicativo, na aba de aplicativos abertos em segundo plano do Windows ou Mac você pode localizar e fechar o aplicativo, em seguida realizar a busca do mesmo e executa-lo novamente.
+
+<br>
+
+~~
+</details>
+
 Caso esteja acessando o PainelEstabelecimento com um administrador de EMPRESA poderá verificar a informação de "Lojas Vinculadas" podendo visualizar se estão abertas ou fechadas:
 
 <img src="https://github.com/user-attachments/assets/a88887c8-c883-4660-be6a-3d36be445211" />
@@ -381,18 +403,18 @@ Por exemplo: Neste gráfico é possível verificar 4 status diferentes, entre el
 
 <details>
 <summary>🔻15 - Pedidos X Tipo Pagto:</summary>
-<br> Ao expandir este campo será apresentado um gráfico em circulo mostrando a Quantidade de Pedidos em comparação ao Tipo de Pagamento utilizado.
+<br> Ao expandir este campo será apresentado um gráfico em circulo mostrando a Soma dos valores dos Pedidos comparação ao Tipo de Pagamento utilizado.
 
-<img src="https://github.com/user-attachments/assets/52c3a2de-7557-4705-bc85-45ede912d74b" width="500"/>
+<img src="https://github.com/user-attachments/assets/2cbc295d-3991-47c2-b7b7-abad5d078e18" width="500"/>
 
-Por exemplo: Caso tenha Pedidos utilizando Dinheiro, outro com Cartão de Credito, irão ser apresentados neste gráfico. Ao colocar o indicador do mouse em cima de uma das opções irá apresentar a quantidade de pedidos neste tipo de pagamento.
+Por exemplo: Caso tenha Pedidos utilizando Dinheiro, outro com Cartão de Credito, serão apresentados neste gráfico. Ao colocar o indicador do mouse em cima de uma das opções irá apresentar a soma do valor de todos os pedidos neste tipo de pagamento.
 
 </details>
 
 
 <details>
 <summary>🔻16 - Qtde Vendido X Categoria Produto:</summary>
-<br> Ao expandir este campo será apresentado um gráfico em circulo mostrando a Quantidade de Produtos Vendidos em comparação com a Categoria do Produto.
+<br> Ao expandir este campo será apresentado um gráfico em circulo mostrando a Quantidade de Produtos Vendidos em pedidos "FINALIZADOS" em comparação com a Categoria do Produto.
 
 <img src="https://github.com/user-attachments/assets/0060097f-4cb7-4114-8d27-e315c63721ec" width="500"/>
 
@@ -403,7 +425,7 @@ Por exemplo: Neste gráfico é possível verificar apenas uma categoria sendo el
 
 <details>
 <summary>🔻17 - Valor Vendido X Categoria Produto:</summary>
-<br> Ao expandir este campo será apresentado um gráfico em circulo mostrando o Valor SOMADO dos Produtos em comparação com a Categoria do Produto.
+<br> Ao expandir este campo será apresentado um gráfico em circulo mostrando o Valor SOMADO dos Produtos em pedidos "FINALIZADOS" em comparação com a Categoria do Produto.
 
 <img src="https://github.com/user-attachments/assets/d30dc84a-3546-4b7a-a861-a4516c39fc7a" width="500"/>
 
@@ -415,16 +437,16 @@ Por exemplo: Neste gráfico é possível verificar apenas uma categoria sendo el
 <details>
 <summary>🔻18 - Pedidos X Estabelecimentos:</summary>
 <br> Ao expandir este campo será apresentado um gráfico em circulo mostrando a Quantidade de Pedidos em de cada Estabelecimento.
-<br> - <i><b>ATENÇÃO:</b></i> Este campo somente irá apresentar em caso do acesso estar sendo de uma ADMINISTRADOR DA EMPRESA.
+<br><br> - <i><b>ATENÇÃO:</b></i> Este campo somente irá apresentar em caso do acesso estar sendo de uma ADMINISTRADOR DA EMPRESA.
 
-----foto
+<br><img src="https://github.com/user-attachments/assets/4370c95a-39e4-4e26-adf8-c94b97d28f5f" width="500"/>
 
 </details>
 
 
 <details>
 <summary>🔻19 - Gráfico Totais de Pedidos:</summary>
-<br>X
+<br> ~Em Desenvolvimento~
 </details>
 
 </details>
