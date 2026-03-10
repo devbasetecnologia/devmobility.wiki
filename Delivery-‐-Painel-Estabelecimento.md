@@ -368,37 +368,57 @@ A verificação é feita com base em todas as solicitações já criadas e a qua
 
 </details>
 
-
-
 <details>
 <summary>🔻14- Pedidos X Status:</summary>
-<br>X
+<br> Ao expandir este campo será apresentado um gráfico em circulo mostrando a Quantidade de Pedidos em comparação ao Status do Pedido.
+
+<img src="https://github.com/user-attachments/assets/cbe1bf86-2ea1-4563-ac00-01855330758e" width="500"/>
+
+Por exemplo: Neste gráfico é possível verificar 4 status diferentes, entre eles "Cancelado pela Plataforma", "Cancelado pelo Estabelecimento", "Pedido Concluído" e "Pedido em Preparação". Ao colocar o indicador do mouse em cima da opção irá apresentar a quantidade de pedidos neste status.
+
 </details>
 
 
 <details>
 <summary>🔻15 - Pedidos X Tipo Pagto:</summary>
-<br>X
+<br> Ao expandir este campo será apresentado um gráfico em circulo mostrando a Quantidade de Pedidos em comparação ao Tipo de Pagamento utilizado.
+
+<img src="https://github.com/user-attachments/assets/52c3a2de-7557-4705-bc85-45ede912d74b" width="500"/>
+
+Por exemplo: Caso tenha Pedidos utilizando Dinheiro, outro com Cartão de Credito, irão ser apresentados neste gráfico. Ao colocar o indicador do mouse em cima de uma das opções irá apresentar a quantidade de pedidos neste tipo de pagamento.
+
 </details>
 
 
 <details>
-<summary>🔻16 - Qtde Vencido X Categoria Produto:</summary>
-<br>X
+<summary>🔻16 - Qtde Vendido X Categoria Produto:</summary>
+<br> Ao expandir este campo será apresentado um gráfico em circulo mostrando a Quantidade de Produtos Vendidos em comparação com a Categoria do Produto.
+
+<img src="https://github.com/user-attachments/assets/0060097f-4cb7-4114-8d27-e315c63721ec" width="500"/>
+
+Por exemplo: Neste gráfico é possível verificar apenas uma categoria sendo ela CARNE, porém caso tivesse no estabelecimento uma categoria de FRANGO que ocorreu venda no período, iria ser listado. Ao colocar o indicador do mouse em cima da opção irá apresentar a quantidade de produtos vendidos nesta categoria, no caso 4.
 </details>
 
 
 
 <details>
 <summary>🔻17 - Valor Vendido X Categoria Produto:</summary>
-<br>X
+<br> Ao expandir este campo será apresentado um gráfico em circulo mostrando o Valor SOMADO dos Produtos em comparação com a Categoria do Produto.
+
+<img src="https://github.com/user-attachments/assets/d30dc84a-3546-4b7a-a861-a4516c39fc7a" width="500"/>
+
+Por exemplo: Neste gráfico é possível verificar apenas uma categoria sendo ela CARNE, porém caso tivesse no estabelecimento uma categoria de FRANGO que ocorreu venda no período, iria ser listado. Ao colocar o indicador do mouse em cima da opção irá apresentar o Valor SOMADO dos Produtos nesta categoria, no caso R$80,00 (R$20,00 por 4 produtos vendidos neste valor).
 </details>
 
 
 
 <details>
 <summary>🔻18 - Pedidos X Estabelecimentos:</summary>
-<br>X
+<br> Ao expandir este campo será apresentado um gráfico em circulo mostrando a Quantidade de Pedidos em de cada Estabelecimento.
+<br> - <i><b>ATENÇÃO:</b></i> Este campo somente irá apresentar em caso do acesso estar sendo de uma ADMINISTRADOR DA EMPRESA.
+
+----foto
+
 </details>
 
 
