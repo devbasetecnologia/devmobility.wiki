@@ -771,11 +771,44 @@ Ao marcar uma (ou mais) opções será possível o cliente verificar logo abaixo
 <br> Está aba é o local onde poderá vincular os complementos que o cliente poderá adicionar no pedido.
 - <b>OBS:<b> Estes complementos precisam estar previamente cadastrados no sistema.
 
-<img src="https://github.com/user-attachments/assets/7fe5bc97-16b7-447a-a38d-617fc44c4586" width="500"/>
+<img src="https://github.com/user-attachments/assets/7fe5bc97-16b7-447a-a38d-617fc44c4586"/>
 
 1 - **Possui Complemento:** Neste campo é possível definir se o produto irá possuir complemento (marcando com a informação em VERDE) ou se ele não terá complemento (marcando a informação em VERMELHO). Ao deixar ativo será apresentado as demais opções.
 
-2 - **Grupo de Complementos:** Para o cadastro de Complementos no produto é possível 
+2 - **Grupo de Complementos:** Para o cadastro de Complementos no produto é possível incluir direto um Grupo de Complementos já criados, assim adicionando todos os complementos de uma só vez. Após selecionar o grupo de complementos precisa marcar a opção "Vincular Complementos" (8).
+- Por exemplo: Caso crie um Grupo de Complementos para HAMBURGUER com "Alface", "Tomate" etc, assim ao adicionar o grupo de complementos irá incluir todos já ao produto.
+
+3 - **Cadastrar Novo Grupo de Complementos:** Caso não possua um grupo criado, ou queira criar novos, basta clicar nesta opção será direcionado para o menu de criação de um Grupo de Complementos. Segue link para mais explicações: ([Grupo de Complementos](https://github.com/devbasetecnologia/devmobility/wiki/Delivery-‐-Painel-Estabelecimento#grupo-de-complementos))
+
+4 - **Recarregar Grupos:** Caso realize o cadastro de um novo Grupo de Complementos e não tenha atualizado a pagina de Cardápio poderá clicar nesta opção assim atualizando as informações.
+
+5 - **Complementos:** Neste local é possível selecionar um Complemento especifico cadastrado no estabelecimento. Após selecionar o complemento precisa marcar a opção "Vincular Complementos" (8).
+
+6 - **Cadastrar Novo Complementos:** Caso não possua um Complemento criado, ou queira criar novos, basta clicar nesta opção será direcionado para o menu de criação de Complementos. Segue link para mais explicações: ([Complementos](https://github.com/devbasetecnologia/devmobility/wiki/Delivery-‐-Painel-Estabelecimento#complementos))
+
+7 - **Recarregar Complementos:** Caso realize o cadastro de um novo Complementos e não tenha atualizado a pagina de Cardápio poderá clicar nesta opção assim atualizando as informações.
+
+8 - **Vincular Complementos ao Produto:** Após selecionar um Grupo de Complementos ou apenas um Complemento, é necessário clicar nesta opção para assim vincular ao produto, podendo após isso definir o complemento como "Ativo" ou "Inativo".
+
+9 - **Mudar Ordem dos Complementos:** Após possuir os complementos vinculados ao produto é possível alterar a ordem que irá apresentar ao cliente no momento do pedido, podendo definir se deseja, por exemplo, que o Alface apresente na primeira opção etc.
+
+<img src="https://github.com/user-attachments/assets/f6844d0b-c078-4d10-bc30-86d54f30ef71"/>
+
+<img src="https://github.com/user-attachments/assets/abe902a7-073a-4b28-b758-d433c7d6c30d" />
+
+
+
+</details>
+
+<details>
+<summary>🔻4 - Disponibilidade:</summary>
+<br> Está aba é possível definir a disponibilidade do produto, se será um produto frequente ou um produto disponível apenas por um período.
+
+<img src="https://github.com/user-attachments/assets/1b97a109-3498-4804-8639-df546363780c" />
+
+1 - **ABC:**
+
+2 - **ABC:**
 
 3 - **ABC:**
 
@@ -791,11 +824,8 @@ Ao marcar uma (ou mais) opções será possível o cliente verificar logo abaixo
 
 9 - **ABC:**
 
-</details>
+10 - **ABC:**
 
-<details>
-<summary>🔻4 - Disponibilidade:</summary>
-<br> x
 </details>
 
 </details>
