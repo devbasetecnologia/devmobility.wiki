@@ -715,32 +715,82 @@ Após a criação das Categorias é possível dentro de cada categoria realizar 
 <summary>📌Gravar Produto:</summary>
 <br> Ao clicar em "Adicionar Item" será aberto uma nova tela apresentando algumas informações para o cadastro desse produto. Abaixo segue cada aba para configuração:
 
-<br><img src="https://github.com/user-attachments/assets/3163f29e-d7e8-4f3d-915d-1a0e33f6bfb4" width="800"/>
+<br><img src="https://github.com/user-attachments/assets/3163f29e-d7e8-4f3d-915d-1a0e33f6bfb4" width="700"/>
 
 <details>
 <summary>🔻1 - Produto:</summary>
-<br> <img src="https://github.com/user-attachments/assets/396ddb99-6525-47bb-bc9d-16ef62cee017" />
+<br><img src="https://github.com/user-attachments/assets/396ddb99-6525-47bb-bc9d-16ef62cee017" /><br>
 
-1 - **ABC:**
-1 - **ABC:**
-1 - **ABC:**
-1 - **ABC:**
-1 - **ABC:**
-1 - **ABC:**
-1 - **ABC:**
-1 - **ABC:**
-1 - **ABC:**
+1 - **Categoria:** Neste campo é apresentado a categoria que o produto será adicionado.
 
+2 - **Foto:** Neste local é possível incluir a imagem do produto. Recomendado a inclusão de um arquivo no tamanho de 512kbytes (KB) ou 0,512megabyts (MB).
+
+3 - **Nome:** O nome do Produto.
+
+4 - **Descrição:** Neste campo é possível incluir as informações do produto, informando todos os ingredientes que possuem nele (por exemplo).
+
+5 - **Preço de Venda:** Preço que será cobrado por este produto. (Este é o valor que irá apresentar no aplicativo do cliente).
+
+6 - **Valor do Custo:** Valor que custa este produto para o estabelecimento (apenas informativo e para administração do estabelecimento).
+
+7 - **Percentual Desconto:** Este campo é o valor de desconto que será aplicado para este produto, caso esteja com alguma promoção no momento. Ao incluir neste campo por exemplo 10,00 seria equivalente a 10%, ou seja, um produto que está configurado com "Preço de Venda = R$20,00" e tenha sido incluído um "Percentual Desconto = 10,00 (%)" o valor que será cobrado do cliente será de R$18,00 apresentando para ele que o item está com desconto.
+
+<img src="https://github.com/user-attachments/assets/258d45d2-56ae-46cd-ae17-0f5e03f0e2a5" width="500"/>
+
+8 - **Peso (g):** Este local é possível o estabelecimento incluir quantos gramas possui o item, apenas informativo (este campo não mostra no aplicativo do cliente)
+
+9 - **Ativo:** Ao marcar o produto estará ativo, sendo listado no aplicativo do cliente. Ao desmarcar o produto estará inativo, não sendo mais listado no aplicativo do cliente.
+
+10 - **Exibe Obs:** Ao deixar está opção marcada irá permitir que o CLIENTE possa incluir uma observação ao selecionar este produto, como por exemplo informar que deseja que tire algum ingrediente especifico. 
+
+<img src="https://github.com/user-attachments/assets/5ff79914-13f0-4549-bad5-f39d9da3e622" width="500"/>
+
+11 - **Sugerir no Carrinho:** Ao marcar este campo o produto poderá ser apresentado como sugestão para ser adicionado junto a OUTRO produto na etapa de "Carrinho" do cliente.
+
+<img src="https://github.com/user-attachments/assets/46b13831-f2b3-48ed-b965-76a3eba275f7" width="500"/>
+
+
+12 - **Qual tamanho da fome desse item:** Neste campo é possível definir quantas pessoas este produto serve, podendo deixar sem informar ou também selecionar até 4 pessoas. Apresentando a informação junto aos detalhes do produto.
+<br>
 </details>
 
 <details>
 <summary>🔻2 - Classificação:</summary>
-<br> x
+<br> Nesta aba é possível incluir a classificação do produto para auxiliar o cliente no momento do pedido. As classificações já são pré-definidas, não sendo possível criar novas. Caso não marque nenhuma opção, não será apresentado no aplicativo do cliente.
+
+<br><img src="https://github.com/user-attachments/assets/a54f6338-ae17-4ff3-8af7-38a2122727b2" width="700"/>
+
+Ao marcar uma (ou mais) opções será possível o cliente verificar logo abaixo do nome do produto
+<img src="https://github.com/user-attachments/assets/ccfe4ab9-0395-42a4-8dc0-d0de4b14a43f" width="500"/>
+
+
 </details>
 
 <details>
 <summary>🔻3 - Complemento:</summary>
-<br> x
+<br> Está aba é o local onde poderá vincular os complementos que o cliente poderá adicionar no pedido.
+- <b>OBS:<b> Estes complementos precisam estar previamente cadastrados no sistema.
+
+<img src="https://github.com/user-attachments/assets/7fe5bc97-16b7-447a-a38d-617fc44c4586" width="500"/>
+
+1 - **Possui Complemento:** Neste campo é possível definir se o produto irá possuir complemento (marcando com a informação em VERDE) ou se ele não terá complemento (marcando a informação em VERMELHO). Ao deixar ativo será apresentado as demais opções.
+
+2 - **Grupo de Complementos:** Para o cadastro de Complementos no produto é possível 
+
+3 - **ABC:**
+
+4 - **ABC:**
+
+5 - **ABC:**
+
+6 - **ABC:**
+
+7 - **ABC:**
+
+8 - **ABC:**
+
+9 - **ABC:**
+
 </details>
 
 <details>
