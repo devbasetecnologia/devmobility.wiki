@@ -526,18 +526,19 @@ Ao selecionar qualquer uma das opções será apresentado as informações confo
 <summary>📌Clique aqui para mais informações.</summary>
 <br> Neste menu é possível realizar o cadastro de um NOVO ESTABELECIMENTO ou também verificar e editar todos os ESTABELECIMENTOS que possuem configurados na EMPRESA.
 
-~Incluir aqui a parte da wiki "estabelecimento"
+~Em Desenvolvimento
 </details>
 
 </details><br>
 
+***Acesso como:***
 <details>
 <summary>📌 Administrador Estabelecimento</summary>
 <br>
 
 <img  src="https://github.com/user-attachments/assets/42e78b07-0aec-46a9-860b-717318ecabe4" />
 
-~Incluir aqui a parte da wiki "estabelecimento"
+~Em Desenvolvimento
 
 </details><br>
 
@@ -667,7 +668,7 @@ Ao acessar o menu pela primeira vez será apresentado um menu "vazio" somente co
 <img src="https://github.com/user-attachments/assets/3793a80e-931d-4efc-b10d-fdbfcfbfe105"  width="800"/>
 
 <details>
-<summary>📌Gravar Categoria dos Produtos</summary>
+<summary>📌Gravar Categoria dos Produtos:</summary>
 <br>
 
 <details>
@@ -705,11 +706,20 @@ A distribuição e visualização das categorias no aplicativo do cliente irá s
 </details>
 
 </details>
+<br>
+Após a criação das Categorias é possível dentro de cada categoria realizar a criação (ou não) dos PRODUTOS. Basta expandir a Categoria através da Seta em "Azul" e clicar em "Adicionar Item".
 
-Após a criação das Categorias é possível dentro de cada categoria realizar a criação dos PRODUTOS.
+<img src="https://github.com/user-attachments/assets/ac141f9a-5095-44dd-a38f-cbe247fa8012"/>
 
 <details>
-<summary>🔻Exemplo de configuração 1:</summary>
+<summary>📌Gravar Produto:</summary>
+<br>
+</details>
+
+
+<br>
+<details>
+<summary>📌Exemplo de configuração 1:</summary>
 <br>
 <img src="https://github.com/user-attachments/assets/14044498-ed96-47b7-9b35-15a3c8a994a9" width="500" />
 
