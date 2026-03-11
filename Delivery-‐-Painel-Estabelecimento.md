@@ -713,7 +713,41 @@ Após a criação das Categorias é possível dentro de cada categoria realizar 
 
 <details>
 <summary>📌Gravar Produto:</summary>
-<br>
+<br> Ao clicar em "Adicionar Item" será aberto uma nova tela apresentando algumas informações para o cadastro desse produto. Abaixo segue cada aba para configuração:
+
+<br><img src="https://github.com/user-attachments/assets/3163f29e-d7e8-4f3d-915d-1a0e33f6bfb4" width="800"/>
+
+<details>
+<summary>🔻1 - Produto:</summary>
+<br> <img src="https://github.com/user-attachments/assets/396ddb99-6525-47bb-bc9d-16ef62cee017" />
+
+1 - **ABC:**
+1 - **ABC:**
+1 - **ABC:**
+1 - **ABC:**
+1 - **ABC:**
+1 - **ABC:**
+1 - **ABC:**
+1 - **ABC:**
+1 - **ABC:**
+
+</details>
+
+<details>
+<summary>🔻2 - Classificação:</summary>
+<br> x
+</details>
+
+<details>
+<summary>🔻3 - Complemento:</summary>
+<br> x
+</details>
+
+<details>
+<summary>🔻4 - Disponibilidade:</summary>
+<br> x
+</details>
+
 </details>
 
 
