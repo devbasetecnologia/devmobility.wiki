@@ -804,27 +804,27 @@ Ao marcar uma (ou mais) opções será possível o cliente verificar logo abaixo
 <summary>🔻4 - Disponibilidade:</summary>
 <br> Está aba é possível definir a disponibilidade do produto, se será um produto frequente ou um produto disponível apenas por um período.
 
-<img src="https://github.com/user-attachments/assets/1b97a109-3498-4804-8639-df546363780c" />
+<img src="https://github.com/user-attachments/assets/e1810d1b-4718-41c5-bca2-f44cd047b557" />
 
-1 - **ABC:**
+1 - **Produto Sempre Disponível?:** Ao selecionar está opção o produto sempre será listado no aplicativo do cliente. Ao deixar desmarcado precisará definir o Mês, dia da Semana e horário de disponibilidade do produto.
 
-2 - **ABC:**
+2 - **Mês:** Neste campo é definido o mês que será configurado a disponibilidade do produto.
 
-3 - **ABC:**
+3 - **Dia da Semana:** Neste campo é definido o dia da Semana (Domingo, Segunda, Terça, Quarta, Quinta, Sexta e Sábado) que será configurado a disponibilidade do produto. Caso queira todos os dias da semana precisa configurar separadamente todos os dias e horários.
 
-4 - **ABC:**
+4 - **Horário Início AM:** Neste local você pode informar o horário de inicio da parte da MANHÃ que deseja que o produto esteja disponível. Caso configurado neste campo 02:00 e o cliente acesse as 2hrs da Manhã esse produto estará disponível.
 
-5 - **ABC:**
+5 - **Horário Fim AM:** Neste local você pode informar o horário de fim da parte da MANHÃ que deseja que o produto esteja disponível. Caso configurado neste campo 11:00 e o cliente acesse depois 11hrs da Manhã esse produto não estará mais disponível.
 
-6 - **ABC:**
+6 - **Horário Início PM:** Neste local você pode informar o horário de inicio da parte da TARDE/NOITE que deseja que o produto esteja disponível. Caso configurado neste campo 13:00 e o cliente acesse as 13hrs da TARDE/NOITE esse produto estará disponível.
 
-7 - **ABC:**
+7 - **Horário Fim PM:** Neste local você pode informar o horário de fim da parte da TARDE/NOITE que deseja que o produto esteja disponível. Caso configurado neste campo 18:00 e o cliente acesse depois 18hrs da TARDE/NOITE esse produto não estará mais disponível.
 
-8 - **ABC:**
+8 - **Ativo:** Define se está configuração de Disponibilidade será aplicada ou não.
 
-9 - **ABC:**
+9 - **Editar:** Ao clicar é possível editar a Disponibilidade já configurada.
 
-10 - **ABC:**
+10 - **Excluir:** Ao clicar é possível excluir a Disponibilidade já configurada.
 
 </details>
 
@@ -867,13 +867,13 @@ Em seguida foi criado os PRODUTOS, sendo eles destinados dentro de sua respectiv
 <img src="https://github.com/user-attachments/assets/28d04545-49d4-4bed-9398-791d9e9dea55" width="700"/>
 </details>
 
-
-
-
-
-
 </details>
 
+<br>
+<details>
+<summary>📌Exemplo de configuração 2:</summary>
+<br>
+</details>
 
 
 
