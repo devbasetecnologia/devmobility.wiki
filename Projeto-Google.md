@@ -106,4 +106,7 @@ Figure 9 – Etapa 2 Inserir os dados do cartão
 
 Pronto, após finalizar o cadastro do cartão de crédito basta avisar nossa equipe para dar andamento na customização da sua plataforma!  
 
-. 
+.   
+## Link referente aos Custos por utilização do "GOOGLE MAPS"
+
+https://mapsplatform.google.com/intl/pt-BR_br/pricing/#pay-as-you-go
