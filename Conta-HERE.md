@@ -76,7 +76,11 @@ Após confirmar
 
 
 
-![image](https://user-images.githubusercontent.com/73498763/157960689-4e1b4f23-b8ed-4e9c-b0e3-0c99b1555cfe.png)
+![image](https://user-images.githubusercontent.com/73498763/157960689-4e1b4f23-b8ed-4e9c-b0e3-0c99b1555cfe.png)  
+
+## Link referente aos Custos por utilização do HERE  
+
+https://www.here.com/get-started/pricing
 
 
 
