@@ -14,7 +14,7 @@
   * [**Meu Cadastro**](#meu-cadastro)
   * [**Área Estabelecimento**](#área-estabelecimento)
   * [**Cardápio**](#cardápio)
-  * [**Categoria Produtos**](#categoria-cadastro)
+  * [**Categoria Produtos**](#categoria-produtos)
   * [**Grupo de Complementos**](#grupo-de-complementos)
   * [**Complementos**](#complementos)
   * [**Produtos**](#produtos)
@@ -910,6 +910,58 @@ Essas sendo as categorias de destaque que irão apresentar com um texto maior e 
 
 
 ## Categoria Produtos
+
+No menu "Cadastros > Categoria Produtos" é o local onde poderá realizar a criação das categorias dos produtos que ficarão disponíveis em seu Estabelecimento. Este menu diferente do menu 'Cadastros > Cardápios' será possível somente criar as categorias, sem nenhuma outra configuração adicional, ou seja, somente "Categoria Pai", "Categoria Filho" e "SubCategoria".
+
+<img src="https://github.com/user-attachments/assets/a4ca2f37-0c5b-4442-b8b2-17fcb355872f" />
+
+Ao acessar o menu será possível realizar a gravação da categoria, edição ou exclusão de categorias já criadas.
+
+<img src="https://github.com/user-attachments/assets/2d15eba5-7818-4311-8351-d871353a8572" width="900"/>
+
+<img src="https://github.com/user-attachments/assets/fbf96049-dd98-4bc4-b32a-73b3e0bdc752" width="900"/>
+
+<details>
+<summary>📌Gravar Categoria dos Produtos:</summary>
+<br> 
+
+1 - **Descrição:** Campo destinado para o nome da Categoria.
+
+2 - **Observação:** Local para que o administrador possa colocar algumas informações sobre a categoria.
+
+3 - **Categoria Produto Pai:** Caso está nova categoria seja a PRINCIPAL (PAI) não precisa definir nenhuma informação neste campo. Caso queira vincular a nova categoria dentro de OUTRA, sendo essa nova a categoria SECUNDARIA (FILHO) é possível vincular ela dentro de uma categoria PAI.
+OBS: No sistema é possível criar diversas categorias em até 3 níveis diferentes. Sendo: 
+🔻Exemplo:
+- "Categoria PAI" -> "Categoria FILHO" -> "SubCategoria"
+- Categoria PAI = Hamburguer. 
+- Categoria FILHO = Carne e Frango. Precisa definir neste campo a Categoria PAI (Hamburguer).
+- SubCategoria = Carne Vegana, Carne Bovina e Carne Suína.
+
+A distribuição e visualização das categorias no aplicativo do cliente irá seguir conforme print de exemplo abaixo:
+-> CATEGORIA PAI = "HAMBURGUER" (em azul escuro).
+-> CATEGORIA FILHO = "CARNE" (em azul claro).
+-> SUBCATEGORIA = "CARNE VEGANA", "CARNE BOVINA" e "CARNE SUÍNA". (em verde).
+
+<img src="https://github.com/user-attachments/assets/34e044c7-96cc-4370-92c9-23ca3d1f1992" width="400"/>
+
+4 - **Ativo:** Define se a Categoria estará ativa ou não. Caso seja uma Categoria PAI e deixe DESMARCADO está opção, tanto a Categoria Filho quanto a SubCategoria deixarão de ser listadas para o cliente.
+
+5 - **Foto:** Ao incluir uma Foto neste campo da CATEGORIA PAI irá apresentar a imagem no aplicativo para que o cliente possa selecionar e se direcionar a categoria em questão.
+
+- ***OBS***: Somente irá apresentar as imagens caso possua uma quantidade de Categorias PAI com foto maior que Categorias PAI sem foto. Exemplo: 3 categorias configuradas, sendo apenas 1 com foto, não irá listar as imagens no aplicativo. Caso possua 2 com imagem, dessa forma irá apresentar no aplicativo do cliente.
+
+<img src="https://github.com/user-attachments/assets/9b08361b-48ef-4b1a-9eba-3f3ccbfdf37e" width="400"/>
+
+6 - **Lista de Categorias dos Produtos:** Neste local é possível verificar a lista de todas as categorias já criadas e também se possui o vinculo com outra categoria.
+
+7 - **Mudar Ordem das Categorias:** Este campo é possível alterar a ordem que irá apresentar as categorias aos clientes.
+
+8 - **Editar:** Ao clicar neste botão poderá editar uma categoria já criada no sistema.
+
+9 - **Excluir:** Ao clicar neste botão poderá Excluir uma categoria, caso não seja identificado vínculos com outras tabelas.
+
+</details>
+
 ## Grupo de Complementos
 ## Complementos
 ## Produtos
