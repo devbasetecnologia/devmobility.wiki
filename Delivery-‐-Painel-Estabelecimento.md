@@ -872,7 +872,39 @@ Em seguida foi criado os PRODUTOS, sendo eles destinados dentro de sua respectiv
 <br>
 <details>
 <summary>📌Exemplo de configuração 2:</summary>
+<br> 
+<img src="https://github.com/user-attachments/assets/2c5bef0c-63bf-4605-ac31-5d17abe0da69" width="700"/>
+
+Neste exemplo foi criado um estabelecimento de PIZZA, com uma estrutura de categorias e produtos semelhante ao "mapa mental" acima, nele foi criado 1 Categoria principal (Categorias Pai) com 3 produtos:
+
+- *** PIZZA GRANDE => "Pizza Inteira", "Pizza 2 Sabores" e "Pizza 3 Sabores"***.
+
+Essas sendo as categorias de destaque que irão apresentar com um texto maior e mais chamativo, porém foi configurado o valor de cada categoria como R$0,00 pois o valor delas será calculado dentro dos COMPLEMENTOS configurados, assim sendo criado 3 Grupos de Complementos diferentes, com cada uma possuindo 3 complementos de mesmo nome.
+
+- *** Grupo de Complementos = "Pizza Inteira", "Pizza 2 Sabores" e "Pizza 3 Sabores***.
+- *** Complemento = "Mussarela", "Frango com Catupiry" e "Calabresa"***.
+
+<details>
+<summary>🔻Exemplo da configuração dentro do PAINEL ESTABELECIMENTO:</summary>
 <br>
+<img src="https://github.com/user-attachments/assets/67f4f234-8f5d-4da6-ab3a-f5ec23a143ec" width="1000"/>
+<img src="https://github.com/user-attachments/assets/2cf44998-ddf3-4957-ad2c-5e8caa8b3975" width="1000"/>
+<img src="https://github.com/user-attachments/assets/442b0da9-4039-44c7-9f13-830af0c0543b" width="1000"/>
+
+
+</details>
+
+<details>
+<summary>🔻Exemplo de apresentação no APLICATIVO:</summary>
+<br>
+<img src="https://github.com/user-attachments/assets/3824b28a-79b4-4330-af73-416e2d2db1a6" width="500"/>
+<img src="https://github.com/user-attachments/assets/90755fcd-ee6e-452a-9b62-31b7ee727b19" width="500"/>
+<img src="https://github.com/user-attachments/assets/a24cd168-75cd-45f1-ad0b-5479a7ab2e6c" width="500"/>
+<img src="https://github.com/user-attachments/assets/f54c3597-3759-4b28-9e09-e66824405af9" width="500"/>
+
+
+</details>
+
 </details>
 
 
