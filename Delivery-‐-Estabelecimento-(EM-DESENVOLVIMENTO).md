@@ -44,5 +44,114 @@
 
 21- **Gravar**: Após informar os campos necessários, clique em "Gravar", para salvar as informações e assim iniciar o cadastro completo do Estabelecimento.
 
+**Escrever aqui sobre as telas abertas após salvar a tela inicial**
+
+## Conta Bancária
+
+<img width="814" height="399" alt="image" src="https://github.com/user-attachments/assets/cbbe751c-9974-4deb-82ef-3ecbdb3b5c65" />
+
+1- **ID do Recebedor**: No caso de utilização do gateway de pagamento PAGARME por parte do estabelecimento, aqui iremos inserir o ID do Recebedor do estabelecimento ao realizar sua configuração.
+
+2- **Renda Média Mensal**: Aqui você pode inserir a Renda média mensal do estabelecimento caso queira ter essa informação para controle interno.
+
+3- **Status**: No caso de utilização do gateway de pagamento PAGARME por parte do estabelecimento, aqui teremos o status do recebedor (Aprovado ou não).
+
+4- **ID**: Número identificador, gerado automaticamente pelo sistema.
+
+5- **Data/Hora Cadastro**: Data e hora do cadastro, gerado automaticamente pelo sistema.
+
+6- **Nome Favorecido**: Informe aqui o nome do favorecido da conta vinculada ao estabelecimento.
+
+7- **CPF/CNPJ**: Informe o documento referente a conta bancária que está sendo cadastrada.
+
+8- **Banco**: Informe o banco da conta vinculada estabelecimento (Caso o banco não esteja na lista, é possível cadastrar o banco no menu Financeiro > Banco).
+
+9- **Agência**: Informe a agência da conta vinculada estabelecimento.
+
+10- **Núm. Conta**: Informe o número da conta vinculada estabelecimento.
+
+11- **Dígito**: Informe o dígito da conta vinculada estabelecimento
+
+12- **Tipo de Conta Bancária**: Informe o tipo da conta vinculada estabelecimento.
+
+13- **Gravar**: Após informar os campos necessários, clique em "Gravar"
+
+**OBS 1: Caso não utilize o gateway de pagamento PAGARME, você pode inserir os dados da conta do estabelecimento para controle interno.**
+
+**OBS 2: Caso o estabelecimento utilize o gateway de pagamento PAGARME, nossa equipe irá preencher os dados acima com os dados localizados no cadastro do estabelecimento na PAGARME.**
+
+## Sócio Diretor
+
+<img width="823" height="264" alt="image" src="https://github.com/user-attachments/assets/d8969a8b-e7f2-4116-aea1-e07dee0a0c11" />
+
+1- **ID**: Número identificador, gerado automaticamente pelo sistema.
+
+2- **Data/Hora Cadastro**: Data e hora do cadastro, gerado automaticamente pelo sistema.
+
+3- **Nome**: Informe aqui o nome do responsável pelo estabelecimento.
+
+4- **CPF**: Informe o CPF do responsável pelo estabelecimento.
+
+5- **E-mail**: Digite o e-mail do responsável pelo estabelecimento.
+
+6- **Data de Nascimento**: Informe a data de nascimento do responsável pelo estabelecimento.
+
+7- **Telefone**: Informe o Telefone do responsável pelo estabelecimento.
+
+8- **Gravar**: Após informar os campos necessários, clique em "Gravar".
+
+## Administradores
+
+Imagem aqui
+
+1- **ID**: Número identificador, gerado automaticamente pelo sistema.
+
+2- **Data/Hora Cadastro**: Data e hora do cadastro, gerado automaticamente pelo sistema.
+
+3- **Nome**: Informe aqui o Nome do administrador que está sendo cadastrado.
+
+4- **Documento**: Informe o CPF/CNPJ do administrador que está sendo cadastrado.
+
+5- **E-mail**: Digite o e-mail do administrador que está sendo cadastrado. (Este e-mail será o login do administrador no painel do estabelecimento).
+
+6- **Status**: Informe aqui o Status do administrador, Ativo ou Inativo.
+
+7- **Senha**: Informe aqui a senha do administrador que está sendo cadastrado(Ao criar o cadastro, o administrador recebe um e-mail para criação da senha).
+
+8- **Operador**: Informe aqui se esse administrador terá acesso "Master" ou acesso somente de "Operador" no painel estabelecimento. O perfil de Operador é somente para visualização e funções básicas do painel estabelecimento. Já caso não marque essa opção, o admionistrador terá acesso para visualizar e alterar diversas informações no painel estabelecimento.
+
+9- **Gravar**: Após informar os campos necessários, clique em "Gravar"
+
+## Tipo Pagamento
+
+Nesse menu você deve selecionar quais são os tipos de pagamento aceitos pelo **estabelecimento**.
+
+Insira imagem aqui
 
 
+## Categorias
+
+Nesse menu você deve selecionar em qual ou quais categorias o estabelecimento se enquadra (Pizzaria, hamburgueria, farmácia, etc).
+
+Insira imagem aqui
+
+**OBS: Caso não localize o tipo de estabelecimento desejado, pode realizar o cadastro no menu Cadastros > Delivery > Tipos estabelecimento.**
+
+## Agenda
+
+<img width="631" height="571" alt="image" src="https://github.com/user-attachments/assets/f9c8f719-f580-437b-a7d7-f3f944f8172d" />
+
+1- **ID**: Número identificador, gerado automaticamente pelo sistema.
+
+2- **Dia da Semana**: Neste campo é selecionado o dia da semana, como "Domingo", "Segunda", "Terça", "Quarta", "Quinta", "Sexta" ou "Sábado" no qual será definido horário de funcionamento (ou se irá funcionar nesse dia)
+3- **Nome**: Informe aqui o Nome do administrador que está sendo cadastrado.
+
+4- **Hora Início**: Neste campo você define se o dia da semana será ativo ou não. Deixando o campo ativo em branco, você define que o estabelecimento não abre neste dia da semana.
+
+5- **Hora Fim**: Digite o e-mail do administrador que está sendo cadastrado. (Este e-mail será o login do administrador no painel do estabelecimento).
+
+6 - **Gravar**: Após informar os campos necessários, clique em "Gravar".
+
+## Endereço  
+
+Neste menu você deve inserir o endereço do estabelecimento. Ao realizar a busca pelo campo "Pesquisar Endereço" o sistema irá preencher automáticamente os campos assim que selecionar o endereço. Caso o sistema não encontre o endereço e/ou estejam faltando informações, você pode alterar manualmente os campos.(Exceto o ID e o Data/Hora Cadastro que são gerados automaticamente).
