@@ -459,18 +459,17 @@ O menu Lateral "CADASTROS" é o local onde o administrador poderá verificar as 
 
 ## Meu Cadastro
 
-Neste menu é possível visualizar as informações referente ao cadastro do administrador, porém sendo apresentado informações diferentes para cada tipo de acesso (Administrador da EMPRESA / Administrador do ESTABELECIMENTO)
-
-***Acesso como:***
-<details>
-<summary>📌 Administrador Empresa</summary>
-<br>No administrador EMPRESA possui informações e ícones DIFERENTES do administrador de ESTABELECIMENTO, pois no acesso da EMPRESA é possível visualizar as informações SEPARADAS, sendo um menu destinado aos Administrador da EMPRESA e o outro para os Estabelecimentos.
+Neste menu é possível visualizar as informações referente ao cadastro do administrador, porém sendo apresentado informações diferentes para cada tipo de acesso:
 
 <br><img src="https://github.com/user-attachments/assets/34d03383-937c-4d96-a66d-e59c56580b90" />
+- ***Administrador da EMPRESA:*** No campo "Meu Cadastro" é apresentado as informações da EMPRESA. No campo "Estabelecimentos" é possível criar novos estabelecimentos ou editar os estabelecimentos criados nessa Empresa.
 
-<br>1- ***Meu Cadastro***
+- ***Administrador do ESTABELECIMENTO:*** No campo "Meu Cadastro" é apresento as informações do próprio ESTABELECIMENTO.
+
 <details>
-<summary>📌Clique aqui para mais informações.</summary>
+<summary>📌 Meu Cadastro 'Empresa'</summary>
+<br>No administrador EMPRESA possui informações e ícones DIFERENTES do administrador de ESTABELECIMENTO, pois no acesso da EMPRESA é possível visualizar as informações SEPARADAS, sendo um menu destinado aos Administrador da EMPRESA e o outro para os Estabelecimentos.
+
 <br>Com o acesso de Administrador EMPRESA é possível visualizar as informações detalhadas sobre o SEU administrador da Empresa que está acessando, realizar alterações caso desejar e também criar novos administrador.
 
 <details>
@@ -517,26 +516,132 @@ Ao selecionar qualquer uma das opções será apresentado as informações confo
 
 6- **Operador:** Ao marcar ou estar com a flag marcada o administrador em questão o usuário terá acesso limitado as informações do Painel Estabelecimento, não tendo a visualização de diversos menus do sistema.
 
-</details>
-
-</details>
-
-<br>2- ***Estabelecimento***
-<details>
-<summary>📌Clique aqui para mais informações.</summary>
-<br> Neste menu é possível realizar o cadastro de um NOVO ESTABELECIMENTO ou também verificar e editar todos os ESTABELECIMENTOS que possuem configurados na EMPRESA.
-
-~Em Desenvolvimento
-</details>
-
 </details><br>
 
-***Acesso como:***
+</details>
+
 <details>
-<summary>📌 Administrador Estabelecimento</summary>
+<summary>📌Estabelecimento</summary>
 <br>
 
-<img  src="https://github.com/user-attachments/assets/42e78b07-0aec-46a9-860b-717318ecabe4" />
+Ao acessar o menu Cadastros > Estabelecimento, o administrador da EMPRESA terá acesso a cadastrar os estabelecimentos desejados ou ter acesso a lista de estabelecimentos já cadastrados, para editar as informações desejadas. Caso seja um administrador de Estabelecimento somente poderá editar as informações do seu próprio estabelecimento.
+
+<details>
+<summary>🔻Gravar Estabelecimento:</summary>
+
+Para que o estabelecimento seja devidamente cadastrado o primeiro passo é preencher as informações dos campos abaixo conforme indicado na imagem/índice. 
+  
+<img src="https://github.com/user-attachments/assets/d512bad4-56f1-42fe-8491-b618b3d178b3" width="800"/>
+
+1 - **Nome**: Informe aqui o Nome do estabelecimento que está sendo cadastrada.
+
+2 - **Documento**: Informe o CNPJ referente ao estabelecimento que está sendo cadastrado.
+
+3 - **E-mail**: Digite o e-mail do estabelecimento ou contato responsável por ele. O e-mail incluído neste campo será criado o primeiro administrador para o painel do estabelecimento.
+
+4 - **Telefone**: Informe o Telefone referente ao estabelecimento.
+
+5 - **Valor Mínimo Pedido**: Nesse campo é informado o valor mínimo para que o cliente possa realizar o pedido no estabelecimento.
+
+6 - **Tempo Mínimo Pedido**:  Nesse campo é informado o tempo mínimo para que um pedido desse estabelecimento fique pronto para entrega.
+
+7 - **Tempo Máximo Pedido**: Nesse campo é informado o tempo máximo para que um pedido desse estabelecimento fique pronto para entrega.
+
+8 - **Tipo Estabelecimento**: Nesse campo é informado o tipo do estabelecimento, restaurante ou mercado.
+
+9 - **Valor Limite Negativo Repasse**: Nesse campo será informado o valor limite que o estabelecimento pode ter em sua posse. Após ultrapassar o limite, o estabelecimento não conseguirá receber pedidos nos tipos de pagamento em posse do estabelecimento(dinheiro, pix para o estabelecimento etc).
+
+10 - **Status**: Apresenta o status do estabelecimento.
+
+11 - **Permite Retirar Pedido Balcão**: Nessa flag definimos se o estabelecimento aceita retirada ou somente entrega.
+
+12 - **Validar/Habilitar**: (Campo exclusivo para ADM EMPRESA) Ao marcar informa que este estabelecimento está habilitado para receber pedidos.
+
+13 - **Aberto?**: Nessa flag se o estabelecimento já está aberto. Caso desmarcado o mesmo está "fechado".
+
+14 - **Foto**: Aqui definimos o logotipo do estabelecimento no aplicativo.
+
+15 - **Banner**: Aqui definimos o banner do estabelecimento no aplicativo.
+
+16- **Utiliza Alerta para Novo Pedido?**: Nessa flag definimos se ao receber um novo pedido o painel estabelecimento irá emitir um aviso sonoro.
+
+</details>
+
+<details>
+<summary>🔻Conta Bancária:</summary>
+
+<img src="https://github.com/user-attachments/assets/c912194e-a36e-4e9e-93f7-2473a715e097" width="600"/>
+
+
+1 - **ID do Recebedor**: No caso de utilização do gateway de pagamento PAGARME por parte do estabelecimento, aqui iremos inserir o ID do Recebedor do estabelecimento ao realizar sua configuração.
+
+2 - **Renda Média Mensal**: Aqui você pode inserir a Renda média mensal do estabelecimento caso queira ter essa informação para controle interno.
+
+3 - **Status**: No caso de utilização do gateway de pagamento PAGARME por parte do estabelecimento, aqui teremos o status do recebedor (Aprovado ou não).
+
+4 - **Nome Favorecido**: Informe aqui o nome do favorecido da conta vinculada ao estabelecimento.
+
+5 - **CPF/CNPJ**: Informe o documento referente a conta bancária que está sendo cadastrada.
+
+6 - **Banco**: Informe o banco da conta vinculada estabelecimento (Caso o banco não esteja na lista, é possível cadastrar o banco no menu Financeiro > Banco).
+
+7 - **Agência**: Informe a agência da conta vinculada estabelecimento.
+
+8 - **Núm. Conta**: Informe o número da conta vinculada estabelecimento.
+
+9 - **Dígito**: Informe o dígito da conta vinculada estabelecimento
+
+10 - **Tipo de Conta Bancária**: Informe o tipo da conta vinculada estabelecimento.
+
+</details>
+
+<details>
+<summary>🔻Sócio Diretor:</summary>
+
+<img src="https://github.com/user-attachments/assets/aacbd44b-5482-4581-b3ef-7fd77d93495d" width="700"/>
+
+1 - **Nome**: Informe aqui o nome do responsável pelo estabelecimento.
+
+2 - **CPF**: Informe o CPF do responsável pelo estabelecimento.
+
+3 - **E-mail**: Digite o e-mail do responsável pelo estabelecimento.
+
+4 - **Data de Nascimento**: Informe a data de nascimento do responsável pelo estabelecimento.
+
+5 - **Telefone**: Informe o Telefone do responsável pelo estabelecimento.
+
+</details>
+
+<details>
+<summary>🔻Administradores:</summary>
+
+<img src="https://github.com/user-attachments/assets/44d420a4-7570-40b2-801b-284d2113aa38" width="700"/>
+
+1 - **Nome**: Informe aqui o Nome do administrador que está sendo cadastrado.
+
+2 - **Documento**: Informe o CPF/CNPJ do administrador que está sendo cadastrado.
+
+3 - **E-mail**: Digite o e-mail do administrador que está sendo cadastrado. (Este e-mail será o login do administrador no painel do estabelecimento).
+
+4 - **Status**: Informe aqui o Status do administrador, Ativo ou Inativo.
+
+5 - **Senha**: Informe aqui a senha do administrador que está sendo cadastrado(Ao criar o cadastro, o administrador recebe um e-mail para criação da senha).
+
+6 - **Operador**: Informe aqui se esse administrador terá acesso "Master" ou acesso somente de "Operador" no painel estabelecimento. 
+O perfil de Operador é somente para visualização e funções básicas do painel estabelecimento. Já caso não marque essa opção, o administrador terá acesso para visualizar e alterar diversas informações no painel estabelecimento.
+
+</details>
+
+<details>
+<summary>🔻Tipo de Pagamentos:</summary>
+
+<img src="https://github.com/user-attachments/assets/ec6d2357-4354-44fc-bca5-6cfbf5a11bbd" width="700"/>
+
+Nesse campo você deve selecionar quais são os tipos de pagamento aceitos pelo **estabelecimento**.
+
+Após selecionar os tipos de pagamento, clique no botão **Gravar** para salvar as alterações. Caso esteja marcado como "Cinza", significa que o tipo de pagamento não foi habilitado pelo administrador do sistema para que o estabelecimento possa selecionar.
+
+</details>
 
 ~Em Desenvolvimento
 
