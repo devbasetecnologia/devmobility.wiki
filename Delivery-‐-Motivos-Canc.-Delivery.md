@@ -9,18 +9,20 @@ No menu> Cadastros>Delivery>Motivos Canc. delivery é possível cadastrar os mot
 
 **1- ID:** Código identificador gerado automaticamente pelo sistema após cadastrado o motivo do cancelamento.
 
-**2- Entidade:** 
+
+**2- Entidade:** Selecione aqui, se o motivo de cancelamento será para o cliente, estabelecimento ou plataforma.
 
 
-**3- Descrição:**
+**3- Descrição:** Descrição do motivo de cancelamento.
 
 
-**4- Seguência:**
+**4- Seguência:** Defina a sequência que o motivo de cancelamanto será apresentado(em números). Trata-se da ordem que os motivos de cancelamento aparecem no momento que for cancelado um pedido.
 
 
-**5- Restaurante:**
+**5- Restaurante:** Com essa flag marcada define se o motivo de cancelamento se aplica a pedidos de Restaurantes.
 
-**6- Mercado:**
+
+**6- Mercado:** Com essa flag marcada define se o motivo de cancelamento se aplica a pedidos de Mercados.
 
 
 **7- Flag Ativo:** Caso esteja marcada o motivo de cancelamento está ativo, caso esteja desmacada a flag motivo de cancelamento estará inativo.
