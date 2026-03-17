@@ -157,7 +157,7 @@ Após selecionar as categorias, clique no botão **Gravar** para salvar as alter
 <img width="807" height="182" alt="image" src="https://github.com/user-attachments/assets/1b81eac8-57e7-4655-92ee-63fdfdd9cba5" />
 <img width="805" height="289" alt="image" src="https://github.com/user-attachments/assets/dd2a85f1-0fde-47d8-80e4-b18def36f277" />
 
-**OBS: Caso não localize o tipo de estabelecimento desejado, pode realizar o cadastro no menu Cadastros > Delivery > Tipos estabelecimento.**
+**OBS: Caso não localize o tipo de estabelecimento desejado, pode realizar o cadastro no menu "Cadastros > Delivery > Categorias Estabelecimento"**
 
 ## Agenda
 
@@ -166,7 +166,8 @@ Após selecionar as categorias, clique no botão **Gravar** para salvar as alter
 1- **ID**: Número identificador, gerado automaticamente pelo sistema.
 
 2- **Dia da Semana**: Neste campo é selecionado o dia da semana, como "Domingo", "Segunda", "Terça", "Quarta", "Quinta", "Sexta" ou "Sábado" no qual será definido horário de funcionamento (ou se irá funcionar nesse dia)
-3- **Nome**: Informe aqui o Nome do administrador que está sendo cadastrado.
+
+3- **Ativo**: Nessa flag você define se o estabelecimento estará ativo naquele dia da semana.
 
 4- **Hora Início**: Neste campo você define se o dia da semana será ativo ou não. Deixando o campo ativo em branco, você define que o estabelecimento não abre neste dia da semana.
 
