@@ -102,7 +102,7 @@
 
 ## Administradores
 
-Imagem aqui
+<img width="818" height="327" alt="image" src="https://github.com/user-attachments/assets/790d5163-f2c9-49ab-97f3-4e1c3a3b7eaf" />
 
 1- **ID**: Número identificador, gerado automaticamente pelo sistema.
 
@@ -118,7 +118,8 @@ Imagem aqui
 
 7- **Senha**: Informe aqui a senha do administrador que está sendo cadastrado(Ao criar o cadastro, o administrador recebe um e-mail para criação da senha).
 
-8- **Operador**: Informe aqui se esse administrador terá acesso "Master" ou acesso somente de "Operador" no painel estabelecimento. O perfil de Operador é somente para visualização e funções básicas do painel estabelecimento. Já caso não marque essa opção, o admionistrador terá acesso para visualizar e alterar diversas informações no painel estabelecimento.
+8- **Operador**: Informe aqui se esse administrador terá acesso "Master" ou acesso somente de "Operador" no painel estabelecimento. 
+O perfil de Operador é somente para visualização e funções básicas do painel estabelecimento. Já caso não marque essa opção, o administrador terá acesso para visualizar e alterar diversas informações no painel estabelecimento.
 
 9- **Gravar**: Após informar os campos necessários, clique em "Gravar"
 
@@ -126,20 +127,24 @@ Imagem aqui
 
 Nesse menu você deve selecionar quais são os tipos de pagamento aceitos pelo **estabelecimento**.
 
-Insira imagem aqui
+Após selecionar os tipos de pagamento, clique no botão **Gravar** para salvar as alterações.
 
+<img width="578" height="267" alt="image" src="https://github.com/user-attachments/assets/0fa215dc-1700-4e9a-a72c-83e4238d71d4" />
 
 ## Categorias
 
 Nesse menu você deve selecionar em qual ou quais categorias o estabelecimento se enquadra (Pizzaria, hamburgueria, farmácia, etc).
 
-Insira imagem aqui
+Após selecionar as categorias, clique no botão **Gravar** para salvar as alterações.
+
+<img width="807" height="182" alt="image" src="https://github.com/user-attachments/assets/1b81eac8-57e7-4655-92ee-63fdfdd9cba5" />
+<img width="805" height="289" alt="image" src="https://github.com/user-attachments/assets/dd2a85f1-0fde-47d8-80e4-b18def36f277" />
 
 **OBS: Caso não localize o tipo de estabelecimento desejado, pode realizar o cadastro no menu Cadastros > Delivery > Tipos estabelecimento.**
 
 ## Agenda
 
-<img width="631" height="571" alt="image" src="https://github.com/user-attachments/assets/f9c8f719-f580-437b-a7d7-f3f944f8172d" />
+<img width="631" height="571" alt="image" src="https://github.com/user-attachments/assets/c7871211-cd1b-4610-8a26-27072caeab41" />
 
 1- **ID**: Número identificador, gerado automaticamente pelo sistema.
 
@@ -155,3 +160,7 @@ Insira imagem aqui
 ## Endereço  
 
 Neste menu você deve inserir o endereço do estabelecimento. Ao realizar a busca pelo campo "Pesquisar Endereço" o sistema irá preencher automáticamente os campos assim que selecionar o endereço. Caso o sistema não encontre o endereço e/ou estejam faltando informações, você pode alterar manualmente os campos.(Exceto o ID e o Data/Hora Cadastro que são gerados automaticamente).
+
+Após selecionar as categorias, clique no botão **Gravar** para salvar as alterações.
+
+<img width="820" height="571" alt="image" src="https://github.com/user-attachments/assets/f2f96e85-5124-4bf5-b185-ce6f4f20aa42" />
