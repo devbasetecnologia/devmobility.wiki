@@ -167,7 +167,7 @@ Após selecionar as categorias, clique no botão **Gravar** para salvar as alter
 
 2- **Dia da Semana**: Neste campo é selecionado o dia da semana, como "Domingo", "Segunda", "Terça", "Quarta", "Quinta", "Sexta" ou "Sábado" no qual será definido horário de funcionamento (ou se irá funcionar nesse dia)
 
-3- **Ativo**: Nessa flag você define se o estabelecimento estará ativo naquele dia da semana.
+3- **Ativo**: Nessa flag você define se o estabelecimento estará ativo naquele dia da semana. Esse campo é apenas informativo para o cliente, o que será considerado se o estabelecimento está Ativo ou não é se no PAINEL ESTABELECIMENTO estiver ABERTO ou FECHADO.
 
 4- **Hora Início**: Neste campo você define se o dia da semana será ativo ou não. Deixando o campo ativo em branco, você define que o estabelecimento não abre neste dia da semana.
 
