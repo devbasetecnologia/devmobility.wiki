@@ -1,4 +1,8 @@
-## Cadastro de Estabelecimento Delivery  
+## Cadastro e aprovação do Estabelecimento Delivery  
+
+Ao acessar o menu Cadastros > Delivery > Estabelecimento, você terá acesso a cadastrar os estabelecimentos que utilizarão a plataforma de delivery através do seu aplicativo. 
+
+Para que o estabelecimento seja devidamente cadastrado o primeiro passo é preencher as informações dos campos abaixo conforme indicado na imagem/índice. 
   
 <img alt="chrome_0nHcke7s50" src="https://github.com/user-attachments/assets/e2329363-195e-4973-8a2c-81f231b57c3f" />
 
@@ -44,7 +48,20 @@
 
 21- **Gravar**: Após informar os campos necessários, clique em "Gravar", para salvar as informações e assim iniciar o cadastro completo do Estabelecimento.
 
-**Escrever aqui sobre as telas abertas após salvar a tela inicial**
+# *Aprovação do estabelecimento*
+
+Após preencher as informações acima de forma correta, duas coisas acontecem:
+
+**1-** No topo da tela irá aparecer uma mensagem referente a aprovação do estabelecimento assim como na imagem abaixo:
+
+<img width="1121" height="190" alt="image" src="https://github.com/user-attachments/assets/c3c442c3-2dd4-4a2c-b4d3-11170290ef29" />
+
+
+**2-** O painel irá liberar os novos campos para serem preenchidos. Esses campos possuem mais detalhes referentes ao estabelecimento, como endereço, horários, administradores etc.
+
+* **Somente após o preenchimento correto de todas as informações listadas abaixo será possível realizar a aprovação do estabelecimento. Após a aprovação será possível editar as informações no painel estabelecimento e fazer com que o estabelecimento seja visível no aplicativo.**
+
+### **Abaixo estão os novos campos que serão liberados e a forma correta de realizar o seu preenchimento:**
 
 ## Conta Bancária
 
