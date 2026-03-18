@@ -1147,6 +1147,44 @@ Neste menu é possível realizar a criação de GRUPOS DE COMPLEMENTOS que poder
 </details><br>
 
 ## Complementos
+
+Neste menu é possível realizar a criação dos COMPLEMENTOS que poderão ser adicionados a um produto pelo cliente.
+
+- ***ATENÇÃO:*** Somente é possível realizar a criação de um COMPLEMENTO caso possua pelo menos 1 GRUPO DE COMPLEMENTO criado, não sendo possível ter um complemento sem vinculo com o grupo de complementos.
+
+<img src="https://github.com/user-attachments/assets/c7716338-c552-4dc4-88af-ae99f68757d4" width="1000"/>
+<img src="https://github.com/user-attachments/assets/892f2e80-30b2-4651-b563-0cdd2d1b4e34" width="1000"/>
+
+
+<details>
+<summary>📌Gravar Complementos:</summary>
+<br>
+
+1 - **Nome:** Nome do Complemento para identificação do cliente e do estabelecimento. Exemplo: "Tomate", "Hamburguer" etc.
+
+2 - **Descrição:** Neste campo é possível descrever um pouco sobre o complemento, está informação irá ser apresentada abaixo do complemento para que o cliente possa visualizar.
+
+3 - **Ativo:** Define se o complemento estará disponível para selecionar (caso marcado) ou indisponível para ser selecionado (caso desmarcado).
+
+4 - **Preço:** Este será o valor de custo do complemento. Caso possua um complemento "Tomate" no valor de R$2,00 e o cliente possa incluir mais de um desse mesmo complemento irá somar, ou seja, ao selecionar um adicional de 3 tomates irá totalizar um aumento de R$6,00 no pedido.
+
+5 - **Valor Custo:** Meramente informativo ao estabelecimento para identificar os custos que possui com este produto para verificar o preço a ser cobrado (caso desejar).
+
+6 - **Percentual Desconto:** Este campo é o valor de desconto que será aplicado para este Complemento, caso esteja com alguma promoção no momento. Ao incluir neste campo por exemplo 10,00 seria equivalente a 10%, ou seja, um Complemento que está configurado com "Preço de Venda = R$2,00" e tenha sido incluído um "Percentual Desconto = 10,00 (%)" o valor que será cobrado do cliente será de R$1,80 apresentando para ele que o item está com desconto.
+
+7 - **Quantidade Limite:** Neste campo é possível definir quantas vezes o cliente pode selecionar para adicionar o complemento. Caso configure no Complemento "Hamburguer" a quantidade limite de 3, o cliente somente poderá adicionar 3 hamburgueres.
+
+8 - **Grupo Complemento:** (OBRIGATÓRIO) Para incluir o complemento é necessário definir qual o Grupo de Complementos que ele será vinculado.
+
+9 - **Foto:** A imagem do complemento.
+
+10 - **Editar:** Ao clicar neste campo será possível editar o complementos já existente.
+
+11 - **Excluir:** Ao clicar neste campo será possível excluir o complementos já existente. Porém caso este complemento possua vinculo com outras tabelas não será possível excluir.
+
+
+</details>
+
 ## Produtos
 ## Destacar Produtos
 ## Pesquisas Produtos
