@@ -85,7 +85,7 @@ Nesse caso, será disponibilizado um botão adicional próximo à caixa de texto
 
 Após solicitar a liberação, você receberá um aviso na tela (conforme imagem abaixo), informando que "O envio de áudio está liberado", e que basta clicar no ícone do microfone para começar a gravar a mensagem.  
 
-- **Para que nossa equipe consiga registrar suas solicitações com mais precisão e te dar um retorno mais rápido, por gentileza, pedimos que sempre tente enviar áudios curtos e pontuais, pois recebemos muitos atendimentos ao mesmo tempo, e isso nos ajuda muito na organização e agilidade.**
+- **Para que nossa equipe consiga registrar suas solicitações com mais precisão e te dar um retorno mais rápido, por gentileza, pedimos que faça o possível para `sempre enviar áudios curtos e pontuais`, pois recebemos muitos atendimentos ao mesmo tempo, e isso nos ajuda muito na organização e agilidade.**
  
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/00f368c1-d2ac-42ca-a8d3-6e69a278f5c8)
     
