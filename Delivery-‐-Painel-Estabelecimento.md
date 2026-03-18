@@ -1118,7 +1118,31 @@ Neste menu é possível realizar a criação de GRUPOS DE COMPLEMENTOS que poder
 
 <details>
 <summary>📌Gravar Grupo de Complementos:</summary>
-<br> 
+<br>
+
+1 - **Nome:** Nome de identificação do grupo de complementos e a forma que irá apresentar no aplicativo do cliente durante o pedido.
+
+2 - **Quantidade Mínima:** Informa a quantidade mínima de complementos que podem ser selecionadas neste grupo pelo cliente.
+
+3 - **Quantidade Máxima:** Informa a quantidade máxima de complementos que podem ser selecionados neste grupo pelo cliente.
+
+4 - **Ativo:** Está flag sinaliza se o grupo de complementos está ativo ou não.
+
+5 - **Obrigatório:** Ao marcar é obrigatório que o usuário selecione algum complemento dentro do grupo para seguir com o pedido.
+
+6 - **Remover Ingrediente:** Ao marcar indica que o grupo de complementos será listado para que o cliente possa REMOVER os complementos desejados. Exemplo: Tomate, Alface etc.
+
+7 - **Editar:** Ao clicar neste campo será possível editar um grupo de complementos já existente.
+
+8 - **Excluir:** Ao clicar neste campo será possível excluir um grupo de complementos já existente. Porém caso este grupo de complementos possua vinculo com outras tabelas não será possível excluir.
+
+***Exemplo:*** Com 2 grupos de complementos, sendo:
+
+- 1 Grupo normal, podendo incluir de 0 a 6 complementos adicionais.
+- 2 Grupo com a flag de "Remover" ativo, podendo o usuário selecionar de 0 a 6 complementos, como o "Tomate", para remover.
+
+<img src="https://github.com/user-attachments/assets/954e8fb5-4e1c-4e55-a526-d418f693ae27" />
+
 
 </details><br>
 
