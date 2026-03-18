@@ -643,7 +643,50 @@ Após selecionar os tipos de pagamento, clique no botão **Gravar** para salvar 
 
 </details>
 
-~Em Desenvolvimento
+<details>
+<summary>🔻Categorias:</summary>
+
+Nesse menu você deve selecionar em qual ou quais categorias o estabelecimento se enquadra (Pizzaria, hamburgueria, farmácia, etc).
+
+Após selecionar as categorias, clique no botão **Gravar** para salvar as alterações.
+
+<img src="https://github.com/user-attachments/assets/1b81eac8-57e7-4655-92ee-63fdfdd9cba5" />
+<img src="https://github.com/user-attachments/assets/dd2a85f1-0fde-47d8-80e4-b18def36f277" />
+
+**OBS: Caso não localize o tipo de estabelecimento desejado, isso ocorre pois o administrador da plataforma não cadastrou esta Categoria, sendo necessário entrar em contato com o dono da plataforma para verificar a respeito.**
+
+</details>
+
+<details>
+<summary>🔻Agenda:</summary>
+
+<img  src="https://github.com/user-attachments/assets/c7871211-cd1b-4610-8a26-27072caeab41" />
+
+1- **ID**: Número identificador, gerado automaticamente pelo sistema.
+
+2- **Dia da Semana**: Neste campo é selecionado o dia da semana, como "Domingo", "Segunda", "Terça", "Quarta", "Quinta", "Sexta" ou "Sábado" no qual será definido horário de funcionamento (ou se irá funcionar nesse dia)
+
+3- **Ativo**: Nessa flag você define se o estabelecimento estará ativo naquele dia da semana.
+
+4- **Hora Início**: Neste campo você define se o dia da semana será ativo ou não. Deixando o campo ativo em branco, você define que o estabelecimento não abre neste dia da semana.
+
+5- **Hora Fim**: Digite o e-mail do administrador que está sendo cadastrado. (Este e-mail será o login do administrador no painel do estabelecimento).
+
+6 - **Gravar**: Após informar os campos necessários, clique em "Gravar".
+
+</details>
+
+<details>
+<summary>🔻Endereço:</summary>
+
+Neste menu você deve inserir o endereço do estabelecimento. Ao realizar a busca pelo campo "Pesquisar Endereço" o sistema irá preencher automaticamente os campos assim que selecionar o endereço. Caso o sistema não encontre o endereço e/ou estejam faltando informações, você pode alterar manualmente os campos.(Exceto o ID e o Data/Hora Cadastro que são gerados automaticamente).
+
+Após selecionar as categorias, clique no botão **Gravar** para salvar as alterações.
+
+<img src="https://github.com/user-attachments/assets/f2f96e85-5124-4bf5-b185-ce6f4f20aa42" />
+
+</details>
+
 
 </details><br>
 
