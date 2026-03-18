@@ -1111,6 +1111,17 @@ A distribuição e visualização das categorias no aplicativo do cliente irá s
 </details>
 
 ## Grupo de Complementos
+
+Neste menu é possível realizar a criação de GRUPOS DE COMPLEMENTOS que poderão ser vinculados a um produto, para que o cliente possa após escolher o produto realizar a inclusão de complementos ou retirada.
+
+<img src="https://github.com/user-attachments/assets/c7073e1e-462d-4471-9df1-d4ed97cc12ee" />
+
+<details>
+<summary>📌Gravar Grupo de Complementos:</summary>
+<br> 
+
+</details><br>
+
 ## Complementos
 ## Produtos
 ## Destacar Produtos
