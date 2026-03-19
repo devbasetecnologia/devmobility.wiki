@@ -813,7 +813,7 @@ Ao acessar o menu pela primeira vez será apresentado um menu "vazio" somente co
 
 <img src="https://github.com/user-attachments/assets/680437d4-e8fa-463a-995e-81611a4ed7b2"  width="800"/>
 
-<img src="https://github.com/user-attachments/assets/3793a80e-931d-4efc-b10d-fdbfcfbfe105"  width="800"/>
+<img src="https://github.com/user-attachments/assets/e5fa9f0c-7744-4d31-9a6e-74fedc94209c" width="800"/>
 
 <details>
 <summary>📌Gravar Categoria dos Produtos:</summary>
@@ -853,6 +853,16 @@ A distribuição e visualização das categorias no aplicativo do cliente irá s
 <br> Define se a categoria estará ativa e apresentará ao cliente, ou não.
 </details>
 
+<details>
+<summary>🔻5 - Promoção (Exclusivo Mercado):</summary>
+<br> Ao selecionar está flag não é mais necessário vincular produtos para está categoria, todos os produtos que forem criados com Promoção pelo estabelecimento será listado também nesta categoria no aplicativo do cliente..
+</details>
+
+<details>
+<summary>🔻6 - Foto (Exclusivo Mercado):</summary>
+<br> Neste local é possível incluir a foto referente a Categoria, sendo apresentado na parte superior do aplicativo do cliente para filtrar entre as categorias com uma imagem.
+</details>
+
 </details>
 <br>
 Após a criação das Categorias é possível dentro de cada categoria realizar a criação (ou não) dos PRODUTOS. Basta expandir a Categoria através da Seta em "Azul" e clicar em "Adicionar Item".
@@ -863,7 +873,7 @@ Após a criação das Categorias é possível dentro de cada categoria realizar 
 <summary>📌Gravar Produto:</summary>
 <br> Ao clicar em "Adicionar Item" será aberto uma nova tela apresentando algumas informações para o cadastro desse produto. Abaixo segue cada aba para configuração:
 
-<br><img src="https://github.com/user-attachments/assets/3163f29e-d7e8-4f3d-915d-1a0e33f6bfb4" width="700"/>
+<br><img src="https://github.com/user-attachments/assets/b0f863ac-5570-4e96-b87c-834023aa6a76" width="700"/>
 
 <details>
 <summary>🔻1 - Produto:</summary>
@@ -881,24 +891,29 @@ Após a criação das Categorias é possível dentro de cada categoria realizar 
 
 6 - **Valor do Custo:** Valor que custa este produto para o estabelecimento (apenas informativo e para administração do estabelecimento).
 
-7 - **Percentual Desconto:** Este campo é o valor de desconto que será aplicado para este produto, caso esteja com alguma promoção no momento. Ao incluir neste campo por exemplo 10,00 seria equivalente a 10%, ou seja, um produto que está configurado com "Preço de Venda = R$20,00" e tenha sido incluído um "Percentual Desconto = 10,00 (%)" o valor que será cobrado do cliente será de R$18,00 apresentando para ele que o item está com desconto.
+7 - **Peso (g):** Este local é possível o estabelecimento incluir quantos gramas possui o item, apenas informativo (este campo não mostra no aplicativo do cliente)
 
-<img src="https://github.com/user-attachments/assets/258d45d2-56ae-46cd-ae17-0f5e03f0e2a5" width="500"/>
+8 - **Ativo:** Ao marcar o produto estará ativo, sendo listado no aplicativo do cliente. Ao desmarcar o produto estará inativo, não sendo mais listado no aplicativo do cliente.
 
-8 - **Peso (g):** Este local é possível o estabelecimento incluir quantos gramas possui o item, apenas informativo (este campo não mostra no aplicativo do cliente)
-
-9 - **Ativo:** Ao marcar o produto estará ativo, sendo listado no aplicativo do cliente. Ao desmarcar o produto estará inativo, não sendo mais listado no aplicativo do cliente.
-
-10 - **Exibe Obs:** Ao deixar está opção marcada irá permitir que o CLIENTE possa incluir uma observação ao selecionar este produto, como por exemplo informar que deseja que tire algum ingrediente especifico. 
+9 - **Exibe Obs:** Ao deixar está opção marcada irá permitir que o CLIENTE possa incluir uma observação ao selecionar este produto, como por exemplo informar que deseja que tire algum ingrediente especifico. 
 
 <img src="https://github.com/user-attachments/assets/5ff79914-13f0-4549-bad5-f39d9da3e622" width="500"/>
 
-11 - **Sugerir no Carrinho:** Ao marcar este campo o produto poderá ser apresentado como sugestão para ser adicionado junto a OUTRO produto na etapa de "Carrinho" do cliente.
+10 - **Sugerir no Carrinho:** Ao marcar este campo o produto poderá ser apresentado como sugestão para ser adicionado junto a OUTRO produto na etapa de "Carrinho" do cliente.
 
 <img src="https://github.com/user-attachments/assets/46b13831-f2b3-48ed-b965-76a3eba275f7" width="500"/>
 
+11 - **Aviso Sobre Estoque Mínimo (Exclusivo Mercado)**: Ao marcar está opção é possível realizar a configuração dos dois outros campos "12" e "13".
 
-12 - **Qual tamanho da fome desse item:** Neste campo é possível definir quantas pessoas este produto serve, podendo deixar sem informar ou também selecionar até 4 pessoas. Apresentando a informação junto aos detalhes do produto.
+12 - ** Quantidade Estoque (Exclusivo Mercado)** Neste campo é possível informar a quantidade que possui do produto no estoque, ao definir com 10 por exemplo, significa que possui 10 produtos no estoque. Este NÃO É UM IMPEDITIVO do cliente poder ou não criar o pedido para este produto (caso já tenha acabado o estoque). Precisará que o administrador no momento de aceitar o pedido realize o Aceite ou não do pedido do cliente (caso não tenha mais estoque).
+
+13 - **Quantidade Estoque Mínimo (Exclusivo Mercado)** Neste campo é possível definir a quantidade de estoque do produto onde irá ocorrer o aviso ao paineladmin durante o pedido. Por exemplo, caso defina neste local "5" significa que deseja que quando o produto tiver apenas 5 no estoque, gere um aviso durante o pedido do cliente para avisar que o produto ficará abaixo do estoque mínimo, assim o estabelecimento podendo se organizar a respeito.
+
+14 - **Percentual Desconto:** Este campo é o valor de desconto que será aplicado para este produto, caso esteja com alguma promoção no momento. Ao incluir neste campo por exemplo 10,00 seria equivalente a 10%, ou seja, um produto que está configurado com "Preço de Venda = R$20,00" e tenha sido incluído um "Percentual Desconto = 10,00 (%)" o valor que será cobrado do cliente será de R$18,00 apresentando para ele que o item está com desconto.
+
+<img src="https://github.com/user-attachments/assets/258d45d2-56ae-46cd-ae17-0f5e03f0e2a5" width="500"/>
+
+15 - **Qual tamanho da fome desse item:** Neste campo é possível definir quantas pessoas este produto serve, podendo deixar sem informar ou também selecionar até 4 pessoas. Apresentando a informação junto aos detalhes do produto.
 <br>
 </details>
 
@@ -909,13 +924,14 @@ Após a criação das Categorias é possível dentro de cada categoria realizar 
 <br><img src="https://github.com/user-attachments/assets/a54f6338-ae17-4ff3-8af7-38a2122727b2" width="700"/>
 
 Ao marcar uma (ou mais) opções será possível o cliente verificar logo abaixo do nome do produto
+
 <img src="https://github.com/user-attachments/assets/ccfe4ab9-0395-42a4-8dc0-d0de4b14a43f" width="500"/>
 
 
 </details>
 
 <details>
-<summary>🔻3 - Complemento:</summary>
+<summary>🔻3 - Complemento (Exclusivo Restaurante):</summary>
 <br> Está aba é o local onde poderá vincular os complementos que o cliente poderá adicionar no pedido.
 - <b>OBS:<b> Estes complementos precisam estar previamente cadastrados no sistema.
 
@@ -1186,6 +1202,126 @@ Neste menu é possível realizar a criação dos COMPLEMENTOS que poderão ser a
 </details>
 
 ## Produtos
+
+Neste menu "Cadastros > Produtos" semelhante ao menu 'Castros > Cardápio', é possível realizar a criação de produtos para o estabelecimento de forma separada. 
+
+<img src="https://github.com/user-attachments/assets/8c2cdf34-7b4b-4c5a-a609-4b61278ba27f" />
+
+<details>
+<summary>📌Gravar Produto:</summary>
+
+
+<br><summary>🔻1 - Produto:</summary>
+
+1 - **Nome:** O nome do Produto.
+
+2 - **Preço de Venda:** Preço que será cobrado por este produto. (Este é o valor que irá apresentar no aplicativo do cliente).
+
+3 - **Valor do Custo:** Valor que custa este produto para o estabelecimento (apenas informativo e para administração do estabelecimento).
+
+4 - **Percentual Desconto:** Este campo é o valor de desconto que será aplicado para este produto, caso esteja com alguma promoção no momento. Ao incluir neste campo por exemplo 10,00 seria equivalente a 10%, ou seja, um produto que está configurado com "Preço de Venda = R$20,00" e tenha sido incluído um "Percentual Desconto = 10,00 (%)" o valor que será cobrado do cliente será de R$18,00 apresentando para ele que o item está com desconto.
+
+5 - **Peso (g):** Este local é possível o estabelecimento incluir quantos gramas possui o item, apenas informativo (este campo não mostra no aplicativo do cliente)
+
+6 - **Ativo:** Ao marcar o produto estará ativo, sendo listado no aplicativo do cliente. Ao desmarcar o produto estará inativo, não sendo mais listado no aplicativo do cliente.
+
+7 - **Exibe Obs:** Ao deixar está opção marcada irá permitir que o CLIENTE possa incluir uma observação ao selecionar este produto, como por exemplo informar que deseja que tire algum ingrediente especifico. 
+
+<img src="https://github.com/user-attachments/assets/5ff79914-13f0-4549-bad5-f39d9da3e622" width="500"/>
+
+8 - **Sugerir no Carrinho:** Ao marcar este campo o produto poderá ser apresentado como sugestão para ser adicionado junto a OUTRO produto na etapa de "Carrinho" do cliente.
+
+<img src="https://github.com/user-attachments/assets/46b13831-f2b3-48ed-b965-76a3eba275f7" width="500"/>
+
+9 - **Aviso Sobre Estoque Mínimo (Exclusivo Mercado)**: Ao marcar está opção é possível realizar a configuração dos dois outros campos "12" e "13".
+
+10 - ** Quantidade Estoque (Exclusivo Mercado)** Neste campo é possível informar a quantidade que possui do produto no estoque, ao definir com 10 por exemplo, significa que possui 10 produtos no estoque. Este NÃO É UM IMPEDITIVO do cliente poder ou não criar o pedido para este produto (caso já tenha acabado o estoque). Precisará que o administrador no momento de aceitar o pedido realize o Aceite ou não do pedido do cliente (caso não tenha mais estoque).
+
+11 - **Quantidade Estoque Mínimo (Exclusivo Mercado)** Neste campo é possível definir a quantidade de estoque do produto onde irá ocorrer o aviso ao paineladmin durante o pedido. Por exemplo, caso defina neste local "5" significa que deseja que quando o produto tiver apenas 5 no estoque, gere um aviso durante o pedido do cliente para avisar que o produto ficará abaixo do estoque mínimo, assim o estabelecimento podendo se organizar a respeito.
+
+<img src="https://github.com/user-attachments/assets/258d45d2-56ae-46cd-ae17-0f5e03f0e2a5" width="500"/>
+
+12 - **Descrição:** Neste campo é possível incluir as informações do produto, informando todos os ingredientes que possuem nele (por exemplo).
+
+13 - **Foto:** Neste local é possível incluir a imagem do produto. Recomendado a inclusão de um arquivo no tamanho de 512kbytes (KB) ou 0,512megabyts (MB).
+
+14 - **Qual tamanho da fome desse item:** Neste campo é possível definir quantas pessoas este produto serve, podendo deixar sem informar ou também selecionar até 4 pessoas. Apresentando a informação junto aos detalhes do produto.
+
+15 - **Categoria:** Neste campo é apresentado a categoria que o produto será adicionado.
+
+
+
+
+<br><summary>🔻2 - Classificação:</summary>
+
+Neste local é possível incluir a classificação do produto para auxiliar o cliente no momento do pedido. As classificações já são pré-definidas, não sendo possível criar novas. Caso não marque nenhuma opção, não será apresentado no aplicativo do cliente.
+
+<img src="https://github.com/user-attachments/assets/a54f6338-ae17-4ff3-8af7-38a2122727b2" width="700"/>
+
+Ao marcar uma (ou mais) opções será possível o cliente verificar logo abaixo do nome do produto
+
+<img src="https://github.com/user-attachments/assets/ccfe4ab9-0395-42a4-8dc0-d0de4b14a43f" width="500"/>
+
+<br><summary>🔻3 - Complemento (Exclusivo Restaurante):</summary>
+
+Este é o local onde poderá vincular os complementos que o cliente poderá adicionar no pedido.
+- <b>OBS:<b> Estes complementos precisam estar previamente cadastrados no sistema.
+
+<img src="https://github.com/user-attachments/assets/7fe5bc97-16b7-447a-a38d-617fc44c4586"/>
+
+1 - **Possui Complemento:** Neste campo é possível definir se o produto irá possuir complemento (marcando com a informação em VERDE) ou se ele não terá complemento (marcando a informação em VERMELHO). Ao deixar ativo será apresentado as demais opções.
+
+2 - **Grupo de Complementos:** Para o cadastro de Complementos no produto é possível incluir direto um Grupo de Complementos já criados, assim adicionando todos os complementos de uma só vez. Após selecionar o grupo de complementos precisa marcar a opção "Vincular Complementos" (8).
+- Por exemplo: Caso crie um Grupo de Complementos para HAMBURGUER com "Alface", "Tomate" etc, assim ao adicionar o grupo de complementos irá incluir todos já ao produto.
+
+3 - **Cadastrar Novo Grupo de Complementos:** Caso não possua um grupo criado, ou queira criar novos, basta clicar nesta opção será direcionado para o menu de criação de um Grupo de Complementos. Segue link para mais explicações: ([Grupo de Complementos](https://github.com/devbasetecnologia/devmobility/wiki/Delivery-‐-Painel-Estabelecimento#grupo-de-complementos))
+
+4 - **Recarregar Grupos:** Caso realize o cadastro de um novo Grupo de Complementos e não tenha atualizado a pagina de Cardápio poderá clicar nesta opção assim atualizando as informações.
+
+5 - **Complementos:** Neste local é possível selecionar um Complemento especifico cadastrado no estabelecimento. Após selecionar o complemento precisa marcar a opção "Vincular Complementos" (8).
+
+6 - **Cadastrar Novo Complementos:** Caso não possua um Complemento criado, ou queira criar novos, basta clicar nesta opção será direcionado para o menu de criação de Complementos. Segue link para mais explicações: ([Complementos](https://github.com/devbasetecnologia/devmobility/wiki/Delivery-‐-Painel-Estabelecimento#complementos))
+
+7 - **Recarregar Complementos:** Caso realize o cadastro de um novo Complementos e não tenha atualizado a pagina de Cardápio poderá clicar nesta opção assim atualizando as informações.
+
+8 - **Vincular Complementos ao Produto:** Após selecionar um Grupo de Complementos ou apenas um Complemento, é necessário clicar nesta opção para assim vincular ao produto, podendo após isso definir o complemento como "Ativo" ou "Inativo".
+
+9 - **Mudar Ordem dos Complementos:** Após possuir os complementos vinculados ao produto é possível alterar a ordem que irá apresentar ao cliente no momento do pedido, podendo definir se deseja, por exemplo, que o Alface apresente na primeira opção etc.
+
+<img src="https://github.com/user-attachments/assets/f6844d0b-c078-4d10-bc30-86d54f30ef71"/>
+
+<img src="https://github.com/user-attachments/assets/abe902a7-073a-4b28-b758-d433c7d6c30d" />
+
+
+<br><summary>🔻4 - Disponibilidade:</summary>
+
+Neste local é possível definir a disponibilidade do produto, se será um produto frequente ou um produto disponível apenas por um período.
+
+<img src="https://github.com/user-attachments/assets/e1810d1b-4718-41c5-bca2-f44cd047b557" />
+
+1 - **Produto Sempre Disponível?:** Ao selecionar está opção o produto sempre será listado no aplicativo do cliente. Ao deixar desmarcado precisará definir o Mês, dia da Semana e horário de disponibilidade do produto.
+
+2 - **Mês:** Neste campo é definido o mês que será configurado a disponibilidade do produto.
+
+3 - **Dia da Semana:** Neste campo é definido o dia da Semana (Domingo, Segunda, Terça, Quarta, Quinta, Sexta e Sábado) que será configurado a disponibilidade do produto. Caso queira todos os dias da semana precisa configurar separadamente todos os dias e horários.
+
+4 - **Horário Início AM:** Neste local você pode informar o horário de inicio da parte da MANHÃ que deseja que o produto esteja disponível. Caso configurado neste campo 02:00 e o cliente acesse as 2hrs da Manhã esse produto estará disponível.
+
+5 - **Horário Fim AM:** Neste local você pode informar o horário de fim da parte da MANHÃ que deseja que o produto esteja disponível. Caso configurado neste campo 11:00 e o cliente acesse depois 11hrs da Manhã esse produto não estará mais disponível.
+
+6 - **Horário Início PM:** Neste local você pode informar o horário de inicio da parte da TARDE/NOITE que deseja que o produto esteja disponível. Caso configurado neste campo 13:00 e o cliente acesse as 13hrs da TARDE/NOITE esse produto estará disponível.
+
+7 - **Horário Fim PM:** Neste local você pode informar o horário de fim da parte da TARDE/NOITE que deseja que o produto esteja disponível. Caso configurado neste campo 18:00 e o cliente acesse depois 18hrs da TARDE/NOITE esse produto não estará mais disponível.
+
+8 - **Ativo:** Define se está configuração de Disponibilidade será aplicada ou não.
+
+9 - **Editar:** Ao clicar é possível editar a Disponibilidade já configurada.
+
+10 - **Excluir:** Ao clicar é possível excluir a Disponibilidade já configurada.
+
+
+</details>
+
 ## Destacar Produtos
 ## Pesquisas Produtos
 
