@@ -691,6 +691,9 @@ Após selecionar as categorias, clique no botão **Gravar** para salvar as alter
 </details><br>
 
 ## Área Estabelecimento
+
+<img src="https://github.com/user-attachments/assets/02b6f5c2-0964-473f-998a-f05450a63547" />
+
 Aqui será o local onde poderá definir o local de atividade do estabelecimento (verde) e também o Raio de Entrega (circulo vermelho). Ao acessar o menu será apresentado duas informações, sendo a opção para criar uma "NOVA ÁREA ESTABELECIMENTO" (1) e a LISTA DE ÁREA ESTABELECIMENTO (2), podendo editar a já criada.
 
 - ***OBS:*** Se já tiver uma ÁREA ESTABELECIMENTO criado a opção de "NOVA ÁREA ESTABELECIMENTO (1) não irá mais ser apresentado, podendo somente editar a já criada.
@@ -1130,6 +1133,9 @@ A distribuição e visualização das categorias no aplicativo do cliente irá s
 
 Neste menu é possível realizar a criação de GRUPOS DE COMPLEMENTOS que poderão ser vinculados a um produto, para que o cliente possa após escolher o produto realizar a inclusão de complementos ou retirada.
 
+<img src="https://github.com/user-attachments/assets/044c3e4c-8745-4561-962c-2f7b35ead0a5" />
+
+
 <img src="https://github.com/user-attachments/assets/c7073e1e-462d-4471-9df1-d4ed97cc12ee" />
 
 <details>
@@ -1165,6 +1171,9 @@ Neste menu é possível realizar a criação de GRUPOS DE COMPLEMENTOS que poder
 ## Complementos
 
 Neste menu é possível realizar a criação dos COMPLEMENTOS que poderão ser adicionados a um produto pelo cliente.
+
+<img src="https://github.com/user-attachments/assets/2c850cb1-b6cd-4e28-8d8e-1479624bbd25" />
+
 
 - ***ATENÇÃO:*** Somente é possível realizar a criação de um COMPLEMENTO caso possua pelo menos 1 GRUPO DE COMPLEMENTO criado, não sendo possível ter um complemento sem vinculo com o grupo de complementos.
 
@@ -1204,6 +1213,8 @@ Neste menu é possível realizar a criação dos COMPLEMENTOS que poderão ser a
 ## Produtos
 
 Neste menu "Cadastros > Produtos" semelhante ao menu 'Castros > Cardápio', é possível realizar a criação de produtos para o estabelecimento de forma separada. 
+
+<img src="https://github.com/user-attachments/assets/c69fbae1-7fd7-409b-a753-bb04a01de5f1" />
 
 <img src="https://github.com/user-attachments/assets/8c2cdf34-7b4b-4c5a-a609-4b61278ba27f" />
 
@@ -1323,6 +1334,40 @@ Neste local é possível definir a disponibilidade do produto, se será um produ
 </details>
 
 ## Destacar Produtos
+
+<img width="295" height="404" alt="image" src="https://github.com/user-attachments/assets/df4f9774-f740-4cbe-afd4-94daf6ab2ee2" />
+
+No menu "Cadastros > Destacar Produtos" é possível configurar para que alguns produtos fiquem "em destaque" no aplicativo do cliente apresentando assim que o cliente acessar o estabelecimento no aplicativo.
+
+- Exemplo:
+<img src="https://github.com/user-attachments/assets/fea18da2-6a7f-4bc4-b3d7-bff33eb3dd15" width="400"/>
+
+
+<img src="https://github.com/user-attachments/assets/3742f051-8bed-4843-9bd4-2e6f918b4602" />
+
+<details>
+<summary>📌Gravar Destacar Produtos:</summary>
+<br>
+
+1 - **Produto:** Neste local indica qual o produto deseja realizar a configuração de Destaque.
+
+2 - **Ordem:** A ordem é referente a como irá apresentar no aplicativo do cliente. Por exemplo, caso possua 3 destaques definidos, o configurado com a ordem 1 irá apresentar primeiro, na sequencia o 2 e depois o 3.
+
+3 - **Data Inicio:** Este campo define a data que o destaque será iniciado, caso configurar por exemplo "19/03/2026" irá iniciar neste dia as 00:00.
+
+4 - **Data Fim:** Este campo define a data que o destaque irá ser finalizado, caso configure por exemplo "19/03/2026" irá finalizar o destaque após as 23:59 (ou seja, irá durar até 19/03/2026 as 23:59).
+
+5 - **Ativo:** Define se o destaque estará ativo ou inativo.
+
+6 - **Foto:** A foto de destaque do produto, podendo ser a mesma de identificação do produto ou uma nova para o destaque.
+
+7 - **Editar:** Ao clicar neste botão poderá editar um destaque de produto já criada no sistema.
+
+8 - **Excluir:** Ao clicar neste botão poderá Excluir um destaque de produto, porém caso seja identificado vínculos com outra tabela do sistema não será possível, somente podendo inativar.
+
+</details>
+
+
 ## Pesquisas Produtos
 
 # Pedidos Delivery
