@@ -1133,6 +1133,8 @@ A distribuição e visualização das categorias no aplicativo do cliente irá s
 
 Neste menu é possível realizar a criação de GRUPOS DE COMPLEMENTOS que poderão ser vinculados a um produto, para que o cliente possa após escolher o produto realizar a inclusão de complementos ou retirada.
 
+- ***ATENÇÃO 1:*** Campo exclusivo para estabelecimentos do tipo RESTAURANTE.
+
 <img src="https://github.com/user-attachments/assets/044c3e4c-8745-4561-962c-2f7b35ead0a5" />
 
 
@@ -1174,8 +1176,9 @@ Neste menu é possível realizar a criação dos COMPLEMENTOS que poderão ser a
 
 <img src="https://github.com/user-attachments/assets/2c850cb1-b6cd-4e28-8d8e-1479624bbd25" />
 
+- ***ATENÇÃO 1:*** Campo exclusivo para estabelecimentos do tipo RESTAURANTE.
 
-- ***ATENÇÃO:*** Somente é possível realizar a criação de um COMPLEMENTO caso possua pelo menos 1 GRUPO DE COMPLEMENTO criado, não sendo possível ter um complemento sem vinculo com o grupo de complementos.
+- ***ATENÇÃO 2:*** Somente é possível realizar a criação de um COMPLEMENTO caso possua pelo menos 1 GRUPO DE COMPLEMENTO criado, não sendo possível ter um complemento sem vinculo com o grupo de complementos.
 
 <img src="https://github.com/user-attachments/assets/c7716338-c552-4dc4-88af-ae99f68757d4" width="1000"/>
 <img src="https://github.com/user-attachments/assets/892f2e80-30b2-4651-b563-0cdd2d1b4e34" width="1000"/>
@@ -1335,7 +1338,7 @@ Neste local é possível definir a disponibilidade do produto, se será um produ
 
 ## Destacar Produtos
 
-<img width="295" height="404" alt="image" src="https://github.com/user-attachments/assets/df4f9774-f740-4cbe-afd4-94daf6ab2ee2" />
+<img src="https://github.com/user-attachments/assets/df4f9774-f740-4cbe-afd4-94daf6ab2ee2" />
 
 No menu "Cadastros > Destacar Produtos" é possível configurar para que alguns produtos fiquem "em destaque" no aplicativo do cliente apresentando assim que o cliente acessar o estabelecimento no aplicativo.
 
@@ -1370,6 +1373,26 @@ No menu "Cadastros > Destacar Produtos" é possível configurar para que alguns 
 
 ## Pesquisas Produtos
 
+
+
+No menu "Cadastros > Pesquisas Produtos" é possível configurar filtros de busca para os produtos no aplicativo do cliente.
+
+- ***ATENÇÃO:*** Campo exclusivo para estabelecimentos do tipo MERCADO.
+
+<img src="https://github.com/user-attachments/assets/1d29b030-5f83-4c1f-b994-2729d4407e1b" width="200"/>
+
+<img src="https://github.com/user-attachments/assets/029c6a9d-8746-4d52-b499-c5d6ad87f986" width="700"/>
+
+
+Dentro do menu é possível verificar a lista de produtos que estão cadastrados no Estabelecimento que ao ser feita a busca pelo cliente com um nome semelhante, irá listar todas as opções.
+
+- **Exemplo**: Agua.
+
+<img src="https://github.com/user-attachments/assets/b5c75625-494b-402b-8665-2a0aa7418232" width="400"/>
+<br>
+<img src="https://github.com/user-attachments/assets/eac22533-c7a3-4e12-ac78-4b789da5c086" width="400"/>
+
+
 # Pedidos Delivery
 ## Recebidos
 ## Comandas
@@ -1393,6 +1416,57 @@ No menu "Cadastros > Destacar Produtos" é possível configurar para que alguns 
 ## Ocorrências
 ## Avaliações
 ## BlackList
+
+A opção de BlackList, permite que um estabelecimento inclua um cliente, assim como o cliente inclua um estabelecimento, em uma lista, para que o cliente não tenha mais acesso a fazer pedidos no estabelecimento. 
+
+Para o cliente, isso é feito através de uma avaliação ao final do pedido, com nota baixa (uma estrela), e marcando a opção que é apresentada (conforme explicado mais abaixo). 
+
+<img width="297" height="183" alt="image" src="https://github.com/user-attachments/assets/f7d79c58-2986-449f-a9a9-3305160036b6" />
+
+
+O menu "Relacionamentos > Blacklist" mantém o registro de todos os clientes que estão na blacklist do estabelecimento, seja ele porque: 
+
+- O administrador do estabelecimento acessou o menu e incluiu manualmente um cliente na blacklist. 
+
+OU
+
+- O cliente avaliou algum pedido do estabelecimento com uma estrela e selecionou a opção "Não pedir mais nessa loja" 
+
+
+<details>
+<summary>📌Menu BlackList (Estabelecimento):</summary>
+<br>
+
+<img src="https://github.com/user-attachments/assets/1b47196b-c7ea-4ecd-8813-bec9e6eeb939" width="800"/>
+
+
+É possível que o administrador adicione clientes na "lista negra" do estabelecimento pelo painel administrativo caso queira. 
+
+Através do Menu: **"Relacionamentos > Blacklist "** 
+
+A imagem abaixo mostra os campos que precisam ser preenchidos para que o cliente seja adicionado a blacklist: 
+
+1- **Quem Solicitou**: Quem solicitou, o cliente ou o estabelecimento? 
+
+2- **Cliente**: Campo onde deve selecionar o cliente que está sendo adicionado. 
+
+3- **Gravar**: Após inserir as informações acima, clique no botão gravar para que o cliente seja adicionado a blacklist. 
+
+4- **Lista de Blacklists**: Assim é mostrada a lista dos cliente já adicionados na blacklist. 
+</details>
+
+<details>
+<summary>📌Aplicativo do Cliente:</summary>
+<br>
+
+<img src="https://github.com/user-attachments/assets/fbfe33ea-5597-40fe-a7fb-df7d39608ad5" width="550"/>
+
+Ao finalizar um pedido, a tela de avaliação do pedido é exibida, mostrando as opções de estrelas para avaliar, um campo para comentários e o botão "Avaliar". Ao selecionar somente uma estrela é exibida a opção "Não pedir mais nessa loja", onde o cliente pode marcar a opção para que o estabelecimento não seja mais exibido em seu aplicativo de delivery. 
+
+**OBS: Ao avaliar o pedido com uma estrela, será obrigatório escrever o motivo da atualização antes de finalizar a avaliação** 
+
+</details>
+
 
 # Relatórios
 ## Pedidos Delivery
