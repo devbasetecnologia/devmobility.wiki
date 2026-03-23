@@ -1,3 +1,5 @@
+### **Atenção: O horário de atendimento do suporte é, de Segunda a Sexta-feira (exceto feriados), das 09:00 hrs às 18:00 hrs. (Horário de Brasília)**  
+
 - [Suporte Via Painel](#suporte-via-painel)
 - [Envio de Áudio pelo chat](#envio-de-áudio-pelo-chat)
 - [Suporte acesso Externo DvbChat](#suporte-via-dvbchat)
@@ -5,13 +7,11 @@
 
 ### Suporte via Painel
 
-Aprimoramos nosso sistema de atendimento de suporte para oferecer um serviço mais eficiente e personalizado.   
-Para isso, estamos migrando nosso atendimento para uma ferramenta interna de suporte dentro da própria plataforma.  
+Aprimoramos nosso sistema de atendimento de suporte para oferecer um serviço mais eficiente e personalizado, diretamente através do seu Painel administrativo (plataforma).   
 
 - Sugerimos que você evite enviar suas dúvidas fora do horário comercial, pois o suporte estará indisponível para responder em tempo real.   
 No entanto, se você enviar uma mensagem após o horário de expediente, sua solicitação será respondida no próximo dia útil.   
 - **Atenção: Somente o administrador com uma conta "MASTER" (Sem "filial" e sem "região" definidas no cadastro do adm), poderá chamar através do ícone de suporte na parte inferior direita da tela.**  
-
 
 **Por favor, observe que o horário de atendimento do suporte é de segunda a sexta-feira, exceto feriados, das 9:00 às 18:00 horas no horário de Brasília.**  
 
