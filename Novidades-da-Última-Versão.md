@@ -1,8 +1,16 @@
+- [**-Versão 8.0.***](#-versão-80)
 - [**-Versão 7.8.***](#-versão-78)
 - [**-Versão 7.7.***](#-versão-77)
 - [**-Versão 7.6.***](#-versão-76)
 - [**-Versão 7.5.***](#-versão-75)
 - [**-Versão 7.4.***](#-versão-74)
+
+# **-Versão 8.0.***  
+Atualização referente ao Módulo de Delivery da DevBase que está oficialmente disponível para utilização.
+Estruturamos uma solução completa para que você possa operar delivery diretamente no seu aplicativo, ampliando suas fontes de receita e aumentando o engajamento dos seus usuários.
+
+- Módulo Delivery ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/DELIVERY))  
+
 
 
 # **-Versão 7.8.***  
