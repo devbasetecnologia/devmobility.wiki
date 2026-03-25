@@ -1,4 +1,9 @@
-[EM DESENVOLVIMENTO!]
+- [**Delivery**](#delivery)
+- [**Requisitos para utilização**](#requisitos-para-utilização)
+- [**Passo a Passo Ativação**](#passo-a-passo-ativação)
+- [**Página principal**](#página-principal)
+
+# Delivery
 
 O Módulo de Delivery foi criado para permitir que sua plataforma ofereça serviços de entrega de produtos, alimentos e mercadorias, de forma simples, prática e totalmente integrada ao aplicativo.
 
@@ -6,10 +11,35 @@ Com esse módulo, o usuário poderá acessar uma área exclusiva de delivery, vi
 
 Os estabelecimentos contam com um painel próprio para gerenciar pedidos, organizar a preparação dos produtos e controlar o status das entregas. A entrega pode ser realizada tanto por entregadores próprios do estabelecimento quanto por prestadores disponíveis na própria plataforma.
 
+# Requisitos para utilização
+Para operar o delivery, é obrigatório:
+
+**Conta ativa na plataforma Pagar.me**
+- O módulo de delivery utiliza um fluxo financeiro separado da mobilidade urbana
+- Caso ainda não possua conta, será necessário criar e configurar
+
+
+# Passo a Passo Ativação
+Para começar a utilizar o módulo, siga o fluxo abaixo:
+
+**1. Solicitação de liberação**
+- Entre em contato com o suporte e solicite a ativação do módulo de delivery
+
+**2. Configuração inicial**
+- Cadastre os estabelecimentos parceiros
+- Configure cardápios, categorias e produtos
+
+**3. Aceite dos termos**
+- Acesse: Configurações > Sistema
+- Realize o aceite dos termos de uso do módulo
+
+**4. Liberação final**
+- Após concluir as configurações, solicite ao suporte a liberação do delivery no aplicativo
+
+
+# Página principal sobre o MÓDULO DELIVERY 
+
 Abaixo você encontrará os links referentes a cada menu do módulo de Delivery e como realizar suas respectivas configurações.
-
-## Página principal sobre o MÓDULO DELIVERY 
-
 
 <img width="236" height="375" alt="image" src="https://github.com/user-attachments/assets/f3bf0746-05f3-4db7-945b-b9efb274673f" />
 
