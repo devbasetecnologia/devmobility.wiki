@@ -91,6 +91,8 @@ Veja alguns exemplos abaixo:
 
 ![image](https://user-images.githubusercontent.com/73498763/98598363-1fa2f700-22b9-11eb-8b22-9ddc08172e41.png)
 
+**OBS:** No caso do beneficio com o tipo desconto, é obrigatório informar a quantidade Dias Validade. 
+
 ### Indicação DE Prestador - Benefício "Isenção" no repasse:
 
 - **Ao indicar outro usuário o prestador poderá ter isenção no repasse para plataforma de 3 solicitações.**
