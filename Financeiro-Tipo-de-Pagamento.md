@@ -77,6 +77,6 @@ No final da tela, existe uma Grid que lista os Serviços por Região já cadastr
 
 # Tipo de Pagamento Delivery.
 
-<img width="1640" height="448" alt="image" src="https://github.com/user-attachments/assets/3bd69a1c-8552-4485-9af6-2e32e7d7873d" />
+<img width="1540" height="448" alt="image" src="https://github.com/user-attachments/assets/3bd69a1c-8552-4485-9af6-2e32e7d7873d" />
 
 **OBS:** Para ativar os tipos de pagamentos no módulo delivery é necessário marcar a opção Delivery no tipo de pagamento desejado, caso o tipo de pagamento seja em posse do estabelecimento (Dinheiro, Máquina de cartão, etc) é necessário marcar também a opção **Depende do Estabelecimento** e caso queira permitir que o estabelecimento desabilite/inative a forma de pagamento pelo painel de estabelecimento pode desmarcar a opção **Permite Establecimento Desabilitar**.
