@@ -55,7 +55,7 @@ Caso o prestador tenha enviado uma proposta, precisa aguardar esse tempo para re
 
 <img src="https://github.com/user-attachments/assets/70f5eee6-e48b-4e9f-87ca-54e1cc00ecc6" />
 
-- **OBS 4:** Na função negocia, quando o prestador sugere um valor e o passageiro aceita, após a viagem iniciada o pasageiro não pode alterar a rota/trajeto para um outro endereço, e nessa função o sistema, não recalcula caso tenha um tempo ou distância maior que o estimado incialmente, sendo acrescentado apenas cobrança de tempo em espera.
+- **OBS 4:** Na função negocia, quando o prestador sugere um valor e o passageiro aceita, após a viagem iniciada o passageiro não pode alterar a rota/trajeto para um outro endereço, e nessa função o sistema, não recalcula caso tenha um tempo ou distância maior que o estimado incialmente, sendo acrescentado apenas cobrança de tempo em espera.
 
 - **OBS 5:** Se o prestador estiver com uma corrida em andamento, ao receber o chamado de uma segunda corrida, não será exibida a opção de sugerir um valor ao passageiro. A chamada será recebida normalmente, sem a função de negociação.
  
