@@ -57,11 +57,10 @@ Caso o prestador tenha enviado uma proposta, precisa aguardar esse tempo para re
 
 - **OBS 4:** Na função negocia, quando o prestador sugere um valor e o passageiro aceita, após a viagem iniciada o passageiro não pode alterar a rota/trajeto para um outro endereço, e nessa função o sistema, não recalcula caso tenha um tempo ou distância maior que o estimado incialmente, sendo acrescentado apenas cobrança de tempo em espera.
 
-- **OBS 5:** Se o prestador estiver com uma corrida em andamento, ao receber o chamado de uma segunda corrida, não será exibida a opção de sugerir um valor ao passageiro. A chamada será recebida normalmente, sem a função de negociação.
- 
+- **OBS 5:** Se o prestador estiver com uma corrida em andamento, ao receber o chamado de uma segunda corrida, não será exibida a opção de sugerir um valor ao passageiro. A chamada será recebida normalmente, sem a função de negociação. 
 
 
-
+**OBS 6**: Caso o passageiro recuse a proposta recebida do prestador, o sistema enviará a para outros prestadores até encerrar o numero de tentativas configurada no campo Tentativas Solicitação,  No Menu>Configurações>Sistema, ao exceder as tentativas ou não encontrar prestadores, irá aparecer a mensagem, nenhum motorista disponível
 
 
 
