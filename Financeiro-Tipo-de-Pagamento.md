@@ -62,7 +62,7 @@ Na tela de "Configurações > Sistema", existe os mesmo campos que podem ser def
 
 - **ATENÇÃO**: Só é permitido ativar essa função em "Tipos de Pagamento" com posse para a PLATAFORMA, pois o saldo irá direto para a carteira do prestador. Tipos de Pagamento com posse para o PRESTADOR não são possíveis ativar.
 
-17- **Permite Prestador Sugerir Valor": Habilita a função de Negociação no app do prestador. Para mais informações, verifique a wiki sobre a ["Função Negocia", clique aqui. (https://github.com/devbasetecnologia/devmobility/wiki/Funcao-Negocia)]  
+17- **Permite Prestador Sugerir Valor**: Habilita a função de Negociação no app do prestador. Para mais informações, verifique a wiki sobre a ["Função Negocia", clique aqui.](https://github.com/devbasetecnologia/devmobility/wiki/Funcao-Negocia)  
 
 17- **Gravar:** Para incluir um novo registro, basta popular cada um dos campos, e **Gravar**.
 
