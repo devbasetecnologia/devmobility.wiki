@@ -8,6 +8,7 @@ Somente está disponível para solicitações feitas via APP do cliente/passagei
 
 
 Para liberar a função negocia em sua plataforma, antes de tudo é preciso ativar a função em cada serviço por região que deseja utilizar essa função, marcando a flag "Permite Prestador Sugerir Valor", no Menu: "Configurações > Serviços > Serviços Por Região".
+**E também é necessário ativar o mesmo campo dentro de cada TIPO DE PAGAMENTO que deseja utilizar a função, no menu "Financeiro > Tipo de Pagamento".**  
 
 
 
