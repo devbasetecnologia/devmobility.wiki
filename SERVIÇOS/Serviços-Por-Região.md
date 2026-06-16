@@ -161,6 +161,8 @@ Quando o parâmetro estiver marcado, o aplicativo do prestador apresentará um b
 
 25- **Permitir Cliente Sugerir Valor**: Com esta flag ativa permite que o Passageiro sugira um preço maior na corrida. Para mais detalhes verifique na wiki [Passageiro sugerir valor, ou clique aqui.](https://github.com/devbasetecnologia/devmobility/wiki/Passageiro-sugerir-valor) 
 
+25- **Permite Prestador Sugerir Valor**: Habilita a função de Negociação no app do prestador. Para mais informações, verifique a wiki sobre a ["Função Negocia", clique aqui.](https://github.com/devbasetecnologia/devmobility/wiki/Funcao-Negocia)  
+
 26- **Corrida Prestador Exclusivo Região**: Caso está flag esteja ativa, apenas prestadores localizados na Região deste Serviço (Região X por exemplo) poderão realizar "Corrida Prestador" (Abrir Corrida Maçaneta) neste serviço que possuir a flag ativa. Desta forma, prestadores localizados em outra Região (Região Y por exemplo) caso venham para a Região X NÃO poderão realizar solicitações em "Corrida Prestador" deste serviço. Caso esteja com a flag desativada, todos os prestadores mesmo que localizados em outra região poderão realizar corridas maçanetas.
 
 
