@@ -47,10 +47,10 @@ A SERPRO encaminhará as informações ao órgão responsável pela análise do 
 O resultado da análise será comunicado ao motorista ou entregador pelos canais oficiais do Programa Move Brasil.
 
 ### **Importante**
-A participação da plataforma no Programa Move Brasil não garante a aprovação do crédito solicitado pelos motoristas ou entregadores.
+- A participação da plataforma no Programa Move Brasil não garante a aprovação do crédito solicitado pelos motoristas ou entregadores.
 
-A análise e concessão do crédito são de responsabilidade dos órgãos e instituições participantes do programa, conforme as regras estabelecidas pelo Governo Federal.
+- A análise e concessão do crédito são de responsabilidade dos órgãos e instituições participantes do programa, conforme as regras estabelecidas pelo Governo Federal.
 
-O responsável pela plataforma deverá acompanhar periodicamente os arquivos recebidos pelo AutoSCP e providenciar a geração e envio das respostas dentro dos prazos estabelecidos pela Portaria Interministerial MDIC/MF nº 174, de 19 de maio de 2026.
+- O responsável pela plataforma deverá acompanhar periodicamente os arquivos recebidos pelo AutoSCP e providenciar a geração e envio das respostas dentro dos prazos estabelecidos pela Portaria Interministerial MDIC/MF nº 174, de 19 de maio de 2026.
 
-Em caso de dúvidas sobre o Programa Move Brasil, recomendamos consultar os canais oficiais do Governo Federal. 
+- Em caso de dúvidas sobre o Programa Move Brasil, recomendamos consultar os canais oficiais do Governo Federal. 
