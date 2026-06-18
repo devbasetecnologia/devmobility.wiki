@@ -4,14 +4,14 @@ O Governo Federal lançou o Programa Move Brasil, uma iniciativa que permite que
   
 Para que os motoristas vinculados ao seu aplicativo possam participar do programa, é necessário que a sua plataforma esteja previamente cadastrada e habilitada junto ao Ministério do Desenvolvimento, Indústria, Comércio e Serviços (MDIC).  
   
-###Etapa 1 – Cadastro da Plataforma  
+### Etapa 1 – Cadastro da Plataforma  
 O responsável pela operação do aplicativo deverá realizar o cadastro da plataforma no portal oficial do Programa Move Brasil:  
   
 https://www.gov.br/mdic/pt-br/assuntos/sdic/move-brasil/taxi-e-aplicativos/adesao-plataformas-digitais
   
 Após a análise e aprovação do cadastro, a plataforma estará apta a participar do programa.  
   
-###Etapa 2 – Integração com a SERPRO  
+### Etapa 2 – Integração com a SERPRO  
 
 Após a habilitação da plataforma, a SERPRO entrará em contato com o responsável informado no cadastro para fornecer as orientações necessárias para integração.  
 
@@ -22,7 +22,7 @@ Executável - Software AutoSCP (SFG);
 Estrutura de pastas utilizada para recebimento e envio de arquivos.
 O AutoSCP será o canal oficial de comunicação entre a plataforma e o Programa Move Brasil.
 
-###Como funciona o processo
+### Como funciona o processo
  1. Solicitação do motorista
 O motorista ou entregador realiza sua solicitação de participação no Programa Move Brasil pelos canais oficiais do programa:
 https://www.gov.br/pt-br/servicos/solicitar-adesao-ao-move-brasil-taxi-e-aplicativos
@@ -46,7 +46,7 @@ A SERPRO encaminhará as informações ao órgão responsável pela análise do 
  6. Resultado
 O resultado da análise será comunicado ao motorista ou entregador pelos canais oficiais do Programa Move Brasil.
 
-###**Importante**
+### **Importante**
 A participação da plataforma no Programa Move Brasil não garante a aprovação do crédito solicitado pelos motoristas ou entregadores.
 
 A análise e concessão do crédito são de responsabilidade dos órgãos e instituições participantes do programa, conforme as regras estabelecidas pelo Governo Federal.
