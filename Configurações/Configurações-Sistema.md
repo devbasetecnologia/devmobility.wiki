@@ -268,7 +268,11 @@ A validação é feita por empresa terceira (NewDbase), mas a contratação é d
 
 21- **Lista serviço comum para cliente conveniado:** Um cliente conveniado a uma empresa por padrão não tem acesso a visualizar e fazer pedidos para outros serviços (categoria). Quando esta opção está marcada, o cliente vinculado a uma empresa conveniada terá acesso aos serviços comuns, como **X**, **Select** e **Black**;  
 
-22- **Exibe chat admin no app:**  
+22- **Exibe chat admin no app:** Com essa função ativada, o sistema exibirá no chat dos apps (passageiro e prestador) a opção do administrador, ou seja, permitirá que o administrador da plataforma envie mensagem de diretamente nos APPs se necessário. 
+Isso será possível somente durante uma corrida (solicitação), enquanto ela estiver "em andamento". 
+Para que o admin envie a mensagem, ele precisará acessar o ícone dentro da plataforma, na parte superior direita (símbolo de dois "balõezinhos". Ao clicar, será exibido as corridas em andamento e a opção de enviar a mensagem via chat tanto para o cliente como para o prestador. Veja print abaixo para ajudar no entendimento:  
+<img width="933" height="310" alt="image" src="https://github.com/user-attachments/assets/48ea1757-a966-4b6e-ad9d-ccb875a26be9" />
+   
 
 23- **Utiliza Tarifa Dinâmica:**  Para poder utilizar Tabela Dinamica é necessário estar com esta opção ativa, caso esteja desativada qualquer configuração de tabela dinamica realizado não será levado em consideração.
 
