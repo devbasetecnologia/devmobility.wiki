@@ -22,12 +22,6 @@ Utilize esta tela sempre que precisar:
 
 ✅ Alterar o preço das corridas
 
-✅ Ajustar valores cobrados dos passageiros
-
-✅ Configurar uma nova região
-
-✅ Alterar regras específicas de uma categoria
-
 ✅ Configurar Repasse de motorista
 
 ✅ Definir Taxa de Cancelamento
@@ -50,8 +44,6 @@ Antes de alterar qualquer configuração, responda estas perguntas:
 ❓Quanto desejo cobrar por quilômetro?
 
 ❓Quanto desejo cobrar por minuto?
-
-❓Vou utilizar Tarifa Dinâmica?
 
 Depois de responder essas perguntas, a configuração ficará muito mais simples.
 
@@ -86,7 +78,7 @@ O cálculo normalmente segue esta lógica:
 </table>
 </details>
 
-## ⚙️ Configurando os principais campos
+## ⚙️ Configurando os principais campos:
 
 
 ## 💰 Tarifa Mínima
@@ -108,7 +100,12 @@ O passageiro pagará: R$ 10,00 ✅
 ## 🚩 Preço Base
 
 O que é?
-- É um valor fixo cobrado no início de toda corrida.
+- É um valor fixo cobrado no início de toda corrida. Evitando calculo de corridas muito baratas.
+
+Exemplo:
+
+Preço Base = R$4,00.
+- Este será o valor inicial já calculado na corrida, em seguida somando os demais parâmetros.
 
 ## 🚗 Valor por Quilômetro
 
@@ -121,13 +118,13 @@ Valor por KM = R$ 2,00
 
 Distância = 5KM
 
-Resultado: (5 x R$2,00) = R$ 10,00 ✅
+Valor de Distância: (5 x R$2,00) = R$ 10,00 ✅
 
 
 ## ⏱ Valor por Minuto
 
 O que é?
-- Valor cobrado conforme o tempo da viagem. Muito utilizado para compensar trânsito ou congestionamentos.
+- Valor cobrado conforme o tempo da viagem.
 
 Exemplo:
 
@@ -135,7 +132,7 @@ Valor por Minuto = R$ 0,30
 
 Tempo = 20minutos
 
-Resultado: (20 x R$0,30) = R$ 6,00 ✅
+Valor de Tempo: (20 x R$0,30) = R$ 6,00 ✅
 
 ## 🖼 Exemplo da tela
 
