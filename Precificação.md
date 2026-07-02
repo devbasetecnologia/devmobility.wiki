@@ -4,17 +4,15 @@
 
 A tela **Serviços por Região** é responsável por definir como uma corrida será calculada dentro da plataforma.
 
-É aqui que você configura:
+É aqui que você:
 
-- Valor da corrida
+- Configura Valor da corrida.
 
-- Região onde o serviço será atendido
+- Configura o comportamento do aplicativo do motorista.
 
-- Regras de funcionamento
+- Define em qual região cadastrada este serviço estará disponível.
 
-- Comportamento do aplicativo do motorista
-
-- Experiência do passageiro
+- Define as Regras de funcionamento.
 
 ***Importante:*** Grande parte do funcionamento da plataforma depende desta configuração. Por isso, recomendamos realizar alterações apenas quando souber o impacto delas.
 
