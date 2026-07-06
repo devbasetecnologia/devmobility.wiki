@@ -9,6 +9,9 @@ O responsável pela operação do aplicativo deverá realizar o cadastro da plat
   
 https://www.gov.br/mdic/pt-br/assuntos/sdic/move-brasil/taxi-e-aplicativos/adesao-plataformas-digitais
   
+Solicitar adesão:  
+https://www.gov.br/pt-br/servicos/solicitar-adesao-ao-move-brasil-taxi-e-aplicativos#etapas-para-a-realizacao-deste-servico  
+  
 Após a análise e aprovação do cadastro, a plataforma estará apta a participar do programa.  
   
 ### Etapa 2 – Integração com a SERPRO  
