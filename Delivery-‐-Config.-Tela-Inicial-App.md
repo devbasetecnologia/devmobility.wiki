@@ -53,6 +53,8 @@ Ao acessar a edição da tela inicial será possível visualizar inicialmente as
 
 9- **Imagem:** Neste campo é possível incluir a imagem desejada para representar a modalidade configurada, recomendamos que seja uma imagem leve e no formato ".PNG". A dimensão pode variar de acordo com o TAMANHO configurado para a modalidade, podendo verificar como ficará a imagem no "Preview" ao lado.
 
+**Observação:**  As nossas imagens de exemplo tem tamanho de 540x540px (pode ser utilizada como referência), mas pode ser utilizada também outros tamanhos, basta testar e ver como fica.
+
 10- **Preview como ficará App:** Neste campo é possível visualizar como será apresentado a Tela Inicial nos clientes da Região configurada, facilitando na definição de cada um dos campos.
 
 Exemplo:
