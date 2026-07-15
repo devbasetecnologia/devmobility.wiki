@@ -18,22 +18,22 @@ O sistema Dev Mobility conta com a funcionalidade de configuração de precifica
 
 - Menu "Configurações > Sistemas":
 
-<img width="1760" height="270" alt="image" src="https://github.com/user-attachments/assets/b1c0238a-d201-4cd4-babe-131924c5397d" />
+<img alt="image" src="https://github.com/user-attachments/assets/b1c0238a-d201-4cd4-babe-131924c5397d" />
 
 - Menu "Configurações > Serviços > Serviço por Região":
 
-<img width="1081" height="550" alt="image" src="https://github.com/user-attachments/assets/8f76214e-7504-48ae-a212-c73c28822c8f" />
+<img alt="image" src="https://github.com/user-attachments/assets/8f76214e-7504-48ae-a212-c73c28822c8f" />
 
 
 # **Configuração**
 
 A configuração da **Tabela Dinâmica** é feita através da tela: **Configurações > Tabela Dinâmica > Cadastrar**
 
-<img width="278" height="298" alt="image" src="https://github.com/user-attachments/assets/48bcde82-9529-46da-b2c1-479f5388683e" />
+<img alt="image" src="https://github.com/user-attachments/assets/48bcde82-9529-46da-b2c1-479f5388683e" />
 
 Nesta tela deverão ser definidas as regras e fatores de multiplicação que serão aplicadas de forma AUTÓMATICA nos locais onde os usuários realizaram solicitações, vale ressaltar que as dinamicas ativas de forma automática somente serão de ORIGEM (ou seja, ativando o fator multiplicador caso o endereço de ORIGEM das corridas estejam dentro do raio de verificação da dinamica ativa):
 
-![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/2386d40f-cddc-4171-a2df-972a62e82ec4)  
+<img alt="image" src="https://github.com/user-attachments/assets/88631520-57d6-4e8b-82e4-09e260762ea1" />
 
 
 1- **Região:** Uma tabela dinâmica pertencerá a uma região inteira, que pode conter uma ou mais cidades. Ex: Central São Paulo, Central Jundiaí. Em outras palavras, esta mesma configuração valerá para todos os serviços dentro desta região, como **X**, **Select**, **Black** e etc.
@@ -75,7 +75,9 @@ EX:  ((**15** * 100) / **3**) - 100 **=** 400
 
 6- **Demanda versus Oferta:** Faz o cálculo de acordo com a **{Quantidade de Solicitações "Média"}** versus **{Quantidade de Prestadores Disponíveis}** no raio de verificação (passo 2). Verifique mais informações a respeito do funcionamento no ["Funcionamento Oferta X Demanda"](https://github.com/devbasetecnologia/devmobility/wiki/funcionamento-oferta-x-demanda) 
 
-7- **Configuração dos Fatores**: Tabela utilizada no cálculo para definição de qual fator deverá ser aplicado.
+7- **Soma Dinâmica de Origem:** Com está flag ativa, as dinâmicas criadas como ORIGEM nesta Região irão somar. Por exemplo, caso possua uma dinâmica na CIDADE INTEIRA de 1,20x e uma outra dinâmica no local que está sendo criada a dinâmica de ORIGEM de 1,30x. Irá totalizar somente de ORIGEM 1,50x.
+
+8- **Configuração dos Fatores**: Tabela utilizada no cálculo para definição de qual fator deverá ser aplicado.
 
 
 # Funcionamento Oferta X Demanda.
