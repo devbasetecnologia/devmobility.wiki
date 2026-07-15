@@ -10,7 +10,7 @@ O sistema permite que seja consultado os cálculos realizados por uma Tabela Din
 - **ATENÇÃO 1:** Caso possua 2 dinâmicas ativas de "ORIGEM" e a flag de "**Soma Dinâmica de Origem**" presente no menu "Tabela Dinâmica > Cadastrar" esteja **ATIVA**, irá realizar a soma das dinâmicas de origem. Mas caso esteja **DESMARCADA** irá apenas identificar uma dinâmica de ORIGEM para a soma.
 OBS: Dinâmica de DESTINO não soma com outra de DESTINO.
 
-- **ATENÇÃO 3:** Caso possua 2 dinâmicas ativas sendo uma de "ORIGEM" e outra de "DESTINO" e a solicitação estiver dentro do raio da verificação da dinâmica de "ORIGEM" e com o endereço de destino referente a uma dinâmica de "DESTINO" configurado neste endereço, será somada o fator da dinâmica. (Origem / Destino).
+- **ATENÇÃO 2:** Caso possua 2 dinâmicas ativas sendo uma de "ORIGEM" e outra de "DESTINO" e a solicitação estiver dentro do raio da verificação da dinâmica de "ORIGEM" e com o endereço de destino referente a uma dinâmica de "DESTINO" configurado neste endereço, será somada o fator da dinâmica. (Origem / Destino).
 
 - 🛑 Dentro do sistema possui uma Limpeza automática nas dinâmicas criadas, está limpeza ocorre caso a Tabela Dinâmica (tanto criada de forma Automática quanto Manual) esteja configurada com um TEMPO DE DURAÇÃO diferente de 0 e também caso a DATA/HORA dela seja maior que 1 mês. 
 
