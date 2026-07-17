@@ -1072,7 +1072,7 @@ Essas sendo as categorias de destaque que irão apresentar com um texto maior e 
 
 </details>
 
-
+💡 Para verificar a configuração simplificada do Cardápio basta acessar o link: LINK
 
 ## Categoria Produtos
 
