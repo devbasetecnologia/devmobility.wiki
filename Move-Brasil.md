@@ -7,7 +7,7 @@ Para que os motoristas vinculados ao seu aplicativo possam participar do program
 ### Etapa 1 – Cadastro da Plataforma  
 O responsável pela operação do aplicativo deverá realizar o cadastro da plataforma no portal oficial do Programa Move Brasil:  
   
-https://www.gov.br/mdic/pt-br/assuntos/sdic/move-brasil/taxi-e-aplicativos/adesao-plataformas-digitais
+https://www.gov.br/pt-br/servicos/solicitar-adesao-ao-move-brasil-taxi-e-aplicativos  
   
 Solicitar adesão:  
 https://www.gov.br/pt-br/servicos/solicitar-adesao-ao-move-brasil-taxi-e-aplicativos#etapas-para-a-realizacao-deste-servico  
