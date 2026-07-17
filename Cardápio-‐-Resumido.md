@@ -119,7 +119,7 @@ Após clicar será aberta a tela de cadastro.
 
 Após criar uma categoria basta expandi-la e clicar em Adicionar Item.
 
-<img src="https://github.com/user-attachments/assets/b0f863ac-5570-4e96-b87c-834023aa6a76" width="700"/>
+<img alt="image" src="https://github.com/user-attachments/assets/3d57dd95-7542-4735-9187-ede54f7113c9" />
 
 Será aberta a tela de cadastro do produto, composta pelas seguintes abas:
 
