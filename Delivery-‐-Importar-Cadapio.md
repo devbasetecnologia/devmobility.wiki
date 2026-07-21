@@ -1,9 +1,9 @@
-- [**Importação Cardápio**](#serviços-por-região)
-  * [**Importação - Produto (1)**](#gravar-serviço-por-região)
-  * [**Importação - Categoria (2)**](#gravar-serviço-por-região)
-  * [**Importação - Grupo de Complemento (3)**](#gravar-serviço-por-região)
-  * [**Importação - Complemento (4)**](#gravar-serviço-por-região)
-  * [**Importação - Carregar Imagens (5)**](#gravar-serviço-por-região)
+- [**Importação Cardápio**](#importação-cardápio)
+  * [**Importação - Produto (1)**](#importação---produto-1)
+  * [**Importação - Categoria (2)**](#importação---categoria-2)
+  * [**Importação - Grupo de Complemento (3)**](#importação---grupo-de-complemento-3)
+  * [**Importação - Complemento (4)**](#importação---complemento-4)
+  * [**Importação - Carregar Imagens (5)**](#importação---carregar-imagens-5)
 
 
 # Importação Cardápio
@@ -67,6 +67,10 @@ Ao baixar a planilha de exemplo do "Tipo Importação = Produto" será possível
         <td>Neste campo é possível incluir o Link que a imagem é direcionada em seu dispositivo/computador.</td>
     </tr>
 </table>
+
+>💡 OBS 1: Caso não lembre da Categoria, será listado na REVISÃO da importação todas as categorias para inclusão.
+
+>💡 OBS 2: Se não localizar o LINK DA IMAGEM, pode apenas deixar o "NOME IMAGEM" que depois conseguirá incluir separadamente no produto pela "Importação - Carregar Imagem".
 
 ## Importação - Categoria (2)
 
