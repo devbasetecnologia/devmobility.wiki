@@ -19,7 +19,7 @@ No próprio menu possui exemplo de Excel para cada tipo de importação, podendo
 
 Ao baixar a planilha de exemplo do "Tipo Importação = Produto" será possível visualizar algumas colunas e informações já "pré-preenchidas" de exemplo.
 
-<img alt="image" src="https://github.com/user-attachments/assets/14fbf0bb-445a-4b9d-a518-b8b2ee01c4a5" />
+<img src="https://github.com/user-attachments/assets/ea6a02e9-c884-4fa0-a0d2-62892ed0a2b0" />
 
 <table>
     <tr>
@@ -68,14 +68,153 @@ Ao baixar a planilha de exemplo do "Tipo Importação = Produto" será possível
     </tr>
 </table>
 
->💡 OBS 1: Caso não lembre da Categoria, será listado na REVISÃO da importação todas as categorias para inclusão.
+***💡 OBS 1: Caso não lembre da Categoria, será listado na REVISÃO da importação todas as categorias para inclusão.***
 
->💡 OBS 2: Se não localizar o LINK DA IMAGEM, pode apenas deixar o "NOME IMAGEM" que depois conseguirá incluir separadamente no produto pela "Importação - Carregar Imagem".
+***💡 OBS 2: Se não localizar o LINK DA IMAGEM, pode apenas deixar o "NOME IMAGEM" que depois conseguirá incluir separadamente no produto pela "Importação - Carregar Imagem".***
 
 ## Importação - Categoria (2)
 
+Ao baixar a planilha de exemplo do "Tipo Importação = Categoria" será possível visualizar algumas colunas e informações já "pré-preenchidas" de exemplo.
+
+<img src="https://github.com/user-attachments/assets/ea6a02e9-c884-4fa0-a0d2-62892ed0a2b0" />
+
+<table>
+    <tr>
+        <th width="220">Campo</th>
+        <th>Explicação</th>
+    </tr>
+    <tr>
+        <td><b>Tipo Registro</b></td>
+        <td>Informa qual o Tipo de Importação, sendo 2 = Categoria. NÃO ALTERAR!</td>
+    </tr>
+    <tr>
+        <td><b>Nome/Desc. (Obrigatório)</b></td>
+        <td>Nome da Categoria.</td>
+    </tr>
+    <tr>
+        <td><b>Obs.</b></td>
+        <td>Define a Observação da Categoria.</td>
+    </tr>
+    <tr>
+        <td><b>Nome Cat. Pai</b></td>
+        <td>Define o NOME ou ID da Categoria Pai dessa nova categoria, assim registrando como uma Categoria Filho ou SubCategoria.</td>
+    </tr>
+    <tr>
+        <td><b>Ativo</b></td>
+        <td>Define com "Sim" ou "Não" se a Categoria será exibida no aplicativo.</td>
+    </tr>
+    <tr>
+        <td><b>Nome Imagem</b></td>
+        <td>Informa o NOME DA IMAGEM que será vinculado ao produto (mesmo nome do arquivo que possui, exemplo: "X-Salada.png").</td>
+    </tr>
+    <tr>
+        <td><b>Link da Imagem</b></td>
+        <td>Neste campo é possível incluir o Link que a imagem é direcionada em seu dispositivo/computador.</td>
+    </tr>
+</table>
+
+***🚨 ATENÇÃO: **NÃO É POSSÍVEL** realizar a importação de uma nova CATEGORIA e já definir ela como CATEGORIA PAI de outra na mesma planilha!!!.***
+
+***💡 OBS: Se não localizar o LINK DA IMAGEM, pode apenas deixar o "NOME IMAGEM" que depois conseguirá incluir separadamente no produto pela "Importação - Carregar Imagem".***
+
 ## Importação - Grupo de Complemento (3)
 
+Ao baixar a planilha de exemplo do "Tipo Importação = Grupo de Complemento" será possível visualizar algumas colunas e informações já "pré-preenchidas" de exemplo.
+
+<img src="https://github.com/user-attachments/assets/2c52ca97-1090-4faf-babe-71b29b552a0f" />
+
+<table>
+    <tr>
+        <th width="220">Campo</th>
+        <th>Explicação</th>
+    </tr>
+    <tr>
+        <td><b>Tipo Registro</b></td>
+        <td>Informa qual o Tipo de Importação, sendo 3 = Grupo Complemento. NÃO ALTERAR!</td>
+    </tr>
+    <tr>
+        <td><b>Nome/Desc. (Obrigatório)</b></td>
+        <td>Nome da Categoria.</td>
+    </tr>
+    <tr>
+        <td><b>Qtde. Minima</b></td>
+        <td>Define a Quantidade Mínima de complementos que o usuário poderá adicionar/remover nesse Grupo de Complemento</td>
+    </tr>
+    <tr>
+        <td><b>Qtde. Maxima</b></td>
+        <td>Define a Quantidade Máxima de complementos que o usuário poderá adicionar/remover nesse Grupo de Complemento</td>
+    </tr>
+    <tr>
+        <td><b>Ativo</b></td>
+        <td>Define com "Sim" ou "Não" se o Grupo de Complemento será exibido no aplicativo.</td>
+    </tr>
+    <tr>
+        <td><b>Obrigatório</b></td>
+        <td>Define com "Sim" ou "Não" se o Grupo de Complemento será Obrigatório selecionar algo.</td>
+    </tr>
+    <tr>
+        <td><b>Remover Ingrediente</b></td>
+        <td>Define com "Sim" ou "Não" se o Grupo de Complemento será para REMOVER complemento.</td>
+    </tr>
+    <tr>
+        <td><b>Substitui Valor</b></td>
+        <td>Define com "Sim" ou "Não" se o complemento desse Grupo de Complemento irá Substituir o valor do Produto.</td>
+    </tr>
+</table>
+
 ## Importação - Complemento (4)
+
+Ao baixar a planilha de exemplo do "Tipo Importação = Complemento" será possível visualizar algumas colunas e informações já "pré-preenchidas" de exemplo.
+
+<img src="https://github.com/user-attachments/assets/57e4229d-8a42-444d-8b12-16f68c817085" />
+
+<table>
+    <tr>
+        <th width="220">Campo</th>
+        <th>Explicação</th>
+    </tr>
+    <tr>
+        <td><b>Tipo Registro</b></td>
+        <td>Informa qual o Tipo de Importação, sendo 4 = Complemento. NÃO ALTERAR!</td>
+    </tr>
+    <tr>
+        <td><b>Nome/Desc. (Obrigatório)</b></td>
+        <td>Nome da Categoria.</td>
+    </tr>
+    <tr>
+        <td><b>Grupo (Obrigatório)</b></td>
+        <td>Define o NOME ou ID do Grupo de Complemento que este complemento será vinculado.</td>
+    </tr>
+    <tr>
+        <td><b>Descrição (Obrigatório)</b></td>
+        <td>Define a Descrição do complemento</td>
+    </tr>
+    <tr>
+        <td><b>Preço Venda</b></td>
+        <td>Define o valor do Complemento</td>
+    </tr>
+    <tr>
+        <td><b>% Desconto</b></td>
+        <td>Define uma porcentagem (%) que o complemento terá de desconto, aplicado em cima do Preço Venda dele.</td>
+    </tr>
+    <tr>
+        <td><b>Qtde. Limite</b></td>
+        <td>Define a Quantidade Limite que será possível adicionar o Complemento no pedido.</td>
+    </tr>
+    <tr>
+        <td><b>Ativo</b></td>
+        <td>Define com "Sim" ou "Não" se o complemento será exibido no aplicativo.</td>
+    </tr>
+    <tr>
+        <td><b>Nome Imagem</b></td>
+        <td>Informa o NOME DA IMAGEM que será vinculado ao produto (mesmo nome do arquivo que possui, exemplo: "X-Salada.png").</td>
+    </tr>
+    <tr>
+        <td><b>Link da Imagem</b></td>
+        <td>Neste campo é possível incluir o Link que a imagem é direcionada em seu dispositivo/computador.</td>
+    </tr>
+</table>
+
+***💡 OBS: Se não localizar o LINK DA IMAGEM, pode apenas deixar o "NOME IMAGEM" que depois conseguirá incluir separadamente no produto pela "Importação - Carregar Imagem".***
 
 ## Importação - Carregar Imagens (5)
