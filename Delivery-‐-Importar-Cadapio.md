@@ -14,6 +14,14 @@ No próprio menu possui exemplo de Excel para cada tipo de importação, podendo
 
 <img alt="image" src="https://github.com/user-attachments/assets/132fc058-f035-43c9-a2c1-6a0f006e1a18" />
 
+Após baixar e preencher as informações basta incluir o arquivo e clicar em "CARREGAR PLANILHA".
+
+<img alt="image" src="https://github.com/user-attachments/assets/3e9fabd8-4c75-4f9f-b29c-db88ae10e20e" />
+
+Em seguida será carregado a planilha importada e as informações para que possa revisar, podendo clicar em "SALVAR ALTERAÇÕES" para que fique salvo para poder editar em outro momento, ou "IMPORTAR" para assim realizar o registro das informações.
+
+<img alt="image" src="https://github.com/user-attachments/assets/20ff1d8f-db02-4102-846c-cb61dcb7c5c8" />
+
 
 ## Importação - Produto (1)
 
