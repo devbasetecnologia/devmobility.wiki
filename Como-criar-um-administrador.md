@@ -69,6 +69,7 @@ Define se o administrador poderá acessar o sistema.
 Opções disponíveis:
 
 ✅ Ativo — O usuário poderá realizar login normalmente.
+
 ❌ Inativo — O acesso ao sistema será bloqueado.
 
 
