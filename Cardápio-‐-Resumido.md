@@ -297,7 +297,83 @@ Ao marcar uma (ou mais) opções será possível o cliente verificar logo abaixo
 
 ### 🧀 Aba Complementos
 
+A aba Complementos é utilizada para permitir que o cliente personalize o produto durante o pedido.
+
+Alguns exemplos de complementos são:
+
+🥬 Alface || 🍅 Tomate || 🧀 Cheddar || 🥓 Bacon || 🥤 Bebidas || 🍟 Adicionais || 🍕 Sabores || 🥫 Molhos
+
+>💡 Antes de vincular um complemento ao produto, ele precisa estar previamente cadastrado no sistema.
+
+<img alt="image" src="https://github.com/user-attachments/assets/f70308af-306c-4275-9371-ac119ade2419" />
+
+### ❓ Como adicionar complementos?
+
+Existem duas formas de adicionar complementos ao produto.
+
+📁 Opção 1 — Utilizando um Grupo de Complementos (Recomendado)
+
+Esta opção é ideal quando vários produtos utilizam os mesmos complementos.
+
+- Exemplo: Grupo de Complementos Hambúrguer
+
+```
+Hambúrguer
+│
+├── Alface
+├── Tomate
+├── Bacon
+└── Cheddar
+```
+
+Após selecionar o grupo, clique em **Vincular Complementos** para adicioná-lo ao produto.
+
+>💡 Essa é a forma mais rápida de cadastrar vários complementos de uma única vez.
+
+📁  Opção 2 — Adicionando um Complemento Individual
+
+Caso deseje adicionar apenas um complemento específico, basta selecioná-lo na lista.
+
+- Exemplo: Catupiry
+
+Depois clique em **Vincular Complementos**.
+
 ### 🕒 Aba Disponibilidade
 
+<img alt="image" src="https://github.com/user-attachments/assets/e4c81ba9-728c-4b2b-b771-a5939119e185" />
+
+A aba Disponibilidade permite definir em quais dias e horários um produto poderá ser vendido.
+
+Ela é muito utilizada para produtos sazonais ou vendidos apenas em determinados períodos do dia.
+
+### **Produto Sempre Disponível**
+
+- Quando esta opção estiver ativada, o produto poderá ser comprado a qualquer momento.
+
+- **Exemplo**: Hambúrguer Tradicional
+- **Disponível**:
+✅ Segunda a Domingo
+✅ 24 horas
+
+### **Produto com Horário Configurado**
+
+Caso a opção Produto Sempre Disponível esteja desativada, será possível definir:
+
+📅 Mês
+📆 Dia da Semana
+🕘 Horário Inicial
+🕙 Horário Final
+
+Assim o produto ficará disponível apenas nesses períodos.
 
 
+## ⚠️ Problemas mais comuns
+O produto não aparece no aplicativo
+
+Confira:
+
+☐ O produto está ativo?
+☐ A disponibilidade está marcada como Ativa?
+☐ O dia da semana está configurado corretamente?
+☐ O horário atual está dentro do período configurado?
+☐ O mês configurado corresponde ao mês atual?
