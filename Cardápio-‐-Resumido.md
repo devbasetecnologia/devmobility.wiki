@@ -13,7 +13,7 @@ Nele é possível:
 - Definir a ordem de exibição;
 - Configurar complementos;
 - Definir disponibilidade dos produtos;
-- Aplicar promoções (Mercado);
+- Aplicar promoções;
 - Configurar controle de estoque (Mercado).
 
 >💡 Embora existam menus específicos para algumas configurações (Complementos, Categorias, etc.), todas elas também podem ser realizadas diretamente pelo menu Cardápio.
@@ -125,7 +125,7 @@ Será aberta a tela de cadastro do produto, composta pelas seguintes abas:
 
 - Produto
 - Classificação
-- Complemento *(Exclusivo Restaurante)*
+- Complemento
 - Disponibilidade
 
 > 💡 As próximas seções explicam cada uma dessas abas.
@@ -286,6 +286,14 @@ Controle de Estoque (Exclusivo Mercado):
 
 
 ### 🏷️ Aba Classificação
+
+Incluir a classificação do produto para auxiliar o cliente no momento do pedido. As classificações já são pré-definidas, não sendo possível criar novas. Caso não marque nenhuma opção, não será apresentado no aplicativo do cliente.
+
+<br><img src="https://github.com/user-attachments/assets/a54f6338-ae17-4ff3-8af7-38a2122727b2" width="700"/>
+
+Ao marcar uma (ou mais) opções será possível o cliente verificar logo abaixo do nome do produto
+
+<img src="https://github.com/user-attachments/assets/ccfe4ab9-0395-42a4-8dc0-d0de4b14a43f" width="500"/>
 
 ### 🧀 Aba Complementos
 
