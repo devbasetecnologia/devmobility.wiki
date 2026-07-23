@@ -130,5 +130,7 @@ Após preencher todas as informações necessárias, clique em Gravar.
 Se todos os dados estiverem corretos, o administrador será cadastrado e poderá acessar o sistema utilizando o e-mail informado, desde que esteja:
 
 ✅ Com o cadastro Ativo;
+
 ✅ Vinculado a um Perfil de Permissões;
+
 ✅ Com as permissões configuradas corretamente.
