@@ -366,6 +366,30 @@ Caso a opção Produto Sempre Disponível esteja desativada, será possível def
 
 Assim o produto ficará disponível apenas nesses períodos.
 
+💡 Exemplo Prático
+
+Desejo vender Açaí apenas nos finais de semana.
+
+<table>
+    <tr>
+        <th width="60">Dia</th>
+        <th width="220">Horário</th>
+    </tr>
+    <tr>
+        <td align="center">Sexta-feira</td>
+        <td><b>18:00 às 23:00</b></td>
+    </tr>
+    <tr>
+        <td align="center">Sábado</td>
+        <td><b>10:00 às 23:00</b></td>
+    </tr>
+    <tr>
+        <td align="center">Domingo</td>
+        <td><b>10:00 às 18:00</b></td>
+    </tr>
+</table>
+
+Fora desses horários o produto não aparecerá para o cliente.
 
 ## ⚠️ Problemas mais comuns
 O produto não aparece no aplicativo
@@ -373,7 +397,11 @@ O produto não aparece no aplicativo
 Confira:
 
 ☐ O produto está ativo?
+
 ☐ A disponibilidade está marcada como Ativa?
+
 ☐ O dia da semana está configurado corretamente?
+
 ☐ O horário atual está dentro do período configurado?
+
 ☐ O mês configurado corresponde ao mês atual?
