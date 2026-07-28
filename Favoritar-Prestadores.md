@@ -53,11 +53,11 @@ No menu "Configurações > Serviços > Serviço por Região" é possível defini
 
 É possível o administrador adicionar os prestadores na "lista de favoritos" do cliente pelo painel administrativo caso queira.
 Menu: "Relacionamentos > Prestadores Favoritos"
-- OBS: Não é possível realizar a retirada do prestador da lista, somente o CLIENTE no aplicativo poderá realizar esse processo.
+- OBS: Somente o próprio CLIENTE no aplicativo e ADMINISTRADOR no painel poderá realizar a retirada da lista de favoritos, não é possível o MOTORISTA realizar a retirada da lista de 'prestadores favoritos' de um cliente.
 
 ![image](https://github.com/user-attachments/assets/b67c8e53-ccd4-437e-a236-8777eea68c02)
 
-![image](https://github.com/user-attachments/assets/3aca02ec-80f1-4b5a-95d2-28cbf6588312)
+<img alt="image" src="https://github.com/user-attachments/assets/3fcdee80-bac6-4ffd-9481-766e274ed18e" />
 
 1 - **Cliente**: Neste campo inclui para qual cliente será adicionado o prestador na lista de favoritos.
 
@@ -66,3 +66,5 @@ Menu: "Relacionamentos > Prestadores Favoritos"
 3 - **Gravar**: Salvar as informações preenchidas.
 
 4 - **Lista de Prestadores Favoritos do Cliente**: É apresentado a lista de todos os clientes e seus prestadores Favoritos.
+
+5 - **Excluir:** Botão para que o Administrador possa excluir o motorista da lista de Favoritos do cliente.
