@@ -66,7 +66,7 @@ Para criar uma região é necessário seguir os seguintes passos:
  - 7 - Escolha uma cidade para incluir na região;
  - 8 - Clique no botão "Adicionar" para acrescentar a lista de cidades na região;
  - 9 - E finalmente clicar em "Gravar";
- - 10 - Nesse Poup defina quais serviço que deseja replicar na região.
+ - 10 - Após clicar em Gravar, aparecerá a mensagem "pop up" e nela é possível definir quais serviço que deseja replicar na região.
 
 <!--Gravar Região-->
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/5c9a8076-1237-458c-8735-be8c0050aea6)
