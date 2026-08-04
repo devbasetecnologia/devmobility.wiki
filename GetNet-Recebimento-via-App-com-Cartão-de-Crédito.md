@@ -6,7 +6,7 @@ https://cadastro.getnet.com.br/
 
 Ao realizar a criação da conta você deve informa-los que irá utilizar a API de E-commerce pois é necessária a contratação de um pacote específico para essa finalidade.
 
-*Caso solicitem o link ou URl, você pode informar o link de sua platafoma https://paineladmin1.azurewebsites.net/[NOMEDASUAPLATAFORMA] e informara a versão da API utilizad a para integração atualmente é a V1.*
+*Caso solicitem o link ou URl, você pode informar o link de sua platafoma https://paineladmin1.azurewebsites.net/[NOMEDASUAPLATAFORMA] e informar a versão da API utilizada para integração atualmente que é a V1.*
 
 ## **Após criar a conta na Getnet, e enviar os documentos solicitados, o que devo fazer?**
 ### R: **Apenas comunicar a DevBase por email**. 
