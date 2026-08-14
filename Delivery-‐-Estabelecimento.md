@@ -3,6 +3,8 @@
 Ao acessar o menu Cadastros > Delivery > Estabelecimento, você terá acesso a cadastrar os estabelecimentos que utilizarão a plataforma de delivery através do seu aplicativo. 
 
 Para que o estabelecimento seja devidamente cadastrado o primeiro passo é preencher as informações dos campos abaixo conforme indicado na imagem/índice. 
+
+⚠️ Nas configurações do estabelecimento é possível definir funcionalidades para AUTOMAÇÃO conforme wiki [Automação Estabelecimento](https://github.com/devbasetecnologia/devmobility/wiki/Delivery-Automatização-Estabelecimento).
   
 <img alt="chrome_0nHcke7s50" src="https://github.com/user-attachments/assets/e2329363-195e-4973-8a2c-81f231b57c3f" />
 
