@@ -41,7 +41,7 @@ Com isso, o estabelecimento será:
 
 >💡 Para que o funcionamento automático ocorra corretamente, é necessário que a agenda do estabelecimento esteja configurada.
 
-***ATENÇÃO:*** No sistema também já possui recursos de segurança para o caso do estabelecimento esqueça aberto, ocorrendo na madrugada (por volta das 3hrs da manhã).
+***ATENÇÃO:*** No sistema também já possui recursos de segurança para o caso do estabelecimento esqueça aberto, ocorrendo na madrugada (por volta das 3hrs/4hrs da manhã).
 
 ## ✅ 3. Aceitar Pedido Automaticamente
 
