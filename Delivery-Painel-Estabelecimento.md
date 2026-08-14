@@ -466,6 +466,8 @@ Neste menu é possível visualizar as informações referente ao cadastro do adm
 
 - ***Administrador do ESTABELECIMENTO:*** No campo "Meu Cadastro" é apresento as informações do próprio ESTABELECIMENTO.
 
+⚠️ Nas configurações do estabelecimento é possível definir funcionalidades para AUTOMAÇÃO conforme wiki [Automação Estabelecimento](https://github.com/devbasetecnologia/devmobility/wiki/Delivery-Automatização-Estabelecimento).
+
 <details>
 <summary>📌 Meu Cadastro 'Empresa'</summary>
 <br>No administrador EMPRESA possui informações e ícones DIFERENTES do administrador de ESTABELECIMENTO, pois no acesso da EMPRESA é possível visualizar as informações SEPARADAS, sendo um menu destinado aos Administrador da EMPRESA e o outro para os Estabelecimentos.
