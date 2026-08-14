@@ -36,6 +36,9 @@ Com isso, o estabelecimento será:
 - **Aberto** automaticamente no horário configurado;
 - **Fechado** automaticamente ao final do horário configurado.
 
+<img src="https://github.com/user-attachments/assets/e302115b-d63b-4109-ba1b-965531a7885e" />
+
+
 >💡 Para que o funcionamento automático ocorra corretamente, é necessário que a agenda do estabelecimento esteja configurada.
 
 ## ✅ 3. Aceitar Pedido Automaticamente
