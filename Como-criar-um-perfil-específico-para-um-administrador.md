@@ -1,12 +1,12 @@
 ## Como criar um perfil específico para um administrador
 
-## 📖 Quando criar um perfil específico?
+## 📖 Por que criar perfil específico?
 
 Nem todo administrador precisa ter acesso a todas as funcionalidades da plataforma.
 
 Por exemplo:
 
-Um usuário pode precisar acessar apenas os recursos de Suporte.
+Um usuário pode precisar acessar apenas os recursos de Prestadores.
 Outro pode precisar trabalhar somente com Clientes.
 Um usuário da área financeira pode precisar acessar apenas as funcionalidades relacionadas a pagamentos e acertos.
 Um administrador responsável pela operação pode precisar de acesso a várias telas, mas não necessariamente a todas.
@@ -25,7 +25,7 @@ Utilize esta configuração sempre que precisar:
 
 ✅ Impedir que determinados usuários visualizem ou alterem informações que não fazem parte da sua função.
 
-✅ Criar um perfil específico para uma área, como Suporte, Financeiro, Operação ou Atendimento.
+✅ Criar um perfil específico para uma área, como Marketing, Financeiro, Operação ou Atendimento.
 
 ✅ Alterar posteriormente as permissões de um administrador já existente.
 
@@ -47,7 +47,7 @@ Consultar clientes;
 Consultar prestadores;
 Alterar algumas informações;
 Consultar viagens;
-Atender solicitações.
+Agendar solicitações.
 
 Não precisa:
 
@@ -59,27 +59,19 @@ Nesse cenário, não é necessário liberar todas as telas. O ideal é liberar s
 
 ⚠️ Importante: quanto mais permissões forem liberadas, maior será o nível de acesso do administrador. Por isso, recomendamos liberar somente o necessário para a função.
 
-## 📍 Como acessar?
-
-Para criar o perfil, acesse:
-
-Config. Permissão → Cadastrar Perfis
-
-Essa é a tela responsável pela criação e configuração dos perfis e suas respectivas permissões.
-
 ## 🧩 Como criar um novo perfil?
 
 1. Acesse o cadastro de perfis
 
-No menu da plataforma, acesse:
+No menu lateral esquerdo do painel acesse:
 
-Config. Permissão → Cadastrar Perfis
+Config. Permissões → Cadastrar Perfil
 
 Será apresentada a tela de configuração de perfis.
 
 2. Informe o nome do perfil
 
-No campo Nome Perfil, informe um nome que identifique claramente a função daquele usuário.
+No campo **Nome Perfil**, informe um nome que identifique claramente a função daquele usuário.
 
 Exemplos:
 
@@ -94,9 +86,19 @@ Evite utilizar nomes genéricos ou duplicados.
 
 💡 Boa prática: o nome do perfil deve facilitar a identificação da função para a qual ele foi criado.
 
-3. Salve o perfil
+3. Selecione a tela inicial
 
-Depois de informar o nome, clique em Gravar.
+No campo **Tela Inicial Login** selecione qual tela será exibida assim que o administrador com esse perfil acessar a plataforma.
+
+Exemplos:
+
+Dashboards
+Ver Mapa
+Ocorrências
+
+4. Salve o perfil
+
+Depois de informar o nome e a tela inicial, clique em Gravar.
 
 O sistema criará o perfil e disponibilizará a área de Configuração das Funções.
 
@@ -127,7 +129,7 @@ Alterar foto;
 Saldo;
 Detalhe de saldo.
 
-As opções disponíveis variam de acordo com a funcionalidade da tela.
+As opções disponíveis variam de acordo com a tela.
 
 Para liberar uma determinada ação, basta selecionar a opção correspondente.
 
