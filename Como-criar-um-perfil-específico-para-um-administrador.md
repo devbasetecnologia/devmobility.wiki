@@ -43,17 +43,17 @@ Administrador de Suporte
 
 Precisa:
 
-Consultar clientes;
-Consultar prestadores;
-Alterar algumas informações;
-Consultar viagens;
-Agendar solicitações.
+Consultar clientes; <br>
+Consultar prestadores; <br>
+Alterar algumas informações; <br>
+Consultar viagens; <br>
+Agendar solicitações. <br>
 
 Não precisa:
 
-Alterar configurações financeiras;
-Criar novos administradores;
-Alterar configurações da plataforma.
+Alterar configurações financeiras; <br>
+Criar novos administradores; <br>
+Alterar configurações da plataforma. <br>
 
 Nesse cenário, não é necessário liberar todas as telas. O ideal é liberar somente o que faz parte da função desse usuário.
 
@@ -69,18 +69,17 @@ Config. Permissões → Cadastrar Perfil
 
 Será apresentada a tela de configuração de perfis.
 
+<img alt="image" src="https://github.com/user-attachments/assets/1d5cea62-f428-4e88-8903-a25bbb7c77df" />
+
 2. Informe o nome do perfil
 
 No campo **Nome Perfil**, informe um nome que identifique claramente a função daquele usuário.
 
 Exemplos:
 
-Suporte
-Financeiro
-Operação
-Atendimento
-Gestor
-Suporte Nível 2
+Suporte; <br>
+Financeiro; <br>
+Operação. <br>
 
 Evite utilizar nomes genéricos ou duplicados.
 
@@ -92,9 +91,9 @@ No campo **Tela Inicial Login** selecione qual tela será exibida assim que o ad
 
 Exemplos:
 
-Dashboards
-Ver Mapa
-Ocorrências
+Dashboards; <br>
+Ver Mapa; <br>
+Ocorrências. <br>
 
 4. Salve o perfil
 
@@ -106,11 +105,13 @@ O sistema criará o perfil e disponibilizará a área de Configuração das Fun�
 
 Agora vem a parte mais importante: definir o que esse perfil poderá fazer.
 
-Na área Configuração das Funções, clique no campo Tela.
+Na área Configuração das Funções, clique no campo **Tela**.
+
+<img alt="image" src="https://github.com/user-attachments/assets/daec7e35-80cf-40c3-9d77-8284cb7c4036" />
 
 Será apresentada uma lista com as telas disponíveis no sistema.
 
-Escolha a tela que deseja liberar para o perfil e clique em Adicionar.
+Escolha a tela que deseja liberar para o perfil e clique em **Adicionar**.
 
 A tela adicionada passará a aparecer na lista de permissões do perfil.
 
@@ -120,16 +121,15 @@ Cada tela possui suas próprias opções de permissão.
 
 Por exemplo, uma determinada tela pode disponibilizar ações como:
 
-Alterar;
-Excluir;
-Gravar;
-Consultar;
-Resetar senha;
-Alterar foto;
-Saldo;
-Detalhe de saldo.
+Alterar; <br>
+Excluir; <br>
+Gravar; <br>
+Consultar. <br>
 
-As opções disponíveis variam de acordo com a tela.
+As opções disponíveis variam de acordo com a tela conforme a imagem abaixo:
+
+<img alt="image" src="https://github.com/user-attachments/assets/9e1b4cc6-ee65-4559-8c83-0ceff84fd24e" />
+
 
 Para liberar uma determinada ação, basta selecionar a opção correspondente.
 
@@ -153,14 +153,3 @@ Cadastros → Administradores
 
 No cadastro do administrador, selecione o perfil criado no campo Perfil.
 
-Exemplo
-
-Criamos o perfil:
-
-Suporte
-
-Agora, ao cadastrar ou editar o administrador responsável pelo suporte, selecionamos:
-
-Perfil: Suporte
-
-A partir disso, o administrador utilizará as permissões definidas nesse perfil.
