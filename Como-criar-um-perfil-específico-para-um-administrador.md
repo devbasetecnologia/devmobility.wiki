@@ -1,6 +1,6 @@
 ## Como criar um perfil específico para um administrador
 
-## 📖 O que é?
+## 📖 Quando criar um perfil específico?
 
 Nem todo administrador precisa ter acesso a todas as funcionalidades da plataforma.
 
