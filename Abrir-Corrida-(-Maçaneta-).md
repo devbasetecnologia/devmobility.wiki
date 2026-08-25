@@ -65,7 +65,7 @@ Após a ativação do Taxímetro nos menus acima, no aplicativo do motorista a o
 
 ![image](https://github.com/user-attachments/assets/c4a6f9f7-53e7-48a3-ac36-f86b4666dc48)
 
-Após criar a solicitação, o TAXÍMETRO será apresentado assim que for INICIADO a corrida, irá ser apresentado no topo da tela do aplicativo de motorista. A atualização dos valores ocorre conforme DISTANCIA percorrida pelo motorista e tampo o TEMPO da solicitação. (Ambos são atualizados durante a corrida).
+Após criar a solicitação, o TAXÍMETRO será apresentado assim que for INICIADO a corrida, irá ser apresentado no topo da tela do aplicativo de motorista. A atualização dos valores ocorre conforme DISTANCIA percorrida pelo motorista e o TEMPO da solicitação. (Ambos são atualizados durante a corrida).
 
 ![image](https://github.com/user-attachments/assets/26fbff60-708a-498a-9fa4-16fdc6f1d640)
 
