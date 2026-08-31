@@ -173,7 +173,7 @@ Para mais detalhes verifique na wiki de "Avaliações" ([Veja mais orientações
 
 ## **Checks diversos**
   
-![image](https://github.com/user-attachments/assets/dec70cac-1214-45a8-a55a-d6b97f0d500d)
+<img width="1434" height="720" alt="image" src="https://github.com/user-attachments/assets/1ac68d69-3193-4e64-b274-b28452f8a4ae" />
   
 ![image](https://github.com/user-attachments/assets/86699d07-4a51-4fe1-a8a8-926d81331ca3)
 
