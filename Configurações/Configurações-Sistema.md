@@ -297,7 +297,7 @@ Para que o admin envie a mensagem, ele precisará acessar o ícone dentro da pla
 28- **Utiliza Entrega Cliente:** Com essa flag marcada é liberado a opção de menu entregas no app de cliente.
 
  
-29- **Utiliza Entrega Expressa:** Com esta flag marcada seria possível criar serviços do tipo entrega expressa. Para mais informações consulte a wiki sobre [Serviço de Entrega Expressa] (https://github.com/devbasetecnologia/devmobility/wiki/Entrega-Expressa)
+29- **Utiliza Entrega Expressa:** Com esta flag marcada seria possível criar serviços do tipo entrega expressa. Para mais informações consulte a wiki sobre [Serviço de Entrega Expressa](https://github.com/devbasetecnologia/devmobility/wiki/Entrega-Expressa)
 
 30- **Exibe chat Entrega:**
 
