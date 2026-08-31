@@ -154,7 +154,12 @@ Essa configuração visa minimizar os casos de taxa que são aplicadas, quando o
 ![image](https://user-images.githubusercontent.com/73498763/222245419-8328dae8-fc4c-4f8b-b46a-7811de8eb7ea.png)
 
 ## **Chamada a múltiplos prestadores**
-<img width="1416" height="501" alt="image" src="https://github.com/user-attachments/assets/36f7ff96-8ed2-486f-9028-ca7e50e729c0" />
+![image](https://github.com/user-attachments/assets/36f7ff96-8ed2-486f-9028-ca7e50e729c0)
+
+1- **Habilita chamada a múltiplos prestadores:** Com essa flag marcada ficará ativo a chamada a múltiplos prestadores, Para mais informações consulte a wiki sobre [Chamada a múltiplos prestadores](https://github.com/devbasetecnologia/devmobility/wiki/Chamada-multipla-Prestadores)
+
+2- **Utiliza Lista de Solicitações Pendentes:** Com essa flag marcada ficará ativo a Lista de Solicitações Pendentes, Para mais informações consulte a wiki sobre [Lista de Solicitações Pendentes](https://github.com/devbasetecnologia/devmobility/wiki/Solicita%C3%A7%C3%B5es-Pendentes)
+
 
 
 
