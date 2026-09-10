@@ -34,3 +34,4 @@ _Proteção atrelada ao motorista._
 - Caso a corrida for maçaneta em plataforma que tem seguradora configurada, é muito importante orientar o prestador a informar os dados correto do cliente ao criar a solicitação (Nome e Telefone). Corridas feitas via painel web pelo admin, TAMBÉM precisam que esses dados sejam informados;  
 - **OBS.: Nunca utilizar o CLIENTE PADRÃO para corridas com seguro;**    
 - Em caso de sinistro, entre em contato com a Devbase.
+- É possível desativar o seguro no perfil de cada motorista, assim se a corrida for realizada por ele, não irá gerar o Seguro. Para isso basta acessar o menu 'Prestadores > Listar' (após a ativação do seguro na plataforma) e marcar a flag de "Desativar Seguro Viagem".
