@@ -41,7 +41,7 @@ A **Região** seria referente a PRECIFICAÇÃO.
 
 ### Em resumo:
 
-📍 **Filial = Quem irá administrador?**
+📍 **Filial = Quem irá Administrar?**
 
 📍 **Região = Quais cidades a operação irá funcionar?**
 
@@ -63,17 +63,11 @@ Por exemplo:
 
 Dessa forma, posteriormente será possível configurar os serviços de maneira diferente para cada região. A **Região** permite organizar a área de atendimento da operação e determinar quais serviços poderão ser disponibilizados naquele local, podendo vincular CIDADES que estarão dentro dessa configuração de valores (valores definidos posteriormente no SERVIÇO POR REGIÃO).
 
----
+⚠️ ***Atenção***: Antes de avançar para as próximas etapas, confira se:
 
-⚠️ ***Atenção***
-
-Antes de avançar para as próximas etapas, confira se:
-
-☐ A Filial está cadastrada corretamente.
-
-☐ As Regiões necessárias foram cadastradas.
-
-☐ As cidades estão vinculadas à Região correta.
+- A Filial está cadastrada corretamente.
+- As Regiões necessárias foram cadastradas.
+- As cidades estão vinculadas à Região correta.
 
 ---
 
@@ -143,13 +137,7 @@ Os **Serviços** representam as categorias ou modalidades que estarão disponív
 
 É nesta etapa que definimos **o que será oferecido ao passageiro**.
 
-### Em resumo:
-
-🚗 **Serviço = O que será oferecido?**
-
----
-
-## 🚗 Exemplos
+🚗 Exemplos
 
 Uma operação pode possuir serviços como:
 
@@ -169,35 +157,23 @@ Dependendo da operação, podemos configurar:
 
 * Nome do serviço.
 * Tipo de veículo.
-* Características da categoria.
+* Características da categoria. (Mobilidade / Entrega)
 * Status do serviço.
-* Regras específicas.
+* Regras específicas. (Serviço Conveniado / Feminino / Guincho etc)
 
----
+💡 Exemplo
 
-## 💡 Exemplo
-
-Podemos ter:
-
-**Serviço: Econômico**
+**1 - Serviço: Econômico**
 
 Tipo de veículo: **Carro**
 
-E:
-
-**Serviço: Moto**
+**2 - Serviço: Moto**
 
 Tipo de veículo: **Moto**
 
-Cada serviço representa uma categoria diferente que poderá ser disponibilizada na plataforma.
+Cada serviço representa uma categoria diferente que poderá ser disponibilizada na plataforma com base nos prestadores e os veículos que cadastrem.
 
----
-
-## ⚠️ Atenção
-
-Criar um serviço não significa necessariamente que ele já estará disponível para todos os usuários.
-
-Ainda será necessário realizar as configurações relacionadas à **Região** e ao **Serviço por Região**.
+⚠️ ***Atenção:*** Criar um serviço não significa necessariamente que ele já estará disponível para todos os usuários. Ainda será necessário realizar as configurações ao **Serviço por Região** e liberação no **Prestador**.
 
 ---
 
