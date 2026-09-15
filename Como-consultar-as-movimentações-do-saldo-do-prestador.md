@@ -1,4 +1,4 @@
-## Como verificar as movimentações do saldo de um prestador
+## Como consultar as movimentações do saldo do prestador
 
 ## 📖 O que é o saldo do prestador?
 
