@@ -128,15 +128,42 @@ Nesse caso, o valor passa pela plataforma e a parte pertencente ao prestador é 
 
 ### 📌 Pré-pago período
 
-Quando o prestador utiliza **Pré-pago período**, a solicitação também pode aparecer como **Solicitação Finalizada**.
+Quando o prestador utiliza **Pré-pago período**, a solicitação também pode aparecer como **Solicitação Finalizada** no histórico de movimentações.
 
-Porém, a movimentação de saldo ficará em **R$ 0,00**, pois durante o período contratado o prestador permanece com 100% do valor da solicitação.
+O comportamento do saldo dependerá da **posse do pagamento**:
 
-> Solicitação: **R$ 20,00**
-> Motivo: **Solicitação Finalizada**
-> Movimentação: **R$ 0,00**
+🔴 **Pagamento em posse do prestador**
 
-Para entender melhor os tipos de acerto, consulte a wiki **[Tipos de Acerto](INSERIR LINK)**.
+Quando o pagamento é realizado diretamente ao prestador, como **dinheiro, Pix para o prestador ou maquininha de cartão**, a solicitação aparecerá no histórico, porém a **movimentação do saldo ficará em R$ 0,00**.
+
+Isso acontece porque, durante o período contratado, o prestador permanece com **100% do valor da solicitação** e não há cobrança da plataforma sobre o saldo.
+
+Exemplo:
+
+> Valor da solicitação: **R$ 20,00**
+> Forma de pagamento: **Dinheiro**
+> Acerto: **Pré-pago período**
+> Movimentação no saldo: **R$ 0,00**
+
+🟢 **Pagamento em posse da plataforma**
+
+Quando o pagamento é realizado para a plataforma, como **Pix para a plataforma ou cartão de crédito pelo aplicativo**, a solicitação também será registrada no histórico e o **valor pertencente ao prestador será adicionado ao saldo**.
+
+Exemplo:
+
+> Valor da solicitação: **R$ 20,00**
+> Forma de pagamento: **Cartão de crédito pelo aplicativo**
+> Acerto: **Pré-pago período**
+> Movimentação no saldo: **R$ 20,00**
+
+### ⚠️ Atenção
+
+No **Pré-pago período**, não significa que todas as solicitações terão movimentação de **R$ 0,00**.
+
+O valor será zerado apenas quando o pagamento estiver **em posse do prestador**.
+
+Quando o pagamento estiver **em posse da plataforma**, o valor pertencente ao prestador será registrado normalmente no saldo.
+
 
 ### 💸 Pagamento Saldo Pendente
 
