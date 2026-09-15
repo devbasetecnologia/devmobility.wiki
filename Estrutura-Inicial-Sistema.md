@@ -42,11 +42,12 @@ A **Região** seria referente a PRECIFICAÇÃO.
 ### Em resumo:
 
 📍 **Filial = Quem irá administrador?**
+
 📍 **Região = Quais cidades a operação irá funcionar?**
 
 ---
 
-## 💡 Por que essa é a primeira etapa?
+💡 ***Por que essa é a primeira etapa?***
 
 Antes de configurar serviços e valores, é importante definir **onde esses serviços estarão disponíveis**. Por padrão durante a etapa de CUSTOMIZAÇÃO já é criado a primeira Filial "Matriz" e a Região da plataforma (com base na Cidade do contrato).
 
@@ -64,7 +65,7 @@ Dessa forma, posteriormente será possível configurar os serviços de maneira d
 
 ---
 
-## ⚠️ Atenção
+⚠️ ***Atenção***
 
 Antes de avançar para as próximas etapas, confira se:
 
@@ -90,22 +91,7 @@ Nesta etapa são realizados os cadastros e as configurações necessárias para 
 
 ---
 
-## 🎯 O que é configurado nesta etapa?
-
-Entre as principais configurações estão:
-
-* Cadastro do prestador.
-* Aprovação do prestador.
-* Dados cadastrais.
-* Tipo de veículo.
-* Serviços que poderá realizar.
-* Tipo de acerto financeiro.
-
----
-
-# ✅ Aprovação do Prestador
-
-## 📖 O que é?
+## ✅ Aprovação do Prestador
 
 O cadastro de um prestador não significa necessariamente que ele já esteja apto a realizar corridas.
 
@@ -113,51 +99,39 @@ Dependendo das regras da operação, o prestador deverá passar pelo processo de
 
 ### Fluxo:
 
-**Prestador cadastrado**
+```text
+Prestador cadastrado
+        ↓
+Análise / Conferência
+        ↓
+Prestador aprovado
+        ↓
+Pode operar na plataforma
+```
+⚠️ ***Atenção***: Antes de verificar problemas relacionados ao recebimento de corridas, confirme se o prestador está:
 
-⬇️
-
-**Análise / Conferência**
-
-⬇️
-
-**Prestador aprovado**
-
-⬇️
-
-**Prestador apto a operar**
-
----
-
-## ⚠️ Atenção
-
-Antes de verificar problemas relacionados ao recebimento de corridas, confirme se o prestador está:
-
-☐ Cadastrado.
-
-☐ Aprovado.
-
-☐ Ativo.
-
-☐ Habilitado para prestar o serviço.
+- Cadastrado.
+- Aprovado.
+- Ativo.
+- Próximo ao Cliente.
+- Flag de Ativo/Habilitado Prestador marcados para o Serviço.
+- Flag de Ativo/Habilitado Prestador marcados para o Tipo de Pagamento.
 
 ---
 
-# 💰 Tipo de Acerto
-
-## 📖 O que é?
+## 💰 Tipo de Acerto Prestador
 
 O **Tipo de Acerto** define como será realizado o tratamento financeiro entre o prestador e a plataforma.
 
 Essa configuração é importante porque pode determinar como os valores serão movimentados e como o acerto com o prestador será realizado.
 
----
+Em Resumo:
 
-## ⚠️ Atenção
+Os 3 tipos de acerto são "Pré-Pago Crédito", "Pré-Pago Período" e "Pós-Pago".
 
-O tipo de acerto deve ser definido de acordo com a regra financeira utilizada pela operação.
-
-Uma configuração incorreta pode gerar diferenças no tratamento dos valores e saldos do prestador.
+- ***Pré-Pago Crédito:*** Define um limite negativo que o prestador poderá ter no saldo.
+- ***Pré-Pago Período:*** Prestador pode comprar uma "Mensalidade" para poder operar na plataforma (dias definidos pelo próprio administrador na configuração da periodicidade)
+- ***Pós-Pago:*** Define uma data que os prestadores terão para realizar o acerto antes de ficar Inadimplentes.
 
 ---
 
