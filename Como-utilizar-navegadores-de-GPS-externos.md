@@ -4,13 +4,9 @@
 
 O aplicativo do prestador possui um **navegador próprio**, que permite visualizar a rota da solicitação diretamente no aplicativo.
 
-Esse navegador apresenta a rota inicialmente calculada entre o local de origem e o destino.
+Porém, o navegador próprio do aplicativo **não recalcula a rota automaticamente** caso o prestador altere o caminho.
 
-### ⚠️ Importante
-
-O navegador do aplicativo **não recalcula a rota automaticamente** caso o prestador altere o caminho.
-
-Por esse motivo, o prestador pode optar por utilizar aplicativos de navegação externos, como **Google Maps ou Waze**.
+Por esse motivo, é possível configurar o aplicativo para utilizar navegadores externos, como **Google Maps ou Waze**.
 
 ## 🎯 Quando utilizar?
 
@@ -24,7 +20,9 @@ Utilize esta configuração quando quiser:
 
 ## ⚙️ Configuração do administrador
 
-Para disponibilizar essas opções para o prestador, acesse:
+Para que o prestador tenha acesso às opções de navegação no aplicativo, é necessário habilitar a configuração correspondente no **painel administrativo**.
+
+Acesse:
 
 **Configurações → Sistema**
 
@@ -32,30 +30,38 @@ Localize a opção:
 
 **Abrir rota automático**
 
-Quando essa opção estiver habilitada, o prestador terá acesso às configurações de navegação dentro do aplicativo.
+Essa configuração permite que o prestador utilize as opções de navegação disponíveis no aplicativo.
 
-<img width="1084" height="410" alt="Configuração Abrir rota automático" src="INSERIR IMAGEM" />
+<img width="1084" height="410" alt="Configuração Abrir rota automático" src="https://github.com/user-attachments/assets/7efd35a5-6c10-41fa-9aa0-046fe6e8dfd1" />
 
 ## 📱 Configurações no aplicativo do prestador
 
-Com a opção **Abrir rota automático** habilitada no painel, o prestador poderá configurar a forma como deseja utilizar o navegador.
+No aplicativo do prestador, existem **três opções que controlam como a rota será aberta**:
 
-As principais opções são:
+- **Mapa navegador do app**
+- **Escolher aplicativo mapa**
+- **Aplicativo mapa**
 
-### 🗺️ Mapa navegador do App
+Essas opções podem ser encontradas nas **Configurações do aplicativo do prestador**.
 
-Define se o prestador utilizará o **navegador próprio do aplicativo**.
+<img width="344" height="736" alt="Configurações de navegação do aplicativo do prestador" src="https://github.com/user-attachments/assets/92118d44-96fd-4417-bf60-4ef72eea57a4" />
+
+### 🗺️ Mapa navegador do app
+
+Define se será utilizado o **navegador próprio do aplicativo**.
 
 Quando habilitado, a rota será aberta diretamente no aplicativo do prestador, sem abrir automaticamente outro aplicativo de mapas.
+
+> ⚠️ O navegador próprio do aplicativo não recalcula automaticamente a rota caso o prestador altere o caminho.
 
 ### 📱 Escolher aplicativo mapa
 
 Permite que o prestador **escolha qual aplicativo de mapas deseja utilizar**.
 
-Quando essa opção estiver disponível, o prestador poderá selecionar entre os aplicativos de mapas disponíveis no aparelho, como:
+Quando essa opção estiver habilitada, o prestador poderá selecionar entre os aplicativos de mapas disponíveis no aparelho, como:
 
-* **Google Maps**
-* **Waze**
+- **Google Maps**
+- **Waze**
 
 ### 🧭 Aplicativo mapa
 
@@ -65,33 +71,50 @@ Por exemplo:
 
 > Aplicativo mapa = **Waze**
 
-Nesse caso, ao iniciar a navegação, a rota será aberta diretamente no **Waze**.
+Nesse caso, a rota será aberta diretamente no **Waze**, sem solicitar que o prestador escolha outro aplicativo.
 
 ## 💡 Como funciona?
 
-A configuração pode ser entendida de forma simples:
+A lógica das configurações pode ser entendida de forma simples:
 
-**Mapa navegador do App ativado**
+**Mapa navegador do app ativado**
 
 ➡️ Utiliza o navegador próprio do aplicativo.
 
-**Mapa navegador do App desativado + Escolher aplicativo mapa ativado**
+**Mapa navegador do app desativado + Escolher aplicativo mapa ativado**
 
 ➡️ O prestador poderá escolher qual aplicativo de mapas deseja utilizar.
 
-**Mapa navegador do App desativado + Escolher aplicativo mapa desativado**
+**Mapa navegador do app desativado + Escolher aplicativo mapa desativado**
 
 ➡️ Será utilizado automaticamente o aplicativo definido em **Aplicativo mapa**.
 
-## 🚗 Como o prestador utiliza?
+## 🚗 Como abrir a rota?
 
-Após aceitar uma solicitação, o prestador poderá utilizar o botão de navegação disponível na tela da viagem.
+Após aceitar uma solicitação, o prestador poderá clicar no **botão de navegação** disponível na tela da viagem.
 
-Ao clicar no botão, será aberta a opção de navegação configurada.
+A rota será aberta de acordo com as configurações definidas no aplicativo.
 
-Caso esteja configurado para escolher o aplicativo, serão apresentadas as opções disponíveis, como **Google Maps e Waze**.
+### 📱 Quando estiver configurado para escolher o aplicativo
 
-<img width="1084" height="410" alt="Botão de navegação" src="INSERIR IMAGEM" />
+Será apresentada uma opção para que o prestador escolha qual aplicativo deseja utilizar.
+
+Exemplo:
+
+- **Google Maps**
+- **Waze**
+
+<img width="1084" height="410" alt="Escolha do aplicativo de mapas" src="INSERIR IMAGEM" />
+
+### 🧭 Quando estiver configurado um aplicativo específico
+
+Caso um aplicativo esteja definido em **Aplicativo mapa**, a rota será aberta diretamente nele.
+
+Por exemplo:
+
+> Aplicativo mapa = **Waze**
+
+Ao iniciar a navegação, o **Waze será aberto automaticamente**.
 
 ## ⚠️ Atenção
 
@@ -103,7 +126,7 @@ Exemplo:
 
 Nesse caso, o navegador próprio do aplicativo **não irá recalcular automaticamente uma nova rota**.
 
-Se o prestador preferir utilizar uma navegação que acompanhe alterações no trajeto, recomendamos utilizar um aplicativo externo, como **Google Maps ou Waze**.
+Caso o prestador prefira utilizar uma navegação que acompanhe alterações no trajeto, pode utilizar um aplicativo externo, como **Google Maps ou Waze**.
 
 ## ❓ Perguntas Frequentes
 
@@ -117,13 +140,13 @@ Se o prestador preferir utilizar uma navegação que acompanhe alterações no t
 
 ✅ Sim.
 
-Para isso, o **Mapa navegador do App** deve estar desabilitado e a opção **Escolher aplicativo mapa** deve estar habilitada.
+Para isso, o **Mapa navegador do app** deve estar desabilitado e a opção **Escolher aplicativo mapa** deve estar habilitada.
 
-### Posso definir um aplicativo específico para todos os prestadores?
+### Posso definir um aplicativo específico para abrir automaticamente?
 
 ✅ Sim.
 
-Utilize a configuração **Aplicativo mapa** para definir qual aplicativo deverá ser utilizado automaticamente.
+Utilize a opção **Aplicativo mapa** para definir qual aplicativo deverá ser utilizado automaticamente.
 
 ### O navegador do aplicativo recalcula a rota?
 
@@ -131,16 +154,6 @@ Utilize a configuração **Aplicativo mapa** para definir qual aplicativo dever�
 
 O navegador próprio do aplicativo apresenta a rota inicialmente calculada, mas **não recalcula automaticamente caso o prestador altere o caminho**.
 
-### O prestador pode escolher o aplicativo de mapas?
-
-✅ Sim, desde que essa opção esteja habilitada na configuração do aplicativo.
-
 ### Por que a opção de navegador não aparece no aplicativo do prestador?
 
-Confira se a opção **Abrir rota automático** está habilitada em:
-
-**Configurações → Sistema**
-
-## 📞 Precisa de ajuda?
-
-Caso tenha dúvidas durante a configuração ou utilização do navegador, entre em contato com o **Suporte DevBase**.
+Confira se a opção **Abrir rota automático** está habilitada no painel administrativo.
