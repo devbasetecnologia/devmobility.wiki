@@ -49,9 +49,9 @@ Antes de configurar serviços e valores, é importante definir **onde esses serv
 
 Por exemplo:
 
-**Região Jundiaí** → Cidade vinculada: Jundiaí
+**Região Jundiaí** → Cidade vinculada: **Jundiaí** e **Várzea Paulista** ***(Preços dessa Região afetará ambas as cidades vinculadas)***
 
-**Região Campinas** → Cidade vinculada: Campinas
+**Região Campinas** → Cidade vinculada: **Campinas**
 
 Dessa forma, posteriormente será possível configurar os serviços de maneira diferente para cada região.
 
@@ -61,9 +61,10 @@ Os valores são definidos posteriormente no **SERVIÇO POR REGIÃO**.
 
 ### ⚠️ ***Atenção***: Antes de avançar para as próximas etapas, confira se:
 
-- A Filial está cadastrada corretamente.
-- As Regiões necessárias foram cadastradas.
-- As cidades estão vinculadas à Região correta.
+- A Filial está cadastrada corretamente?
+- As Regiões necessárias foram cadastradas?
+- As cidades estão vinculadas à Região correta? 
+- Crie Regiões Novas apenas para separar Preços, se for valores iguais, utilize a mesma Região.
 
 ---
 
