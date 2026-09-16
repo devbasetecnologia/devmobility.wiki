@@ -248,6 +248,11 @@ Se o passageiro marcar "Informar destino depois", não haverá destino informado
 
 <img width="420" height="688" alt="image" src="https://github.com/user-attachments/assets/9a10bc48-dcb1-4d64-84ae-d6fc284b4a69" />
 
+Obs: Caso existam mais de 6 serviços ativos e o sistema esteja com a opção Exibir Tipo Serviço Horizontal: Desmarcada, também será exibido um scroll para acessar o restante dos serviços.
+
+<img width="310" height="581" alt="image" src="https://github.com/user-attachments/assets/41f9b8bb-741d-4b97-8b04-87597ffc1f8b" />
+
+
 14- **Exibe Chat**: Exibe botão de chat para prestador e cliente durante a solicitação;
 
 15- **Exibe Tipo de pagamento**: Marque essa opção para exibir o tipo de pagamento na tela de aceite da corrida para o prestador. Caso a opção esteja desmarcada, o tipo de pagamento que o cliente escolheu na hora de realizar a solicitação não aparecerá na tela de aceite, somente no final da corrida, quando o prestador for encerrar a solicitação.  
