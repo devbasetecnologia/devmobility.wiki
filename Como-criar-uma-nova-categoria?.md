@@ -12,4 +12,4 @@ Após clicar em gravar, irá aparecer uma outr tela perguntando, se deseja repli
 ![image](https://github.com/user-attachments/assets/39a58ad8-8a77-46b6-8aff-f8e8bd02d601)
 
 
-Após isso, verifique os serviços no Menu > Configurações > Serviços > Serviços Por Região, e ajuste os parâmetros de precificação e funcionamento.
+Após isso, verifique os serviços no Menu > Configurações > Serviços > Serviços Por Região, e ajuste os parâmetros de precificação e funcionamento do serviço criado.
