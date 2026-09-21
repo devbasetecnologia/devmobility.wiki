@@ -313,9 +313,9 @@ Para que o admin envie a mensagem, ele precisará acessar o ícone dentro da pla
 
 33- **Utiliza Blacklist:**  Permite com que um prestador inclua um passageiro, assim como o passageiro inclua um prestador, em uma lista, para que não ocorra mais solicitações entre ambos (prestador X cliente). Isso é feito através de uma avaliação ao final da corrida, com nota baixa (uma estrela), e marcando a opção que é apresentada. Para mais informações consulte a wiki sobre [BlackList](https://github.com/devbasetecnologia/devmobility/wiki/Blacklist)
 
-34- **Utiliza Validação por Email:** Ao ativar essa opção, o sistema exigirá a validação do e-mail para novos cadastros de clientes via aplicativo. Será enviado para o cliente um e-mail com link de verificação, para que o cadastro seja possível.
+34- **Utiliza Validação por Email:** Ao ativar essa opção, o sistema exigirá a validação do e-mail para novos cadastros de CLIENTES (passageiro) via aplicativo. Será enviado para o cliente um e-mail com link de verificação, para que o cadastro seja possível.
 
-**OBS**: Limite de 3 envios por dia por cliente/prestador.
+**OBS: Limite de até "3 envios por dia" por cliente. Funcionalidade apenas disponível somente para cadastro de CLIENTES (Passageiros). Não ocorre em cadastro de prestador (motorista).**    
 
 35- **Utiliza Indicação:**  Trata-se da funcionalidade para possibilitar a indicação de novos usuários para os aplicativos, permitindo oferecer incentivos em forma de benefícios/prêmios para os envolvidos, tanto para quem indicou, quanto para quem foi indicado. Para mais informações consulte a wiki sobre [Indicação](https://github.com/devbasetecnologia/devmobility/wiki/Indicação)
 
