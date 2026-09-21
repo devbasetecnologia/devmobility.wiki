@@ -315,7 +315,7 @@ Para que o admin envie a mensagem, ele precisará acessar o ícone dentro da pla
 
 34- **Utiliza Validação por Email:** Ao ativar essa opção, o sistema exigirá a validação do e-mail para novos cadastros de CLIENTES (passageiro) via aplicativo. Será enviado para o cliente um e-mail com link de verificação, para que o cadastro seja possível.
 
-**OBS: Limite de até "3 envios por dia" por cliente. Funcionalidade apenas disponível somente para cadastro de CLIENTES (Passageiros). Não ocorre em cadastro de prestador (motorista).**    
+- **OBS: Limite de até "3 envios por dia" por cliente. Funcionalidade apenas disponível somente para cadastro de CLIENTES (Passageiros). Não ocorre em cadastro de prestador (motorista).**    
 
 35- **Utiliza Indicação:**  Trata-se da funcionalidade para possibilitar a indicação de novos usuários para os aplicativos, permitindo oferecer incentivos em forma de benefícios/prêmios para os envolvidos, tanto para quem indicou, quanto para quem foi indicado. Para mais informações consulte a wiki sobre [Indicação](https://github.com/devbasetecnologia/devmobility/wiki/Indicação)
 
