@@ -41,7 +41,9 @@ Obs: Para um envio de e-mails massivo indicamos a contratação da plataforma tr
 
 6- **TimeOut Aceite Proposta:** Tempo (em segundos) em que o Cliente precisa Aceitar ou Recusar a proposta de negociação e os Motoristas precisam aguardar após enviar sua proposta. Depois desse período sem ter a proposta aceita do motorista, é recusada e enviada para outro motorista.
  
-7- **Tempo Serviço WebJob:** Tempo (em segundos) em que o servidor verifica as solicitações existentes e as envia para os prestadores. OBS: NUNCA DEIXE ESTE CAMPO COM VALOR ABAIXO DE 10 SEGUNDOS;
+7- **Tempo Serviço WebJob:** Tempo (em segundos) em que o servidor verifica as solicitações existentes e as envia para os prestadores. OBS: NUNCA DEIXE ESTE CAMPO COM VALOR ABAIXO DE 10 SEGUNDOS;  
+
+7.1- **Fator Máximo para Dinâmicas:** Defina nesse campo o valor máximo para uma dinâmica quando existir tanto dinâmica de origem e destino ativas na região. Exemplificando: Caso tenha ambas dinâmicas (origem e destino) ativadas em uma mesma região, se a somatória de ambos fatores (origem + destino) for superior ao valor informado nesse campo, o sistema considerará o valor que for informado (e não a somatória). Resumindo, funcionará como um limitador do valor da dinâmica.  
 
 8- **Aceitar Solicitação em Viagem KM:** Distância (em KM) que o prestador deve estar para finalizar a solicitação atual para poder receber novas solicitações. Exemplo, com o valor "1" nesse campo, quando faltar 1 km (ou menos) de distancia para finalizar a corrida em andamento, o prestador estará apto a atender outras solicitações. Acima do KM informado, o sistema não enviará outras solicitações. Recomendamos deixar o valor desse campo sempre baixo;
 
