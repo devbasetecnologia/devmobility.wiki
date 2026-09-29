@@ -49,8 +49,8 @@ Sempre que precisar instalar em algum celular/tablet, o cliente precisa nos info
 - Tablet "Android".
 - Acima da versão "7.0".
 - Usar o tablet "em pé" (vertical).  
-- Recomendamos um tablet com pelo menos "2 Gb" de memória ram.  
-- Conexão com a internet (3g/4g/wi-fi).
+- Recomendamos um tablet com pelo menos "4 Gb" de memória ram.  
+- Conexão com a internet (3g/4g/5g/wi-fi).
 
 
 
