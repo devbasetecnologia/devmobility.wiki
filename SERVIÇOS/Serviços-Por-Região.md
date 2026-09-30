@@ -75,7 +75,7 @@ Para incluir um novo registro, caso ele tenha sido excluído conforme explicado 
 
 ![image](https://github.com/user-attachments/assets/ea06c6b8-84bb-4e0b-af88-4579c7a932ed)
 
-11- **Exibe Cliente**: Mostra o nome foto do cliente para o prestador, na tela de aceitação de corrida.
+11- **Exibe Cliente**: Mostra o nome e a foto do cliente para o prestador, na tela de aceitação de corrida.
 
 12- **Exibe Mensagem PopUp**: Muda a forma como o serviço será exibido para o passageiro no aplicativo, na lista de serviços disponíveis:
 Irá aparecer uma mensagem em cima dos ícones dos serviços disponíveis. Quando o usuário clicar em cima do nome do serviço (X, nesse exemplo), será aberta uma janela PopUp com a mensagem que tiver cadastrada no parâmetro Mensagem.
