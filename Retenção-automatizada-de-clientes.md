@@ -12,4 +12,4 @@ Quando uma dessas situações ocorrer, o DevMobility verifica automaticamente as
 
 **Abaixo você terá um passo a passo para realizar as configurações.**
 
-Antes de realizar a configuração você deve criar um [CUPOM](https://github.com/devbasetecnologia/devmobility/wiki/Promo%C3%A7%C3%B5es) (Promoção Modelo) para a a automatização 
+Antes de realizar a configuração você deve criar um [CUPOM](https://github.com/devbasetecnologia/devmobility/wiki/Promo%C3%A7%C3%B5es) (Promoção Modelo) para depois criar a Retenção Automatizada.
