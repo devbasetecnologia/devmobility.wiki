@@ -1,3 +1,9 @@
+- [**Algoritmo Despacho**](#-algoritmo-de-despacho)
+- [**Configuração Algoritmo**](#1%EF%B8%8F⃣-configuração-algoritmo)
+- [**Faixas de Pontuação**](#2%EF%B8%8F⃣-faixas-de-pontuação)
+- [**Estatísticas Prestadores**](#3%EF%B8%8F⃣-estatísticas-prestadores)
+- [**Análise Algoritmo**](#4%EF%B8%8F⃣-análise-algoritmo)
+
 # 🎯 Algoritmo de Despacho
 
 ## 📖 Visão geral
@@ -137,22 +143,6 @@ Análise Algoritmo -> Permite analisar o resultado da priorização em cada soli
 -- xxxx
 
 ### Data/Hora do Cálculo
-
--- xxxx
-
-### Período
-
--- xxxx
-
----
-
-## 👤 Informações do Prestador
-
-### Prestador
-
--- xxxx
-
-### Nome
 
 -- xxxx
 
