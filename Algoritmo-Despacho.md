@@ -28,7 +28,7 @@ Com essa opção habilitada, as configurações definidas para o Algoritmo de De
 
 Por padrão, a configuração do algoritmo possui a opção Simulação habilitada (Menu 'Configurações > Algoritmo Despacho > Configuração Algoritmo')
 
-Quando a Simulação está habilitada, o cálculo do Score é realizado apenas para análise. Nesse modo, a solicitação continua sendo enviada considerando a distância do cliente, sem utilizar o Score Despacho para definir a prioridade.
+Quando a Simulação está habilitada, o cálculo do Score é realizado apenas para análise. Nesse modo, a solicitação continua sendo enviada considerando a distancia do motorista mais próximo em relação ao cliente, sem utilizar o Score Despacho para definir a prioridade.
 
 A simulação permite visualizar como o algoritmo se comportaria caso estivesse ativo no envio das chamadas, sem alterar a forma como as solicitações são distribuídas.
 
