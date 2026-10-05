@@ -15,7 +15,6 @@ Estruturamos uma solução completa para que você possa operar delivery diretam
 
 # **-Versão 7.8.***  
 **Atenção:**  
-**PREVISÃO DE ATUALIZAÇÃO DOS APPS SOMENTE APÓS DIA 27/10/25, POR GENTILEZA AGUARDEM.**  
 **Algumas funções abaixo apenas funcionarão após os apps estarem atualizados com a última versão na loja.**    
 Os apps precisam estar com a **versão 7.8.0 em diante**. Tanto passageiro, como também prestador.  
 Sugerimos sempre verificar se o app está atualizado no aparelho. 
