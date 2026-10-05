@@ -277,7 +277,7 @@ O Algoritmo de Despacho possui quatro telas principais:
 
 `Configurações → Algoritmo Despacho → Configuração Algoritmo`
 
-[Configuração Algoritmo](https://github.com/devbasetecnologia/devmobility/wiki/Configuração-Algoritmo)
+[Configuração Algoritmo](https://github.com/devbasetecnologia/devmobility/wiki/Algoritmo-Despacho-‐-Configuração-Algoritmo)
 
 ---
 
@@ -287,7 +287,7 @@ O Algoritmo de Despacho possui quatro telas principais:
 
 `Configurações → Algoritmo Despacho → Faixas de Pontuação`
 
-[Faixas de Pontuação](https://github.com/devbasetecnologia/devmobility/wiki/Faixas-de-Pontuação)
+[Faixas de Pontuação](https://github.com/devbasetecnologia/devmobility/wiki/Algoritmo-Despacho-‐-Faixas-de-Pontuação)
 
 ---
 
@@ -297,7 +297,7 @@ O Algoritmo de Despacho possui quatro telas principais:
 
 `Configurações → Algoritmo Despacho → Estatísticas Prestadores`
 
-[Estatísticas Prestadores](https://github.com/devbasetecnologia/devmobility/wiki/Estatisticas-Prestadores)
+[Estatísticas Prestadores](https://github.com/devbasetecnologia/devmobility/wiki/Algoritmo-Despacho-‐-Estatisticas-Prestadores)
 
 ---
 
@@ -307,7 +307,7 @@ O Algoritmo de Despacho possui quatro telas principais:
 
 `Configurações → Algoritmo Despacho → Análise Algoritmo`
 
-[Análise Algoritmo](https://github.com/devbasetecnologia/devmobility/wiki/Analise-Algoritmo)
+[Análise Algoritmo](https://github.com/devbasetecnologia/devmobility/wiki/Algoritmo-Despacho-‐-Analise-Algoritmo)
 
 ---
 
@@ -319,5 +319,5 @@ Faixas de Pontuação -> Define as pontuações dos critérios.
         ↓
 Estatísticas Prestadores -> Fornece os dados que estão sendo utilizados pelo algoritmo.
         ↓
-Análise Algoritmo -> Permite analisar o resultado da priorização em cada solicitação conforme a configuração que estava.
+Análise Algoritmo -> Analise do resultados da priorização em cada solicitação.
 ```
