@@ -10,4 +10,6 @@ Realizou seu cadastro, mas ainda não utilizou a plataforma.
 
 Quando uma dessas situações ocorrer, o DevMobility verifica automaticamente as regras configuradas e, caso o cliente esteja elegível, disponibiliza a promoção definida pelo gestor.
 
-**Abaixo você terá um passo a passo para realizar as configurações**
+**Abaixo você terá um passo a passo para realizar as configurações.**
+
+Antes de realizar a configuração você deve criar um [CUPOM](https://github.com/devbasetecnologia/devmobility/wiki/Promo%C3%A7%C3%B5es) (Promoção Modelo) para a a automatização 
