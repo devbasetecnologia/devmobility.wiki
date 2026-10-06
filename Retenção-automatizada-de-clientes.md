@@ -40,6 +40,9 @@ Para saber como criar e configurar um cupom, consulte:
 
 Após criar o cupom, você poderá selecioná-lo no campo **Promoção Modelo** durante o cadastro da Retenção Automatizada.
 
+<img alt="image" src="https://github.com/user-attachments/assets/8acf5b55-cb6b-4db1-a1d2-af27d4d54a54" />
+
+
 ### Entendendo a diferença
 
 É importante separar as duas configurações:
