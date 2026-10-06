@@ -142,8 +142,8 @@ Uma possível configuração pode considerar:
             <td>80 pontos</td>
         </tr>
         <tr>
-            <td>20,01km</td>
-            <td>30,00km</td>
+            <td>20,01 minutos</td>
+            <td>30,00 minutos</td>
             <td>100 pontos</td>
         </tr>
     </tbody>
