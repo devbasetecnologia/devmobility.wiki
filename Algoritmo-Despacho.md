@@ -14,7 +14,7 @@ Essa pontuação considera diferentes informações do prestador, como:
 
 Quanto maior for o **Score Despacho**, maior será a prioridade do prestador no envio da solicitação.
 
-As configurações utilizadas pelo algoritmo ficam disponíveis em: **Configurações > Algoritmo Despacho**
+As configurações utilizadas pelo algoritmo ficam disponíveis em: **Configurações > Algoritmo Despacho**.
 
 ---
 
@@ -37,6 +37,7 @@ A simulação permite visualizar como o algoritmo se comportaria caso estivesse 
 ### 🧮 Como funciona o cálculo?
 
 O Score Despacho é calculado a partir de cinco critérios:
+***OBS:*** As estatísticas dos prestadores são atualizadas sempre que realizam uma corrida, assim como no sistema roda periodicamente a atualização dos dados.
 
 <table>
     <thead>
