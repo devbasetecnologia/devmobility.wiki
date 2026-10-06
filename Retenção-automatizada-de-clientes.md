@@ -62,6 +62,9 @@ Após criar o cupom, acesse:
 
 **Gestão de Clientes → Automação Retenção**
 
+<img alt="image" src="https://github.com/user-attachments/assets/dccef368-5387-42eb-9990-38c55b0f48ed" />
+
+
 Nessa tela será possível cadastrar e administrar as estratégias automáticas de distribuição de promoções.
 
 ---
@@ -92,7 +95,10 @@ Define qual benefício será disponibilizado ao cliente.
 
 Atualmente, existem três tipos de gatilho disponíveis.
 
-## Avaliação ruim realizada
+<img alt="image" src="https://github.com/user-attachments/assets/b953661a-72a0-4f6f-955a-bf9adcc55fa4" />
+
+
+## Avaliação negativa realizada
 
 Utilizado para tentar recuperar um cliente que demonstrou insatisfação após utilizar o serviço.
 
@@ -101,18 +107,6 @@ A automação é iniciada quando o cliente realiza uma avaliação que atende ao
 ### Exemplo
 
 > Cliente avalia uma viagem com nota 1 ou 2 → o sistema verifica a elegibilidade → o cliente recebe uma promoção para suas próximas viagens.
-
----
-
-## Simulação sem solicitação
-
-Utilizado para recuperar clientes que demonstraram interesse em utilizar o serviço, mas não concluíram a solicitação.
-
-### Exemplo
-
-> Cliente realiza uma simulação → aguarda o tempo configurado → caso não tenha criado uma solicitação, o sistema verifica sua elegibilidade → a promoção é disponibilizada.
-
-O tempo de espera é importante para evitar que a promoção seja enviada para um cliente que apenas demorou alguns minutos para concluir sua solicitação.
 
 ---
 
@@ -128,13 +122,29 @@ Esse tipo de automação pode ser utilizado como uma estratégia de **ativação
 
 ---
 
+## Simulação sem solicitação
+
+Utilizado para recuperar clientes que demonstraram interesse em utilizar o serviço, mas não concluíram a solicitação.
+
+### Exemplo
+
+> Cliente realiza uma simulação → aguarda o tempo configurado → caso não tenha criado uma solicitação, o sistema verifica sua elegibilidade → a promoção é disponibilizada.
+
+O tempo de espera é importante para evitar que a promoção seja enviada para um cliente que apenas demorou alguns minutos para concluir sua solicitação.
+
+
+
+---
+
 # 5. Configurando a Retenção Automatizada
 
 Ao acessar a tela de **Automação Retenção**, serão apresentados os campos necessários para configurar o comportamento da automação.
 
----
 
-## ID
+<img alt="image" src="https://github.com/user-attachments/assets/ced4be93-00f1-4c52-8469-8f9eed66a5e1" />
+
+
+## 1- ID
 
 É o identificador interno da automação.
 
@@ -142,7 +152,7 @@ Esse campo é preenchido automaticamente pelo sistema e não pode ser alterado.
 
 ---
 
-## Data/Hora Cadastro
+## 2- Data/Hora Cadastro
 
 Apresenta a data e o horário em que a automação foi criada.
 
@@ -150,7 +160,21 @@ Esse campo é preenchido automaticamente pelo sistema.
 
 ---
 
-## Nome
+## 3- Tipo Gatilho
+
+Define qual evento ou comportamento do cliente iniciará a automação.
+
+As opções disponíveis são:
+
+- **Avaliação ruim realizada**
+- **Simulação sem solicitação**
+- **Cadastro sem utilização**
+
+Dependendo do gatilho selecionado, poderão ser apresentadas configurações adicionais específicas daquele tipo de automação.
+
+---
+
+## 4- Nome
 
 Nome utilizado para identificar a automação.
 
@@ -166,37 +190,7 @@ Um nome claro facilita a identificação da estratégia quando houver várias au
 
 ---
 
-## Tipo Gatilho
-
-Define qual evento ou comportamento do cliente iniciará a automação.
-
-As opções disponíveis são:
-
-- **Avaliação ruim realizada**
-- **Simulação sem solicitação**
-- **Cadastro sem utilização**
-
-Dependendo do gatilho selecionado, poderão ser apresentadas configurações adicionais específicas daquele tipo de automação.
-
----
-
-## Promoção Modelo
-
-Define qual promoção será utilizada como base para o benefício que será disponibilizado ao cliente.
-
-A Promoção Modelo deve ser criada previamente no cadastro de promoções.
-
-As características do benefício, como valor do desconto e quantidade de utilizações, são determinadas pela promoção selecionada.
-
-> **Importante:** antes de cadastrar a automação, certifique-se de que a Promoção Modelo desejada já esteja corretamente configurada.
-
-Caso ainda não tenha criado o cupom, consulte:
-
-[CUPOM - Promoções](https://github.com/devbasetecnologia/devmobility/wiki/Promo%C3%A7%C3%B5es)
-
----
-
-## Tempo para Envio
+## 5- Tempo para Envio
 
 Define quanto tempo o sistema deverá aguardar após o evento antes de processar a automação.
 
@@ -216,7 +210,7 @@ Caso tenha criado uma solicitação nesse intervalo, a promoção não será env
 
 ---
 
-## Máximo de Promoções por Cliente
+## 6- Máximo de Promoções por Cliente
 
 Define quantas vezes um mesmo cliente poderá receber a promoção por meio daquela automação.
 
@@ -230,7 +224,7 @@ Isso significa que o cliente poderá receber aquela promoção por meio da autom
 
 ---
 
-## Período para Limite de Envios
+## 7- Período para Limite de Envios
 
 Define o período utilizado para calcular o limite de promoções recebidas pelo cliente.
 
@@ -258,7 +252,7 @@ Nesse caso, depois que o cliente receber a promoção duas vezes, não poderá r
 
 ---
 
-## Intervalo entre Promoções
+## 8- Intervalo entre Promoções
 
 Define o tempo mínimo necessário entre dois envios da mesma automação para o mesmo cliente.
 
@@ -277,28 +271,47 @@ Esse campo funciona em conjunto com:
 
 ---
 
-## Validade da Promoção
+## 9- Validade da Promoção (dias)
 
-Define por quanto tempo a promoção ficará disponível para utilização depois de ser disponibilizada ao cliente.
+Define por quantos dias a promoção ficará disponível para utilização depois de ser disponibilizada ao cliente.
+
+### Exemplo
+
+**Validade da Promoção:** 1 dia
+
+Caso a promoção seja enviada no dia 10, ela poderá ser utilizada até o dia 11, conforme as regras de validade do sistema.
+
+---
+
+## 10- Validade da Promoção (horas)
+
+Define por quantas horas a promoção ficará disponível para utilização depois de ser disponibilizada ao cliente.
 
 ### Exemplo
 
 **Validade da Promoção:** 1 hora
 
-Caso a promoção seja enviada às **14h**, ela poderá ser utilizada até aproximadamente **15h**, conforme as regras de validade do sistema.
-
-### Atenção à diferença
-
-É importante não confundir os dois campos:
-
-| Campo | O que significa |
-|---|---|
-| **Tempo para Envio** | Quanto tempo o sistema aguarda antes de verificar se o cliente poderá receber a promoção |
-| **Validade da Promoção** | Quanto tempo o cliente terá para utilizar a promoção depois que ela for disponibilizada |
+Caso a promoção seja enviada às 14h, ela poderá ser utilizada aproximadamente até as 15h, conforme as regras de validade do sistema.
 
 ---
 
-## Ativo
+## 11- Promoção Modelo
+
+Define qual promoção será utilizada como base para o benefício que será disponibilizado ao cliente.
+
+A Promoção Modelo deve ser criada previamente no cadastro de promoções.
+
+As características do benefício, como valor do desconto e quantidade de utilizações, são determinadas pela promoção selecionada.
+
+> **Importante:** antes de cadastrar a automação, certifique-se de que a Promoção Modelo desejada já esteja corretamente configurada.
+
+Caso ainda não tenha criado o cupom, consulte:
+
+[Marketing - Promoções](https://github.com/devbasetecnologia/devmobility/wiki/Promo%C3%A7%C3%B5es)
+
+---
+
+## 12- Ativo
 
 Determina se a automação está habilitada.
 
@@ -310,7 +323,15 @@ A automação pode permanecer cadastrada para utilização futura, sem precisar 
 
 ---
 
-# 6. Configuração por Push
+## 13- Não Conceder Promoção Ativa
+
+Determina se o cliente com promoção ativa pode receber outra.
+
+Quando a opção está **ativa**, o sistema verifica se o cliente possui alguma promoção de retenção ativa. Caso o cliente já possua alguma, o sistema não faz o envio da segunda.
+
+---
+
+## 14- Configuração por Push
 
 A tela possui uma seção específica para configuração do envio por **Push**.
 
@@ -325,7 +346,7 @@ Para utilizar esse canal, marque a opção **Utiliza Push** e selecione a mensag
 
 ---
 
-# 7. Configuração por SMS
+## 15- Configuração por SMS
 
 A tela também possui uma seção específica para configuração do envio por **SMS**.
 
@@ -340,7 +361,7 @@ Para utilizar esse canal, marque a opção **Utiliza SMS** e selecione a mensage
 
 ---
 
-# 8. Configuração por e-Mail
+## 16- Configuração por e-Mail
 
 Também é possível configurar o envio da promoção por **e-mail**.
 
@@ -355,7 +376,7 @@ Para utilizar esse canal, marque a opção **Utiliza e-Mail** e selecione a mens
 
 ---
 
-# 9. Exemplo de configuração
+# 6. Exemplo de configuração
 
 Imagine que o objetivo seja recuperar clientes que fizeram uma simulação, mas não solicitaram a viagem.
 
@@ -393,7 +414,7 @@ Depois, crie a Retenção Automatizada com a seguinte configuração:
 
 ---
 
-# 10. Resumo da configuração
+# 7. Resumo da configuração
 
 A tela apresenta um resumo automático das regras configuradas.
 
@@ -407,7 +428,7 @@ Esse resumo permite verificar, de maneira simples, como a automação deverá fu
 
 ---
 
-# 11. Antes de salvar
+# 8. Antes de salvar
 
 Antes de clicar em **Gravar**, confira:
 
@@ -425,31 +446,7 @@ Antes de clicar em **Gravar**, confira:
 
 ---
 
-# 12. Resumo dos principais campos
-
-| Campo | Função |
-|---|---|
-| **ID** | Identificador interno da automação |
-| **Data/Hora Cadastro** | Data e horário em que a automação foi criada |
-| **Nome** | Identifica a automação |
-| **Tipo Gatilho** | Define o comportamento que inicia a automação |
-| **Promoção Modelo** | Define qual promoção será disponibilizada |
-| **Tempo para Envio** | Define quanto tempo o sistema aguarda antes da verificação |
-| **Máximo de Promoções por Cliente** | Define quantas vezes o cliente poderá receber a promoção |
-| **Período para Limite de Envios** | Define o período considerado para o limite de recebimentos |
-| **Intervalo entre Promoções** | Define o tempo mínimo entre dois recebimentos |
-| **Validade da Promoção** | Define por quanto tempo a promoção ficará disponível |
-| **Ativo** | Define se a automação está habilitada |
-| **Utiliza Push** | Define se o Push será utilizado |
-| **Mensagem Push Utilizar** | Define qual mensagem Push será utilizada |
-| **Utiliza SMS** | Define se o SMS será utilizado |
-| **Mensagem SMS Utilizar** | Define qual mensagem SMS será utilizada |
-| **Utiliza e-Mail** | Define se o e-mail será utilizado |
-| **Mensagem e-Mail Utilizar** | Define qual mensagem de e-mail será utilizada |
-
----
-
-# 13. Fluxo resumido
+# 9. Fluxo resumido
 
 O funcionamento da Retenção Automatizada pode ser entendido da seguinte forma:
 
