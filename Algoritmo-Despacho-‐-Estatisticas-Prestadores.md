@@ -6,7 +6,7 @@ As informações apresentadas são atualizadas periodicamente pelo sistema e tam
 
 As estatísticas são utilizadas como base para os critérios relacionados ao histórico do prestador, como **Taxa de Aceitação, Taxa de Conclusão e Avaliação**.
 
-<img alt="image" src="https://github.com/user-attachments/assets/1ae5dccd-0468-4f27-852e-013d3ff969cc" />
+<img alt="image" src="https://github.com/user-attachments/assets/5504977d-db41-4830-8c4f-be69e8182fa1" />
 
 Ao acessar o menu, é apresentada uma lista contendo os prestadores e um resumo das principais estatísticas, como quantidade de ofertas, aceitações, recusas, taxa de aceitação, taxa de conclusão e avaliação média.
 
@@ -41,7 +41,7 @@ Apresenta informações gerais e os principais **indicadores de desempenho do pr
 
 Neste grupo são apresentados dados de identificação do prestador, além de informações como avaliação média, tempo médio para aceite e as principais taxas utilizadas pelo Algoritmo de Despacho, como **Taxa de Aceitação, Taxa de Conclusão e Taxa de Cancelamento**.
 
-<img alt="image" src="https://github.com/user-attachments/assets/26277b59-b0e6-46bf-bc62-a671997f4d33" />
+<img alt="image" src="https://github.com/user-attachments/assets/a9d13c3c-5a03-4bd3-8c9b-63491c7ecd00" />
 
 
 ### 📊 Desempenho Prestador
