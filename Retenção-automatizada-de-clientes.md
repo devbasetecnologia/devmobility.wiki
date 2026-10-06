@@ -18,7 +18,7 @@ Quando uma dessas situações ocorrer, o DevMobility verifica automaticamente as
 
 Para criar o cupom, acesse a wiki:
 
-[CUPOM - Promoções](https://github.com/devbasetecnologia/devmobility/wiki/Promo%C3%A7%C3%B5es)
+[Marketing - Promoções](https://github.com/devbasetecnologia/devmobility/wiki/Promo%C3%A7%C3%B5es)
 
 Depois de criar e configurar o cupom, você poderá utilizá-lo como **Promoção Modelo** na Retenção Automatizada.
 
@@ -38,7 +38,7 @@ A automação não define diretamente o valor do desconto ou a quantidade de uti
 
 Para saber como criar um cupom, consulte:
 
-[CUPOM - Promoções](https://github.com/devbasetecnologia/devmobility/wiki/Promo%C3%A7%C3%B5es)
+[Marketing - Promoções](https://github.com/devbasetecnologia/devmobility/wiki/Promo%C3%A7%C3%B5es)
 
 Após criar o cupom, siga para a configuração da Retenção Automatizada.
 
