@@ -12,6 +12,32 @@ Essas configurações podem ser acessadas em diferentes locais, conforme o tipo 
 
 >💡 As opções disponíveis podem variar de acordo com a configuração do estabelecimento, como o tipo de estabelecimento e a utilização de entrega pela plataforma.
 
+# Download Serviço Impressão
+
+No Painel Estabelecimento é possível realizar o download do serviço de Impressão da DevBase que irá auxiliar na Impressão Automática dos Pedidos, assim como nas funcionalidades de automação do estabelecimento como por exemplo notificando no momento da ABERTURA do estabelecimento.
+
+Para baixar o serviço basta seguir conforme abaixo:
+
+<details>
+<summary>📌CLIQUE AQUI PARA MAIS INFORMAÇÕES</summary>
+
+
+1º - Precisa acessar o Painel Estabelecimento e no campo de "Impressora" selecionar a opção de "Download Serviço Impressão". Esse processo pode levar um tempo até baixar todo o arquivo.
+
+<img alt="image" src="https://github.com/user-attachments/assets/f7e73416-ead9-4959-82ce-ad84cd17e7f1" />
+
+2º - Após baixar, precisará acessar a pasta do arquivo e instalar o aplicativo do print abaixo. Caso ocorra alguma aviso por parte do windows, pode selecionar a opção de "Executar assim mesmo"
+
+<img alt="image" src="https://github.com/user-attachments/assets/50361c41-c91d-4bfe-927a-a9058a0b86da" />
+
+3º - Iniciará o processo de Instalação do arquivo e ao finalizar irá abrir uma aba no navegador principal do sistema para que o administrador defina o e-mail e senha de acesso dele no estabelecimento, para que assim a configuração fique vinculada com este estabelecimento e todas as notificações/automações sejam vinculadas a ele.
+
+<img alt="image" src="https://github.com/user-attachments/assets/f58f154f-640b-4386-9bd6-78b071be92bc" />
+
+---
+
+</details>
+
 # ⚙️ Configurações de Automação
 
 No cadastro do estabelecimento estão disponíveis algumas opções para automatizar a abertura e fechamento do estabelecimento, o aceite, a preparação, a entrega e a impressão dos pedidos.
