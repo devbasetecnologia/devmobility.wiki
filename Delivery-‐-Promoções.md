@@ -1,10 +1,8 @@
 Promoções Delivery
 
 *[Tela para criar cupom](#Tela-para-criar-cupom)
-
 *[Campos Extras](#Campos-Extras)
-
-Saldo Promocional no painel plataforma e estabelecimento.
+*[Saldo Promocional no painel plataforma e estabelecimento](#Saldo-Promocional-no-painel-plataforma-e-estabelecimento)
 Tela para realizar acerto do Saldo Promocional
 
 
@@ -137,4 +135,4 @@ Botão para Cancelar (desfazer) as alterações realizadas no cupom.
 # Saldo Promocional no painel plataforma e estabelecimento.
 
 
-Tela para realizar acerto do Saldo Promocional
+# Tela para realizar acerto do Saldo Promocional
