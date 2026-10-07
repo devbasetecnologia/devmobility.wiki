@@ -7,7 +7,8 @@ Para criar ou editar um cupom no módulo delivery, basta acessar o menu>Marketin
 ![image](https://github.com/user-attachments/assets/7ea61718-1ff9-435d-ad37-3fea79c4007b)
 
 
-1- **ID**: Código do Registro preenchido pelo sistema de forma automática;  
+### 1- **ID**
+Código do Registro preenchido pelo sistema de forma automática;  
 
 2- **Data/Hora**: Data/Hora de criação do registro, gerado pelo sistema; 
 
