@@ -139,6 +139,14 @@ No painel do estabelecimento acessando o menu>Financeiro>Hist. Saldo Promocional
 
 ![image](https://github.com/user-attachments/assets/12f6e0b8-cabf-4a72-8b21-57ed3ab51258)
 
+
+**Abaixo um exemplo de como aparece o saldo promocional no painel da Plataforma.**
+
+No painel da plataforma acessando o menu>Financeiro>Delivery>Hist. Saldo Promocional, o administrador da plataforma pode verificar as movimentações do saldo promocional e o saldo acumulado do estabelecimento.
+
+
+![image](https://github.com/user-attachments/assets/7c6d5dc0-1b31-424e-af6d-5d4ca13cc4af)
+
 ## 1- Coluna Valor.
 é o valor da movimentação do saldo promocion conforme o pedido realizado.
 
@@ -146,11 +154,7 @@ No painel do estabelecimento acessando o menu>Financeiro>Hist. Saldo Promocional
 
 É o saldo do estabelecimento, após a movimentação do saldo promocional
 
-**Abaixo um exemplo de como aparece o saldo promocional no painel da Plataforma.**
 
-No painel da plataforma acessando o menu>Financeiro>Delivery>Hist. Saldo Promocional, o administrador da plataforma pode verificar as movimentações do saldo promocional e o saldo acumulado do estabelecimento.
-
-![image](https://github.com/user-attachments/assets/7c6d5dc0-1b31-424e-af6d-5d4ca13cc4af)
 
 
 
