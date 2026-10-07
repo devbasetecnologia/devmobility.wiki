@@ -148,7 +148,7 @@ No painel da plataforma acessando o menu>Financeiro>Delivery>Hist. Saldo Promoci
 ![image](https://github.com/user-attachments/assets/7c6d5dc0-1b31-424e-af6d-5d4ca13cc4af)
 
 ## 1- Coluna Valor.
-é o valor da movimentação do saldo promocion conforme o pedido realizado.
+é o valor da movimentação do saldo promocional conforme o pedido realizado.
 
 ## 2- Coluna Saldo.
 
