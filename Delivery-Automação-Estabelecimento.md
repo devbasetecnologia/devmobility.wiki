@@ -16,7 +16,7 @@ Essas configurações podem ser acessadas em diferentes locais, conforme o tipo 
 
 Para que seja possível realizar as operações descritas abaixo de Automação, será necessário realizar o download do "WorkerServiceDelivery".
 
-No Painel Estabelecimento é possível realizar esse download que irá auxiliar na Impressão Automática dos Pedidos, Execução Automática das etapas dos Pedidos, assim como realizar a notificação no sistema quando o estabelecimento estiver para ser aberto.
+No Painel Estabelecimento é possível fazer o download do arquivo que irá auxiliar na execução da Impressão Automática dos Pedidos, Execução Automática das etapas dos Pedidos, assim como realizar a notificação no sistema quando o estabelecimento estiver para ser aberto.
 
 Para baixar o serviço basta seguir conforme abaixo:
 
