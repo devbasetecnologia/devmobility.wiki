@@ -80,9 +80,14 @@ Veja exemplo:
 
 5- Arredonda Valor do Desconto: Com esta opção marcada o valor do desconto será arredondado sempre para baixo, essa opção somente se aplica caso o tipo do desconto seja porcentagem e tenha sido definido um valor máximo para desconto.
 
-6- Utiliza Subsídio Promocional:  
- 
-7 -Modelo:   
+6- Utiliza Subsídio Promocional:  Marcando essa opção, é possível incluir um cupom com valor acima do repasse da plataforma, o valor fixo/percentual que for ACIMA do valor que seria da plataforma vai entrar em um novo FINANCEIRO, sendo esse de SALDO PROMOCIONAL ESTABELECIMENTO que não irá afetar em nada o saldo estabelecimento normal das movimentações de pedido. Nesse saldo promocional vai entrar o valor positivo do ESTABELECIMENTO que a plataforma precisa pagar ele (por fora) e depois dar a baixa no sistema.
+ O estabelecimento poderá visualizar este saldo promocional no próprio menu de cadastro dele.
+Assim como a plataforma poderá ver no menu "Financeiro > Saldo Promocional".
+
+7 -Modelo: Ao marcar essa opção será possível utiulizar o cumpo como modelo para a configuração de [Retenção automatizada de clientes](https://github.com/devbasetecnologia/devmobility/wiki/Reten%C3%A7%C3%A3o-automatizada-de-clientes) e ao marcar essa opção também irá aparecer uma nova opção **Utiliza mesmo nome do modelo**.
+7.1 -Utiliza mesmo nome do modelo: Ao marcar essa opção o cupom gerado pela automação promocional pela [Retenção automatizada de clientes](https://github.com/devbasetecnologia/devmobility/wiki/Reten%C3%A7%C3%A3o-automatizada-de-clientes), será utilizado o mesmo nome desse cupom modelo para o cliente, se a opção estiver desmarcada, o sistema irá gerar um nome aleatório para o cupom que será enviado para o cliente, conforme as configurações da [Retenção automatizada de clientes](https://github.com/devbasetecnologia/devmobility/wiki/Reten%C3%A7%C3%A3o-automatizada-de-clientes)
+
+**Observação: a opção 7 e 7.1 ainda não está valida para cupons no módulo delivery**.
 
 8- Gravar: Botão para gravar o cupom depois de incluído/alterado todas as informações necessárias nos campos acima.
 
