@@ -137,5 +137,13 @@ Botão para Cancelar (desfazer) as alterações realizadas no cupom.
 
 # Saldo Promocional no painel plataforma e estabelecimento.
 
+**Abaixo um exemplo de como aparece o saldo promocional no painel do estabelecimento.**
+
+No painel do estabelecimento acessando o menu>Financeiro>Hist. Saldo Promocional, o estabelecimento pode verificar as movimentações do saldo promocional e o saldo acumulado. 
+
+![image](https://github.com/user-attachments/assets/12f6e0b8-cabf-4a72-8b21-57ed3ab51258)
+
+
+
 
 # Tela para realizar acerto do Saldo Promocional
