@@ -66,3 +66,14 @@ Através do campo cliente também é possível pesquisar o cliente desejado pelo
 
 ![image](https://github.com/user-attachments/assets/d4873e1f-5ae4-4ded-8e3a-aab90bc7195e)
 
+1- Permitir que o cupom seja reutilizado pelo mesmo cliente: Se marcado este campo e ter uma quantidade de uso preenchido o cupom poderá ser utilizado novamente pelo mesmo cliente respeitando a quantidade de uso.
+
+2- Inclui pedidos cancelados na contagem de uso: Marque esse campo, caso queira que pedidos que utilizaram cupom, e foram CANCELADOS, sejam considerados para contagem de uso. Por exemplo, se for definido que o cupom possa ser usado por 5 vezes, e ocorrer um pedido com esse cupom, e ele tenha sido cancelado, esse cupom já será considerado como utilizado, e apenas restará mais 4 cupons disponíveis nesse caso. Caso o campo NÃO esteja marcado, NÃO será considerado o cupom nessa solicitação do exemplo.
+
+3- Listar Cupom No APP": Marque esse campo, para que quando alguém for tentar utilizar um cupom, ele aparecerá na tela de cupom do app como disponível para utilização. Bastando apenas clicar no cupom (sem precisar digitar). Isso desde que o cupom esteja apto para o cliente (região, horário, etc).
+
+Veja exemplo:
+
+![image](https://github.com/user-attachments/assets/bde5acec-fb38-4b8e-ba4c-7e6d2d5d6405)
+
+
