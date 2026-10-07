@@ -90,29 +90,36 @@ Em descontos com o tipo de desconto porcentagem, aqui você poderá definir o va
 
 ![image](https://github.com/user-attachments/assets/d4873e1f-5ae4-4ded-8e3a-aab90bc7195e)
 
-1- Permitir que o cupom seja reutilizado pelo mesmo cliente: Se marcado este campo e ter uma quantidade de uso preenchido o cupom poderá ser utilizado novamente pelo mesmo cliente respeitando a quantidade de uso.
+### 1- Permitir que o cupom seja reutilizado pelo mesmo cliente
+Se marcado este campo e ter uma quantidade de uso preenchido o cupom poderá ser utilizado novamente pelo mesmo cliente respeitando a quantidade de uso.
 
-2- Inclui pedidos cancelados na contagem de uso: Marque esse campo, caso queira que pedidos que utilizaram cupom, e foram CANCELADOS, sejam considerados para contagem de uso. Por exemplo, se for definido que o cupom possa ser usado por 5 vezes, e ocorrer um pedido com esse cupom, e ele tenha sido cancelado, esse cupom já será considerado como utilizado, e apenas restará mais 4 cupons disponíveis nesse caso. Caso o campo NÃO esteja marcado, NÃO será considerado o cupom nessa solicitação do exemplo.
+### 2- Inclui pedidos cancelados na contagem de uso
+Marque esse campo, caso queira que pedidos que utilizaram cupom, e foram CANCELADOS, sejam considerados para contagem de uso. Por exemplo, se for definido que o cupom possa ser usado por 5 vezes, e ocorrer um pedido com esse cupom, e ele tenha sido cancelado, esse cupom já será considerado como utilizado, e apenas restará mais 4 cupons disponíveis nesse caso. Caso o campo NÃO esteja marcado, NÃO será considerado o cupom nessa solicitação do exemplo.
 
-3- Listar Cupom No APP": Marque esse campo, para que quando alguém for tentar utilizar um cupom, ele aparecerá na tela de cupom do app como disponível para utilização. Bastando apenas clicar no cupom (sem precisar digitar). Isso desde que o cupom esteja apto para o cliente (região, horário, etc).
+### 3- Listar Cupom No APP
+Marque esse campo, para que quando alguém for tentar utilizar um cupom, ele aparecerá na tela de cupom do app como disponível para utilização. Bastando apenas clicar no cupom (sem precisar digitar). Isso desde que o cupom esteja apto para o cliente (região, horário, etc).
 
 Veja exemplo:
 
 <img src="https://github.com/user-attachments/assets/bde5acec-fb38-4b8e-ba4c-7e6d2d5d6405" width="350"> 
 
-4- Cupom para novos cadastros: Com esse campo marcado, permite que o cupom criado seja utilizado apenas para novos cadastros. O sistema leva em consideração a data de início do cupom e só aparecerá para cadastros realizados após essa data. Os outros campos ainda são considerados, a única diferença é a data do cadastro do cliente. Caso ele tenha se cadastrado após a data de início do cupom, o cliente poderá utilizar o cupom no momento que desejar (desde que o cupom ainda esteja na validade, conforme Data e Hora FIM).
+### 4- Cupom para novos cadastros
+Com esse campo marcado, permite que o cupom criado seja utilizado apenas para novos cadastros. O sistema leva em consideração a data de início do cupom e só aparecerá para cadastros realizados após essa data. Os outros campos ainda são considerados, a única diferença é a data do cadastro do cliente. Caso ele tenha se cadastrado após a data de início do cupom, o cliente poderá utilizar o cupom no momento que desejar (desde que o cupom ainda esteja na validade, conforme Data e Hora FIM).
 
-5- Arredonda Valor do Desconto: Com esta opção marcada o valor do desconto será arredondado sempre para baixo, essa opção somente se aplica caso o tipo do desconto seja porcentagem e tenha sido definido um valor máximo para desconto.
+### 5- Arredonda Valor do Desconto
+Com esta opção marcada o valor do desconto será arredondado sempre para baixo, essa opção somente se aplica caso o tipo do desconto seja porcentagem e tenha sido definido um valor máximo para desconto.
 
-6- Utiliza Subsídio Promocional:  Marcando essa opção, é possível incluir um cupom com valor acima do repasse da plataforma, o valor fixo/percentual que for ACIMA do valor que seria da plataforma vai entrar em um novo FINANCEIRO, sendo esse de SALDO PROMOCIONAL ESTABELECIMENTO que não irá afetar em nada o saldo estabelecimento normal das movimentações de pedido. Nesse saldo promocional vai entrar o valor positivo do ESTABELECIMENTO que a plataforma precisa pagar ele (por fora) e depois dar a baixa no sistema.
+### 6- Utiliza Subsídio Promocional
+Marcando essa opção, é possível incluir um cupom com valor acima do repasse da plataforma, o valor fixo/percentual que for ACIMA do valor que seria da plataforma vai entrar em um novo FINANCEIRO, sendo esse de SALDO PROMOCIONAL ESTABELECIMENTO que não irá afetar em nada o saldo estabelecimento normal das movimentações de pedido. Nesse saldo promocional vai entrar o valor positivo do ESTABELECIMENTO que a plataforma precisa pagar ele (por fora) e depois dar a baixa no sistema.
  O estabelecimento poderá visualizar este saldo promocional no próprio menu de cadastro dele.
 Assim como a plataforma poderá ver no menu "Financeiro > Saldo Promocional".
 
-7 -Modelo: Ao marcar essa opção será possível utilizar o cupom como modelo para a configuração de [Retenção automatizada de clientes](https://github.com/devbasetecnologia/devmobility/wiki/Reten%C3%A7%C3%A3o-automatizada-de-clientes) e ao marcar essa opção também irá aparecer uma nova opção **Utiliza mesmo nome do modelo**.
-7.1 -Utiliza mesmo nome do modelo: Ao marcar essa opção o cupom gerado pela automação promocional pela [Retenção automatizada de clientes](https://github.com/devbasetecnologia/devmobility/wiki/Reten%C3%A7%C3%A3o-automatizada-de-clientes), será utilizado o mesmo nome desse cupom modelo para o cliente, se a opção estiver desmarcada, o sistema irá gerar um nome aleatório para o cupom que será enviado para o cliente, conforme as configurações da [Retenção automatizada de clientes](https://github.com/devbasetecnologia/devmobility/wiki/Reten%C3%A7%C3%A3o-automatizada-de-clientes)
+
 
 **Observação: a opção 7 e 7.1 ainda não está válida para cupons no módulo delivery**.
 
-8- Gravar: Botão para gravar o cupom depois de incluído/alterado todas as informações necessárias nos campos acima.
+### 7- Gravar
+Botão para gravar o cupom depois de incluído/alterado todas as informações necessárias nos campos acima.
 
-9- Cancelar: Botão para Cancelar (desfazer) as alterações realizadas no cupom.
+### 9- Cancelar
+Botão para Cancelar (desfazer) as alterações realizadas no cupom.
