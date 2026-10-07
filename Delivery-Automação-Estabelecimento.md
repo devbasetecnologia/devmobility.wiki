@@ -12,31 +12,51 @@ Essas configurações podem ser acessadas em diferentes locais, conforme o tipo 
 
 >💡 As opções disponíveis podem variar de acordo com a configuração do estabelecimento, como o tipo de estabelecimento e a utilização de entrega pela plataforma.
 
-# Download Serviço Impressão
+# Download Serviço Impressão (Automação)
 
-No Painel Estabelecimento é possível realizar o download do serviço de Impressão da DevBase que irá auxiliar na Impressão Automática dos Pedidos, assim como nas funcionalidades de automação do estabelecimento como por exemplo notificando no momento da ABERTURA do estabelecimento.
+Para que seja possível realizar as operações descritas abaixo de Automação, será necessário realizar o download do "WorkerServiceDelivery".
+
+No Painel Estabelecimento é possível realizar esse download que irá auxiliar na Impressão Automática dos Pedidos, Execução Automática das etapas dos Pedidos, assim como realizar a notificação no sistema quando o estabelecimento estiver para ser aberto.
 
 Para baixar o serviço basta seguir conforme abaixo:
 
-<details>
-<summary>📌CLIQUE AQUI PARA MAIS INFORMAÇÕES</summary>
-
-
-1º - Precisa acessar o Painel Estabelecimento e no campo de "Impressora" selecionar a opção de "Download Serviço Impressão". Esse processo pode levar um tempo até baixar todo o arquivo.
+**1º** - Precisará acessar o Painel Estabelecimento e no campo de "Impressora" selecionar a opção de "Download Serviço Impressão". Esse processo pode levar um tempo até baixar todo o arquivo;
 
 <img alt="image" src="https://github.com/user-attachments/assets/f7e73416-ead9-4959-82ce-ad84cd17e7f1" />
 
-2º - Após baixar, precisará acessar a pasta do arquivo e instalar o aplicativo do print abaixo. Caso ocorra alguma aviso por parte do windows, pode selecionar a opção de "Executar assim mesmo"
+**2º** - Após baixar, precisará acessar a pasta que direcionou o download e nesta pasta extrair o ZIP;
+
+**3º** - Acessar a pasta "WorkerServiceDelivery" e executar o arquivo "Instalar.exe";
 
 <img alt="image" src="https://github.com/user-attachments/assets/50361c41-c91d-4bfe-927a-a9058a0b86da" />
 
-3º - Iniciará o processo de Instalação do arquivo e ao finalizar irá abrir uma aba no navegador principal do sistema para que o administrador defina o e-mail e senha de acesso dele no estabelecimento, para que assim a configuração fique vinculada com este estabelecimento e todas as notificações/automações sejam vinculadas a ele.
+**4º **- Após selecionar para instalar o arquivo, o Windows abrirá uma tela solicitando a confirmação da Instalação do arquivo, precisará clicar em "Mais Informações" e em seguida "Executar mesmo assim";
+
+<img alt="image" src="https://github.com/user-attachments/assets/4e42d588-2733-463a-8b25-34b6a785c18e" />
+<img alt="image" src="https://github.com/user-attachments/assets/b37044c8-2fdf-406e-a59f-b66b06fad06e" />
+
+**5º** - O Windows abrirá uma tela pedindo permissão para instalar, basta clicar no botão "Sim";
+
+**6º** - Após selecionar "sim", iniciará o processo de Instalação do arquivo podendo levar alguns segundos para a finalização. Ao finalizar irá abrir uma aba no navegador principal do sistema para que o administrador defina o e-mail e senha de acesso (mesmo usado para o login do painel estabelecimento), para que assim a configuração fique vinculada com este estabelecimento e todas as notificações/automações sejam vinculadas a ele.
 
 <img alt="image" src="https://github.com/user-attachments/assets/f58f154f-640b-4386-9bd6-78b071be92bc" />
 
----
+**7º** - Após finalizar o processo de configuração do "WorkerServiceDelivery" você pode realizar alguns procedimentos para verificar se está configurado corretamente.
+- Na barra de tarefas certificar que o arquivo esteja "iniciado" e com o status "Worker: Online".
 
-</details>
+<img alt="image" src="https://github.com/user-attachments/assets/9f542d45-645e-4feb-b447-510ee1daddeb" />
+
+- Acessar o link "http://localhost:5050/api/configuracao/status", se estiver configurado irá apresentar {"configurado":true}.
+
+<img alt="image" src="https://github.com/user-attachments/assets/84b5bf77-7d83-433d-a7e6-d4ff448fbb1e" />
+
+- Acessar o link de "http://localhost:5050/api/status", se estiver rodando irá retornar o "status":0.
+
+<img alt="image" src="https://github.com/user-attachments/assets/3bb72496-8992-4ed9-9919-eb26be6dd076" />
+
+**8º** - Após realizar a configuração do WorkerServiceDelivery sugerimos que acesse o menu "Cadastros > Meu Cadastro" e marque as flags definidos e explicados abaixo no campo de **"Configurações de Automação"**
+
+---
 
 # ⚙️ Configurações de Automação
 
