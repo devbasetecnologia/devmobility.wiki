@@ -125,10 +125,6 @@ Marcando essa opção, é possível incluir um cupom com valor acima do repasse 
  O estabelecimento poderá visualizar este saldo promocional no próprio menu de cadastro dele.
 Assim como a plataforma poderá ver no menu "Financeiro > Saldo Promocional".
 
-
-
-**Observação: a opção 7 e 7.1 ainda não está válida para cupons no módulo delivery**.
-
 ### 7- Gravar
 Botão para gravar o cupom depois de incluído/alterado todas as informações necessárias nos campos acima.
 
@@ -149,6 +145,13 @@ No painel do estabelecimento acessando o menu>Financeiro>Hist. Saldo Promocional
 ## 2- Coluna Saldo.
 
 É o saldo do estabelecimento, após a movimentação do saldo promocional
+
+**Abaixo um exemplo de como aparece o saldo promocional no painel da Plataforma.**
+
+No painel da plataforma acessando o menu>Financeiro>Delivery>Hist. Saldo Promocional, o administrador da plataforma pode verificar as movimentações do saldo promocional e o saldo acumulado do estabelecimento.
+
+![image](https://github.com/user-attachments/assets/7c6d5dc0-1b31-424e-af6d-5d4ca13cc4af)
+
 
 
 
