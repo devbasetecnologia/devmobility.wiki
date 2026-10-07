@@ -143,6 +143,13 @@ No painel do estabelecimento acessando o menu>Financeiro>Hist. Saldo Promocional
 
 ![image](https://github.com/user-attachments/assets/12f6e0b8-cabf-4a72-8b21-57ed3ab51258)
 
+## 1- Coluna Valor.
+é o valor da movimentação do saldo promocion conforme o pedido realizado.
+
+## 2- Coluna Saldo.
+
+É o saldo do estabelecimento, após a movimentação do saldo promocional
+
 
 
 
