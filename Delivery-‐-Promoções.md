@@ -1,10 +1,12 @@
 Promoções Delivery
 
-###Tela para criar cupom
-### Campos Diversos.
-### Saldo Promocional no painel plataforma e estabelecimento.
-### Tela para realiza acerto do Saldo Promocional
+Tela para criar cupom
+Campos Extras.
+Saldo Promocional no painel plataforma e estabelecimento.
+Tela para realizar acerto do Saldo Promocional
 
+
+# Tela para criar cupom
 A tela de Promoções permite criar cupons de desconto para os clientes. Atenção: O custo do desconto é da Plataforma, e não do estabelecimento
 
 Para criar ou editar um cupom no módulo delivery, basta acessar o menu>Marketing > Delivery >Promoções
@@ -91,7 +93,7 @@ Em descontos com o tipo de desconto porcentagem, aqui você poderá definir o va
 
 
 
-**Campos Extras**
+# **Campos Extras**
 
 ![image](https://github.com/user-attachments/assets/ddb3a918-2b1e-4cc0-b94c-31d56215ad4c)
 
@@ -129,3 +131,8 @@ Botão para gravar o cupom depois de incluído/alterado todas as informações n
 
 ### 9- Cancelar
 Botão para Cancelar (desfazer) as alterações realizadas no cupom.
+
+# Saldo Promocional no painel plataforma e estabelecimento.
+
+
+Tela para realizar acerto do Saldo Promocional
