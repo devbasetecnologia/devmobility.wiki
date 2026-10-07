@@ -1,6 +1,6 @@
 Promoções Delivery
 
-[**Tela para criar cupom**](Para-criar-ou-editar-um-cupom-no-módulo-delivery)
+###Tela para criar cupom
 ### Campos Diversos.
 ### Saldo Promocional no painel plataforma e estabelecimento.
 ### Tela para realiza acerto do Saldo Promocional
