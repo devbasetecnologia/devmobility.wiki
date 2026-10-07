@@ -6,7 +6,7 @@
 
 [Saldo Promocional no painel plataforma e estabelecimento](#Saldo-Promocional-no-painel-plataforma-e-estabelecimento)
 
-[Tela para realizar acerto do Saldo Promocional](Tela-para-realizar-acerto-do-Saldo-Promocional)
+[Tela para realizar acerto do Saldo Promocional](#Tela-para-realizar-acerto-do-Saldo-Promocional)
 
 
 # Tela para criar cupom
