@@ -61,8 +61,8 @@ Através do campo cliente também é possível pesquisar o cliente desejado pelo
 24- **Valor Máximo do Desconto**: Em descontos com o tipo de desconto porcentagem, aqui você poderá definir o valor máximo de desconto, **por exemplo se definir um valor de R$ 20,00 nesse campo, e no cupom selecionou o tipo de desconto porcentagem com o desconto de 20%, o cliente fez um pedido de R$200,00 terá o desconto máximo aplicado de R$ 20,00 e não de R$ 40,00 que seria os 20% do pedido de R$ 200,00**.
 
 
-. 
-
 
 **Campos Extras**
+
+![image](https://github.com/user-attachments/assets/d4873e1f-5ae4-4ded-8e3a-aab90bc7195e)
 
