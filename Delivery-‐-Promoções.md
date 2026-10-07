@@ -1,7 +1,9 @@
 Promoções Delivery
 
-[##Tela para criar cupom](#Tela-para-criar-cupom)
-[##Campos Extras](#Campos-Extras)
+*[Tela para criar cupom](#Tela-para-criar-cupom)
+
+*[Campos Extras](#Campos-Extras)
+
 Saldo Promocional no painel plataforma e estabelecimento.
 Tela para realizar acerto do Saldo Promocional
 
