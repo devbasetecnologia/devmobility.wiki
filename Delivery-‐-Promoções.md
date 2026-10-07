@@ -158,6 +158,6 @@ No painel da plataforma acessando o menu>Financeiro>Delivery>Hist. Saldo Promoci
 
 
 
-
-
 # Tela para realizar acerto do Saldo Promocional
+
+Para o administrador da plataforma realizar o acerto ( Pagar o estabelecimento) referente ao saldo promocional deve ser realizado no menu>Financeiro>Delivery>Acerto de Subsídios Promocionais, escolher o estabelecimento desejado marcaso a flag na coluna selecione, selecionar o Tipo Pagamento, e depois clicar no botão Efetuar Baixa/Acerto Total.
