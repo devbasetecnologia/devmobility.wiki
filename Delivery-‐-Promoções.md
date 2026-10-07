@@ -2,7 +2,7 @@ Promoções Delivery
 
 A tela de Promoções permite criar cupons de desconto para os clientes. Atenção: O custo do desconto é da Plataforma, e não do estabelecimento
 
-Para criar ou editar um coupom no módulo delivery, basta acessar o menu>Marketing > Delkivery >Promoções
+Para criar ou editar um cupom no módulo delivery, basta acessar o menu>Marketing > Delivery >Promoções
 
 ![image](https://github.com/user-attachments/assets/7ea61718-1ff9-435d-ad37-3fea79c4007b)
 
@@ -39,7 +39,7 @@ Para criar ou editar um coupom no módulo delivery, basta acessar o menu>Marketi
 
 16- **Quantidade de uso pelo Cliente**: Aqui você pode definir a quantidade de vezes em que um mesmo cliente poderá utilizar o cupom;
 
-17- **Quantidade de uso pelo estabelecimento**:Aqui você poderá definir a quantidade de vezes que o estabelecimento utilizará o cumpo;
+17- **Quantidade de uso pelo estabelecimento**:Aqui você poderá definir a quantidade de vezes que o estabelecimento utilizará o cupom;
 
 18- **Hora Inicio Vigência**: Horário de inicio da vigência do uso do cupom. Este horário define a partir de que hora do "dia" que aquele cupom poderá ser aplicado. Ou seja, se definir "8" por exemplo, **o sistema considerará o horário de inicio a partir das "08:00:00"** (diferente da "Hora FIM vigência", veja abaixo).  
 
@@ -84,7 +84,7 @@ Veja exemplo:
  O estabelecimento poderá visualizar este saldo promocional no próprio menu de cadastro dele.
 Assim como a plataforma poderá ver no menu "Financeiro > Saldo Promocional".
 
-7 -Modelo: Ao marcar essa opção será possível utiulizar o cumpo como modelo para a configuração de [Retenção automatizada de clientes](https://github.com/devbasetecnologia/devmobility/wiki/Reten%C3%A7%C3%A3o-automatizada-de-clientes) e ao marcar essa opção também irá aparecer uma nova opção **Utiliza mesmo nome do modelo**.
+7 -Modelo: Ao marcar essa opção será possível utilizar o cupom como modelo para a configuração de [Retenção automatizada de clientes](https://github.com/devbasetecnologia/devmobility/wiki/Reten%C3%A7%C3%A3o-automatizada-de-clientes) e ao marcar essa opção também irá aparecer uma nova opção **Utiliza mesmo nome do modelo**.
 7.1 -Utiliza mesmo nome do modelo: Ao marcar essa opção o cupom gerado pela automação promocional pela [Retenção automatizada de clientes](https://github.com/devbasetecnologia/devmobility/wiki/Reten%C3%A7%C3%A3o-automatizada-de-clientes), será utilizado o mesmo nome desse cupom modelo para o cliente, se a opção estiver desmarcada, o sistema irá gerar um nome aleatório para o cupom que será enviado para o cliente, conforme as configurações da [Retenção automatizada de clientes](https://github.com/devbasetecnologia/devmobility/wiki/Reten%C3%A7%C3%A3o-automatizada-de-clientes)
 
 **Observação: a opção 7 e 7.1 ainda não está válida para cupons no módulo delivery**.
