@@ -74,6 +74,6 @@ Através do campo cliente também é possível pesquisar o cliente desejado pelo
 
 Veja exemplo:
 
-![image](https://github.com/user-attachments/assets/bde5acec-fb38-4b8e-ba4c-7e6d2d5d6405)
+<img src="https://github.com/user-attachments/assets/bde5acec-fb38-4b8e-ba4c-7e6d2d5d6405" width="350"> 
 
 
