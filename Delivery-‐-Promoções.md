@@ -88,7 +88,8 @@ Em descontos com o tipo de desconto porcentagem, aqui você poderá definir o va
 
 **Campos Extras**
 
-![image](https://github.com/user-attachments/assets/d4873e1f-5ae4-4ded-8e3a-aab90bc7195e)
+![image](https://github.com/user-attachments/assets/ddb3a918-2b1e-4cc0-b94c-31d56215ad4c)
+
 
 ### 1- Permitir que o cupom seja reutilizado pelo mesmo cliente
 Se marcado este campo e ter uma quantidade de uso preenchido o cupom poderá ser utilizado novamente pelo mesmo cliente respeitando a quantidade de uso.
