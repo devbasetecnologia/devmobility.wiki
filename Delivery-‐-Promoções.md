@@ -117,18 +117,16 @@ Veja exemplo:
 ### 4- Cupom para novos cadastros
 Com esse campo marcado, permite que o cupom criado seja utilizado apenas para novos cadastros. O sistema leva em consideração a data de início do cupom e só aparecerá para cadastros realizados após essa data. Os outros campos ainda são considerados, a única diferença é a data do cadastro do cliente. Caso ele tenha se cadastrado após a data de início do cupom, o cliente poderá utilizar o cupom no momento que desejar (desde que o cupom ainda esteja na validade, conforme Data e Hora FIM).
 
-### 5- Arredonda Valor do Desconto
-Com esta opção marcada o valor do desconto será arredondado sempre para baixo, essa opção somente se aplica caso o tipo do desconto seja porcentagem e tenha sido definido um valor máximo para desconto.
 
-### 6- Utiliza Subsídio Promocional
+### 5- Utiliza Subsídio Promocional
 Marcando essa opção, é possível incluir um cupom com valor acima do repasse da plataforma, o valor fixo/percentual que for ACIMA do valor que seria da plataforma vai entrar em um novo FINANCEIRO, sendo esse de SALDO PROMOCIONAL ESTABELECIMENTO que não irá afetar em nada o saldo estabelecimento normal das movimentações de pedido. Nesse saldo promocional vai entrar o valor positivo do ESTABELECIMENTO que a plataforma precisa pagar ele (por fora) e depois dar a baixa no sistema.
  O estabelecimento poderá visualizar este saldo promocional no próprio menu de cadastro dele.
 Assim como a plataforma poderá ver no menu "Financeiro > Saldo Promocional".
 
-### 7- Gravar
+### 6- Gravar
 Botão para gravar o cupom depois de incluído/alterado todas as informações necessárias nos campos acima.
 
-### 9- Cancelar
+### 7- Cancelar
 Botão para Cancelar (desfazer) as alterações realizadas no cupom.
 
 # Saldo Promocional no painel plataforma e estabelecimento.
