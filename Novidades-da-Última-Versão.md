@@ -8,9 +8,9 @@
 
 - Retenção automatizada de clientes; ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Retenção-automatizada-de-clientes))  
 **Aviso importante**: A funcionalidade de retenção "Simulação sem solicitação" precisa de uma atualização do aplicativo para funcionar corretamente. A nova versão estará disponível na próxima semana (após 19/10). Por gentileza, aguarde a atualização antes de utilizar essa opção.        
-- Algoritmo de Despacho;([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Algoritmo-Despacho))  
-- Delivery: Serviço de automatização de pedidos para estabelecimentos;([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Delivery-Automa%C3%A7%C3%A3o-Estabelecimento))  
-- Saldo Promocional / Cupons Subsidiados; ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Delivery-%E2%80%90-Promo%C3%A7%C3%B5es))  
+- Novo Algoritmo de Despacho Inteligente; ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Algoritmo-Despacho))  
+- Delivery: Serviço de automatização de pedidos para estabelecimentos; ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Delivery-Automa%C3%A7%C3%A3o-Estabelecimento))  
+- Saldo Promocional – Cupons Subsidiados no Delivery; ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Delivery-%E2%80%90-Promo%C3%A7%C3%B5es))  
 
 
 
