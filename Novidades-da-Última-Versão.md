@@ -1,9 +1,21 @@
+- [**-Versão 8.3.***](#-versão-83)
 - [**-Versão 8.0.***](#-versão-80)
 - [**-Versão 7.8.***](#-versão-78)
 - [**-Versão 7.7.***](#-versão-77)
-- [**-Versão 7.6.***](#-versão-76)
-- [**-Versão 7.5.***](#-versão-75)
-- [**-Versão 7.4.***](#-versão-74)
+
+# **-Versão 8.3.*** (Atualização prevista para os próximos dias)  
+**Atenção:**    
+**Algumas funções abaixo apenas funcionarão após os apps estarem atualizados com a última versão na loja.**    
+**PREVISÃO DE ATUALIZAÇÃO DOS APPS NA PRÓXIMA SEMANA (após 19.10), POR GENTILEZA AGUARDEM.** 
+
+- Correções gerais e Melhorias de performance;  
+- Retenção automatizada de clientes; ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Retenção-automatizada-de-clientes))  
+- Algoritmo de Despacho;([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Algoritmo-Despacho))  
+- Delivery: Serviço de automatização de pedidos para estabelecimentos;([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Delivery-Automa%C3%A7%C3%A3o-Estabelecimento)) 
+
+- Saldo Promocional / Cupons Subsidiados; ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Delivery-%E2%80%90-Promo%C3%A7%C3%B5es))  
+
+
 
 # **-Versão 8.0.***  
 Atualização referente ao Módulo de Delivery da DevBase que está oficialmente disponível para utilização.
