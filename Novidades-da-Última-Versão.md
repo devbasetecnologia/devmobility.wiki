@@ -5,14 +5,12 @@
 
 # **-Versão 8.3.*** (Atualização prevista para os próximos dias)  
 **Atenção:**    
-**Algumas funções abaixo apenas funcionarão após os apps estarem atualizados com a última versão na loja.**    
-**PREVISÃO DE ATUALIZAÇÃO DOS APPS NA PRÓXIMA SEMANA (após 19.10), POR GENTILEZA AGUARDEM.** 
+**Algumas funções abaixo apenas funcionarão após os apps estarem atualizados com a última versão na loja. A previsão de a DE ATUALIZAÇÃO DOS APPS NA PRÓXIMA SEMANA (após 19.10), POR GENTILEZA AGUARDEM.** 
 
-- Correções gerais e Melhorias de performance;  
+- Além das novidades abaixo, a atualização contempla diversos ajustes, correções e melhorias internas, visando proporcionar mais estabilidade, segurança e desempenho ao sistema;  
 - Retenção automatizada de clientes; ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Retenção-automatizada-de-clientes))  
 - Algoritmo de Despacho;([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Algoritmo-Despacho))  
-- Delivery: Serviço de automatização de pedidos para estabelecimentos;([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Delivery-Automa%C3%A7%C3%A3o-Estabelecimento)) 
-
+- Delivery: Serviço de automatização de pedidos para estabelecimentos;([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Delivery-Automa%C3%A7%C3%A3o-Estabelecimento))  
 - Saldo Promocional / Cupons Subsidiados; ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Delivery-%E2%80%90-Promo%C3%A7%C3%B5es))  
 
 
