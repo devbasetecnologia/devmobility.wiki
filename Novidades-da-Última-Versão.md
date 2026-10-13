@@ -1,4 +1,4 @@
-- [**-Versão 8.3.***](#-versão-83)
+- [**-Versão 8.3.***](#-versão-83-atualização-prevista-para-os-próximos-dias)
 - [**-Versão 8.0.***](#-versão-80)
 - [**-Versão 7.8.***](#-versão-78)
 - [**-Versão 7.7.***](#-versão-77)
