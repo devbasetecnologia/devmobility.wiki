@@ -1,7 +1,7 @@
 
 Para utilizar o Gateway de pagamento Pagar.me, será necessário criar um conta com eles pelo link abaixo:
 
-[LINK DE INDICAÇÃO](https://partnerhub.stone.com.br/#/lp-client/devbase)
+[https://partnerhub.stone.com.br/#/lp-client/devbase](https://partnerhub.stone.com.br/#/lp-client/devbase)
 
 Faça o cadastro utilizando esse link, que a equipe da Pagar.me entrará em contato com você pra negociar as taxas.
 
