@@ -20,8 +20,7 @@ Para criar o cupom, acesse a wiki:
 
 [Marketing - Promoções](https://github.com/devbasetecnologia/devmobility/wiki/Promo%C3%A7%C3%B5es)  
 
-
-E para ativar a funcionalidade, acesse o menu:  
+- E para ativar a funcionalidade, acesse o menu:  
 **- Configurações > Sistema > e marque o campo "Utiliza Automação Promocional"** em "checks" no final da página. Não esqueça de clicar em GRAVAR após marcar o campo.
 ---
 
