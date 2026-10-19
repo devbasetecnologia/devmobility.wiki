@@ -1,9 +1,9 @@
-- [**-Versão 8.3.***](#-versão-83-atualização-prevista-para-os-próximos-dias)
+- [**-Versão 8.3.***](#-versão-83)
 - [**-Versão 8.0.***](#-versão-80)
 - [**-Versão 7.8.***](#-versão-78)
 - [**-Versão 7.7.***](#-versão-77)
 
-# **-Versão 8.3.*** (Atualização prevista para os próximos dias)  
+# **-Versão 8.3.*** 
 **Além das novidades abaixo, a atualização contempla diversos ajustes, correções e melhorias internas, visando proporcionar mais estabilidade, segurança e desempenho ao sistema**    
 
 - Retenção automatizada de clientes; ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Retenção-automatizada-de-clientes))  
