@@ -32,7 +32,7 @@ O cupom define o benefício que será oferecido ao cliente, como o valor do desc
 
 Por exemplo:
 
-> **R$ 3,00 de desconto nas próximas 10 viagens.**
+> **R$ 3,00 de desconto em uma viagem.**
 
 A **Retenção Automatizada** não define diretamente essas características. Ela utiliza uma **Promoção Modelo**, previamente cadastrada, como referência para o benefício que será disponibilizado.
 
@@ -55,7 +55,7 @@ Após criar o cupom, você poderá selecioná-lo no campo **Promoção Modelo** 
 
 Por exemplo:
 
-> **Cupom:** R$ 3,00 de desconto nas próximas 10 viagens.
+> **Cupom:** R$ 3,00 de desconto para utilizar em uma viagem.
 >
 > **Retenção:** disponibilizar esse cupom para clientes que realizaram uma simulação, mas não solicitaram uma viagem.
 
@@ -391,7 +391,7 @@ Primeiramente, deve ser criado um cupom na área de **Promoções**.
 
 Exemplo:
 
-> **R$ 3,00 de desconto nas próximas 10 viagens.**
+> **R$ 3,00 de desconto para utilizar em alguma viagem dentro do período de validade.**
 
 Depois, crie a Retenção Automatizada com a seguinte configuração:
 
