@@ -77,10 +77,8 @@ Trata-se apenas de um ícone que foi adicionado para mostrar a localização do 
 - Esse ícone é apresentado ao motorista conforme o GPS do celular do passageiro informar a sua posição.
 - O tempo de atualização desse ícone, depende muito de cada aparelho, mas pode ter um pequeno "atraso" de alguns segundos, e somente será apresentado se o app do passageiro estiver aberto e com o mapa na tela. Caso não estiver nessa condição, o APP do passageiro não mandará a sua geolocalização e consequentemente não será apresentado o ícone ao prestador.  
 
-Abaixo segue alguns prints de exemplo para ajudar no entendimento:  
+Abaixo segue um print de exemplo para ajudar no entendimento:  
   
-<img width="186" height="165" alt="image" src="https://github.com/user-attachments/assets/2350f635-84ec-42e7-af4a-ab4f00dddbf6" />  
-..  
 <img width="363" height="806" alt="image" src="https://github.com/user-attachments/assets/09c40a8f-8c23-45d0-8574-054affcbf953" />
 
 
