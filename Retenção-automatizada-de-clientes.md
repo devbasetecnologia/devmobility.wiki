@@ -492,3 +492,6 @@ O funcionamento da Retenção Automatizada pode ser entendido da seguinte forma:
 ---
 
 > **Importante:** a Retenção Automatizada não substitui a criação do cupom. O cupom deve ser criado previamente e selecionado como **Promoção Modelo** na automação.
+
+> **Observação:** A retenção para novos cadastros (Cadastros sem utilização) só irá funcionar para cadastros realizados a partir da data da criação da retenção
+
