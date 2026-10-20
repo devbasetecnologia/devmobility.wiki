@@ -69,3 +69,5 @@ Nesta tela o prestador poderá visualizar os seus veículos aprovados. Após cli
 
 **OBS:** Caso o prestador deseje alterar o veículo para outro tipo(ex. carro para moto), o processo a ser feito se encontra no seguinte tópico: [Posso cadastrar veículos de tipo diferente? (por ex., carro e moto)](https://github.com/devbasetecnologia/devmobility/wiki/Perguntas-Frequentes-(-Prestadores-)#posso-cadastrar-ve%C3%ADculos-de-tipo-diferente-por-ex-carro-e-moto).
 
+# **Localização do cliente**  
+
