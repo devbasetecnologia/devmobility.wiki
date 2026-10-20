@@ -4,6 +4,7 @@
   * [**App Prestador Modo Dia e Noite no Mapa**](#app-prestador-modo-dia-e-noite-no-mapa)
   * [**Cancelamento**](#Cancelamento)
   * [**Trocar veículo em uso**](#Trocar-veículo-em-uso)
+  * [**Ícone Localização do cliente**](#ícone-para-localização-do-cliente)  
 
 # **Aplicativo de Prestador**
 
