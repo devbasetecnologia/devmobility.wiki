@@ -11,7 +11,7 @@
 - Novo Algoritmo de Despacho Inteligente; ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Algoritmo-Despacho))  
 - Delivery: Serviço de automatização de pedidos para estabelecimentos; ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Delivery-Automa%C3%A7%C3%A3o-Estabelecimento))  
 - Saldo Promocional – Cupons Subsidiados no Delivery; ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Delivery-%E2%80%90-Promo%C3%A7%C3%B5es))  
-
+- Ícone de localização do passageiro; ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/App-Prestador#ícone-para-localização-do-cliente)).  
 
 
 # **-Versão 8.0.***  
