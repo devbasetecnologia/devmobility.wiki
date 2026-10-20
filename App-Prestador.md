@@ -78,7 +78,7 @@ O tempo de atualização desse ícone, depende muito de cada aparelho, mas pode 
 
 Abaixo segue alguns prints de exemplo para ajudar no entendimento:  
   
-<img width="186" height="165" alt="image" src="https://github.com/user-attachments/assets/2350f635-84ec-42e7-af4a-ab4f00dddbf6" />  
+<img width="186" height="165" alt="image" src="https://github.com/user-attachments/assets/2350f635-84ec-42e7-af4a-ab4f00dddbf6" />    
 
 <img width="363" height="806" alt="image" src="https://github.com/user-attachments/assets/09c40a8f-8c23-45d0-8574-054affcbf953" />
 
