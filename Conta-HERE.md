@@ -1,6 +1,6 @@
 - [**Criar conta HERE**](#como-criar-a-conta-here)
 - [**Como encontrar a "ORGANISATION ID"**](#como-conseguir-o-organisation-id-dentro-da-conta-here)
-- [**Link para referencia de valores**](#como-conseguir-o-organisation-id-dentro-da-conta-here)
+- [**Custos do HERE**](#link-referente-aos-custos-por-utilização-do-here)
 
 ## Como criar a conta HERE  
 
