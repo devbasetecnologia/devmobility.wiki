@@ -1,4 +1,7 @@
-- [Como encontrar a "ORGANISATION ID"](#como-conseguir-o-organisation-id-dentro-da-conta-here)
+- [**Criar conta HERE**](
+- [**Como encontrar a "ORGANISATION ID"**](#como-conseguir-o-organisation-id-dentro-da-conta-here)
+
+## Como criar a conta HERE  
 
 Para criar uma conta de API de mapa no HERE, acesse o link abaixo: 
 
@@ -92,47 +95,5 @@ Para encontrar o seu Organisation ID (ID da Organização) dentro da plataforma 
 ## Link referente aos Custos por utilização do HERE  
 
 https://www.here.com/get-started/pricing
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
