@@ -78,6 +78,15 @@ Após confirmar
 
 ![image](https://user-images.githubusercontent.com/73498763/157960689-4e1b4f23-b8ed-4e9c-b0e3-0c99b1555cfe.png)  
 
+## Como conseguir o ORGANISATION ID dentro da conta HERE    
+
+Para encontrar o seu Organisation ID (ID da Organização) dentro da plataforma da HERE Technologies, siga o passo a passo abaixo:
+- 1. Acesse o [HERE Platform](https://platform.here.com) e faça login na sua conta.
+- 2. Clique no menu de ferramentas (Launcher), que fica no canto superior direito (ícone de quadrados/grade).
+- 3. Selecione a opção Access Manager (Gerenciador de Acessos).
+- 4. No menu lateral ou nas abas superiores, clique em Organization (Organização) ou Organization Settings.
+- 5. O seu Organisation ID estará listado logo no início da página, geralmente acompanhado do nome da sua organização.
+
 ## Link referente aos Custos por utilização do HERE  
 
 https://www.here.com/get-started/pricing
