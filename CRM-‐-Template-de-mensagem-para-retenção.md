@@ -108,7 +108,73 @@ Os códigos `@ValorDesconto`, `@PercentualDesconto` e `@Desconto` utilizam o val
 
 ---
 
-# 4. Exemplo de cadastro
+---
+
+# 4. Configurar imagem na mensagem
+
+Além do texto, também é possível configurar uma imagem para ser exibida na mensagem de retenção.
+
+Essa configuração permite personalizar a comunicação com o cliente, utilizando imagens relacionadas à promoção ou ao objetivo da mensagem.
+
+Na tela de configuração da Retenção Automatizada, após selecionar o template de Push, será possível visualizar os campos relacionados à mensagem e à configuração da imagem.
+
+## 4.1. Como configurar a imagem
+
+Na seção de imagem, estão disponíveis as seguintes opções:
+
+- **Título:** campo utilizado para configurar o título exibido na mensagem.
+- **Selecionar uma imagem:** permite escolher uma das imagens disponíveis no sistema.
+- **Enviar uma imagem:** permite selecionar um arquivo do computador para utilizar na mensagem.
+
+Ao escolher uma imagem disponível ou enviar um arquivo, ela poderá ser utilizada na apresentação da mensagem ao cliente.
+
+A proporção recomendada para a imagem é de 512 x 288 pixels.
+
+<img alt="image" src="https://github.com/user-attachments/assets/731b94e1-782a-4790-9a0d-475417eed58b" />
+
+
+## 4.2. Como a mensagem aparece no aplicativo
+
+A mensagem de retenção é exibida sobre a tela do aplicativo do cliente, apresentando o conteúdo configurado no template.
+
+Quando uma imagem é utilizada, ela aparece na parte superior da mensagem, seguida pelo título e pelo texto.
+
+O conteúdo pode apresentar informações dinâmicas, como nome do cliente, cupom de desconto, percentual de desconto e validade da promoção.
+
+### Exemplo com imagem
+
+Nesse exemplo, a mensagem apresenta uma imagem relacionada à promoção, seguida do título e das informações do cupom.
+
+A imagem ajuda a destacar a comunicação e a chamar a atenção do cliente para a oferta.
+
+<img alt="image" src="https://github.com/user-attachments/assets/6448364d-953c-4dfd-8f47-0a9671be8501" />
+
+
+### Exemplo sem imagem
+
+Também é possível apresentar a mensagem sem uma imagem.
+
+Nesse caso, o aplicativo exibe o título e o texto da mensagem, incluindo as informações do cupom, sem a área visual da imagem.
+
+A escolha entre utilizar ou não uma imagem dependerá da forma como você deseja apresentar a promoção ao cliente.
+
+<img alt="image" src="https://github.com/user-attachments/assets/22b30eec-9936-4ffc-b507-cd400e77d30e" />
+
+
+## 4.3. Exemplos de utilização
+
+As imagens podem ser utilizadas para diferentes situações de retenção, como:
+
+- Incentivar o cliente a realizar sua primeira corrida.
+- Oferecer um desconto para clientes que não solicitaram uma viagem.
+- Incentivar uma nova utilização do aplicativo.
+- Divulgar uma promoção relacionada ao serviço de delivery.
+
+Recomenda-se utilizar imagens relacionadas ao conteúdo da mensagem, para que o cliente consiga identificar facilmente a finalidade da oferta.
+
+---
+
+# 5. Exemplo de cadastro de mensagem
 
 Imagine que você deseja enviar uma notificação para incentivar um cliente que realizou o cadastro no aplicativo, mas ainda não fez sua primeira corrida.
 
@@ -128,7 +194,7 @@ Dessa forma, a mesma mensagem poderá ser utilizada para diferentes clientes, se
 
 ---
 
-# 5. Utilizar a mensagem na Retenção Automatizada
+# 6. Utilizar a mensagem na Retenção Automatizada
 
 Após cadastrar o template, acesse:
 
@@ -148,7 +214,7 @@ Para entender como configurar os gatilhos, as regras de envio e as promoções, 
 
 ---
 
-# 6. Antes de finalizar
+# 7. Antes de finalizar
 
 Antes de concluir o cadastro, confira:
 
