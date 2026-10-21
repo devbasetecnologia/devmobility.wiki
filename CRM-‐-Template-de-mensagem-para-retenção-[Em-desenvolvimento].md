@@ -25,6 +25,9 @@ Nessa tela será possível cadastrar e consultar as mensagens que poderão ser u
 
 Ao acessar o menu, preencha os campos necessários para criar o template.
 
+<img alt="image" src="https://github.com/user-attachments/assets/af1ae5e0-5a66-4928-9d8f-71842836e675" />
+
+
 ## 1- Mensagem ID
 
 É o identificador interno da mensagem.
@@ -103,23 +106,6 @@ Os códigos `@ValorDesconto`, `@PercentualDesconto` e `@Desconto` utilizam o val
 - Quando o desconto for percentual, será apresentado o símbolo `%`. Exemplo: `10%`.
 - Quando o desconto for um valor fixo, será apresentado o símbolo da moeda. Exemplo: `R$ 10,00`.
 
-## 3.2. Códigos de configuração do sistema
-
-Os códigos abaixo recuperam informações cadastradas na Configuração do Sistema.
-
-| Código | Informação apresentada |
-|---|---|
-| `@ImagemTemplateEmail` | Imagem do e-mail. |
-| `@NomeApp` | Nome do aplicativo. |
-| `@LinkAndroid` | Link para download do aplicativo do cliente para Android. |
-| `@LinkiOS` | Link para download do aplicativo do cliente para iOS. |
-| `@TelefoneContato` | Telefone de contato. |
-| `@TelefoneContatoWhatsapp` | Telefone de contato via WhatsApp. |
-| `@ContatoEmail` | E-mail de contato. |
-| `@FinanceiroEmail` | E-mail do setor financeiro. |
-
-> Importante: utilize os códigos exatamente como estão descritos nesta documentação para que o sistema possa reconhecê-los corretamente.
-
 ---
 
 # 4. Exemplo de cadastro
@@ -128,11 +114,7 @@ Imagine que você deseja enviar uma notificação para incentivar um cliente que
 
 Nesse caso, podemos cadastrar a mensagem da seguinte forma:
 
-| Campo | Configuração |
-|---|---|
-| Descrição | Cadastro sem corrida |
-| Assunto | Sua primeira viagem está esperando! |
-| Tipo Mensagem | Push |
+<img alt="image" src="https://github.com/user-attachments/assets/9d5005ac-9eaa-43a6-b227-2ac11a5cab1c" />
 
 ### Conteúdo da mensagem
 
