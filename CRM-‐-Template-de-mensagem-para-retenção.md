@@ -107,10 +107,46 @@ Os códigos `@ValorDesconto`, `@PercentualDesconto` e `@Desconto` utilizam o val
 - Quando o desconto for um valor fixo, será apresentado o símbolo da moeda. Exemplo: `R$ 10,00`.
 
 ---
+# 4. Exemplo de cadastro de mensagem
+
+Imagine que você deseja enviar uma notificação para incentivar um cliente que realizou o cadastro no aplicativo, mas ainda não fez sua primeira corrida.
+
+Nesse caso, podemos cadastrar a mensagem da seguinte forma:
+
+<img alt="image" src="https://github.com/user-attachments/assets/9d5005ac-9eaa-43a6-b227-2ac11a5cab1c" />
+
+### Conteúdo da mensagem
+
+A mensagem poderá ser cadastrada com o seguinte texto:
+
+> Aproveite seu cupom @Cupom de boas-vindas e faça sua primeira corrida com desconto.
+
+Nesse exemplo, o código `@Cupom` será substituído pelo cupom da promoção gerada para o cliente.
+
+Dessa forma, a mesma mensagem poderá ser utilizada para diferentes clientes, sem a necessidade de alterar manualmente o cupom.
 
 ---
 
-# 4. Configurar imagem na mensagem
+# 5. Utilizar a mensagem na Retenção Automatizada
+
+Após cadastrar o template, acesse:
+
+**Gestão de Clientes → Automação Retenção**
+
+Na configuração da retenção, localize a seção correspondente ao canal desejado.
+
+- **Configuração por Push:** marque a opção Utiliza Push e selecione a mensagem no campo Mensagem Push Utilizar.
+- **Configuração por SMS:** marque a opção Utiliza SMS e selecione a mensagem no campo Mensagem SMS Utilizar.
+- **Configuração por e-Mail:** marque a opção Utiliza e-Mail e selecione a mensagem no campo Mensagem e-Mail Utilizar.
+
+A mensagem ficará disponível para seleção conforme o tipo cadastrado.
+
+> Importante: primeiro, cadastre a mensagem no menu Template Mensagens. Depois, selecione-a na configuração da Retenção Automatizada.
+
+Para entender como configurar os gatilhos, as regras de envio e as promoções, consulte a wiki **CRM - Retenção automatizada de clientes**.
+
+
+# 6. Configurar imagem na mensagem
 
 Além do texto, também é possível configurar uma imagem para ser exibida na mensagem de retenção.
 
@@ -118,7 +154,7 @@ Essa configuração permite personalizar a comunicação com o cliente, utilizan
 
 Na tela de configuração da Retenção Automatizada, após selecionar o template de Push, será possível visualizar os campos relacionados à mensagem e à configuração da imagem.
 
-## 4.1. Como configurar a imagem
+## 6.1. Como configurar a imagem
 
 Na seção de imagem, estão disponíveis as seguintes opções:
 
@@ -133,7 +169,7 @@ A proporção recomendada para a imagem é de 512 x 288 pixels.
 <img alt="image" src="https://github.com/user-attachments/assets/731b94e1-782a-4790-9a0d-475417eed58b" />
 
 
-## 4.2. Como a mensagem aparece no aplicativo
+## 6.2. Como a mensagem aparece no aplicativo
 
 A mensagem de retenção é exibida sobre a tela do aplicativo do cliente, apresentando o conteúdo configurado no template.
 
@@ -161,7 +197,7 @@ A escolha entre utilizar ou não uma imagem dependerá da forma como você desej
 <img alt="image" src="https://github.com/user-attachments/assets/22b30eec-9936-4ffc-b507-cd400e77d30e" />
 
 
-## 4.3. Exemplos de utilização
+## 6.3. Exemplos de utilização
 
 As imagens podem ser utilizadas para diferentes situações de retenção, como:
 
@@ -171,46 +207,6 @@ As imagens podem ser utilizadas para diferentes situações de retenção, como:
 - Divulgar uma promoção relacionada ao serviço de delivery.
 
 Recomenda-se utilizar imagens relacionadas ao conteúdo da mensagem, para que o cliente consiga identificar facilmente a finalidade da oferta.
-
----
-
-# 5. Exemplo de cadastro de mensagem
-
-Imagine que você deseja enviar uma notificação para incentivar um cliente que realizou o cadastro no aplicativo, mas ainda não fez sua primeira corrida.
-
-Nesse caso, podemos cadastrar a mensagem da seguinte forma:
-
-<img alt="image" src="https://github.com/user-attachments/assets/9d5005ac-9eaa-43a6-b227-2ac11a5cab1c" />
-
-### Conteúdo da mensagem
-
-A mensagem poderá ser cadastrada com o seguinte texto:
-
-> Aproveite seu cupom @Cupom de boas-vindas e faça sua primeira corrida com desconto.
-
-Nesse exemplo, o código `@Cupom` será substituído pelo cupom da promoção gerada para o cliente.
-
-Dessa forma, a mesma mensagem poderá ser utilizada para diferentes clientes, sem a necessidade de alterar manualmente o cupom.
-
----
-
-# 6. Utilizar a mensagem na Retenção Automatizada
-
-Após cadastrar o template, acesse:
-
-**Gestão de Clientes → Automação Retenção**
-
-Na configuração da retenção, localize a seção correspondente ao canal desejado.
-
-- **Configuração por Push:** marque a opção Utiliza Push e selecione a mensagem no campo Mensagem Push Utilizar.
-- **Configuração por SMS:** marque a opção Utiliza SMS e selecione a mensagem no campo Mensagem SMS Utilizar.
-- **Configuração por e-Mail:** marque a opção Utiliza e-Mail e selecione a mensagem no campo Mensagem e-Mail Utilizar.
-
-A mensagem ficará disponível para seleção conforme o tipo cadastrado.
-
-> Importante: primeiro, cadastre a mensagem no menu Template Mensagens. Depois, selecione-a na configuração da Retenção Automatizada.
-
-Para entender como configurar os gatilhos, as regras de envio e as promoções, consulte a wiki **CRM - Retenção automatizada de clientes**.
 
 ---
 
