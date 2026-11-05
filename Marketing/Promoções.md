@@ -80,7 +80,7 @@ Através do campo cliente também é possível pesquisar o cliente desejado pelo
 
 ### Campos Extras  
 
-![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/a463a023-5c78-4e06-97df-b2f2e5e47a60)  
+<img alt="image" src="https://github.com/user-attachments/assets/21676f00-a098-42f9-ad76-b61de1267664" />
 
 
 24- **Permitir que o cupom seja reutilizado pelo mesmo cliente**: Se marcado este campo e ter uma quantidade de uso preenchido o cupom poderá ser utilizado novamente pelo mesmo cliente respeitando a quantidade de uso.  
@@ -111,11 +111,18 @@ Veja exemplo:
 
 29- **Notifica por email novos cadastros**: Marque esse campo, caso deseje que o sistema verifique novos cadastrados que ocorrerem durante a vigência desse cupom, e avise esses clientes por email (e alerta via app) referente a utilização do cupom em questão. Atenção: O aviso só ocorre após a finalização do cadastro do cliente, e somente se esse cadastro tenha sido realizado durante o período definido de início e fim do cupom.    
 
-30- **Gravar**: Botão para gravar o cupom depois de incluído/alterado todas as informações necessárias nos campos acima.  
+30 - **Modelo**: Ao marcar este campo o cupom NÃO irá apresentar no app do cliente, ele servirá para o funcionamento da "Retenção automatizada de clientes" do menu 'Gestão de Clientes (CRM) > Automação Retenção'. Cupons configurados como "MODELO" poderão ser utilizados de base para a criação dos CUPONS Automáticos da Retenção.
 
-31- **Geração Campanha em Lote**: Botão para Gerar um Lote de cupons (cuidado ao utilizar) ***Veja orientações sobre isso mais abaixo!***
+- OBS: Ao marcar a flag de "MODELO" também será apresentado a opção de **"Utiliza mesmo nome do modelo"**, que ao marcar irá criar o cupom da Retenção com o MESMO NOME do MODELO.
 
-32- **Cancelar**: Botão para Cancelar (desfazer) as alterações realizadas no cupom.   
+<img alt="image" src="https://github.com/user-attachments/assets/5bd018b1-8718-4497-b322-5f56abc366f5" />
+
+
+31- **Gravar**: Botão para gravar o cupom depois de incluído/alterado todas as informações necessárias nos campos acima.  
+
+32- **Geração Campanha em Lote**: Botão para Gerar um Lote de cupons (cuidado ao utilizar) ***Veja orientações sobre isso mais abaixo!***
+
+33- **Cancelar**: Botão para Cancelar (desfazer) as alterações realizadas no cupom.   
 
 
 ## **<center>Geração cupom em lote</center>**
