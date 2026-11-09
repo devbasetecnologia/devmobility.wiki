@@ -1,0 +1,1 @@
+Para configurar uma agenda fator tarifa (Tarifa Noturna, Bandeira 2) ou seja definir um valor em um determinado dia da semana e horário especifico, é possível utilizar a Agenda fator Tarifa no serviço por região.
