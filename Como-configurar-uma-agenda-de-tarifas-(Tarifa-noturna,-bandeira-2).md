@@ -3,6 +3,7 @@ Para configurar uma agenda fator tarifa (Tarifa Noturna, Bandeira 2) ou seja def
 Para criar uma agenda fator tarifa, é no menu>Configurações>Serviços>Serviços por região, e escolhendo o serviço por região desejado, clica no ícone de lápis para editar o serviço, após isso role a tela para baixo até encontrar os campos da agenda fator tarifa.
 
 
-![image](https://github.com/user-attachments/assets/937ef29e-fb21-4f68-8da3-91d9b1d4982e)
+![image](https://github.com/user-attachments/assets/f36eb7ad-0c48-4f5c-a7e5-0024322bbfc0)
+
 )
 
