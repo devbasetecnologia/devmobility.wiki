@@ -2,29 +2,29 @@ Acessando o menu>Marketing>Push Agendado, é possível definir dias e horários 
 
 ![image](https://github.com/user-attachments/assets/b877018d-e0f8-4386-b4ad-9fc6e4002c61)
 
-1 - ID:
+1 - ID: Gerado pelo sistema de maneira automática
 
 2 - Descrição: Informe nesse campo a descrição dessa notificação. Ela ficará salva no histórico das "notificações enviadas" que fica mais abaixo na tela.
 
-3 - Flag Ativo:
+3 - Flag Ativo: Marque essa opção para ativar o agendamento.
 
-4 - Filial:
+4 - Filial: Caso queira realizar o agendamento para uma filial especifica, pode selecionar a filial nesse campo.
 
-5 - Região:
+5 - Região: Caso queira realizar o agendamento para uma região especifica, pode selecionar a região nesse campo ( para selecionar a região é precisa ter selecionado a filial).
 
-6 - Cidade:
+6 - Cidade: Caso queira realizar o agendamento para uma cidade especifica, pode selecionar a cidade nesse campo ( para selecionar a cidade é necessário ter selecionado a filial e  região).
 
-7 - Tipo de Clientes:
+7 - Tipo de Clientes: Nesse campo pode ser selecionado cliente Faturado e Não Faturado.
 
-8 - Cliente:
+8 - Cliente: Utilize esse campo, para inserir um único cliente, caso queira realizar um agendamento de push somente para esse cliente.
 
-9 - Opção Com Solicitação e Sem Solicitação:
+9 - Opção Com Solicitação e Sem Solicitação: Se quiser, você pode filtrar para que o push agendado seja enviado somente para clientes que possuem solicitações ou somente para os que não possuem, para isso marque a opção "Sem solicitações" ou "Com Solicitações". Ex.: se marcar a opção "Sem solicitações" a tela irá mandar a notificação somente para os clientes/prestadores cadastrados que nunca fizeram uma solicitação.
 
-10 - Data início:
+10 - Data início: Data de início para o agendamento de push, ou seja o primeiro dia que será enviado o push.
 
-11 - Data Final:
+11 - Data Final: Data final do agendamento, ou seja o último dia que será eviado de push.
 
-12 - Horário:
+12 - Horário: Defina aqui o horário que será enviado o push dentro do periodo de data início e data final. 
 
 13 - Dias da semana:
 
