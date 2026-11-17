@@ -72,39 +72,83 @@ Além do título e da mensagem, a notificação in-app possui configurações ad
 
 ## 💬 WhatsApp
 
-<img alt="image" src="https://github.com/user-attachments/assets/8d92dcab-2b62-4f7f-a788-1759d66ff508" />
+<img alt="image" src="https://github.com/user-attachments/assets/5f306759-3e22-4b03-811d-44491ef1a70a" />
 
-Nesta seção é possível configurar o envio de notificações de dinâmica por WhatsApp.
+Nesta seção é possível configurar o envio de notificações de dinâmica por **WhatsApp**, utilizando templates de mensagens previamente aprovados.
 
-Para utilizar esse canal, é necessário marcar a opção **Enviar WhatsApp** e selecionar um template aprovado para o envio das mensagens.
+Essa opção somente estará disponível quando a integração estiver ativa em:
 
-A etiqueta apresentada junto ao template identifica sua categoria, que determina o custo associado ao envio.
+`Configurações → APIs/Integrações → WhatsApp → API WhatsApp`
 
-### Configuração do template
+A API WhatsApp precisa estar com o status **ATIVO**.
 
-Após selecionar o template desejado, é necessário configurar os valores que serão utilizados para preencher as variáveis da mensagem.
+### Configuração do envio
 
-Ao trocar o template selecionado, clique em **Carregar variáveis** para atualizar os campos de preenchimento de acordo com o novo modelo.
+Para habilitar o envio de notificações por WhatsApp:
 
-**Atenção:** caso alguma variável obrigatória não possua valor no momento do envio, a mensagem de WhatsApp não será enviada.
+1. Marque a opção **Utiliza WhatsApp**.
+2. Selecione um dos templates disponíveis e aprovados.
+3. Clique em **Carregar variáveis** para carregar os campos correspondentes ao template selecionado.
+4. Configure os valores que serão utilizados no preenchimento das variáveis da mensagem.
+
+A etiqueta apresentada junto ao nome do template identifica sua categoria.
+
+### Variáveis do template
+
+Os templates podem possuir variáveis identificadas por números, como `{{1}}`, `{{2}}`, `{{3}}` e assim por diante.
+
+Essas variáveis representam informações que serão substituídas automaticamente no texto da mensagem durante o envio.
+
+O sistema disponibiliza até **5 variáveis**, conforme a seguinte correspondência:
+
+| Lista | Informação | Descrição |
+| :---: | :--- | :--- |
+| `1` | Nome App | Nome do aplicativo utilizado na plataforma. |
+| `2` | Local da Dinâmica | Bairro, cidade ou região onde a dinâmica foi criada. |
+| `3` | Fator da Dinâmica | Fator aplicado à tarifa dinâmica, por exemplo, 1,5x. |
+| `4` | Validade da Dinâmica | Informação sobre o prazo de validade da dinâmica. |
+| `5` | Nome da Região | Nome da região relacionada à dinâmica. |
+
+**Exemplo de utilização:**
+
+Considerando o seguinte texto de template:
+
+`Central {{1}}! Alta demanda em {{2}}. Corridas com origem na região estão com tarifa dinâmica de {{3}} {{4}}. Para mais...`
+
+Ao configurar as variáveis, o sistema substituirá cada identificação pelo respectivo valor.
+
+Por exemplo:
+
+| Variável | Valor configurado |
+| :---: | :--- |
+| `{{1}}` | DevMobility |
+| `{{2}}` | Centro |
+| `{{3}}` | 1,5x |
+| `{{4}}` | Até 18:30 |
+
+**Resultado da mensagem:**
+
+> Central DevMobility! Alta demanda em Centro. Corridas com origem na região estão com tarifa dinâmica de 1,5x até 18:30. Para mais...
+
+**Atenção (Painel Novo):** ao trocar o template selecionado, é necessário clicar novamente em **Carregar variáveis**, para que os campos sejam atualizados conforme as variáveis utilizadas pelo novo modelo.
+
+Caso alguma variável obrigatória não possua valor no momento do envio, a mensagem de WhatsApp não será enviada.
 
 ### Aprovação do template
 
-Os templates utilizados precisam estar aprovados.
+Os templates utilizados precisam permanecer **aprovados** para que possam ser utilizados no envio das notificações.
 
 Caso o template anteriormente configurado deixe de estar aprovado, o sistema apresentará um aviso informando a necessidade de selecionar outro template para continuar utilizando o envio por WhatsApp.
 
-Quando a opção **Enviar WhatsApp** estiver desativada, o template selecionado e os valores das variáveis permanecem salvos, permitindo que a configuração seja mantida para uma utilização futura.
-
----
+Quando a opção **Utiliza WhatsApp** estiver desativada, o template selecionado e os valores das variáveis permanecem salvos, permitindo que a configuração seja mantida para uma utilização futura.
 
 ## ⚠️ Atenção
 
 - Quando a opção **Ativo** estiver desabilitada, nenhum aviso de dinâmica será enviado.
-- Com o aviso ativo, é obrigatório manter pelo menos um canal de notificação habilitado.
+- Com o "aviso ativo", é obrigatório manter pelo menos um canal de notificação habilitado.
 - Para utilizar notificações push ou in-app, o título e a mensagem são obrigatórios.
-- A notificação push no Android exige uma versão do aplicativo do prestador que possua suporte ao aviso de dinâmica.
+- A notificação push no Android exige uma versão do aplicativo do prestador que possua suporte ao aviso de dinâmica. (8.4.0 ou superior).
 - A imagem utilizada na notificação in-app deve estar no formato JPG ou PNG e possuir até 2 MB.
-- O envio pelo WhatsApp depende da utilização de um template aprovado.
+- O envio pelo WhatsApp depende da utilização de um template aprovado e da API da Marktel com WhatsApp configurada.
 - Caso alguma variável do template de WhatsApp não possua valor no momento do envio, a mensagem não será enviada.
 - O intervalo entre avisos controla o tempo mínimo entre notificações enviadas ao mesmo prestador. Quando estiver vazio ou configurado como zero, não haverá limite.
