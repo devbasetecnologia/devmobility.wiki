@@ -6,7 +6,7 @@
 # **-Versão 8.3.*** 
 **Além das novidades abaixo, a atualização contempla diversos ajustes, correções e melhorias internas, visando proporcionar mais estabilidade, segurança e desempenho ao sistema**    
 
-- Retenção automatizada de clientes; ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/CRM-‐-Retenção-automatizada-de-clientes))  
+- Retenção automatizada de clientes; ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/CRM-Retenção-automatizada-de-clientes))  
 **Aviso importante**: A funcionalidade de retenção "Simulação sem solicitação" precisa de uma atualização do aplicativo para funcionar corretamente. A nova versão estará disponível na próxima semana (após 19/10). Por gentileza, aguarde a atualização antes de utilizar essa opção.        
 - Novo Algoritmo de Despacho Inteligente; ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Algoritmo-Despacho))  
 - Delivery: Serviço de automatização de pedidos para estabelecimentos; ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Delivery-Automa%C3%A7%C3%A3o-Estabelecimento))  
