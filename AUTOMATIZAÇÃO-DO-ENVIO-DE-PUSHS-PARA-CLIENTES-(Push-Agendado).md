@@ -56,8 +56,9 @@ Notificação In-App: além do push, exibe uma mensagem dentro do aplicativo, co
 
 ![image](https://github.com/user-attachments/assets/6002687c-2362-40b2-821b-f5955bd40890)
 
- Caso deixe desmarcada a opção Personalizar título e mensagem do in-app, será utilizado o mesmo título e a mesma mensagem da notificação.
- Caso marque a opção Personalizar título e mensagem do in-app, irá aparecer o campo Título no in-app e Mensagem no in-app, assim como na imagem abaixo:
+Ao marcar essa opção, aparece também Personalizar título e mensagem do in-app:
+Desmarcada: o in-app usa o mesmo título e a mesma mensagem da notificação.
+Marcada: aparecem os campos Título no in-app e Mensagem no in-app, como na imagem abaixo:
 
 ![image](https://github.com/user-attachments/assets/ec979b4e-8f0b-4280-811c-8d090381fd43)
 
