@@ -46,13 +46,11 @@ Exemplo: com “Sem solicitações” marcado, só recebem a notificação os cl
 
  Tipo de notificação
 
-16 - Notificação e Notificação In-App
-
-Notificação: envia apenas o push, como na imagem abaixo:
+16 - Notificação: Notificação: envia apenas o push, como na imagem abaixo:
 
 ![image](https://github.com/user-attachments/assets/db9f9151-065d-4ef5-a481-5d60724d9786)
 
-Notificação In-App: além do push, exibe uma mensagem dentro do aplicativo, com texto ou imagem:
+17 - Notificação In-App: além do push, exibe uma mensagem dentro do aplicativo, com texto ou imagem:
 
 ![image](https://github.com/user-attachments/assets/6002687c-2362-40b2-821b-f5955bd40890)
 
@@ -65,7 +63,7 @@ Marcada: aparecem os campos Título no in-app e Mensagem no in-app, como na imag
 
 Finalizar
 
-17 - Gravar e Cancelar
+18 - Gravar e Cancelar
 
 Gravar: salva o agendamento.
 Cancelar: descarta o agendamento que está sendo criado.
