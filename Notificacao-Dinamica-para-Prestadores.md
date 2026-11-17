@@ -6,21 +6,16 @@ Esta funcionalidade permite configurar o envio de notificações aos prestadores
 
 As notificações têm como objetivo informar os prestadores sobre a existência de uma dinâmica em sua região, permitindo que eles consultem as condições e, quando aplicável, fiquem disponíveis para receber solicitações.
 
-O envio pode ocorrer automaticamente quando uma dinâmica é criada por meio das cotações ou manualmente, em **Cálculos da dinâmica**, quando a opção **Notificar os prestadores da região** estiver marcada.
-
-A configuração das notificações é realizada no menu:
-
-`Configurações → Cálculos da dinâmica → Notificação de Dinâmica`
-
-A tela fica disponível somente quando a tabela dinâmica está liberada para a plataforma.
-
-Para realizar alterações, o usuário precisa possuir a permissão **Gravar** em seu perfil. Caso não possua essa permissão, poderá acessar a tela apenas para consulta.
+O envio pode ocorrer automaticamente quando uma dinâmica é criada por meio das cotações (sendo necessário estar ativo no menu "Tabela Dinâmica > Aviso aos Prestadores") ou manualmente (sendo necessário marcar a opção de "Notificação de Dinâmica" ao criar manualmente no menu "Tabela Dinâmica > Calculos").
 
 ---
 
 ## ⚙️ Aviso
 
 Nesta seção são realizadas as configurações gerais do aviso de dinâmica, determinando se as notificações poderão ser enviadas e qual será o intervalo mínimo entre avisos para o mesmo prestador.
+
+<img alt="image" src="https://github.com/user-attachments/assets/459ec4e0-4c09-4bff-8694-ccf8a801aae9" />
+
 
 | Campo | Descrição |
 | :--- | :--- |
@@ -31,11 +26,13 @@ Nesta seção são realizadas as configurações gerais do aviso de dinâmica, d
 
 ## 📱 Push e in-app
 
+<img alt="image" src="https://github.com/user-attachments/assets/0003d397-8b45-4fb0-8cf4-a3ab6b22edc9" />
+
 Nesta seção é possível configurar as notificações que serão apresentadas no aplicativo do prestador.
 
 Existem dois tipos de notificação disponíveis:
 
-- **Notificação push:** enviada para o celular do prestador, permitindo que ele receba o aviso mesmo sem estar utilizando o aplicativo naquele momento. No Android, é necessário que o prestador utilize uma versão do aplicativo que já possua suporte à notificação de dinâmica.
+- **Notificação push:** enviada para o celular do prestador (via push), permitindo que ele receba o aviso mesmo sem estar utilizando o aplicativo naquele momento. No Android, é necessário que o prestador utilize uma versão do aplicativo que já possua suporte à notificação de dinâmica (8.4.0 ou superior).
 
 - **Notificação in-app:** apresentada por meio de uma janela dentro do aplicativo do prestador. A janela pode aparecer imediatamente, caso o aplicativo esteja aberto, ou na próxima abertura do aplicativo, enquanto a dinâmica ainda estiver válida.
 
@@ -61,15 +58,21 @@ A tela também apresenta uma prévia da notificação utilizando valores fictíc
 
 Além do título e da mensagem, a notificação in-app possui configurações adicionais:
 
-- **Título da janela:** texto opcional apresentado na parte superior da janela exibida dentro do aplicativo.
+- **Título In-App (da janela):** texto opcional apresentado na parte superior da janela exibida dentro do aplicativo.
 - **Imagem:** permite adicionar uma imagem à notificação. São aceitos arquivos JPG ou PNG de até 2 MB. A imagem é enviada ao salvar a configuração.
-- **Ficar online:** define uma condição para a exibição da janela. Quando habilitado, o aplicativo não apresenta a notificação para prestadores que já estejam online ou em corrida.
+- **Botão Ficar online:** Ao marcar essa opção a notificação In-App apresentará a opção do motorista ficar online.
 
 **Atenção:** como a dinâmica também pode ser interessante para prestadores que já estão online, recomenda-se manter a opção **Ficar online** desativada quando o objetivo for alcançar esses prestadores.
+
+<img alt="image" src="https://github.com/user-attachments/assets/dd1e9869-910a-4c14-8e86-e3740676b354" />
+<img alt="image" src="https://github.com/user-attachments/assets/07158bb3-028d-4a67-baa5-1a6b9a737806" />
+
 
 ---
 
 ## 💬 WhatsApp
+
+<img alt="image" src="https://github.com/user-attachments/assets/8d92dcab-2b62-4f7f-a788-1759d66ff508" />
 
 Nesta seção é possível configurar o envio de notificações de dinâmica por WhatsApp.
 
