@@ -26,14 +26,29 @@ Acessando o menu>Marketing>Push Agendado, é possível definir dias e horários 
 
 12 - Horário: Defina aqui o horário que será enviado o push dentro do periodo de data início e data final. 
 
-13 - Dias da semana:
+13 - Dias da semana: Aqui você pode selecionar os dias da semana que deseja que seja enviado o push conforme data início e data final e horário definido.
 
 14 - Titulo: Campo para definir o título da Mensagem
 
-15 - Mensagem:
+15 - Mensagem: Digite nesse campo o texto da mensagem que deseja enviar na notificação push.
 
 16 - Notificação e Notificação In-App:
 
-18 - Botão Gravar e Cancelar:
+  Ao marcar a opção Notificação, será enviado somente a notificação semlhante a imagem abaixo:
+
+![image](https://github.com/user-attachments/assets/db9f9151-065d-4ef5-a481-5d60724d9786)
+
+  Ao marcar a opção Notificação In-App, aparece a opção Personalizar título e mensagem do in-app, e aparece um novo campo para inserir um texto ou uma imagem, assim como na imagem abaixo:
+
+"[image](https://github.com/user-attachments/assets/6002687c-2362-40b2-821b-f5955bd40890)
+
+ Caso deixe desmarcada a opção Personalizar título e mensagem do in-app, será utilizado o mesmo título e a mesma mensagem da notificação.
+ Caso marque a opção Personalizar título e mensagem do in-app, irá aparecer o campo Título no in-app e Mensagem no in-app, assim como na imagem abaixo:
+
+![image](https://github.com/user-attachments/assets/ec979b4e-8f0b-4280-811c-8d090381fd43)
+
+
+
+18 - Botão Gravar e Cancelar: Botão Gravar é para gravar o agendamento de push e Cancelar é para cancelar o agendamento que está sendo realizado.
  
 
