@@ -52,14 +52,9 @@ Notificação: envia apenas o push, como na imagem abaixo:
 
 ![image](https://github.com/user-attachments/assets/db9f9151-065d-4ef5-a481-5d60724d9786)
 
-Notificação In-App: além do push, exibe uma mensagem dentro do aplicativo, com texto e/ou imagem
-  Ao marcar a opção Notificação, será enviado somente a notificação semlhante a imagem abaixo:
+Notificação In-App: além do push, exibe uma mensagem dentro do aplicativo, com texto ou imagem:
 
-
-
-  Ao marcar a opção Notificação In-App, aparece a opção Personalizar título e mensagem do in-app, e aparece um novo campo para inserir um texto ou uma imagem, assim como na imagem abaixo:
-
-"[image](https://github.com/user-attachments/assets/6002687c-2362-40b2-821b-f5955bd40890)
+![image](https://github.com/user-attachments/assets/6002687c-2362-40b2-821b-f5955bd40890)
 
  Caso deixe desmarcada a opção Personalizar título e mensagem do in-app, será utilizado o mesmo título e a mesma mensagem da notificação.
  Caso marque a opção Personalizar título e mensagem do in-app, irá aparecer o campo Título no in-app e Mensagem no in-app, assim como na imagem abaixo:
