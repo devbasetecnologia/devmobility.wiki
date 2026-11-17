@@ -1,42 +1,61 @@
 Acessando o menu>Marketing>Push Agendado, é possível definir dias e horários de sua escolha para o envio de push para os clientes.
 
+ Agendamento de Push: Guia dos campos.
+
 ![image](https://github.com/user-attachments/assets/b877018d-e0f8-4386-b4ad-9fc6e4002c61)
 
-1 - ID: Gerado pelo sistema de maneira automática
+ Informações básicas
 
-2 - Descrição: Informe nesse campo a descrição dessa notificação. Ela ficará salva no histórico das "notificações enviadas" que fica mais abaixo na tela.
+1 - ID: gerado automaticamente.
 
-3 - Flag Ativo: Marque essa opção para ativar o agendamento.
+2 - Descrição: identifica a notificação e fica salva no histórico de “Notificações enviadas”, mais abaixo na tela.
 
-4 - Filial: Caso queira realizar o agendamento para uma filial especifica, pode selecionar a filial nesse campo.
+3 - Ativo: marque para ativar o agendamento.
 
-5 - Região: Caso queira realizar o agendamento para uma região especifica, pode selecionar a região nesse campo ( para selecionar a região é precisa ter selecionado a filial).
+ Quem vai receber
 
-6 - Cidade: Caso queira realizar o agendamento para uma cidade especifica, pode selecionar a cidade nesse campo ( para selecionar a cidade é necessário ter selecionado a filial e  região).
+4 - Filial: envia somente para uma filial específica.
 
-7 - Tipo de Clientes: Nesse campo pode ser selecionado cliente Faturado e Não Faturado.
+5 - Região: envia somente para uma região. Exige filial selecionada.
 
-8 - Cliente: Utilize esse campo, para inserir um único cliente, caso queira realizar um agendamento de push somente para esse cliente.
+6 - Cidade: envia somente para uma cidade. Exige filial e região selecionadas.
 
-9 - Opção Com Solicitação e Sem Solicitação: Se quiser, você pode filtrar para que o push agendado seja enviado somente para clientes que possuem solicitações ou somente para os que não possuem, para isso marque a opção "Sem solicitações" ou "Com Solicitações". Ex.: se marcar a opção "Sem solicitações" a tela irá mandar a notificação somente para os clientes/prestadores cadastrados que nunca fizeram uma solicitação.
+7 - Tipo de clientes: Faturado e Não Faturado.
 
-10 - Data início: Data de início para o agendamento de push, ou seja o primeiro dia que será enviado o push.
+8 - Cliente: caso informe um cliente será enviado o push somente para esse cliente.
 
-11 - Data Final: Data final do agendamento, ou seja o último dia que será eviado de push.
+9 - Com solicitações / Sem solicitações: Filtra pelo histórico do cliente.
 
-12 - Horário: Defina aqui o horário que será enviado o push dentro do periodo de data início e data final. 
+Exemplo: com “Sem solicitações” marcado, só recebem a notificação os clientes que nunca fizeram uma solicitação.
 
-13 - Dias da semana: Aqui você pode selecionar os dias da semana que deseja que seja enviado o push conforme data início e data final e horário definido.
+ Quando enviar.
 
-14 - Titulo: Campo para definir o título da Mensagem
+10 - Data início: primeiro dia de envio.
 
-15 - Mensagem: Digite nesse campo o texto da mensagem que deseja enviar na notificação push.
+11 - Data final: último dia de envio.
 
-16 - Notificação e Notificação In-App:
+12 - Horário: hora do envio dentro desse período.
 
-  Ao marcar a opção Notificação, será enviado somente a notificação semlhante a imagem abaixo:
+13 - Dias da semana: dias em que o push será enviado dentro do período e do horário definidos.
+
+ O que enviar
+
+14 - Título: título da mensagem.
+
+15 - Mensagem: texto da notificação push.
+
+ Tipo de notificação
+
+16 - Notificação e Notificação In-App
+
+Notificação: envia apenas o push, como na imagem abaixo:
 
 ![image](https://github.com/user-attachments/assets/db9f9151-065d-4ef5-a481-5d60724d9786)
+
+Notificação In-App: além do push, exibe uma mensagem dentro do aplicativo, com texto e/ou imagem
+  Ao marcar a opção Notificação, será enviado somente a notificação semlhante a imagem abaixo:
+
+
 
   Ao marcar a opção Notificação In-App, aparece a opção Personalizar título e mensagem do in-app, e aparece um novo campo para inserir um texto ou uma imagem, assim como na imagem abaixo:
 
