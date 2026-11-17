@@ -63,7 +63,9 @@ Marcada: aparecem os campos Título no in-app e Mensagem no in-app, como na imag
 ![image](https://github.com/user-attachments/assets/ec979b4e-8f0b-4280-811c-8d090381fd43)
 
 
+Finalizar
 
-18 - Botão Gravar e Cancelar: Botão Gravar é para gravar o agendamento de push e Cancelar é para cancelar o agendamento que está sendo realizado.
- 
+17 - Gravar e Cancelar
 
+Gravar: salva o agendamento.
+Cancelar: descarta o agendamento que está sendo criado.
