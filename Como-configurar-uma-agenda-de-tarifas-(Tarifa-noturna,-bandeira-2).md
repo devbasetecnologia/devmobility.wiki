@@ -10,9 +10,12 @@ Tela de configuração da Agenda Fator Tarifa
 
 ![image](https://github.com/user-attachments/assets/8dfd8b61-4654-4988-8552-0ba1013511ec)
 
+⚙️ Campos da configuração
+ATENÇÃO: os campos de preço recebem um fator (ex.: 1,20), e não um valor em reais.
+
 <html>
 <body>
-<!--StartFragment--><h2 style="scrollbar-width: thin; border-bottom: 1px solid rgb(48, 54, 61); padding-bottom: 0.3em; margin-top: 28px; border-top-color: rgb(48, 54, 61); border-right-color: rgb(48, 54, 61); border-left-color: rgb(48, 54, 61); color: rgb(230, 237, 243); font-family: -apple-system, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">⚙️ Campos da configuração</h2><p style="scrollbar-width: thin; color: rgb(230, 237, 243); font-family: -apple-system, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif; font-size: medium; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><strong style="scrollbar-width: thin;">ATENÇÃO:</strong> os campos de preço recebem um <strong style="scrollbar-width: thin;">fator</strong> (ex.: 1,20), e não um valor em reais.</p>
+<!--StartFragment-->
 Nº | Campo | Função
 -- | -- | --
 1 | Dia | Dia da semana em que a agenda será aplicada.
@@ -30,4 +33,3 @@ Nº | Campo | Função
 <!--EndFragment-->
 </body>
 </html>
-
