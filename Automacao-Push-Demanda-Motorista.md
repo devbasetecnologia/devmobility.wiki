@@ -4,7 +4,7 @@
 
 A **Automação de Push** permite identificar regiões com alta demanda por corridas e enviar notificações aos motoristas que estão offline, incentivando-os a ficar online para atender às solicitações.
 
-A identificação da alta demanda acontece durante as cotações de viagem, considerando a quantidade de solicitações realizadas em determinada região e a quantidade de motoristas livres nas proximidades.
+A identificação da alta demanda acontece durante as cotações de viagem, considerando a quantidade de solicitações realizadas por clientes em determinada região e a quantidade de motoristas livres nas proximidades.
 
 Quando uma região apresenta alta demanda, o sistema pode:
 
@@ -34,6 +34,25 @@ Uma região é identificada com **alta demanda** quando as duas condições abai
 
 Quando as condições são atendidas, a alta demanda é registrada e passa a ser exibida no mapa de calor. Caso o envio de push esteja habilitado e fora do modo de simulação, os motoristas offline elegíveis também poderão receber a notificação.
 
+- Mapa de Calor:
+
+<img alt="image" src="https://github.com/user-attachments/assets/f46e0499-c1b7-48f2-9146-e4d44a629fff" />
+
+---
+
+- Notificação Push: 
+
+<img alt="image" src="https://github.com/user-attachments/assets/50caa64f-6464-4079-b673-892002ad8ad5" />
+
+---
+
+- Notificação In-App:
+
+<img alt="image" src="https://github.com/user-attachments/assets/aa0bb281-5e89-4a54-bb15-8e29a9529f23" />
+
+---
+
+
 ### 📌 Regras de funcionamento
 
 - Somente as situações identificadas como **alta demanda** são gravadas como medições.
@@ -49,7 +68,7 @@ Nesta tela são realizadas as configurações utilizadas para identificar regiõ
 
 As configurações são realizadas por região e permitem definir os parâmetros de medição, os horários em que a verificação será executada, os limites de envio de push e as mensagens apresentadas aos motoristas.
 
-### 📍 Configuração padrão do cliente
+### 📍 Configuração padrão
 
 Além das configurações individuais por região, existe uma **configuração padrão do cliente**, que será utilizada pelas regiões que não possuem uma configuração própria.
 
@@ -69,6 +88,8 @@ A listagem apresenta as configurações cadastradas, indicando a quantidade de f
 ## 📊 Medição
 
 Esta seção define os parâmetros utilizados para identificar a alta demanda durante as cotações de viagem.
+
+<img alt="image" src="https://github.com/user-attachments/assets/35d94ac1-2603-4ca9-a58a-ad37b0cc75ed" />
 
 | Campo | Descrição |
 | :--- | :--- |
@@ -92,6 +113,9 @@ Essas explicações permitem compreender o comportamento da medição antes de s
 
 ## 🕒 Faixas de Horário
 
+<img alt="image" src="https://github.com/user-attachments/assets/811998c8-2e40-4039-a1ec-9aeea9d6ba72" />
+
+
 As faixas de horário determinam **em quais dias e horários o sistema deverá realizar a verificação de alta demanda**, além de definir as condições necessárias para que uma região seja identificada como tal.
 
 Cada faixa possui as seguintes configurações:
@@ -105,15 +129,25 @@ Cada faixa possui as seguintes configurações:
 | **Mínimo de clientes** | Define a quantidade mínima de clientes necessária para que a condição de alta demanda seja atendida. |
 | **Ativa** | Permite habilitar ou desabilitar individualmente uma faixa de horário. |
 
-### 📌 Como funciona a demanda (%)
+### 📌 Exemplo de Funcionamento
 
-O percentual de demanda compara a quantidade de clientes com a quantidade de motoristas livres na região da cotação, e não na cidade inteira.
+Ao configurar a MEDIÇÃO com os seguintes parâmetros:
+- **Raio de verificação (km)** = 4
+- **Janela (min)** = 15
+- **Duração (min)** = 10
+- **Raio de visão no mapa (km)** = 5
+
+Irá verificar a quantidade de solicitações criadas dentro de 4km (Raio de Verificação) dos últimos 15 minutos. Durante 10 minutos (Duração) será possível alertar os motoristas offline que possui alta demanda em um certo local.
+
+Para a identificação de DEMANDA será necessário realizar a configuração da FAIXA DE HORÁRIO.
+
+Nesta faixa é possível configurar além do horário e dias da semana o percentual de demanda, que compara a quantidade de clientes com a quantidade de motoristas livres na região da cotação, e não na cidade inteira.
 
 Por exemplo:
 
-- **0%:** a quantidade de clientes é igual à quantidade de motoristas livres.
-- **50%:** a quantidade de clientes é 50% maior que a quantidade de motoristas livres.
-- **200%:** a quantidade de clientes é três vezes maior que a quantidade de motoristas livres.
+- **0%:** a quantidade de clientes é igual à quantidade de motoristas livres. (1 cliente e 1 motorista online).
+- **50%:** a quantidade de clientes é 50% maior que a quantidade de motoristas livres. (4 cliente e 2 motorista online).
+- **200%:** a quantidade de clientes é três vezes maior que a quantidade de motoristas livres. (8 cliente e 2 motorista online).
 
 A alta demanda somente será identificada quando as duas condições da faixa forem atendidas:
 
