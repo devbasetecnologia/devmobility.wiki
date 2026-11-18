@@ -248,6 +248,8 @@ A seleção respeita o limite máximo de motoristas configurado, priorizando aqu
 
 ## 💬 Mensagem do Push
 
+<img alt="image" src="https://github.com/user-attachments/assets/e0cea011-a42b-484d-91ed-5eea0e3c43c7" />
+
 Nesta seção é possível configurar o conteúdo das notificações enviadas aos motoristas.
 
 É possível definir o título, a mensagem e o formato de apresentação da notificação, utilizando **push, in-app ou ambos**.
@@ -258,11 +260,22 @@ Nesta seção é possível configurar o conteúdo das notificações enviadas ao
 | :--- | :--- |
 | **Push** | Notificação apresentada no celular do motorista. Quando utilizado, o título e a mensagem são obrigatórios. |
 | **In-app** | Janela apresentada dentro do aplicativo do motorista. Quando utilizado isoladamente, o título e a mensagem são opcionais, sendo possível configurar somente uma imagem. |
-| **Push e in-app** | Permite enviar os dois formatos de notificação. Também é possível personalizar o título e a mensagem apresentados na janela in-app. |
+| **Push e in-app** | Permite enviar os dois formatos de notificação. Basta deixar marcado ambas as flags. |
+
+- Notificação Push: 
+
+<img alt="image" src="https://github.com/user-attachments/assets/50caa64f-6464-4079-b673-892002ad8ad5" />
+
+---
+
+- Notificação In-App:
+
+<img alt="image" src="https://github.com/user-attachments/assets/aa0bb281-5e89-4a54-bb15-8e29a9529f23" />
+
 
 ### Configurações do in-app
 
-A notificação in-app permite utilizar uma imagem para apresentar o aviso ao motorista.
+A notificação in-app permite utilizar uma imagem para apresentar o aviso ao motorista. Assim como é possível configurar um Texto e Titulo separado para a Notificação In-App ao marcar a flag de "**Personalizar título e mensagem do in-app**".
 
 - **Imagem:** permite adicionar uma imagem no formato JPG ou PNG, com tamanho máximo de 2 MB.
 - **Personalizar título e mensagem do in-app:** quando utilizado em conjunto com o push, permite definir um título e uma mensagem próprios para a janela apresentada dentro do aplicativo.
@@ -298,148 +311,3 @@ Para efetivar as modificações, é necessário utilizar a ação correspondente
 
 - **Criar configuração:** utilizada para cadastrar uma nova configuração.
 - **Salvar alterações:** utilizada para gravar modificações em uma configuração existente.
-
-### 🖼️ Envio da imagem
-
-A imagem utilizada na notificação in-app é enviada no momento em que a configuração é salva.
-
-Por isso, recomenda-se selecionar a imagem somente após concluir os demais ajustes da configuração.
-
-### 🔐 Permissões de acesso
-
-As ações disponíveis na tela dependem das permissões definidas no perfil do usuário:
-
-| Permissão | Ação disponível |
-| :--- | :--- |
-| **Gravar** | Permite criar uma nova configuração. |
-| **Alterar** | Permite modificar uma configuração existente. |
-| **Excluir** | Permite excluir uma configuração. |
-
-### 🗑️ Exclusão de configurações
-
-O sistema permite manter somente:
-
-- Uma configuração padrão do cliente.
-- Uma configuração específica por região.
-
-Ao excluir uma configuração específica de uma região, essa região passará a utilizar a configuração padrão do cliente, caso exista.
-
-Ao excluir a configuração padrão, as regiões que não possuem configuração própria deixarão de realizar medições.
-
----
-
-# 2️⃣ Medições de Demanda
-
-## 📖 O que é?
-
-Neste menu é possível consultar as medições de alta demanda registradas pelo sistema durante as cotações de viagem.
-
-As informações permitem acompanhar quando e onde foram identificadas situações de alta demanda, verificar a quantidade de solicitações e motoristas disponíveis, além de consultar o resultado do processamento dos pushes.
-
-A tela é destinada à **consulta das medições**, não permitindo alterar os registros apresentados.
-
-As medições ficam armazenadas por até **7 dias**.
-
-## 🔎 Filtros
-
-Ao acessar a tela, são apresentadas inicialmente as medições realizadas no dia atual.
-
-Para consultar outros registros, é possível utilizar os seguintes filtros:
-
-| Filtro | Descrição |
-| :--- | :--- |
-| **De** | Define a data inicial do período que será consultado. |
-| **Até** | Define a data final do período que será consultado. |
-| **Região** | Permite filtrar as medições de acordo com a região desejada. |
-| **Razão mínima** | Disponível na aba Medições, permite filtrar os registros conforme a razão mínima de demanda. |
-
-**Atenção:** o período de consulta não pode ultrapassar 7 dias, pois esse é o prazo de armazenamento das medições.
-
----
-
-## 📋 Medições
-
-Apresenta uma linha para cada medição de alta demanda registrada pelo sistema, organizadas da mais recente para a mais antiga.
-
-Cada registro reúne informações sobre a região, o local da cotação, as solicitações identificadas, a quantidade de motoristas disponíveis e o resultado do processamento do push.
-
-### Informações apresentadas
-
-| Informação | Descrição |
-| :--- | :--- |
-| **Região** | Região relacionada à medição. |
-| **Local** | Local de origem da cotação que gerou a medição. A opção **Ver no mapa** abre o Google Maps com a localização do ponto da cotação. |
-| **Raio** | Raio utilizado na verificação da demanda. |
-| **Solicitações** | Quantidade de solicitações consideradas na medição. |
-| **Não atendidas** | Quantidade de solicitações não atendidas. |
-| **Motoristas livres** | Quantidade de motoristas livres identificados na área. |
-| **Fila** | Informação referente à fila de solicitações. |
-| **Maior espera** | Maior tempo de espera identificado na medição. |
-| **Tempo médio de aceite** | Tempo médio de aceite considerado na medição. |
-| **Razão** | Relação calculada entre clientes e motoristas livres na área. |
-| **Clientes** | Quantidade de clientes considerada na medição. |
-| **Razão mínima** | Percentual mínimo de demanda exigido pela faixa de horário aplicada. |
-| **Resultado do push** | Situação do processamento da notificação. |
-| **Motoristas que receberam** | Quantidade de motoristas que receberam o push ou que receberiam caso estivesse em simulação. |
-
-### 📲 Resultado do Push
-
-O campo de resultado do push permite identificar o que aconteceu durante o processamento da notificação.
-
-| Status | Significado |
-| :--- | :--- |
-| **Pendente** | Push aguardando processamento. |
-| **Enviado** | Push enviado. |
-| **Simulado** | O sistema realizou a simulação, sem efetuar o envio. |
-| **Push desligado** | O envio de push estava desabilitado na configuração. |
-| **Erro** | Ocorreu um erro durante o processamento do push. |
-| **Sem motorista** | Não foi identificado motorista elegível para receber a notificação. |
-
-### 📌 Observação sobre medições antigas
-
-As medições registradas antes da implementação das faixas de horário possuem um comportamento diferente na apresentação dos dados.
-
-Nesses registros:
-
-- A razão representa a quantidade de solicitações em relação à quantidade de motoristas livres.
-- As colunas introduzidas com as faixas de horário permanecem vazias.
-
----
-
-## 📊 Resumo por Hora
-
-Esta aba apresenta um resumo das medições agrupadas por **região e hora do dia**.
-
-O objetivo é facilitar a identificação dos períodos em que existe maior concentração de solicitações e menor disponibilidade de motoristas.
-
-São apresentados indicadores como:
-
-| Informação | Descrição |
-| :--- | :--- |
-| **Região** | Região à qual as medições pertencem. |
-| **Hora do dia** | Horário em que as medições foram realizadas. |
-| **Quantidade de medições** | Total de medições registradas naquele período. |
-| **Solicitações** | Quantidade de solicitações identificadas. |
-| **Razão média** | Média da razão de demanda registrada no período. |
-| **Razão máxima** | Maior razão de demanda identificada no período. |
-| **Fila máxima** | Maior fila registrada no período. |
-| **Maior espera** | Maior tempo de espera identificado no período. |
-
-Essas informações ajudam a identificar os horários em que costuma ocorrer falta de motoristas e servem como referência para ajustar as **faixas de horário**, os percentuais de demanda e os mínimos de clientes na Configuração da Medição.
-
----
-
-## ⚠️ Atenção
-
-- A funcionalidade depende da liberação do recurso pela DevBase e da habilitação pela plataforma.
-- A medição considera somente cotações de viagem.
-- Fora dos horários definidos nas faixas ativas, não são realizadas medições.
-- A configuração de uma região inativa impede a medição daquela região, mesmo quando existe uma configuração padrão.
-- Uma configuração ativa precisa possuir pelo menos uma faixa de horário ativa.
-- Enquanto uma alta demanda estiver válida, novas cotações na mesma área não realizam uma nova medição.
-- O modo de simulação não envia notificações, apenas registra quantos motoristas receberiam o push.
-- Os limites de quantidade diária e intervalo entre pushes são aplicados por motorista, considerando todas as regiões.
-- As alterações nas faixas somente são gravadas ao criar a configuração ou salvar as alterações.
-- A exclusão de uma configuração regional faz com que a região utilize a configuração padrão, caso exista.
-- As medições ficam disponíveis para consulta por até 7 dias.
-- Usuários com filial ou região vinculada visualizam somente as medições das regiões que atendem.
