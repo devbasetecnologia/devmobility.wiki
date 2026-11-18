@@ -13,6 +13,8 @@ Quando uma região apresenta alta demanda, o sistema pode:
 
 A funcionalidade depende da liberação do recurso pela DevBase para a plataforma. Após essa liberação, a plataforma deve habilitar sua utilização em **Configurações do sistema**.
 
+<img alt="image" src="https://github.com/user-attachments/assets/e291daf8-5c76-4e06-9612-58f1f8a34743" />
+
 As configurações de medição, horários, limites de envio e mensagens são realizadas no menu:
 
 `Prestadores → Automação de push`
@@ -21,7 +23,7 @@ As configurações de medição, horários, limites de envio e mensagens são re
 
 ## ⚙️ Como funciona?
 
-Quando um passageiro realiza uma **cotação de viagem**, o sistema verifica a quantidade de clientes que solicitaram viagens nos últimos minutos e a quantidade de motoristas livres nas proximidades do local de origem.
+Quando um passageiro realiza uma **cotação de viagem** (Simulação), o sistema verifica a quantidade de clientes que solicitaram viagens nos últimos minutos e a quantidade de motoristas livres nas proximidades do local de origem.
 
 Essa verificação considera o raio configurado para a medição e as condições definidas na faixa de horário correspondente.
 
