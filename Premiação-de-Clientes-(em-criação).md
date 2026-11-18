@@ -1,7 +1,7 @@
 
 # Premiação de Clientes
 
-## 1. Resumo
+## Resumo
 
 O sistema permite cadastrar campanhas de premiação para clientes, oferecendo benefícios de acordo com as condições definidas em cada campanha.
 
@@ -13,94 +13,49 @@ A premiação pode ser configurada em diferentes modalidades:
 - **Percentual Total:** premiação calculada com base em um percentual.
 - **Cupom de Desconto:** disponibilização de um benefício por meio de um cupom promocional.
 
-## 2. Como cadastrar uma campanha de premiação?
+## Como cadastrar uma campanha de premiação?
 
 Para cadastrar uma nova campanha, acesse o menu Clientes > Premiação.
 
 <img alt="image" src="https://github.com/user-attachments/assets/7ab295dd-c189-45e6-88be-ba334df0aedc" />
 
 
-Na tela de cadastro, serão apresentados os campos necessários para configurar a campanha.
+Após acessar esse menu, o sistema apresentará a tela de "Gravar Campanha de Premiação" e mais abaixo a lista de campanhas que já estão cadastradas. Conforme imagens abaixo:
 
-### 2.1. Identificação da campanha
+<img alt="image" src="https://github.com/user-attachments/assets/90847d65-982d-42b3-9626-69b456002c8d" />
 
-**ID:** número identificador da campanha.
 
-**Data/Hora Cadastro:** data e horário em que a campanha foi cadastrada.
+1- **ID:** Número identificador da campanha, gerado automaticamente pelo sistema.
 
-**Administrador:** administrador responsável pelo cadastro da campanha.
+2- **Data/Hora Cadastro:** Data e hora do cadastro, preenchidas automaticamente pelo sistema.
 
-Essas informações são utilizadas para identificar e consultar a campanha posteriormente.
+3- **Administrador:** Identifica o administrador responsável pelo cadastro da campanha.
 
-### 2.2. Tipo de Prêmio
+4- **Tipo Prêmio:** Selecione o tipo de prêmio que será utilizado na campanha:
+   * **Valor Fixo:** Define um valor fixo para a premiação.
+   * **Percentual Total:** Define uma premiação baseada em percentual.
+   * **Cupom de Desconto:** Permite utilizar um cupom promocional como forma de premiação. Ao selecionar essa opção, serão apresentados os campos adicionais:
+      * **Promoção Modelo:** Selecione o modelo de promoção que será utilizado.
+      * **Validade do Cupom (dias):** Informe a quantidade de dias de validade do cupom.
+      * **Validade do Cupom (horas):** Informe a quantidade de horas de validade do cupom.
 
-Neste campo, selecione a modalidade de premiação desejada.
+5- **Valor Prêmio:** Informe o valor ou percentual da premiação, conforme o tipo selecionado no campo anterior.
 
-O sistema disponibiliza três opções:
+6- **Quantidade Finalizadas:** Defina a quantidade de solicitações que deverão ser finalizadas pelo cliente para que ele seja contemplado pela campanha.
 
-#### Valor Fixo
+7- **Data/Hora Início:** Defina a data e o horário de início da vigência da campanha.
 
-Permite configurar uma premiação com um valor determinado.
+8- **Data/Hora Fim:** Defina a data e o horário de encerramento da campanha.
 
-Após selecionar essa modalidade, informe o valor desejado no campo **Valor Prêmio**.
+9- **Filial:** Se necessário, selecione a filial em que a campanha estará disponível.
 
-#### Percentual Total
+10- **Região:** Caso necessário, selecione a região em que a campanha deverá ser aplicada.
 
-Permite configurar uma premiação baseada em percentual.
+11- **Cidade:** Caso necessário, selecione a cidade em que a campanha deverá ser aplicada.
 
-Após selecionar essa modalidade, informe o percentual desejado no campo **Valor Prêmio**.
+12- **Ativo:** Marque essa opção para deixar a campanha ativa. Caso esteja desmarcada, a campanha permanecerá inativa.
 
-#### Cupom de Desconto
-
-Permite configurar uma campanha de premiação utilizando um cupom promocional.
-
-Ao selecionar essa modalidade, o sistema apresenta campos adicionais para configuração:
-
-- **Promoção Modelo:** selecione o modelo de promoção que será utilizado na campanha.
-- **Validade do Cupom (dias):** informe a quantidade de dias de validade do cupom.
-- **Validade do Cupom (horas):** informe a quantidade de horas de validade do cupom.
-
-Esses campos permitem definir o modelo promocional e o período de validade do cupom.
-
-### 2.3. Valor Prêmio
-
-O campo **Valor Prêmio** está relacionado ao tipo de premiação selecionado.
-
-Informe o valor ou percentual correspondente à modalidade escolhida, conforme as opções disponibilizadas pelo sistema.
-
-### 2.4. Quantidade Finalizadas
-
-Neste campo, informe a quantidade de solicitações que deverão ser finalizadas para que o cliente atenda à condição da campanha.
-
-### 2.5. Período da campanha
-
-Configure o período em que a campanha estará disponível:
-
-- **Data/Hora Início:** define quando a campanha começa a valer.
-- **Data/Hora Fim:** define quando a campanha deixa de valer.
-
-É importante conferir as datas e horários antes de salvar o cadastro.
-
-### 2.6. Abrangência da campanha
-
-A campanha pode ser direcionada de acordo com a localização:
-
-- **Filial:** selecione a filial em que a campanha será disponibilizada.
-- **Região:** selecione a região correspondente.
-- **Cidade:** selecione a cidade em que a campanha deverá ser aplicada.
-
-### 2.7. Ativo
-
-Marque a opção **Ativo** para habilitar a campanha.
-
-Caso a opção não esteja marcada, a campanha permanecerá inativa.
-
-### 2.8. Gravar ou cancelar
-
-Após preencher as informações necessárias, utilize os botões disponíveis:
-
-- **Gravar:** salva o cadastro da campanha.
-- **Cancelar:** cancela a operação de cadastro.
+Após preencher as informações necessárias, clique em **Gravar** para salvar a campanha ou em **Cancelar** para interromper o cadastro.
 
 ---
 
