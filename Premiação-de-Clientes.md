@@ -1,7 +1,7 @@
 
 # Premiação de Clientes
 
-## 1. Visão geral
+## 1. Resumo
 
 O sistema permite cadastrar campanhas de premiação para clientes, oferecendo benefícios de acordo com as condições definidas em cada campanha.
 
@@ -15,7 +15,10 @@ A premiação pode ser configurada em diferentes modalidades:
 
 ## 2. Como cadastrar uma campanha de premiação?
 
-Para cadastrar uma nova campanha, acesse a tela de Premiação de Clientes.
+Para cadastrar uma nova campanha, acesse o menu Clientes > Premiação.
+
+<img alt="image" src="https://github.com/user-attachments/assets/7ab295dd-c189-45e6-88be-ba334df0aedc" />
+
 
 Na tela de cadastro, serão apresentados os campos necessários para configurar a campanha.
 
