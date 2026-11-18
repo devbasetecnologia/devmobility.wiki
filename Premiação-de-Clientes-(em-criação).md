@@ -9,8 +9,10 @@ As campanhas podem ser utilizadas para incentivar a utilização da plataforma, 
 
 A premiação pode ser configurada em diferentes modalidades:
 
-- **Valor Fixo:** premiação com valor previamente definido.
-- **Percentual Total:** premiação calculada com base em um percentual.
+- **Valor Fixo:** Trata-se de um valor fixo (ex.: R$ 50,00). Caso escolha esse tipo, basta definir o valor no campo ao lado "Valor Prêmio". Quando o cliente atingir a meta definida nos campos "Quantidade finalizadas" ele receberá esse valor em seu "Saldo".
+
+- **Percentual Total:** Trata-se de um percentual baseado na soma do valor total das solicitações que foram realizadas pelo cliente. Caso escolha esse tipo, basta definir o percentual desejado no campo ao lado "Valor Prêmio". Quando o cliente atingir a meta definida no campo "Quantidade finalizadas", ele receberá o percentual definido, baseado no valor total das solicitações, em seu "Saldo".
+
 - **Cupom de Desconto:** disponibilização de um benefício por meio de um cupom promocional.
 
 ## Como cadastrar uma campanha de premiação?
