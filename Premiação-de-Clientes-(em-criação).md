@@ -34,8 +34,11 @@ Após acessar esse menu, o sistema apresentará a tela de "Gravar Campanha de Pr
 3- **Administrador:** Identifica o administrador responsável pelo cadastro da campanha.
 
 4- **Tipo Prêmio:** Selecione o tipo de prêmio que será utilizado na campanha:
-   * **Valor Fixo:** Define um valor fixo para a premiação.
-   * **Percentual Total:** Define uma premiação baseada em percentual.
+
+   * **Valor Fixo:** Trata-se de um valor fixo (ex.: R$ 50,00). Caso escolha esse tipo, basta definir o valor no campo ao lado "Valor Prêmio". Quando o cliente atingir a meta definida no campo "Quantidade finalizadas", ele receberá esse valor em seu "Saldo".
+
+   * **Percentual Total:** Trata-se de um percentual baseado na soma do valor total das solicitações que foram realizadas pelo cliente. Caso escolha esse tipo, basta definir o percentual desejado no campo ao lado "Valor Prêmio". Quando o cliente atingir a meta definida no campo "Quantidade finalizadas", ele receberá o percentual definido, baseado no valor total das solicitações, em seu "Saldo".
+
    * **Cupom de Desconto:** Permite utilizar um cupom promocional como forma de premiação. Ao selecionar essa opção, serão apresentados os campos adicionais:
       * **Promoção Modelo:** Selecione o modelo de promoção que será utilizado.
       * **Validade do Cupom (dias):** Informe a quantidade de dias de validade do cupom.
