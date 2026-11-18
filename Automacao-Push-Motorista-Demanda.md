@@ -1,13 +1,13 @@
-- [**Automação de Push Motorista**](#serviços-por-região)
-  * [**Visão geral**](#gravar-serviço-por-região)
-  * [**Como funciona?**](#detalhamento-dos-parâmetros)
-- [**Configuração da Medição**](#serviços-por-região)
-  * [**Medição**](#gravar-serviço-por-região)
-  * [**Faixas de Horário**](#detalhamento-dos-parâmetros)
-  * [**Push para os Motoristas**](#detalhamento-dos-parâmetros)
-  * [**Mensagem do Push**](#detalhamento-dos-parâmetros)
-- [**Medições de Demanda**](#serviços-por-região)
-  * [**O que é?**](#gravar-serviço-por-região)
+- [**Automação de Push Motorista**](#-automação-de-push-motorista)
+  * [**Como funciona?**](#%EF%B8%8F-como-funciona)
+- [**Configuração da Medição**](#1%EF%B8%8F⃣-configuração-da-medição)
+  * [**Medição**](#-medição)
+  * [**Faixas de Horário**](#-faixas-de-horário)
+  * [**Push para os Motoristas**](#-push-para-os-motoristas)
+  * [**Mensagem do Push**](#-mensagem-do-push)
+- [**Medições de Demanda**](#2%EF%B8%8F⃣-medições-de-demanda)
+  * [**Medições**](#-medições)
+  * [**Resumo por Hora**](#-resumo-por-hora)
 
 
 # 📲 Automação de Push Motorista
@@ -175,6 +175,8 @@ A alta demanda somente será identificada quando as duas condições da faixa fo
 
 Dessa forma, é possível estabelecer critérios diferentes conforme o comportamento esperado da demanda em cada período.
 
+---
+
 ### 🌙 Faixas que atravessam a meia-noite
 
 Quando o horário de fim for igual ou anterior ao horário de início, a faixa será considerada como uma faixa que atravessa a meia-noite.
@@ -188,6 +190,8 @@ Uma faixa configurada para segunda-feira, das 20:00 às 02:00, permanecerá vál
 
 
 Quando o horário de início e o horário de fim forem iguais, a faixa será considerada válida por **24 horas**.
+
+---
 
 ### 🔄 Sobreposição de faixas
 
@@ -211,6 +215,8 @@ Na listagem também é possível:
 - Alterar o mínimo de clientes.
 - Ativar ou desativar uma faixa.
 - Remover uma faixa cadastrada.
+
+---
 
 ### 💡 Prévia das faixas
 
