@@ -171,7 +171,9 @@ Nesses casos, o sistema apresenta a indicação **(+1)** para identificar que o 
 
 **Exemplo:**
 
-Uma faixa configurada para sexta-feira, das 22:00 às 02:00, permanecerá válida até sábado às 02:00.
+Uma faixa configurada para segunda-feira, das 20:00 às 02:00, permanecerá válida até Terça às 02:00.
+<img alt="image" src="https://github.com/user-attachments/assets/a2a6bd9e-c0e4-47d1-a731-99283ff021ab" />
+
 
 Quando o horário de início e o horário de fim forem iguais, a faixa será considerada válida por **24 horas**.
 
@@ -212,6 +214,9 @@ As explicações são atualizadas conforme os valores são preenchidos.
 ---
 
 ## 📲 Push para os Motoristas
+
+<img alt="image" src="https://github.com/user-attachments/assets/36db9748-d9b9-48ff-a382-3e218a7d359d" />
+
 
 Nesta seção são configurados os parâmetros de envio das notificações push aos motoristas quando uma região é identificada com alta demanda.
 
