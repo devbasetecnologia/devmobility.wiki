@@ -6,22 +6,9 @@
 
 - [**Pedidos**](#pedidos)
   * [**Pedidos Recebidos**](#pedidos-recebidos)
-  * [**Comandas**](#comandas)
   * [**Novo Pedido**](#novo-pedido)
-
-</details>
-
-<details>
-<summary><b>Pedidos Histórico</b></summary>
-
-- [**Pedidos Histórico**](#pedidos-histórico)
-  * [**Todos**](#todos)
-  * [**Concluídos**](#concluídos)
-  * [**Em Andamento**](#em-andamento)
-  * [**Cancelados**](#cancelados)
-  * [**Recusados**](#recusados)
-  * [**Com Ocorrência**](#com-ocorrência)
-  * [**Em Aberto**](#em-aberto)
+  * [**Todos os Pedidos**](#todos-os-pedidos)
+  * [**Entregas**](#entregas)
 
 </details>
 
@@ -38,8 +25,6 @@
   * [**Importar Cardapio**](#importar-cardapio)
 
 </details>
-
-
 
 <details>
 <summary><b>Financeiro</b></summary>
@@ -114,7 +99,7 @@ Dentro do Painel Estabelecimento é possível verificar na parte superior direit
 
 
 <details>
-<summary>📌Abaixo segue mais orientações sobre a configuração</summary>
+<summary>📌Abaixo segue mais informações</summary>
 <br>
 
 | Nº | Opção | Descrição |
@@ -185,6 +170,10 @@ Ao acessar o perfil, o estabelecimento terá acesso às opções de gerenciament
 
 <img alt="image" src="https://github.com/user-attachments/assets/727936f6-d7a5-4bd5-ab44-081163413736" />
 
+<details>
+<summary>📌Abaixo segue mais informações</summary>
+<br>
+
 | Campo | Descrição |
 | :--- | :--- |
 | **1 - Data De** | Define a data inicial do período que será utilizado para consultar as informações do painel. Ao acessar a tela, o campo apresenta inicialmente a data atual. Para consultar períodos anteriores, basta alterar a data inicial e ajustar o campo **Data Até**. |
@@ -199,11 +188,17 @@ Ao acessar o perfil, o estabelecimento terá acesso às opções de gerenciament
 | **10 - Entregas** | Apresenta a quantidade de solicitações de entrega realizadas no período selecionado. Esse indicador é exibido somente quando o estabelecimento possui a opção **Habilitado Entrega** ativada pelo administrador da plataforma. As solicitações correspondem às entregas realizadas pelos motoristas da plataforma. A opção **Mais informações** direciona para `Pedidos Histórico → Entregas → Todas`, mantendo os filtros de data aplicados. |
 | **11 - Entregas Concluídas** | Apresenta a quantidade de solicitações de entrega que foram efetivamente concluídas no período selecionado. |
 
+</details>
+
 ---
 
 <img alt="image" src="https://github.com/user-attachments/assets/daabda78-a80b-431f-b6f7-f7357a3bd838" />
 
 O painel apresenta os indicadores de desempenho da loja, comparando os resultados com o mesmo dia da semana anterior, considerando o mesmo horário.
+
+<details>
+<summary>📌Abaixo segue mais informações</summary>
+<br>
 
 | Campo | Descrição |
 |---|---|
@@ -216,10 +211,15 @@ O painel apresenta os indicadores de desempenho da loja, comparando os resultado
 | **18. Nota média** | Média das avaliações recebidas pela loja no período. |
 | **19. Pedidos por horário** | Distribuição dos pedidos recebidos ao longo do dia, permitindo identificar os horários de maior movimento. |
 
+</details>
+
 ---
 
 <img alt="image" src="https://github.com/user-attachments/assets/2cd626af-723d-4771-a879-1fe4a18e3223" />
 
+<details>
+<summary>📌Abaixo segue mais informações</summary>
+<br>
 
 | Campo | Descrição |
 |---|---|
@@ -234,8 +234,11 @@ O painel apresenta os indicadores de desempenho da loja, comparando os resultado
 | **28. Quantidade vendida por categoria** | Apresenta um gráfico de pizza com a quantidade de produtos vendidos em pedidos finalizados, agrupados por categoria. São exibidas as categorias que tiveram vendas no período. Ao posicionar o mouse sobre uma opção, é possível visualizar a quantidade de produtos vendidos naquela categoria. |
 | **29. Valor vendido por categoria** | Apresenta um gráfico de pizza com a soma dos valores dos produtos vendidos em pedidos finalizados, agrupados por categoria. São exibidas as categorias que tiveram vendas no período. Ao posicionar o mouse sobre uma opção, é possível visualizar o valor total vendido naquela categoria. |
 
+</details>
 
-## Cardápio
+---
+
+# Cardápio
 
 No menu "Cadastros > Cardápio" é o local onde poderá realizar toda a criação dos produtos que ficarão disponíveis em seu Estabelecimento, podendo criar Categorias Principais, Subcategorias e organizar a apresentação dos produtos no aplicativo conforme as definições das Categorias. 
 
