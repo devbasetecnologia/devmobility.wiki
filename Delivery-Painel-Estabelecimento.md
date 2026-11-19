@@ -1,38 +1,15 @@
-<details>
-<summary><b>Painel Estabelecimento</b></summary>
-
 - [**Painel Estabelecimento Delivery**](#painel-estabelecimento-delivery)
-- [**Meus Dados**](#meus-dados)
 - [**Dashboards**](#dashboards)
 
-</details>
-
 <details>
-<summary><b>Cadastros</b></summary>
+<summary><b>Pedidos</b></summary>
 
-- [**Cadastros**](#cadastros)
-  * [**Meu Cadastro**](#meu-cadastro)
-  * [**Área Estabelecimento**](#área-estabelecimento)
-  * [**Cardápio**](#cardápio)
-  * [**Categoria Produtos**](#categoria-produtos)
-  * [**Grupo de Complementos**](#grupo-de-complementos)
-  * [**Complementos**](#complementos)
-  * [**Produtos**](#produtos)
-  * [**Destacar Produtos**](#destacar-produtos)
-  * [**Pesquisas Produtos**](#pesquisas-produtos)
-
-</details>
-
-<details>
-<summary><b>Pedidos Delivery</b></summary>
-
-- [**Pedidos Delivery**](#pedidos-delivery)
-  * [**Recebidos**](#recebidos)
+- [**Pedidos**](#pedidos)
+  * [**Pedidos Recebidos**](#pedidos-recebidos)
   * [**Comandas**](#comandas)
   * [**Novo Pedido**](#novo-pedido)
 
 </details>
-
 
 <details>
 <summary><b>Pedidos Histórico</b></summary>
@@ -47,6 +24,22 @@
   * [**Em Aberto**](#em-aberto)
 
 </details>
+
+<details>
+<summary><b>Cardápio</b></summary>
+
+- [**Cardapio**](#cardapio)
+  * [**Cardápio**](#cardapio)
+  * [**Categorias**](#categorias)
+  * [**Produtos**](#produtos)
+  * [**Grupo de Complementos**](#grupo-de-complementos)
+  * [**Complementos**](#complementos)
+  * [**Produtos em Destaque**](#produtos-em-destaque)
+  * [**Importar Cardapio**](#importar-cardapio)
+
+</details>
+
+
 
 <details>
 <summary><b>Financeiro</b></summary>
@@ -79,6 +72,15 @@
 
 </details>
 
+<details>
+<summary><b>Cadastros</b></summary>
+
+- [**Cadastros**](#cadastros)
+  * [**Lojas**](#Lojas)
+  * [**Área de Entrega**](#área-de-entrega)
+
+</details>
+
 > ***ATENÇÃO:*** NESTA WIKI POSSUI DIVERSAS EXPLICAÇÕES QUE PRECISA EXPANDIR PARA APRESENTAR, BASTA CLICAR NA LINHA DO ICONE "📌" OU "🔻".
 
 # Painel Estabelecimento Delivery  
@@ -91,78 +93,42 @@ Todo Estabelecimento também possui seu próprio acesso, limitado a visualizaç�
 
 Nesta wiki possui todas as informações sobre os menus do Painel Estabelecimento, assim como uma visão de como ficará no aplicativo de cliente certas configurações realizadas.
 
-<img src="https://github.com/user-attachments/assets/d0c3c046-8673-41e7-a246-398c9611f542" />
+<img alt="image" src="https://github.com/user-attachments/assets/7b5727a8-163b-4289-9278-fe75a6c5c55a" />
 
-Dentro do Painel Estabelecimento é possível verificar na parte superior esquerda alguns campos conforme prints abaixo:
+Dentro do Painel Estabelecimento é possível verificar na parte superior direita alguns campos conforme prints abaixo:
 
-No acesso será possível verificar a informação referente a "Serviço de Impressão", este sendo necessário para que possa imprimir as informações dos pedidos.
-
-<img src="https://github.com/user-attachments/assets/ae3d6fc4-450d-4532-8656-d6741c126bf1" width="400"/>
-
-<details>
-<summary>📌Abaixo segue mais orientações sobre a configuração</summary>
-<br> No inicio o status irá apresentar como "CLOSED" sendo necessário realizar o download de um aplicativo no computador para que ocorra o funcionamento adequando das impressões. Ao clicar no serviço de impressão ou tentar realizar uma impressão irá apresentar o aviso abaixo:
-
-<br><img src="https://github.com/user-attachments/assets/e8a47036-81d6-48ae-8649-a07d9b0afe57" width="500"/>
-
-Sendo necessário realizar o download do programa "JSPrintManager Client App", localizado também no link ([JSPrintManager](https://www.neodynamic.com/downloads/jspm/))
-
-Após isso será apresentado conforme imagem abaixo:
-<br><img src="https://github.com/user-attachments/assets/17e6046c-497c-41f6-91ac-e6b54816b048" width="500"/>
-
-- <i><b>ATENÇÃO</b></i>: Caso mesmo com o aplicativo baixado no computador ainda estiver com a informação "CLOSED" recomendamos que resete o aplicativo, na aba de aplicativos abertos em segundo plano do Windows ou Mac você pode localizar e fechar o aplicativo, em seguida realizar a busca do mesmo e executa-lo novamente.
-
-<br>
-
-~~
-</details>
-
-Caso esteja acessando o PainelEstabelecimento com um administrador de EMPRESA poderá verificar a informação de "Lojas Vinculadas" podendo visualizar se estão abertas ou fechadas:
-
-<img src="https://github.com/user-attachments/assets/a88887c8-c883-4660-be6a-3d36be445211" />
-<br>
-
-Caso esteja acessando o PainelEstabelecimento com um administrador de ESTABELECIMENTO poderá visualizar as informações conforme abaixo:
-
-<img src="https://github.com/user-attachments/assets/fa5fb46e-4587-47b6-9ab9-c22de5b6f29f" /><br>
+<table>
+  <tr>
+    <th align="center">EMPRESA DELIVERY</th>
+    <th align="center">ESTABELECIMENTO</th>
+  </tr>
+  <tr>
+    <td align="center">
+      <img width="500" alt="image" src="https://github.com/user-attachments/assets/f28be8bf-10b7-4cbb-a3af-45080c56317d" />
+    </td>
+    <td align="center">
+      <img width="500" alt="image" src="https://github.com/user-attachments/assets/104a9c83-7d19-4903-8657-e1667623b536" />
+    </td>
+  </tr>
+</table>
 
 
 <details>
 <summary>📌Abaixo segue mais orientações sobre a configuração</summary>
 <br>
 
-<details>
-<summary>🔻1/2 - Tempo Pedido Mínimo/Máximo:</summary>
-<br>Neste campo é possível definir um tempo que pode levar até que o pedido fique pronto, possuindo uma opção de Tempo Mínimo (1) e Tempo Máximo (2). Esta informação irá apresentar no aplicativo do cliente quando acessar a loja, o tempo apresentado para ele será o configurado neste campo mais (+) o definido no menu "Cadastros > Área Estabelecimento" com base na localização/distância do cliente. Para mais informações sobre a configuração de Área Estabelecimento clique aqui:   
+| Nº | Opção | Descrição |
+| :---: | :--- | :--- |
+| **1** | **Abrir Loja** | Permite definir se o estabelecimento está **ABERTO** ou **FECHADO**. Quando estiver aberto, a loja ficará disponível para os clientes realizarem pedidos pelo aplicativo. Quando estiver fechado, o aplicativo informará que o estabelecimento está fechado, impedindo a realização de novos pedidos. |
+| **2** | **Tempo do Pedido (Mínimo)** | Define o tempo mínimo estimado para que o pedido fique pronto. Essa informação é apresentada ao cliente no aplicativo, considerando também o tempo calculado conforme a distância entre o cliente e o estabelecimento. |
+| **3** | **Tempo do Pedido (Máximo)** | Define o tempo máximo estimado para que o pedido fique pronto. Assim como o tempo mínimo, o valor apresentado ao cliente considera o tempo configurado no estabelecimento somado ao tempo calculado pela distância. |
+| **4** | **Notificação** | Apresenta os alertas e notificações gerados para o estabelecimento, permitindo acompanhar os avisos recebidos pelo painel. |
+| **5** | **Chat** | Permite que o estabelecimento entre em contato com o cliente responsável pelo pedido, além de receber e visualizar as mensagens enviadas pelo cliente. |
+| **6** | **Perfil** | Disponibiliza opções relacionadas à conta do estabelecimento, permitindo acessar **Meus Dados**, escolher o tema de apresentação do painel e realizar o logout. |
 
-([Área Estabelecimento](https://github.com/devbasetecnologia/devmobility/wiki/Delivery-‐-Painel-Estabelecimento#área-estabelecimento))
+---
 
-Exemplo: 
-
-Tempo Pedido Mínimo = 30minutos. 
-
-Tempo Pedido Máximo = 50mintuos. 
-
-No campo de ARÉA ESTABELECIMENTO foi definido para a distancia do usuário:
-
-Mínimo = 10minutos.
-
-Máximo = 20minutos. 
-
-Dessa forma apresentando conforme print abaixo ao cliente:
-
-<img alt="image" src="https://github.com/user-attachments/assets/dfefa519-04d2-4c11-ac1f-2cd8793280a0" />
-
-</details>
-
-<details>
-<summary>🔻3 - Editar Tempo Pedido:</summary>
-<br>Neste campo é possível clicar para editar o tempo Mínimo e Máximo do pedido.
-</details>
-
-<details>
-<summary>🔻4 - Status Estabelecimento:</summary>
-<br>Neste campo é possível definir se o estabelecimento está "ABERTO" ou "FECHADO", caso marcado como "ABERTO" irá apresentar para os clientes realizarem o pedido, caso esteja marcado como "FECHADO" irá informar ao cliente que a loja está FECHADA no aplicativo.
+### 1 - Abertura/Fechamento
 
 <table>
   <tr>
@@ -178,632 +144,95 @@ Dessa forma apresentando conforme print abaixo ao cliente:
     </td>
   </tr>
 </table>
+
+
+---
+
+### 2/3 - Tempo do Pedido (Mínimo e Máximo)
+
+Os tempos mínimo e máximo permitem definir uma estimativa de quanto tempo o estabelecimento poderá levar para preparar o pedido.
+
+Essas informações são apresentadas ao cliente no aplicativo e são calculadas considerando os tempos configurados no painel do estabelecimento somados aos tempos definidos no menu **Cadastros → Área Estabelecimento**, conforme a localização e a distância do cliente.
+
+Para mais informações sobre essa configuração, consulte: [Área Estabelecimento](https://github.com/devbasetecnologia/devmobility/wiki/Delivery-‐-Painel-Estabelecimento#área-estabelecimento).
+
+**Exemplo:**
+
+Considerando os seguintes valores configurados:
+
+| Configuração | Tempo Mínimo | Tempo Máximo |
+| :--- | :---: | :---: |
+| Tempo configurado no estabelecimento | 30 minutos | 50 minutos |
+| Tempo definido na Área Estabelecimento | 10 minutos | 20 minutos |
+| **Tempo apresentado ao cliente** | **40 minutos** | **70 minutos** |
+
+Dessa forma, o aplicativo apresentará ao cliente uma estimativa de preparo entre **40 e 70 minutos**, considerando a soma dos tempos configurados.
+
+<img alt="Exemplo de tempo apresentado ao cliente" src="https://github.com/user-attachments/assets/dfefa519-04d2-4c11-ac1f-2cd8793280a0" />
+
+---
+
+### 6 - Perfil
+
+Ao acessar o perfil, o estabelecimento terá acesso às opções de gerenciamento da conta, incluindo a consulta e alteração dos dados do administrador, personalização do tema do painel e encerramento da sessão.
+
+<img alt="image" src="https://github.com/user-attachments/assets/648942d9-987f-43e4-8761-453bb36402f3" />
+
 </details>
-
-<details>
-<summary>🔻5 - Alertas:</summary>
-<br>Neste campo é apresentado todos os alertas gerados para o Estabelecimento.
-</details>
-
-<details>
-<summary>🔻6 - Chat:</summary>
-<br>Neste campo é possível o Estabelecimento entrar em contato com o Cliente que realizou o pedido assim como receber mensagens do usuário.
-</details>
-
-<details>
-<summary>🔻7 - Logout:</summary>
-<br>Nesta opção o Estabelecimento consegue deslogar do painel estabelecimento, voltando para tela inicial de login, para incluir o E-mail e Senha de acesso.
-</details> 
-
-
-</details>
-
-
-# Meus Dados
-
-Este menu contem as informações dos dados de Nome, Documento e E-mail do administrador do estabelecimento, podendo ser alterado e também sendo possível a inclusão de uma nova senha ao acessar o campo de "Alterar Senha", basta incluir a senha atual e a nova senha desejada, em seguida clicar em "Alterar Senha".
-
-<img src="https://github.com/user-attachments/assets/de5be6b1-e61f-467a-9726-5664544ca23a" />
-
-<img src="https://github.com/user-attachments/assets/5df9c0e1-0060-44f5-948c-a12a3c0ea217" />
 
 
 # Dashboards
 
-<img src="https://github.com/user-attachments/assets/d937ecc0-f2c9-4705-80bd-d0b20def3ecb" />
-
-<img src="https://github.com/user-attachments/assets/6558057d-783d-4ce8-8ec4-7f272258a065" /><br>
-
-
-<details>
-<summary>📌Abaixo segue mais orientações sobre a configuração</summary>
-<br>
-
-<details>
-<summary>🔻1 - Estabelecimento:</summary>
-<br><i><b>ATENÇÃO:</b> Campo exclusivo para ADM EMPRESA.</i>  
- 
-<br>Caso seja um administrador de EMPRESA realizando o acesso ao menu "PainelEstabelecimento" será possível selecionar qual o filtro de Estabelecimento, assim tendo a informação especifica somente desse estabelecimento. Caso não inclua nenhum filtro, a informação que será apresentada será baseada no calculo de TODOS os estabelecimentos.
-</details>
-
-<details>
-<summary>🔻2 - Data "De":</summary>
-<br>Neste campo é possível definir a DATA INICIAL para o filtro. 
- 
-<br>Ao entrar na tela sempre irá puxar o dia ATUAL. Se deseja puxar informações de outros dias precisará alterar os campos "DE" e "ATÉ".
-Exemplo de filtro: Data atual = 16/02/2026. Caso queira filtrar do começo do mês até hoje precisará definir "DE = 01/02/2026; ATÉ = 16/02/2026".
-
-<b><i>ATENÇÃO:</i></b> Você pode filtrar de 3 em 3 meses, não esta limitado apenas 3 meses, Janeiro até Março, depois de Abril até Junho. Este limite de 3 em 3 meses é para melhor desempenho e performance da plataforma.
-
-</details>
-
-
-<details>
-<summary>🔻3 - Data "Até":</summary>
-<br>Neste campo é possível definir a DATA FINAL para o filtro. 
- 
-<br>Ao entrar na tela sempre irá puxar o dia ATUAL. Se deseja puxar informações de outros dias precisará alterar os campos "DE" e "ATÉ".
-Exemplo de filtro: Data atual = 16/02/2026. Caso queira filtrar do começo do mês até hoje precisará definir "DE = 01/02/2026; ATÉ = 16/02/2026".
-
-<b><i>ATENÇÃO:</i></b> Você pode filtrar de 3 em 3 meses, não esta limitado apenas 3 meses, Janeiro até Março, depois de Abril até Junho. Este limite de 3 em 3 meses é para melhor desempenho e performance da plataforma.
-
-</details>
-
-
-<details>
-<summary>🔻4 - Pesquisa "Lupa":</summary>
-<br>Após preencher os campos "DE" e "PARA" é necessário clicar na LUPA para atualizar as informações e aplicar o filtro do período incluído.
-</details>
-
-
-<details>
-<summary>🔻5 - Média Avaliação:</summary>
-<br>Calculo da média de avaliações realizadas no estabelecimento dentro do período "DE" e "PARA" incluído.
-</details>
-
-
-<details>
-<summary>🔻6 - Total Solicitações:</summary>
-<br>Calculo do total de solicitações que foram realizadas no estabelecimento dentro do período "DE" e "PARA" incluído. 
-
-<br><em>Ao clicar no campo "Mais info" é direcionado para o menu "Pedidos Histórico > Todos" já com o filtro "DE" e "PARA" selecionados no DASHBOARD onde é apresentado todas as solicitações realizadas.</em>
-
-</details>
-
-
-<details>
-<summary>🔻7 - % Sol. Concluídas:</summary>
-<br>Calculo em % de todas as solicitações que foram CONCLUÍDAS (finalizadas) no estabelecimento dentro do período "DE" e "PARA" incluído. 
-
-O calculo de % é feita com base em todas as solicitações já criadas e a quantidade de solicitações que foram realmente concluídas. 
-
-<b><i>Por exemplo:</i></b> Caso tenham tido 10 Solicitações/Pedidos porém desses 10 somente 7 foram concluídas. Dessa forma será apresentado somente 70%.
-
-<em>Ao clicar no campo "Mais info" é direcionado para o menu "Pedidos Histórico > Concluídos" já com o filtro "DE" e "PARA" selecionados no DASHBOARD onde é apresentado todas as solicitações realizadas.</em>
-
-</details>
-
-
-<details>
-<summary>🔻8 - Qtde. Concluídas:</summary>
-<br>Informação referente a QUANTIDADE de solicitações que foram CONCLUÍDAS (finalizadas) no estabelecimento dentro do período "DE" e "PARA" incluído. 
-
-A verificação é feita com base em todas as solicitações já criadas e a quantidade de solicitações que foram realmente concluídas. 
-
-<b><i>Por exemplo:</i></b> Caso tenham tido 10 Solicitações/Pedidos, porém desses 10 somente 7 foram concluídas. Dessa forma será apresentado a informação de "7" no campo.
-
-<em>Ao clicar no campo "Mais info" é direcionado para o menu "Pedidos Histórico > Concluídos" já com o filtro "DE" e "PARA" selecionados no DASHBOARD onde é apresentado todas as solicitações realizadas.</em>
-</details>
-
-<details>
-<summary>🔻9 - Qtde. Canceladas:</summary>
-<br>Informação referente a QUANTIDADE de solicitações que foram CANCELADAS no estabelecimento dentro do período "DE" e "PARA" incluído. 
-
-A verificação é feita com base em todas as solicitações já criadas e a quantidade de solicitações que foram realmente canceladas. 
-
-<b><i>Por exemplo:</i></b> Caso tenham tido 10 Solicitações/Pedidos, porém desses 10 somente 4 foram cancelados. Dessa forma será apresentado a informação de "4" no campo.
-
-<em>Ao clicar no campo "Mais info" é direcionado para o menu "Pedidos Histórico > Canceladas" já com o filtro "DE" e "PARA" selecionados no DASHBOARD onde é apresentado todas as solicitações realizadas.</em>
-</details>
-
-
-<details>
-<summary>🔻10 - Qtde. Pedidos Recusados:</summary>
-<br>Informação referente a QUANTIDADE de solicitações que foram RECUSADAS no estabelecimento dentro do período "DE" e "PARA" incluído. 
-
-A verificação é feita com base em todas as solicitações já criadas e a quantidade de solicitações que foram realmente recusadas. 
-
-<b><i>Por exemplo:</i></b> Caso tenham tido 10 Solicitações/Pedidos, porém desses 10 somente 2 foram recusados. Dessa forma será apresentado a informação de "2" no campo.
-
-<em>Ao clicar no campo "Mais info" é direcionado para o menu "Pedidos Histórico > Recusados" já com o filtro "DE" e "PARA" selecionados no DASHBOARD onde é apresentado todas as solicitações realizadas.</em>
-</details>
-
-
-<details>
-<summary>🔻11 - Qtde. Solic. de Entregas:</summary>
-<br>Este campo somente é apresentado caso o estabelecimento esteja com a opção de "Habilitado Entrega" selecionado pelo administrador da PLATAFORMA nas configurações do Estabelecimento.
-
-<br>Informação referente a QUANTIDADE de solicitações de ENTREGA que foram feitas no estabelecimento dentro do período "DE" e "PARA" incluído.
-
-As solicitações de Entrega são referente as entregas feitas pelos motoristas da PLATAFORMA.
-
-<em>Ao clicar no campo "Mais info" é direcionado para o menu "Pedidos Histórico > Entregas > Todas" já com o filtro "DE" e "PARA" selecionados no DASHBOARD onde é apresentado todas as solicitações realizadas.</em>
-</details>
-
-
-
-<details>
-<summary>🔻12 - Qtde. Solic. Entregas Finalizadas:</summary>
-<br>Este campo somente é apresentado caso o estabelecimento esteja com a opção de "Habilitado Entrega" selecionado pelo administrador da PLATAFORMA nas configurações do Estabelecimento.
-
-<br>Informação referente a QUANTIDADE de solicitações de ENTREGA que foram FINALIZADAS (status "Viagem Finalizada") no estabelecimento dentro do período "DE" e "PARA" incluído.
-
-As solicitações de Entrega são referente as entregas feitas pelos motoristas da PLATAFORMA.
-
-A verificação é feita com base em todas as solicitações já criadas e a quantidade de solicitações que foram realmente FINALIZADAS. 
-
-<b><i>Por exemplo:</i></b> Caso tenham tido 10 Solicitações de Entregas, porém desses 10 somente 8 foram FINALIZADOS. Dessa forma será apresentado a informação de "8" no campo.
-
-<em>Ao clicar no campo "Mais info" é direcionado para o menu "Pedidos Histórico > Entregas > Concluídas" já com o filtro "DE" e "PARA" selecionados no DASHBOARD onde é apresentado todas as solicitações realizadas.</em>
-</details>
-
-
-<details>
-<summary>🔻13 - Indicadores Financeiros:</summary>
-<br>Neste campo é possível verificar detalhadamente as receitas geradas no Estabelecimento de cordo com os pedidos.
-
-<img src="https://github.com/user-attachments/assets/638abee0-c307-4bfe-bb26-b00a07d40f85" />
-
-<br>1- ***Receita Total:*** O valor apresentado neste campo é referente a soma GERAL do valor TOTAL (somando o valor do pedido, frete etc) de todos os pedidos feitos pelos clientes dentro do período "DE" e "PARA" incluído.
-
-<b><i>Por exemplo:</i></b> Caso tenham tido 1 pedido no valor total de R$50,00 irá apresentar somente R$50,00 no campo, porém caso possua 3 solicitações dentro do período onde uma teve o valor de R$50,00 a segunda teve o valor de R$30,00 e a terceira o valor de R$20,00 irá apresentar a RECEITA TOTAL = R$100,00.
-
-<em>Ao clicar no campo "Mais info" é direcionado para o menu "Relatórios > Pedidos Delivery" somente com o filtro da DATA ATUAL</em>
-
-<br>2- ***Receita Estabelecimento:*** O valor apresentado neste campo é referente ao valor que será destinado ao estabelecimento DESCONTANDO o REPASSE que é necessário passar para a PLATAFORMA (configurado pelo administrador da PLATAFORMA) de todos os pedidos feitos pelos clientes dentro do período "DE" e "PARA" incluído.
-
-<b><i>Por exemplo:</i></b> Caso tenham tido 1 pedido no valor total de R$50,00 e possua um repasse de 10% configurado irá apresentar somente R$45,00 no campo [R$50,00 - R$5,00 (10%) = R$45,00)], porém caso possua 3 solicitações dentro do período onde uma teve o valor de R$50,00 (-> R$45,00) a segunda teve o valor de R$30,00 (-> R$27,00) e a terceira o valor de R$20,00 (-> R$18,00) irá apresentar a RECEITA ESTABELECIMENTO = R$90,00 (R$45 + R$27 + R$18).
-
-<em>Ao clicar no campo "Mais info" é direcionado para o menu "Relatórios > Pedidos Delivery" somente com o filtro da DATA ATUAL</em>
-
-<br>3- ***Receita Plataforma:*** O valor apresentado neste campo é referente ao valor que será destinado a PLATAFORMA (ou seja o REPASSE da PLATAFORMA calculado nos pedidos, configurado pelo administrador da PLATAFORMA) de todos os pedidos feitos pelos clientes dentro do período "DE" e "PARA" incluído.
-
-<b><i>Por exemplo:</i></b> Caso tenham tido 1 pedido no valor total de R$50,00 e possua um repasse de 10% configurado irá apresentar somente R$5,00 no campo (R$50,00 * 10% = R$5,00), porém caso possua 3 solicitações dentro do período onde uma teve o valor de R$50,00 * 10% = R$5,00) a segunda teve o valor de R$30,00 * 10% = R$3,00) e a terceira o valor de (R$20,00 * 10% = R$2,00) irá apresentar a RECEITA ESTABELECIMENTO = R$10,00 (R$5,00 + R$3,00 + R$2,00).
-
-<em>Ao clicar no campo "Mais info" é direcionado para o menu "Relatórios > Pedidos Delivery" somente com o filtro da DATA ATUAL</em>
-
-<br>4- ***Total Mercadoria:*** O valor apresentado neste campo é referente ao valor do PRODUTO (sem considerar frete) de todos os pedidos feitos pelos clientes dentro do período "DE" e "PARA" incluído.
-
-<b><i>Por exemplo:</i></b> Caso tenham tido 1 pedido no valor total de R$50,00 porém deste valor está sendo calculado R$4,00 de FRETE, no campo de TOTAL MERCADORIA irá apresentar o valor de R$46,00 (R$50,00 - R$4,00 do frete). Mas caso tenham tido 3 pedidos onde o primeiro foi de R$50,00 o segundo R$30,00 e o terceiro R$20,00 e em todas cobrou R$4,00 de frete irá apresentar o TOTAL MERCADORIA = R$88,00 (R$46,00 + R$26,00 + R$16,00).
-
-<em>Ao clicar no campo "Mais info" é direcionado para o menu "Relatórios > Pedidos Delivery" somente com o filtro da DATA ATUAL</em>
-
-<br>5- ***Total Frete:*** O valor apresentado neste campo é referente ao valor do FRETE (sem considerar o valor do PRODUTO/MERCADORIA) de todos os pedidos feitos pelos clientes dentro do período "DE" e "PARA" incluído.
-
-<b><i>Por exemplo:</i></b> Caso tenham tido 1 pedido no valor total de R$50,00 porém deste valor somente foi cobrado R$4,00 de frete e o restante é do pedido (R$46,00), no campo de TOTAL FRETE irá apresentar o valor de R$4,00 (R$50,00 - R$46,00 do produto). Mas caso tenham tido 3 pedidos onde o primeiro foi de R$50,00 o segundo R$30,00 e o terceiro R$20,00 e em todas cobrou R$4,00 de frete irá apresentar o TOTAL MERCADORIA = R$12,00.
-
-<em>Ao clicar no campo "Mais info" é direcionado para o menu "Relatórios > Pedidos Delivery" somente com o filtro da DATA ATUAL</em>
-
-<br>6- ***Total Desconto:*** O valor apresentado neste campo é referente ao valor de DESCONTO de todos os pedidos feitos pelos clientes dentro do período "DE" e "PARA" incluído.
-
-<em>Ao clicar no campo "Mais info" é direcionado para o menu "Relatórios > Pedidos Delivery" somente com o filtro da DATA ATUAL</em>
-
-</details>
-
-<details>
-<summary>🔻14- Pedidos X Status:</summary>
-<br> Ao expandir este campo será apresentado um gráfico em circulo mostrando a Quantidade de Pedidos em comparação ao Status do Pedido.
-
-<img src="https://github.com/user-attachments/assets/cbe1bf86-2ea1-4563-ac00-01855330758e" width="500"/>
-
-Por exemplo: Neste gráfico é possível verificar 4 status diferentes, entre eles "Cancelado pela Plataforma", "Cancelado pelo Estabelecimento", "Pedido Concluído" e "Pedido em Preparação". Ao colocar o indicador do mouse em cima da opção irá apresentar a quantidade de pedidos neste status.
-
-</details>
-
-
-<details>
-<summary>🔻15 - Pedidos X Tipo Pagto:</summary>
-<br> Ao expandir este campo será apresentado um gráfico em circulo mostrando a Soma dos valores dos Pedidos comparação ao Tipo de Pagamento utilizado.
-
-<img src="https://github.com/user-attachments/assets/2cbc295d-3991-47c2-b7b7-abad5d078e18" width="500"/>
-
-Por exemplo: Caso tenha Pedidos utilizando Dinheiro, outro com Cartão de Credito, serão apresentados neste gráfico. Ao colocar o indicador do mouse em cima de uma das opções irá apresentar a soma do valor de todos os pedidos neste tipo de pagamento.
-
-</details>
-
-
-<details>
-<summary>🔻16 - Qtde Vendido X Categoria Produto:</summary>
-<br> Ao expandir este campo será apresentado um gráfico em circulo mostrando a Quantidade de Produtos Vendidos em pedidos "FINALIZADOS" em comparação com a Categoria do Produto.
-
-<img src="https://github.com/user-attachments/assets/0060097f-4cb7-4114-8d27-e315c63721ec" width="500"/>
-
-Por exemplo: Neste gráfico é possível verificar apenas uma categoria sendo ela CARNE, porém caso tivesse no estabelecimento uma categoria de FRANGO que ocorreu venda no período, iria ser listado. Ao colocar o indicador do mouse em cima da opção irá apresentar a quantidade de produtos vendidos nesta categoria, no caso 4.
-</details>
-
-
-
-<details>
-<summary>🔻17 - Valor Vendido X Categoria Produto:</summary>
-<br> Ao expandir este campo será apresentado um gráfico em circulo mostrando o Valor SOMADO dos Produtos em pedidos "FINALIZADOS" em comparação com a Categoria do Produto.
-
-<img src="https://github.com/user-attachments/assets/d30dc84a-3546-4b7a-a861-a4516c39fc7a" width="500"/>
-
-Por exemplo: Neste gráfico é possível verificar apenas uma categoria sendo ela CARNE, porém caso tivesse no estabelecimento uma categoria de FRANGO que ocorreu venda no período, iria ser listado. Ao colocar o indicador do mouse em cima da opção irá apresentar o Valor SOMADO dos Produtos nesta categoria, no caso R$80,00 (R$20,00 por 4 produtos vendidos neste valor).
-</details>
-
-
-
-<details>
-<summary>🔻18 - Pedidos X Estabelecimentos:</summary>
-<br> Ao expandir este campo será apresentado um gráfico em circulo mostrando a Quantidade de Pedidos em de cada Estabelecimento.
-<br><br> - <i><b>ATENÇÃO:</b></i> Este campo somente irá apresentar em caso do acesso estar sendo de uma ADMINISTRADOR DA EMPRESA.
-
-<br><img src="https://github.com/user-attachments/assets/4370c95a-39e4-4e26-adf8-c94b97d28f5f" width="500"/>
-
-</details>
-
-
-<details>
-<summary>🔻19 - Gráfico Totais de Pedidos:</summary>
-<br> ~Em Desenvolvimento~
-</details>
-
-</details>
-
-
-# Cadastros
-
-O menu Lateral "CADASTROS" é o local onde o administrador poderá verificar as informações do seu estabelecimento, realizar a inclusão das configurações do Estabelecimento como os locais de atendimento, valores dos fretes, a configuração geral de todos os PRODUTOS que serão disponibilizados para que os usuários possam comprar e também o complementos que será possível incluir junto dos pedidos.
-
-
-## Meu Cadastro
-
-Neste menu é possível visualizar as informações referente ao cadastro do administrador, porém sendo apresentado informações diferentes para cada tipo de acesso:
-
-<br><img src="https://github.com/user-attachments/assets/34d03383-937c-4d96-a66d-e59c56580b90" />
-- ***Administrador da EMPRESA:*** No campo "Meu Cadastro" é apresentado as informações da EMPRESA. No campo "Estabelecimentos" é possível criar novos estabelecimentos ou editar os estabelecimentos criados nessa Empresa.
-
-- ***Administrador do ESTABELECIMENTO:*** No campo "Meu Cadastro" é apresento as informações do próprio ESTABELECIMENTO.
-
-⚠️ Nas configurações do estabelecimento é possível definir funcionalidades para AUTOMAÇÃO conforme wiki [Automação Estabelecimento](https://github.com/devbasetecnologia/devmobility/wiki/Delivery-Automatização-Estabelecimento).
-
-<details>
-<summary>📌 Meu Cadastro 'Empresa'</summary>
-<br>No administrador EMPRESA possui informações e ícones DIFERENTES do administrador de ESTABELECIMENTO, pois no acesso da EMPRESA é possível visualizar as informações SEPARADAS, sendo um menu destinado aos Administrador da EMPRESA e o outro para os Estabelecimentos.
-
-<br>Com o acesso de Administrador EMPRESA é possível visualizar as informações detalhadas sobre o SEU administrador da Empresa que está acessando, realizar alterações caso desejar e também criar novos administrador.
-
-<details>
-<summary>🔻Gravar Empresa Delivery:</summary>
-<br><img src="https://github.com/user-attachments/assets/18557a50-f43d-4e5e-b5d2-59a5e2959164" />
-
-1- **Ativo:** Caso marcado este campo o administrador está ATIVO, podendo realizar o acesso normalmente, caso deixe desmarcado o mesmo não conseguirá realizar o acesso ao painel.
-
-2- **Nome:** Nome do Administrador que irá apresentar no menu lateral e também na listagem de administradores.
-
-3- **Documento:** CPF ou CNPJ do administrador.
-
-4- **E-mail:** E-mail utilizado para realizar o acesso ao painel.
-
-5- **Telefone:** Telefone do administrador.
-
-6- **Filial:** Neste campo é possível incluir o filtro de Filial ao administrador assim ele tendo acesso limitado as informações da Filial especifica. Por exemplo: Caso possua 2 filiais separando a operação (franquias) e o administrador da empresa tenha este filtro de Filial ele terá acesso somente as informações referente a uma das Filiais.
-
-7- **Região:** Neste campo é possível incluir o filtro de Região ao administrador assim ele tendo acesso limitado as informações da Região (que possui vinculado a ela uma ou mais cidades) especifica. Por exemplo: Caso possua 4 regiões separando a operação e o administrador da empresa tenha este filtro de Região ele terá acesso somente as informações referente a uma das Regiões e as cidades vinculadas nela.
-
-8- **Foto:** Local para incluir a imagem do administrador (recomendado a imagem no padrão 256x256px ou 512x512px em .png ou .jpg) 
-
-</details>
-
-<details>
-<summary>🔻Administradores:</summary>
-<br>Na parte inferior do menu é possível verificar a lista de administradores presentes na empresa, juntamente a opção para criar um novo administrador (1) ou editar o administrador já existente (2).
-<img src="https://github.com/user-attachments/assets/65973530-3387-4691-9007-5b42ba6d40f9" />
-
-
-<br>Novo Administrador/Editar:
-Ao selecionar qualquer uma das opções será apresentado as informações conforme abaixo, caso seja um NOVO ADMINISTRADOR todos os campos estarão vazios, caso seja um administrador já existente irá apresentar com os dados incluídos.
-<img src="https://github.com/user-attachments/assets/2b2f5c2c-caaa-449a-b5b2-b129aec3067f" />
-
-1- **Nome:** Nome do Administrador que irá apresentar no menu lateral e também na listagem de administradores.
-
-2- **Documento:** CPF ou CNPJ do administrador.
-
-3- **E-mail:** E-mail utilizado para realizar o acesso ao painel.
-
-4- **Ativo:** Caso marcado este campo o administrador está ATIVO, podendo realizar o acesso normalmente, caso deixe desmarcado o mesmo não conseguirá realizar o acesso ao painel.
-
-5- **Senha:** Telefone do administrador.
-
-6- **Operador:** Ao marcar ou estar com a flag marcada o administrador em questão o usuário terá acesso limitado as informações do Painel Estabelecimento, não tendo a visualização de diversos menus do sistema.
-
-</details><br>
-
-</details>
-
-<details>
-<summary>📌Estabelecimento</summary>
-<br>
-
-Ao acessar o menu Cadastros > Estabelecimento, o administrador da EMPRESA terá acesso a cadastrar os estabelecimentos desejados ou ter acesso a lista de estabelecimentos já cadastrados, para editar as informações desejadas. Caso seja um administrador de Estabelecimento somente poderá editar as informações do seu próprio estabelecimento.
-
-<details>
-<summary>🔻Gravar Estabelecimento:</summary>
-
-Para que o estabelecimento seja devidamente cadastrado o primeiro passo é preencher as informações dos campos abaixo conforme indicado na imagem/índice. 
-  
-<img src="https://github.com/user-attachments/assets/d512bad4-56f1-42fe-8491-b618b3d178b3" width="800"/>
-
-1 - **Nome**: Informe aqui o Nome do estabelecimento que está sendo cadastrada.
-
-2 - **Documento**: Informe o CNPJ referente ao estabelecimento que está sendo cadastrado.
-
-3 - **E-mail**: Digite o e-mail do estabelecimento ou contato responsável por ele. O e-mail incluído neste campo será criado o primeiro administrador para o painel do estabelecimento.
-
-4 - **Telefone**: Informe o Telefone referente ao estabelecimento.
-
-5 - **Valor Mínimo Pedido**: Nesse campo é informado o valor mínimo para que o cliente possa realizar o pedido no estabelecimento.
-
-6 - **Tempo Mínimo Pedido**:  Nesse campo é informado o tempo mínimo para que um pedido desse estabelecimento fique pronto para entrega.
-
-7 - **Tempo Máximo Pedido**: Nesse campo é informado o tempo máximo para que um pedido desse estabelecimento fique pronto para entrega.
-
-8 - **Tipo Estabelecimento**: Nesse campo é informado o tipo do estabelecimento, restaurante ou mercado.
-
-9 - **Valor Limite Negativo Repasse**: Nesse campo será informado o valor limite que o estabelecimento pode ter em sua posse. Após ultrapassar o limite, o estabelecimento não conseguirá receber pedidos nos tipos de pagamento em posse do estabelecimento(dinheiro, pix para o estabelecimento etc).
-
-10 - **Status**: Apresenta o status do estabelecimento.
-
-11 - **Permite Retirar Pedido Balcão**: Nessa flag definimos se o estabelecimento aceita retirada ou somente entrega.
-
-12 - **Validar/Habilitar**: (Campo exclusivo para ADM EMPRESA) Ao marcar informa que este estabelecimento está habilitado para receber pedidos.
-
-13 - **Aberto?**: Nessa flag se o estabelecimento já está aberto. Caso desmarcado o mesmo está "fechado".
-
-14 - **Foto**: Aqui definimos o logotipo do estabelecimento no aplicativo.
-
-15 - **Banner**: Aqui definimos o banner do estabelecimento no aplicativo.
-
-16- **Utiliza Alerta para Novo Pedido?**: Nessa flag definimos se ao receber um novo pedido o painel estabelecimento irá emitir um aviso sonoro.
-
-</details>
-
-<details>
-<summary>🔻Conta Bancária:</summary>
-
-<img src="https://github.com/user-attachments/assets/c912194e-a36e-4e9e-93f7-2473a715e097" width="600"/>
-
-
-1 - **ID do Recebedor**: No caso de utilização do gateway de pagamento PAGARME por parte do estabelecimento, aqui iremos inserir o ID do Recebedor do estabelecimento ao realizar sua configuração.
-
-2 - **Renda Média Mensal**: Aqui você pode inserir a Renda média mensal do estabelecimento caso queira ter essa informação para controle interno.
-
-3 - **Status**: No caso de utilização do gateway de pagamento PAGARME por parte do estabelecimento, aqui teremos o status do recebedor (Aprovado ou não).
-
-4 - **Nome Favorecido**: Informe aqui o nome do favorecido da conta vinculada ao estabelecimento.
-
-5 - **CPF/CNPJ**: Informe o documento referente a conta bancária que está sendo cadastrada.
-
-6 - **Banco**: Informe o banco da conta vinculada estabelecimento (Caso o banco não esteja na lista, é possível cadastrar o banco no menu Financeiro > Banco).
-
-7 - **Agência**: Informe a agência da conta vinculada estabelecimento.
-
-8 - **Núm. Conta**: Informe o número da conta vinculada estabelecimento.
-
-9 - **Dígito**: Informe o dígito da conta vinculada estabelecimento
-
-10 - **Tipo de Conta Bancária**: Informe o tipo da conta vinculada estabelecimento.
-
-</details>
-
-<details>
-<summary>🔻Sócio Diretor:</summary>
-
-<img src="https://github.com/user-attachments/assets/aacbd44b-5482-4581-b3ef-7fd77d93495d" width="700"/>
-
-1 - **Nome**: Informe aqui o nome do responsável pelo estabelecimento.
-
-2 - **CPF**: Informe o CPF do responsável pelo estabelecimento.
-
-3 - **E-mail**: Digite o e-mail do responsável pelo estabelecimento.
-
-4 - **Data de Nascimento**: Informe a data de nascimento do responsável pelo estabelecimento.
-
-5 - **Telefone**: Informe o Telefone do responsável pelo estabelecimento.
-
-</details>
-
-<details>
-<summary>🔻Administradores:</summary>
-
-<img src="https://github.com/user-attachments/assets/44d420a4-7570-40b2-801b-284d2113aa38" width="700"/>
-
-1 - **Nome**: Informe aqui o Nome do administrador que está sendo cadastrado.
-
-2 - **Documento**: Informe o CPF/CNPJ do administrador que está sendo cadastrado.
-
-3 - **E-mail**: Digite o e-mail do administrador que está sendo cadastrado. (Este e-mail será o login do administrador no painel do estabelecimento).
-
-4 - **Status**: Informe aqui o Status do administrador, Ativo ou Inativo.
-
-5 - **Senha**: Informe aqui a senha do administrador que está sendo cadastrado(Ao criar o cadastro, o administrador recebe um e-mail para criação da senha).
-
-6 - **Operador**: Informe aqui se esse administrador terá acesso "Master" ou acesso somente de "Operador" no painel estabelecimento. 
-O perfil de Operador é somente para visualização e funções básicas do painel estabelecimento. Já caso não marque essa opção, o administrador terá acesso para visualizar e alterar diversas informações no painel estabelecimento.
-
-</details>
-
-<details>
-<summary>🔻Tipo de Pagamentos:</summary>
-
-<img src="https://github.com/user-attachments/assets/ec6d2357-4354-44fc-bca5-6cfbf5a11bbd" width="700"/>
-
-Nesse campo você deve selecionar quais são os tipos de pagamento aceitos pelo **estabelecimento**.
-
-Após selecionar os tipos de pagamento, clique no botão **Gravar** para salvar as alterações. Caso esteja marcado como "Cinza", significa que o tipo de pagamento não foi habilitado pelo administrador do sistema para que o estabelecimento possa selecionar.
-
-</details>
-
-<details>
-<summary>🔻Categorias:</summary>
-
-Nesse menu você deve selecionar em qual ou quais categorias o estabelecimento se enquadra (Pizzaria, hamburgueria, farmácia, etc).
-
-Após selecionar as categorias, clique no botão **Gravar** para salvar as alterações.
-
-<img src="https://github.com/user-attachments/assets/1b81eac8-57e7-4655-92ee-63fdfdd9cba5" />
-<img src="https://github.com/user-attachments/assets/dd2a85f1-0fde-47d8-80e4-b18def36f277" />
-
-**OBS: Caso não localize o tipo de estabelecimento desejado, isso ocorre pois o administrador da plataforma não cadastrou esta Categoria, sendo necessário entrar em contato com o dono da plataforma para verificar a respeito.**
-
-</details>
-
-<details>
-<summary>🔻Agenda:</summary>
-
-<img  src="https://github.com/user-attachments/assets/c7871211-cd1b-4610-8a26-27072caeab41" />
-
-1- **ID**: Número identificador, gerado automaticamente pelo sistema.
-
-2- **Dia da Semana**: Neste campo é selecionado o dia da semana, como "Domingo", "Segunda", "Terça", "Quarta", "Quinta", "Sexta" ou "Sábado" no qual será definido horário de funcionamento (ou se irá funcionar nesse dia)
-
-3- **Ativo**: Nessa flag você define se o estabelecimento estará ativo naquele dia da semana.
-
-4- **Hora Início**: Neste campo você define se o dia da semana será ativo ou não. Deixando o campo ativo em branco, você define que o estabelecimento não abre neste dia da semana.
-
-5- **Hora Fim**: Digite o e-mail do administrador que está sendo cadastrado. (Este e-mail será o login do administrador no painel do estabelecimento).
-
-6 - **Gravar**: Após informar os campos necessários, clique em "Gravar".
-
-</details>
-
-<details>
-<summary>🔻Endereço:</summary>
-
-Neste menu você deve inserir o endereço do estabelecimento. Ao realizar a busca pelo campo "Pesquisar Endereço" o sistema irá preencher automaticamente os campos assim que selecionar o endereço. Caso o sistema não encontre o endereço e/ou estejam faltando informações, você pode alterar manualmente os campos.(Exceto o ID e o Data/Hora Cadastro que são gerados automaticamente).
-
-Após selecionar as categorias, clique no botão **Gravar** para salvar as alterações.
-
-<img src="https://github.com/user-attachments/assets/f2f96e85-5124-4bf5-b185-ce6f4f20aa42" />
-
-</details>
-
-
-</details><br>
-
-## Área Estabelecimento
-
-<img src="https://github.com/user-attachments/assets/02b6f5c2-0964-473f-998a-f05450a63547" />
-
-Aqui será o local onde poderá definir o local de atividade do estabelecimento (verde) e também o Raio de Entrega (circulo vermelho). Ao acessar o menu será apresentado duas informações, sendo a opção para criar uma "NOVA ÁREA ESTABELECIMENTO" (1) e a LISTA DE ÁREA ESTABELECIMENTO (2), podendo editar a já criada.
-
-- ***OBS:*** Se já tiver uma ÁREA ESTABELECIMENTO criado a opção de "NOVA ÁREA ESTABELECIMENTO (1) não irá mais ser apresentado, podendo somente editar a já criada.
-
-<img src="https://github.com/user-attachments/assets/ec0ab79b-f8b3-494f-9a0c-6fa8f97522a9" width="500" />
-<img src="https://github.com/user-attachments/assets/c11cc437-ac10-481c-857c-e4a68956de6e"/>
-<br>
-<details>
-<summary>📌Abaixo segue mais orientações sobre a configuração</summary>
-<br>
-Ao acessar a opção de "Nova Área Estabelecimento" será possível criar a Área de atividade do estabelecimento. As mesmas informações também são apresentadas caso esteja EDITANDO uma Área Estabelecimento que já foi criada e configurada anteriormente.
-
-<img src="https://github.com/user-attachments/assets/424fac1b-466e-4688-ba5a-d21f9aa4640a" />
-
-<img src="https://github.com/user-attachments/assets/fc09eb41-641d-4c8f-8cd4-6224fc2da2eb" width="500" />
-
-<details>
-<summary>🔻1 - Ativo:</summary>
-<br>Está flag indica se está área do estabelecimento está ativa ou não, podendo atualizar o status quando desejar.
-</details>
-
-<details>
-<summary>🔻2 - Nome:</summary>
-<br>Nome da Área Estabelecimento, podendo incluir o nome para alguma Região ou até mesmo tenha criado para algum evento. Este nome é apenas informativo para o administrador.
-</details>
-
-<details>
-<summary>🔻3 - Reposicionar:</summary>
-<br>Ao acessar o menu será possível verificar o MAPA na parte inferior da tela, nele já será "pré-definido" uma ÁREA em "VERDE" centralizada no endereço definido para o estabelecimento. Está ÁREA VERDE é referente ao local onde o ESTABELECIMENTO será apresentado nos aplicativos de cliente, podendo expandir essa área verde através dos pontos destacados como "5", "6", "7" e também os pontos nas laterais das retas (indicado com a seta)
-<br>
-<details>
-<summary>📌Exemplo no aplicativo:</summary>
-<br>
-Abaixo segue exemplo de como irá apresentar ao cliente caso ele esteja localizado dentro da Área Verde do Estabelecimento PEDRO PIZZA, utilizado como ponto central o MÁXI SHOPPING JUNDIAÍ (mesma "área verde" do print mais acima)
-<table>
-  <tr>
-    <th colspan="2" align="center">DENTRO DA ÁREA</th>
-  </tr>
-  <tr>
-  <tr>
-    <th align="center">Local Cliente</th>
-    <th align="center">Aplicativo</th>
-  </tr>
-  <tr>
-    <td align="center">
-      <img src="https://github.com/user-attachments/assets/6660de2b-a3b4-4cae-8691-2cfc695573c2" width="400"/>
-    </td>
-    <td align="center">
-      <img src="https://github.com/user-attachments/assets/d5e128e8-7e90-4a78-9aff-c0ad22459dad" width="400"/>
-    </td>
-  </tr>
-</table><br>
-
-<table>
-  <tr>
-    <th colspan="2" align="center">FORA DA ÁREA</th>
-  </tr>
-  <tr>
-  <tr>
-    <th align="center">Local Cliente</th>
-    <th align="center">Aplicativo</th>
-  </tr>
-  <tr>
-    <td align="center">
-      <img src="https://github.com/user-attachments/assets/0aa6140b-369d-4e56-921e-390e0b557cca" width="400"/>
-    </td>
-    <td align="center">
-      <img src="https://github.com/user-attachments/assets/b3b98a23-0809-4f86-9556-f0e70d444155" width="400"/>
-    </td>
-  </tr>
-</table>
-
-</details>
-<br>
-</details>
-
-<details>
-<summary>🔻4 - Editar Faixa Área:</summary>
-<br> Ao clicar neste campo irá ser apresentado uma nova janela de configuração sendo neste local onde irá definir a Área de Entrega do estabelecimento e também o FRETE com base na distância do endereço do cliente.
-- ***ATENÇÃO:*** É necessário para o funcionamento da ÁREA que SALVE a configuração de "TAXA E TEMPO".
-
-<img width="572" height="390" alt="image" src="https://github.com/user-attachments/assets/6c38215f-2cdd-4573-b99a-004d57532ea4" />
-
-<br>
-<details>
-<summary>📌1 MINHA ÁREA:</summary>
-<br> Na primeira aba será possível verificar o campo de "MINHA ÁREA", nele poderá ser configurado o RAIO de entrega do estabelecimento, tendo como ponto central o endereço cadastrado no estabelecimento, cada "circulo vermelho" representa 1km de RAIO. No exemplo abaixo foi definido 5km de raio, dessa forma apresentando 5 círculos vermelhos em volta do endereço definido no estabelecimento.
-<br>
-<img src="https://github.com/user-attachments/assets/2b109a24-1147-46b6-8348-d0854bf32fb8" width="600"/>
-<img src="https://github.com/user-attachments/assets/5e6257a4-3b7b-4acb-ab9d-8b95e5c4e9e1" width="400"/>
-</details>
-
-<details>
-<summary>📌2 TAXA E TEMPO:</summary>
-<br> Na segunda aba será possível verificar o campo de "TAXA E TEMPO", nele poderá ser configurado o tempo e o valor do frete separado para cada distância (raio), tendo efeito no valor de frente que será apresentado ao cliente com base no endereço que ele está.
-<br>
-<img src="https://github.com/user-attachments/assets/d764f54a-ad2d-4059-88be-01b063becbf4" width="400"/>
-
-- ***Exemplo***: Caso o cliente esteja localizado a 1km do estabelecimento o valor do frete será de R$2,00 e o tempo de entrega levará em consideração o tempo do pedido (configurado na aba superior do painel estabelecimento) + Tempo de Entrega. Ou seja, se o tempo mínimo definido para o PEDIDO for de 20 minutos e o tempo mínimo da ENTREGA for de 10 minutos irá apresentar ao cliente 30 minutos no aplicativo.
-
-<img src="https://github.com/user-attachments/assets/5861a0fb-db9a-4b53-803c-446934b65045" width="600"/>
-</details>
-
-</details>
-
-</details>
-
-</details>
+<img alt="image" src="https://github.com/user-attachments/assets/727936f6-d7a5-4bd5-ab44-081163413736" />
+
+| Campo | Descrição |
+| :--- | :--- |
+| **1 - Data De** | Define a data inicial do período que será utilizado para consultar as informações do painel. Ao acessar a tela, o campo apresenta inicialmente a data atual. Para consultar períodos anteriores, basta alterar a data inicial e ajustar o campo **Data Até**. |
+| **2 - Data Até** | Define a data final do período que será utilizado na consulta. Assim como o campo Data De, apresenta inicialmente a data atual. A consulta permite períodos de até 3 meses por vez, não sendo limitada a um único trimestre. Por exemplo, é possível consultar janeiro a março e, posteriormente, abril a junho. Essa limitação busca garantir melhor desempenho e processamento das informações. |
+| **3 - Loja (Estabelecimento)** | Permite selecionar o estabelecimento que será considerado na consulta. Campo exclusivo para administradores de empresa. Quando um estabelecimento específico é selecionado, os indicadores apresentam somente os dados daquela loja. Caso nenhum estabelecimento seja selecionado, serão considerados os dados de todos os estabelecimentos. |
+| **4 - Pedidos** | Apresenta a quantidade total de pedidos realizados no período selecionado, considerando o estabelecimento ou os estabelecimentos definidos no filtro. A opção **Mais informações** direciona para `Pedidos Histórico → Todos`, mantendo os filtros de data aplicados, permitindo consultar os pedidos individualmente. |
+| **5 - Pedidos Concluídos** | Apresenta a quantidade de pedidos que foram efetivamente concluídos no período selecionado. A opção **Mais informações** direciona para `Pedidos Histórico → Concluídos`, mantendo os filtros de data aplicados. |
+| **6 - Conclusão sobre o total** | Apresenta o percentual de pedidos concluídos em relação ao total de pedidos realizados no período. Por exemplo, se foram realizados 10 pedidos e 7 foram concluídos, o indicador apresentará **70% de conclusão**. A opção **Mais informações** direciona para `Pedidos Histórico → Concluídos`, mantendo os filtros de data aplicados. |
+| **7 - Pedidos Cancelados** | Apresenta a quantidade de pedidos que foram cancelados no período selecionado. A opção **Mais informações** direciona para `Pedidos Histórico → Canceladas`, mantendo os filtros de data aplicados. |
+| **8 - Pedidos Não Confirmados** | Apresenta a quantidade de pedidos que não foram confirmados pelo estabelecimento no período selecionado. A opção **Mais informações** direciona para `Pedidos Histórico → Recusados`, mantendo os filtros de data aplicados. |
+| **9 - Média das Avaliações** | Apresenta a média das avaliações recebidas pelo estabelecimento durante o período selecionado. |
+| **10 - Entregas** | Apresenta a quantidade de solicitações de entrega realizadas no período selecionado. Esse indicador é exibido somente quando o estabelecimento possui a opção **Habilitado Entrega** ativada pelo administrador da plataforma. As solicitações correspondem às entregas realizadas pelos motoristas da plataforma. A opção **Mais informações** direciona para `Pedidos Histórico → Entregas → Todas`, mantendo os filtros de data aplicados. |
+| **11 - Entregas Concluídas** | Apresenta a quantidade de solicitações de entrega que foram efetivamente concluídas no período selecionado. |
+
+---
+
+<img alt="image" src="https://github.com/user-attachments/assets/daabda78-a80b-431f-b6f7-f7357a3bd838" />
+
+O painel apresenta os indicadores de desempenho da loja, comparando os resultados com o mesmo dia da semana anterior, considerando o mesmo horário.
+
+| Campo | Descrição |
+|---|---|
+| **12. Você Recebe** | Valor líquido que a loja recebe pelos pedidos, já descontadas as taxas aplicáveis. Também apresenta o valor referente ao subsídio de cupons concedido pela plataforma. |
+| **13. Vendas** | Valor total dos produtos vendidos, considerando os preços antes da aplicação dos cupons de desconto. |
+| **14. Pedidos** | Quantidade de pedidos recebidos pela loja no período. |
+| **15. Ticket médio** | Valor médio dos pedidos realizados no período. |
+| **16. Entregas** | Valor total das taxas de entrega cobradas dos clientes. |
+| **17. Cupons** | Valor dos descontos em cupons pagos pela plataforma. |
+| **18. Nota média** | Média das avaliações recebidas pela loja no período. |
+| **19. Pedidos por horário** | Distribuição dos pedidos recebidos ao longo do dia, permitindo identificar os horários de maior movimento. |
+
+---
+
+<img alt="image" src="https://github.com/user-attachments/assets/2cd626af-723d-4771-a879-1fe4a18e3223" />
+
+
+| Campo | Descrição |
+|---|---|
+| **20. Receita total** | Valor total gerado pelos pedidos realizados no período, considerando o valor dos produtos, frete e demais valores que compõem o pedido. Ao clicar em **Mais info**, o sistema direciona para `Relatórios > Pedidos Delivery`, com o filtro da data atual. |
+| **21. Receita da loja** | Valor destinado ao estabelecimento após o desconto do repasse devido à plataforma, conforme percentual configurado pelo administrador da plataforma. Ao clicar em **Mais info**, o sistema direciona para `Relatórios > Pedidos Delivery`, com o filtro da data atual. |
+| **22. Receita da plataforma** | Valor correspondente ao repasse destinado à plataforma, calculado sobre os pedidos conforme percentual configurado pelo administrador da plataforma. Ao clicar em **Mais info**, o sistema direciona para `Relatórios > Pedidos Delivery`, com o filtro da data atual. |
+| **23. Valor em mercadorias** | Soma dos valores dos produtos vendidos, sem considerar as taxas de entrega. Ao clicar em **Mais info**, o sistema direciona para `Relatórios > Pedidos Delivery`, com o filtro da data atual. |
+| **24. Valor de frete** | Soma dos valores das taxas de entrega cobradas nos pedidos, sem considerar o valor dos produtos. Ao clicar em **Mais info**, o sistema direciona para `Relatórios > Pedidos Delivery`, com o filtro da data atual. |
+| **25. Valor de desconto** | Soma dos descontos aplicados aos pedidos realizados no período. Ao clicar em **Mais info**, o sistema direciona para `Relatórios > Pedidos Delivery`, com o filtro da data atual. |
+| **26. Pedidos por status** | Apresenta um gráfico de pizza com a quantidade de pedidos distribuídos por status. Ao posicionar o mouse sobre uma das opções, é possível visualizar a quantidade de pedidos correspondente àquele status. |
+| **27. Valor por forma de pagamento** | Apresenta um gráfico de pizza com a soma dos valores dos pedidos agrupados por forma de pagamento utilizada, como dinheiro e cartão de crédito. Ao posicionar o mouse sobre uma opção, é possível visualizar o valor total dos pedidos realizados naquela modalidade. |
+| **28. Quantidade vendida por categoria** | Apresenta um gráfico de pizza com a quantidade de produtos vendidos em pedidos finalizados, agrupados por categoria. São exibidas as categorias que tiveram vendas no período. Ao posicionar o mouse sobre uma opção, é possível visualizar a quantidade de produtos vendidos naquela categoria. |
+| **29. Valor vendido por categoria** | Apresenta um gráfico de pizza com a soma dos valores dos produtos vendidos em pedidos finalizados, agrupados por categoria. São exibidas as categorias que tiveram vendas no período. Ao posicionar o mouse sobre uma opção, é possível visualizar o valor total vendido naquela categoria. |
 
 
 ## Cardápio
@@ -1473,3 +902,357 @@ Ao finalizar um pedido, a tela de avaliação do pedido é exibida, mostrando as
 ## Pedidos Produtos
 ## Pedidos Complementos
 ## Geração Excel
+
+
+# Cadastros
+
+O menu Lateral "CADASTROS" é o local onde o administrador poderá verificar as informações do seu estabelecimento, realizar a inclusão das configurações do Estabelecimento como os locais de atendimento, valores dos fretes, a configuração geral de todos os PRODUTOS que serão disponibilizados para que os usuários possam comprar e também o complementos que será possível incluir junto dos pedidos.
+
+
+## Lojas
+
+Neste menu é possível visualizar as informações referente ao cadastro do administrador, porém sendo apresentado informações diferentes para cada tipo de acesso:
+
+<br><img src="https://github.com/user-attachments/assets/34d03383-937c-4d96-a66d-e59c56580b90" />
+- ***Administrador da EMPRESA:*** No campo "Meu Cadastro" é apresentado as informações da EMPRESA. No campo "Estabelecimentos" é possível criar novos estabelecimentos ou editar os estabelecimentos criados nessa Empresa.
+
+- ***Administrador do ESTABELECIMENTO:*** No campo "Meu Cadastro" é apresento as informações do próprio ESTABELECIMENTO.
+
+⚠️ Nas configurações do estabelecimento é possível definir funcionalidades para AUTOMAÇÃO conforme wiki [Automação Estabelecimento](https://github.com/devbasetecnologia/devmobility/wiki/Delivery-Automatização-Estabelecimento).
+
+<details>
+<summary>📌 Meu Cadastro 'Empresa'</summary>
+<br>No administrador EMPRESA possui informações e ícones DIFERENTES do administrador de ESTABELECIMENTO, pois no acesso da EMPRESA é possível visualizar as informações SEPARADAS, sendo um menu destinado aos Administrador da EMPRESA e o outro para os Estabelecimentos.
+
+<br>Com o acesso de Administrador EMPRESA é possível visualizar as informações detalhadas sobre o SEU administrador da Empresa que está acessando, realizar alterações caso desejar e também criar novos administrador.
+
+<details>
+<summary>🔻Gravar Empresa Delivery:</summary>
+<br><img src="https://github.com/user-attachments/assets/18557a50-f43d-4e5e-b5d2-59a5e2959164" />
+
+1- **Ativo:** Caso marcado este campo o administrador está ATIVO, podendo realizar o acesso normalmente, caso deixe desmarcado o mesmo não conseguirá realizar o acesso ao painel.
+
+2- **Nome:** Nome do Administrador que irá apresentar no menu lateral e também na listagem de administradores.
+
+3- **Documento:** CPF ou CNPJ do administrador.
+
+4- **E-mail:** E-mail utilizado para realizar o acesso ao painel.
+
+5- **Telefone:** Telefone do administrador.
+
+6- **Filial:** Neste campo é possível incluir o filtro de Filial ao administrador assim ele tendo acesso limitado as informações da Filial especifica. Por exemplo: Caso possua 2 filiais separando a operação (franquias) e o administrador da empresa tenha este filtro de Filial ele terá acesso somente as informações referente a uma das Filiais.
+
+7- **Região:** Neste campo é possível incluir o filtro de Região ao administrador assim ele tendo acesso limitado as informações da Região (que possui vinculado a ela uma ou mais cidades) especifica. Por exemplo: Caso possua 4 regiões separando a operação e o administrador da empresa tenha este filtro de Região ele terá acesso somente as informações referente a uma das Regiões e as cidades vinculadas nela.
+
+8- **Foto:** Local para incluir a imagem do administrador (recomendado a imagem no padrão 256x256px ou 512x512px em .png ou .jpg) 
+
+</details>
+
+<details>
+<summary>🔻Administradores:</summary>
+<br>Na parte inferior do menu é possível verificar a lista de administradores presentes na empresa, juntamente a opção para criar um novo administrador (1) ou editar o administrador já existente (2).
+<img src="https://github.com/user-attachments/assets/65973530-3387-4691-9007-5b42ba6d40f9" />
+
+
+<br>Novo Administrador/Editar:
+Ao selecionar qualquer uma das opções será apresentado as informações conforme abaixo, caso seja um NOVO ADMINISTRADOR todos os campos estarão vazios, caso seja um administrador já existente irá apresentar com os dados incluídos.
+<img src="https://github.com/user-attachments/assets/2b2f5c2c-caaa-449a-b5b2-b129aec3067f" />
+
+1- **Nome:** Nome do Administrador que irá apresentar no menu lateral e também na listagem de administradores.
+
+2- **Documento:** CPF ou CNPJ do administrador.
+
+3- **E-mail:** E-mail utilizado para realizar o acesso ao painel.
+
+4- **Ativo:** Caso marcado este campo o administrador está ATIVO, podendo realizar o acesso normalmente, caso deixe desmarcado o mesmo não conseguirá realizar o acesso ao painel.
+
+5- **Senha:** Telefone do administrador.
+
+6- **Operador:** Ao marcar ou estar com a flag marcada o administrador em questão o usuário terá acesso limitado as informações do Painel Estabelecimento, não tendo a visualização de diversos menus do sistema.
+
+</details><br>
+
+</details>
+
+<details>
+<summary>📌Estabelecimento</summary>
+<br>
+
+Ao acessar o menu Cadastros > Estabelecimento, o administrador da EMPRESA terá acesso a cadastrar os estabelecimentos desejados ou ter acesso a lista de estabelecimentos já cadastrados, para editar as informações desejadas. Caso seja um administrador de Estabelecimento somente poderá editar as informações do seu próprio estabelecimento.
+
+<details>
+<summary>🔻Gravar Estabelecimento:</summary>
+
+Para que o estabelecimento seja devidamente cadastrado o primeiro passo é preencher as informações dos campos abaixo conforme indicado na imagem/índice. 
+  
+<img src="https://github.com/user-attachments/assets/d512bad4-56f1-42fe-8491-b618b3d178b3" width="800"/>
+
+1 - **Nome**: Informe aqui o Nome do estabelecimento que está sendo cadastrada.
+
+2 - **Documento**: Informe o CNPJ referente ao estabelecimento que está sendo cadastrado.
+
+3 - **E-mail**: Digite o e-mail do estabelecimento ou contato responsável por ele. O e-mail incluído neste campo será criado o primeiro administrador para o painel do estabelecimento.
+
+4 - **Telefone**: Informe o Telefone referente ao estabelecimento.
+
+5 - **Valor Mínimo Pedido**: Nesse campo é informado o valor mínimo para que o cliente possa realizar o pedido no estabelecimento.
+
+6 - **Tempo Mínimo Pedido**:  Nesse campo é informado o tempo mínimo para que um pedido desse estabelecimento fique pronto para entrega.
+
+7 - **Tempo Máximo Pedido**: Nesse campo é informado o tempo máximo para que um pedido desse estabelecimento fique pronto para entrega.
+
+8 - **Tipo Estabelecimento**: Nesse campo é informado o tipo do estabelecimento, restaurante ou mercado.
+
+9 - **Valor Limite Negativo Repasse**: Nesse campo será informado o valor limite que o estabelecimento pode ter em sua posse. Após ultrapassar o limite, o estabelecimento não conseguirá receber pedidos nos tipos de pagamento em posse do estabelecimento(dinheiro, pix para o estabelecimento etc).
+
+10 - **Status**: Apresenta o status do estabelecimento.
+
+11 - **Permite Retirar Pedido Balcão**: Nessa flag definimos se o estabelecimento aceita retirada ou somente entrega.
+
+12 - **Validar/Habilitar**: (Campo exclusivo para ADM EMPRESA) Ao marcar informa que este estabelecimento está habilitado para receber pedidos.
+
+13 - **Aberto?**: Nessa flag se o estabelecimento já está aberto. Caso desmarcado o mesmo está "fechado".
+
+14 - **Foto**: Aqui definimos o logotipo do estabelecimento no aplicativo.
+
+15 - **Banner**: Aqui definimos o banner do estabelecimento no aplicativo.
+
+16- **Utiliza Alerta para Novo Pedido?**: Nessa flag definimos se ao receber um novo pedido o painel estabelecimento irá emitir um aviso sonoro.
+
+</details>
+
+<details>
+<summary>🔻Conta Bancária:</summary>
+
+<img src="https://github.com/user-attachments/assets/c912194e-a36e-4e9e-93f7-2473a715e097" width="600"/>
+
+
+1 - **ID do Recebedor**: No caso de utilização do gateway de pagamento PAGARME por parte do estabelecimento, aqui iremos inserir o ID do Recebedor do estabelecimento ao realizar sua configuração.
+
+2 - **Renda Média Mensal**: Aqui você pode inserir a Renda média mensal do estabelecimento caso queira ter essa informação para controle interno.
+
+3 - **Status**: No caso de utilização do gateway de pagamento PAGARME por parte do estabelecimento, aqui teremos o status do recebedor (Aprovado ou não).
+
+4 - **Nome Favorecido**: Informe aqui o nome do favorecido da conta vinculada ao estabelecimento.
+
+5 - **CPF/CNPJ**: Informe o documento referente a conta bancária que está sendo cadastrada.
+
+6 - **Banco**: Informe o banco da conta vinculada estabelecimento (Caso o banco não esteja na lista, é possível cadastrar o banco no menu Financeiro > Banco).
+
+7 - **Agência**: Informe a agência da conta vinculada estabelecimento.
+
+8 - **Núm. Conta**: Informe o número da conta vinculada estabelecimento.
+
+9 - **Dígito**: Informe o dígito da conta vinculada estabelecimento
+
+10 - **Tipo de Conta Bancária**: Informe o tipo da conta vinculada estabelecimento.
+
+</details>
+
+<details>
+<summary>🔻Sócio Diretor:</summary>
+
+<img src="https://github.com/user-attachments/assets/aacbd44b-5482-4581-b3ef-7fd77d93495d" width="700"/>
+
+1 - **Nome**: Informe aqui o nome do responsável pelo estabelecimento.
+
+2 - **CPF**: Informe o CPF do responsável pelo estabelecimento.
+
+3 - **E-mail**: Digite o e-mail do responsável pelo estabelecimento.
+
+4 - **Data de Nascimento**: Informe a data de nascimento do responsável pelo estabelecimento.
+
+5 - **Telefone**: Informe o Telefone do responsável pelo estabelecimento.
+
+</details>
+
+<details>
+<summary>🔻Administradores:</summary>
+
+<img src="https://github.com/user-attachments/assets/44d420a4-7570-40b2-801b-284d2113aa38" width="700"/>
+
+1 - **Nome**: Informe aqui o Nome do administrador que está sendo cadastrado.
+
+2 - **Documento**: Informe o CPF/CNPJ do administrador que está sendo cadastrado.
+
+3 - **E-mail**: Digite o e-mail do administrador que está sendo cadastrado. (Este e-mail será o login do administrador no painel do estabelecimento).
+
+4 - **Status**: Informe aqui o Status do administrador, Ativo ou Inativo.
+
+5 - **Senha**: Informe aqui a senha do administrador que está sendo cadastrado(Ao criar o cadastro, o administrador recebe um e-mail para criação da senha).
+
+6 - **Operador**: Informe aqui se esse administrador terá acesso "Master" ou acesso somente de "Operador" no painel estabelecimento. 
+O perfil de Operador é somente para visualização e funções básicas do painel estabelecimento. Já caso não marque essa opção, o administrador terá acesso para visualizar e alterar diversas informações no painel estabelecimento.
+
+</details>
+
+<details>
+<summary>🔻Tipo de Pagamentos:</summary>
+
+<img src="https://github.com/user-attachments/assets/ec6d2357-4354-44fc-bca5-6cfbf5a11bbd" width="700"/>
+
+Nesse campo você deve selecionar quais são os tipos de pagamento aceitos pelo **estabelecimento**.
+
+Após selecionar os tipos de pagamento, clique no botão **Gravar** para salvar as alterações. Caso esteja marcado como "Cinza", significa que o tipo de pagamento não foi habilitado pelo administrador do sistema para que o estabelecimento possa selecionar.
+
+</details>
+
+<details>
+<summary>🔻Categorias:</summary>
+
+Nesse menu você deve selecionar em qual ou quais categorias o estabelecimento se enquadra (Pizzaria, hamburgueria, farmácia, etc).
+
+Após selecionar as categorias, clique no botão **Gravar** para salvar as alterações.
+
+<img src="https://github.com/user-attachments/assets/1b81eac8-57e7-4655-92ee-63fdfdd9cba5" />
+<img src="https://github.com/user-attachments/assets/dd2a85f1-0fde-47d8-80e4-b18def36f277" />
+
+**OBS: Caso não localize o tipo de estabelecimento desejado, isso ocorre pois o administrador da plataforma não cadastrou esta Categoria, sendo necessário entrar em contato com o dono da plataforma para verificar a respeito.**
+
+</details>
+
+<details>
+<summary>🔻Agenda:</summary>
+
+<img  src="https://github.com/user-attachments/assets/c7871211-cd1b-4610-8a26-27072caeab41" />
+
+1- **ID**: Número identificador, gerado automaticamente pelo sistema.
+
+2- **Dia da Semana**: Neste campo é selecionado o dia da semana, como "Domingo", "Segunda", "Terça", "Quarta", "Quinta", "Sexta" ou "Sábado" no qual será definido horário de funcionamento (ou se irá funcionar nesse dia)
+
+3- **Ativo**: Nessa flag você define se o estabelecimento estará ativo naquele dia da semana.
+
+4- **Hora Início**: Neste campo você define se o dia da semana será ativo ou não. Deixando o campo ativo em branco, você define que o estabelecimento não abre neste dia da semana.
+
+5- **Hora Fim**: Digite o e-mail do administrador que está sendo cadastrado. (Este e-mail será o login do administrador no painel do estabelecimento).
+
+6 - **Gravar**: Após informar os campos necessários, clique em "Gravar".
+
+</details>
+
+<details>
+<summary>🔻Endereço:</summary>
+
+Neste menu você deve inserir o endereço do estabelecimento. Ao realizar a busca pelo campo "Pesquisar Endereço" o sistema irá preencher automaticamente os campos assim que selecionar o endereço. Caso o sistema não encontre o endereço e/ou estejam faltando informações, você pode alterar manualmente os campos.(Exceto o ID e o Data/Hora Cadastro que são gerados automaticamente).
+
+Após selecionar as categorias, clique no botão **Gravar** para salvar as alterações.
+
+<img src="https://github.com/user-attachments/assets/f2f96e85-5124-4bf5-b185-ce6f4f20aa42" />
+
+</details>
+
+
+</details><br>
+
+## Área Estabelecimento
+
+<img src="https://github.com/user-attachments/assets/02b6f5c2-0964-473f-998a-f05450a63547" />
+
+Aqui será o local onde poderá definir o local de atividade do estabelecimento (verde) e também o Raio de Entrega (circulo vermelho). Ao acessar o menu será apresentado duas informações, sendo a opção para criar uma "NOVA ÁREA ESTABELECIMENTO" (1) e a LISTA DE ÁREA ESTABELECIMENTO (2), podendo editar a já criada.
+
+- ***OBS:*** Se já tiver uma ÁREA ESTABELECIMENTO criado a opção de "NOVA ÁREA ESTABELECIMENTO (1) não irá mais ser apresentado, podendo somente editar a já criada.
+
+<img src="https://github.com/user-attachments/assets/ec0ab79b-f8b3-494f-9a0c-6fa8f97522a9" width="500" />
+<img src="https://github.com/user-attachments/assets/c11cc437-ac10-481c-857c-e4a68956de6e"/>
+<br>
+<details>
+<summary>📌Abaixo segue mais orientações sobre a configuração</summary>
+<br>
+Ao acessar a opção de "Nova Área Estabelecimento" será possível criar a Área de atividade do estabelecimento. As mesmas informações também são apresentadas caso esteja EDITANDO uma Área Estabelecimento que já foi criada e configurada anteriormente.
+
+<img src="https://github.com/user-attachments/assets/424fac1b-466e-4688-ba5a-d21f9aa4640a" />
+
+<img src="https://github.com/user-attachments/assets/fc09eb41-641d-4c8f-8cd4-6224fc2da2eb" width="500" />
+
+<details>
+<summary>🔻1 - Ativo:</summary>
+<br>Está flag indica se está área do estabelecimento está ativa ou não, podendo atualizar o status quando desejar.
+</details>
+
+<details>
+<summary>🔻2 - Nome:</summary>
+<br>Nome da Área Estabelecimento, podendo incluir o nome para alguma Região ou até mesmo tenha criado para algum evento. Este nome é apenas informativo para o administrador.
+</details>
+
+<details>
+<summary>🔻3 - Reposicionar:</summary>
+<br>Ao acessar o menu será possível verificar o MAPA na parte inferior da tela, nele já será "pré-definido" uma ÁREA em "VERDE" centralizada no endereço definido para o estabelecimento. Está ÁREA VERDE é referente ao local onde o ESTABELECIMENTO será apresentado nos aplicativos de cliente, podendo expandir essa área verde através dos pontos destacados como "5", "6", "7" e também os pontos nas laterais das retas (indicado com a seta)
+<br>
+<details>
+<summary>📌Exemplo no aplicativo:</summary>
+<br>
+Abaixo segue exemplo de como irá apresentar ao cliente caso ele esteja localizado dentro da Área Verde do Estabelecimento PEDRO PIZZA, utilizado como ponto central o MÁXI SHOPPING JUNDIAÍ (mesma "área verde" do print mais acima)
+<table>
+  <tr>
+    <th colspan="2" align="center">DENTRO DA ÁREA</th>
+  </tr>
+  <tr>
+  <tr>
+    <th align="center">Local Cliente</th>
+    <th align="center">Aplicativo</th>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/6660de2b-a3b4-4cae-8691-2cfc695573c2" width="400"/>
+    </td>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/d5e128e8-7e90-4a78-9aff-c0ad22459dad" width="400"/>
+    </td>
+  </tr>
+</table><br>
+
+<table>
+  <tr>
+    <th colspan="2" align="center">FORA DA ÁREA</th>
+  </tr>
+  <tr>
+  <tr>
+    <th align="center">Local Cliente</th>
+    <th align="center">Aplicativo</th>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/0aa6140b-369d-4e56-921e-390e0b557cca" width="400"/>
+    </td>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/b3b98a23-0809-4f86-9556-f0e70d444155" width="400"/>
+    </td>
+  </tr>
+</table>
+
+</details>
+<br>
+</details>
+
+<details>
+<summary>🔻4 - Editar Faixa Área:</summary>
+<br> Ao clicar neste campo irá ser apresentado uma nova janela de configuração sendo neste local onde irá definir a Área de Entrega do estabelecimento e também o FRETE com base na distância do endereço do cliente.
+- ***ATENÇÃO:*** É necessário para o funcionamento da ÁREA que SALVE a configuração de "TAXA E TEMPO".
+
+<img width="572" height="390" alt="image" src="https://github.com/user-attachments/assets/6c38215f-2cdd-4573-b99a-004d57532ea4" />
+
+<br>
+<details>
+<summary>📌1 MINHA ÁREA:</summary>
+<br> Na primeira aba será possível verificar o campo de "MINHA ÁREA", nele poderá ser configurado o RAIO de entrega do estabelecimento, tendo como ponto central o endereço cadastrado no estabelecimento, cada "circulo vermelho" representa 1km de RAIO. No exemplo abaixo foi definido 5km de raio, dessa forma apresentando 5 círculos vermelhos em volta do endereço definido no estabelecimento.
+<br>
+<img src="https://github.com/user-attachments/assets/2b109a24-1147-46b6-8348-d0854bf32fb8" width="600"/>
+<img src="https://github.com/user-attachments/assets/5e6257a4-3b7b-4acb-ab9d-8b95e5c4e9e1" width="400"/>
+</details>
+
+<details>
+<summary>📌2 TAXA E TEMPO:</summary>
+<br> Na segunda aba será possível verificar o campo de "TAXA E TEMPO", nele poderá ser configurado o tempo e o valor do frete separado para cada distância (raio), tendo efeito no valor de frente que será apresentado ao cliente com base no endereço que ele está.
+<br>
+<img src="https://github.com/user-attachments/assets/d764f54a-ad2d-4059-88be-01b063becbf4" width="400"/>
+
+- ***Exemplo***: Caso o cliente esteja localizado a 1km do estabelecimento o valor do frete será de R$2,00 e o tempo de entrega levará em consideração o tempo do pedido (configurado na aba superior do painel estabelecimento) + Tempo de Entrega. Ou seja, se o tempo mínimo definido para o PEDIDO for de 20 minutos e o tempo mínimo da ENTREGA for de 10 minutos irá apresentar ao cliente 30 minutos no aplicativo.
+
+<img src="https://github.com/user-attachments/assets/5861a0fb-db9a-4b53-803c-446934b65045" width="600"/>
+</details>
+
+</details>
+
+</details>
+
+</details>
