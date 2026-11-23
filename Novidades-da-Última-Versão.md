@@ -1,7 +1,25 @@
+- [**-Versão 8.4.***](#-versão-84)
 - [**-Versão 8.3.***](#-versão-83)
 - [**-Versão 8.0.***](#-versão-80)
 - [**-Versão 7.8.***](#-versão-78)
 - [**-Versão 7.7.***](#-versão-77)
+
+# **-Versão 8.4.*** 
+**Além das novidades abaixo, a atualização contempla diversos ajustes, correções e melhorias internas, visando proporcionar mais estabilidade, segurança e desempenho ao sistema**    
+
+**Aviso importante**: a maioria das funcionalidades precisaram de uma atualização do aplicativo na versão 8.4.0 para funcionar corretamente.    
+
+- Automação envio Push para motoristas em horário de ALTA DEMANDA; ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Automacao-Push-Motorista-Demanda))     
+- Automação de envio PUSH para Clientes; ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/AUTOMATIZAÇÃO-DO-ENVIO-DE-PUSHS-PARA-CLIENTES-(Push-Agendado)))  
+- Premiação de cliente; ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Premiação-de-Clientes))  
+- Notificação de prestadores sobre criação de dinâmica; ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Notificacao-Dinamica-para-Prestadores)).  
+- Integração com WhatsApp pela Marktel;
+- Despacho mais rápido; ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Novo-Despacho))  
+
+Delivery:
+
+- Novo visual para o painel estabelecimento já disponível no link "https://painelestabelecimento.azurewebsites.net/[NOME CLIENTE]"
+- App Estabelecimento.
 
 # **-Versão 8.3.*** 
 **Além das novidades abaixo, a atualização contempla diversos ajustes, correções e melhorias internas, visando proporcionar mais estabilidade, segurança e desempenho ao sistema**    
