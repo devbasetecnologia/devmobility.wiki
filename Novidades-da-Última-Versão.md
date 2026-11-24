@@ -5,9 +5,10 @@
 - [**-Versão 7.7.***](#-versão-77)
 
 # **-Versão 8.4.*** 
-**Além das novidades abaixo, a atualização contempla diversos ajustes, correções e melhorias internas, visando proporcionar mais estabilidade, segurança e desempenho ao sistema**    
 
 **Aviso importante**: a maioria das funcionalidades precisam de uma atualização do aplicativo na versão 8.4.0 para funcionar corretamente. Já estamos finalizando e será enviado para loja o mais breve possível. Aguarde atualizarem antes de utilizar.    
+
+**Além das novidades abaixo, a atualização contempla diversos ajustes, correções e melhorias internas, visando proporcionar mais estabilidade, segurança e desempenho ao sistema** 
 
 - Automação envio Push para motoristas em horário de ALTA DEMANDA; ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Automacao-Push-Motorista-Demanda))     
 - Automação de envio PUSH para Clientes; ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/AUTOMATIZAÇÃO-DO-ENVIO-DE-PUSHS-PARA-CLIENTES-(Push-Agendado)))  
