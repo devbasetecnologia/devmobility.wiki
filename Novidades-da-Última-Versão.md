@@ -14,7 +14,7 @@
 - Automação de envio PUSH para Clientes; ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/AUTOMATIZAÇÃO-DO-ENVIO-DE-PUSHS-PARA-CLIENTES-(Push-Agendado)))  
 - Premiação de cliente; ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Premiação-de-Clientes))  
 - Notificação de prestadores sobre criação de dinâmica; ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Notificacao-Dinamica-para-Prestadores)).  
-- Integração com WhatsApp pela Marktel;
+- Integração com WhatsApp pela Marktel (Documentação sendo finalizada, aguarde);
 - Despacho mais rápido; ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Novo-Despacho))  
 
 Delivery:
