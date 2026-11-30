@@ -60,7 +60,7 @@ Além do título e da mensagem, a notificação in-app possui configurações ad
 
 - **Título In-App (da janela):** texto opcional apresentado na parte superior da janela exibida dentro do aplicativo.
 - **Imagem:** permite adicionar uma imagem à notificação. São aceitos arquivos JPG ou PNG de até 2 MB. A imagem é enviada ao salvar a configuração.
-- **Botão Ficar online:** Ao marcar essa opção a notificação In-App apresentará a opção do motorista ficar online.
+- **Botão Ficar online:** Ao marcar essa opção a notificação In-App apresentará a opção do motorista ficar online, e limitando o envio do aviso somente para prestadores que estejam OFFLINE.
 
 **Atenção:** como a dinâmica também pode ser interessante para prestadores que já estão online, recomenda-se manter a opção **Ficar online** desativada quando o objetivo for alcançar esses prestadores.
 
