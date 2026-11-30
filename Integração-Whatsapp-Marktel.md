@@ -8,11 +8,11 @@ Atualmente, o recurso é utilizado para:
 **Ressaltamos que esta integração funciona exclusivamente como um canal de notificações automáticas (apenas envio), não sendo um canal de atendimento ou interação com o cliente.**  
 
 ## Valores para Contratação da integração e liberação de recursos nos servidores
-- R$ 100,00 fixo mensal 
-- R$ 0,19 por mensagem enviada durante o mês 
-- Opcional de US$ 11,00 (dolares) mensais utilização de número próprio.
 
-Obs.: Valores serão adicionados ao boleto da mensalidade paga a Devbase. Caso não opte por utilizar o número próprio, será utilizado um número genérico da Devbase.  
+• Mensalidade fixa: R$ 100,00
+• Consumo: R$ 0,19 por mensagem enviada no mês
+• Número próprio (opcional): US$ 11,00/mês (caso não contrate este adicional, os envios serão realizados por um número padrão da Devbase).
+Observação: Todos os valores acima serão cobrados diretamente no boleto da sua mensalidade Devbase.
 
 ### Para a solicitação de Mensagem via Whatsapp precisamos que formalize o pedido por e-mail (suporte@devbase.com.br) conforme mensagem abaixo:
  
