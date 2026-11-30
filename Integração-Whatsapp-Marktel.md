@@ -1,4 +1,4 @@
-##⚠️ Importante sobre o funcionamento da Integração com WhatsApp:
+## Importante sobre o funcionamento da Integração com WhatsApp:
 
 Atualmente, o recurso é utilizado para:
 * Envio de códigos para confirmação de cadastro;
