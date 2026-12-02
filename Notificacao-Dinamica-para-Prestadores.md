@@ -36,6 +36,8 @@ Existem dois tipos de notificação disponíveis:
 
 - **Notificação in-app:** apresentada por meio de uma janela dentro do aplicativo do prestador. A janela pode aparecer imediatamente, caso o aplicativo esteja aberto, ou na próxima abertura do aplicativo, enquanto a dinâmica ainda estiver válida.
 
+> ATENÇÃO: Caso só esteja com a opção de "Push" ativo e o motorista estiver com o app aberto, ele não receberá notificação. Caso o IN-APP estiver ativo apresentará a notificação na tela do app, mesmo que esteja com o celular aberto (em corrida por exemplo).
+
 ### Título e mensagem
 
 Para utilizar qualquer um dos dois tipos de notificação, é obrigatório preencher o **título** e a **mensagem**.
