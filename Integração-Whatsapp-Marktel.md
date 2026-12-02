@@ -41,6 +41,10 @@ Marque a opção **"Utiliza Validação por WhatsApp"**.
 
 <img alt="Configuração de validação por WhatsApp" src="https://github.com/user-attachments/assets/1fe9e280-bc62-4d63-9fcb-dc8819b6a7a5" />
 
+<br>
+<img alt="image" src="https://github.com/user-attachments/assets/4c346542-49b3-4709-92e3-66843a339c5a" />
+
+
 **Importante:** Não é necessário manter a opção "Validação por SMS" habilitada caso deseje utilizar exclusivamente a validação por WhatsApp.
 
 ---
