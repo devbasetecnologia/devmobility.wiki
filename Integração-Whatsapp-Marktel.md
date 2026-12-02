@@ -18,8 +18,8 @@ Observação: Todos os valores acima serão cobrados diretamente no boleto da su
  
 "Eu [NOME DO PROPRIETÁRIO], portador(a) do CPF [NÚMERO] proprietário da plataforma [NOME DA PLATAFORMA] desejo utilizar a funcionalidade de Envio de Mensagem via Whatsapp estando ciente do valor adicional na mensalidade, definido inicialmente em R$ 100,00 , com custo adicional de R$ 0,19 centavos por mensagem."  
 
-**Obs.** Caso queira ter o número próprio favor informar no email: "Desejo opcional de número próprio."  
-Lembrando que para número próprio terá o valor adicional de US$ 11,00 (dolares) mensais."   
+⚠️**Obs. Caso queira ter o número próprio favor informar no email: "Desejo opcional de número próprio."**  
+Lembrando que para número próprio terá o valor adicional de **US$ 11,00 (dolares) mensais.**"   
 
 ---
  
