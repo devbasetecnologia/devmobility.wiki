@@ -1,9 +1,9 @@
-- [**Tabela Dinâmica**](#tabela---tarifa-dinâmica)
-  * [**Como funciona?**](#introdução)
-  * [**Preparando a plataforma**](#introdução)
-  * [**Serviços que utilizarão a Tarifa Dinâmica**](#introdução)
-- [**Configurando Tabela Dinâmica**](#configuração)
-  * [**Cadastro da tabela**](#introdução)
+- [**Tabela Dinâmica**](#-tabela-dinâmica)
+  * [**Como funciona?**](#como-funciona)
+  * [**Preparando a plataforma**](#%EF%B8%8F-preparando-a-plataforma)
+  * [**Serviços que utilizarão a Tarifa Dinâmica**](#serviços-que-utilizarão-a-tarifa-dinâmica)
+- [**Configurando Tabela Dinâmica**](#-configurando-tabela-dinâmica)
+  * [**Cadastro da tabela**](#cadastro-da-tabela)
 - [**Cerca Virtual**](#funcionamento-oferta-x-demanda)
   * [**Cadastrando uma cerca**](#introdução)
 
@@ -229,7 +229,7 @@ A tabela ficará vinculada à região selecionada e poderá ser utilizada nos c�
 
 ---
 
-#📍 Cerca Virtual
+# 📍 Cerca Virtual
 
 Além dos raios circulares, a Tarifa Dinâmica permite configurar áreas personalizadas por meio de cercas.
 
