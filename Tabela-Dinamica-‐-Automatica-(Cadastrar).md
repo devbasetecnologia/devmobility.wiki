@@ -1,7 +1,5 @@
 - [**Tabela Dinâmica**](#-tabela-dinâmica)
-  * [**Como funciona?**](#como-funciona)
   * [**Preparando a plataforma**](#%EF%B8%8F-preparando-a-plataforma)
-  * [**Serviços que utilizarão a Tarifa Dinâmica**](#serviços-que-utilizarão-a-tarifa-dinâmica)
 - [**Configurando Tabela Dinâmica**](#-configurando-tabela-dinâmica)
   * [**Cadastro da tabela**](#cadastro-da-tabela)
 - [**Cerca Virtual**](#-cerca-virtual)
@@ -15,7 +13,7 @@ A aplicação pode ser **automática**, conforme as regras configuradas, ou **ma
 
 As tarifas podem considerar áreas circulares (raios) ou áreas personalizadas (cercas virtuais).
 
-## Como funciona?
+### Como funciona?
 
 No cálculo automático, o sistema verifica as solicitações próximas ao endereço de origem, considerando o raio e o tempo de verificação configurados.
 
@@ -48,9 +46,17 @@ Cada região pode possuir somente uma tabela dinâmica.
 
 A tabela define as condições utilizadas pelo sistema para identificar a procura e determinar quando um fator multiplicador deverá ser aplicado.
 
+<img alt="image" src="https://github.com/user-attachments/assets/9bb7cb3a-b5f9-4e26-830a-bfb285c86e0b" />
+
+
 ## ⚙️ Cadastro da tabela
 
 Na configuração da tabela dinâmica, defina os parâmetros que serão utilizados pelo sistema para identificar a procura e aplicar os fatores multiplicadores.
+
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/d0b2f044-36c4-46a3-b733-99c55d529945" />
+
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/7a19357e-7238-46e2-85bc-ba7d1dbb9d17" />
+
 
 | Campo | Descrição |
 |---|---|
@@ -62,11 +68,13 @@ Na configuração da tabela dinâmica, defina os parâmetros que serão utilizad
 | **Quantidade de solicitações base** | Define se os fatores serão aplicados pela quantidade de solicitações ou pelo percentual acima de uma quantidade base. |
 | **Calcular pela procura e oferta** | Considera a quantidade de solicitações em relação aos prestadores disponíveis na região. |
 | **Somar as dinâmicas de origem** | Permite somar os fatores de diferentes dinâmicas de origem sobrepostas. |
+| **Dentro de uma cerca, vale o círculo se a dinâmica dele for maior** | Faz com que mesmo que possua uma dinâmica de "Cerca" configurada puxe a dinâmica de "raio" (circulo) caso o Fator Multiplicador for maior. |
+| **Entre várias dinâmicas no mesmo local, vale a de maior fator** | Caso possua varias dinâmicas pegando em um mesmo ponto priorize a dinâmica de maior Fator Multiplicador. |
 
 **Entenda alguns comportamentos:**
 
 - **Raio de visão:** não altera a área de cálculo da tarifa. Por exemplo, com 15 km configurados, um prestador a 7 km visualizará a dinâmica, enquanto outro a 16 km não conseguirá visualizá-la.
-- **Somar as dinâmicas de origem:** quando habilitada, permite combinar os fatores de origem sobrepostos. Por exemplo, uma dinâmica de 1,20 com outra de 1,30 resulta em um fator combinado de 1,50 (20% + 30%). Se desabilitada, será considerada somente uma dinâmica de origem. Para o destino, será considerada apenas uma dinâmica.
+- **Somar as dinâmicas de origem:** quando habilitada, permite combinar os fatores de origem sobrepostos. Por exemplo, uma dinâmica de 1,20 com outra de 1,30 resulta em um fator combinado de 1,50 (20% + 30%). Se desabilitado, será considerada somente a dinâmica de origem com ponto mais próximo do cliente. Se desabilitada, mas com a "Entre várias dinâmicas no mesmo local, vale a de maior fator" marcado considera a dinâmica de maior valor.  Para o destino, será considerada apenas uma dinâmica.
 
 ## Configuração dos fatores
 
@@ -74,11 +82,15 @@ Os fatores determinam qual multiplicador será aplicado conforme a quantidade ou
 
 Os campos utilizados dependem da **Quantidade de solicitações base** configurada anteriormente:
 
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/9e9fff71-2545-4259-9517-f96bd6dcb8fc" />
+
 | Campo | Descrição |
 |---|---|
 | **Quantidade de solicitações** | Quantidade mínima de solicitações para aplicar o fator. Utilizado quando a quantidade base é 0. |
 | **Percentual de solicitações** | Percentual de aumento em relação à quantidade base. Utilizado quando a quantidade base é maior que 0. |
 | **Fator multiplicador** | Multiplicador aplicado ao preço do serviço. Deve ser maior que 0 e permite duas casas decimais. |
+
+---
 
 **Exemplo 1 — Sem quantidade base (0)**
 
@@ -95,23 +107,8 @@ Nesse cenário:
 
 **Exemplo 2 — Com quantidade base (10)**
 
-Se a quantidade base for 10 e o sistema identificar 15 solicitações, haverá um aumento de 50% em relação à base. O sistema utilizará esse percentual para identificar o fator correspondente cadastrado.
-
-**Regras para os fatores:**
-- A quantidade ou o percentual deve ser um número inteiro maior que 0.
-- Não é permitido repetir a mesma quantidade ou percentual na tabela.
-- O fator multiplicador deve ser maior que 0 e permite duas casas decimais.
-- Sem fatores cadastrados, não haverá alteração automática dos preços.
-
-## 📊 Oferta x Demanda e Quantidade Base
-
-Essas configurações determinam como o sistema interpreta a procura por serviços e identifica qual fator multiplicador deve ser aplicado à dinâmica.
-
-### Quantidade Base
-
 A quantidade base define a referência utilizada para calcular a procura:
 
-- **Quantidade base igual a 0:** o sistema considera diretamente a quantidade de solicitações identificadas dentro do raio e do tempo de verificação configurados.
 - **Quantidade base maior que 0:** o sistema considera o percentual de aumento em relação à quantidade base.
 
 **Exemplo:**
@@ -123,6 +120,22 @@ Considerando uma quantidade base de 10 solicitações:
 - 20 solicitações: 100% de aumento.
 
 Nesse cenário, os fatores cadastrados serão identificados pelo percentual de aumento, e não pela quantidade total de solicitações.
+
+Se a quantidade base for 10 e o sistema identificar 15 solicitações, haverá um aumento de 50% em relação à base. O sistema utilizará esse percentual para identificar o fator correspondente cadastrado.
+
+---
+
+**Regras para os fatores:**
+- A quantidade ou o percentual deve ser um número inteiro maior que 0.
+- Não é permitido repetir a mesma quantidade ou percentual na tabela.
+- O fator multiplicador deve ser maior que 0 e permite duas casas decimais.
+- Sem fatores cadastrados, não haverá alteração automática dos preços.
+
+💡 **RECOMENDAÇÃO:** Na configuração de Tabela Dinâmica para ativação automática, deixe definido com a quantidade base = 0 e com a flag de "Oferta X Demanda" desmarcado.
+
+## 📊 Oferta x Demanda
+
+Essas configurações determinam como o sistema interpreta a procura por serviços e identifica qual fator multiplicador deve ser aplicado à dinâmica.
 
 ### Calcular pela Oferta x Demanda
 
@@ -148,6 +161,21 @@ Isso significa que a dinâmica passa a considerar não apenas o volume de solici
 
 Essas configurações influenciam diretamente o momento em que um fator multiplicador é atingido e, consequentemente, quando uma dinâmica automática é criada ou atualizada.
 
+Exemplo:  
+(**{Contagem de Solicitações}** / **{Quantidade de Prestadores Disponíveis}**) = **{Quantidade de Solicitações MÉDIA}**  
+
+- **Contagem de Solicitações** = **15**;
+- **Quantidade de Prestadores Disponíveis** = **3**;
+(**15** / **3**) = **5**;
+Portando Chegamos no resultado **"5"**
+
+Agora, com esse cenário, e levando em consideração que o campo **Quantidade de Solicitações BASE** esteja preenchido com o valor "3", o cálculo seria o seguinte:  
+(({Quantidade de Solicitações MÉDIA} * 100) / {Quantidade de Prestadores Disponíveis}) - 100   
+ 
+Sendo assim, usamos os seguintes valores no exemplo:  
+- ((**5** * 100) / **3**) - 100 **=** 66.666%  
+
+
 ---
 
 # 📍 Cerca Virtual
@@ -157,6 +185,8 @@ A Tarifa Dinâmica permite criar áreas personalizadas no mapa por meio de cerca
 Quando a origem estiver dentro de uma cerca ativa, o sistema utilizará o desenho da área em vez do raio de verificação da tabela. Fora das cercas, continuará utilizando o raio configurado.
 
 ## Cadastrando uma cerca
+
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/1c5153d0-7234-497f-a2d8-3e7604cdb420" />
 
 Acesse a tabela dinâmica da região, localize a seção **Cercas** e configure:
 
@@ -195,6 +225,20 @@ Ao excluir uma cerca, todas as dinâmicas vinculadas a ela, automáticas ou manu
 
 - **Aplicativos recentes:** exibem o desenho real da cerca.
 - **Aplicativos antigos:** exibem uma representação aproximada em formato de círculo.
+
+## Exemplo
+
+Abaixo um exemplo de cadastro de cerca virtual no Shopping.
+
+<img width="1000" alt="image" src="https://github.com/user-attachments/assets/fd04c8c4-aaee-445a-ac46-b8bd61bdce93" />
+
+Nele é possível realizar a inclusão dos pontos manualmente pelo mapa, ou realizar a inclusão de cada ponto de LATITUDE e LONGITUDE.
+
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/6775b662-0be8-48ab-9fd5-ae4664607a16" />
+
+No aplicativo de motorista será apresentado conforme abaixo:
+
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/e83e4525-3e9a-4111-905a-74da7df5eb17" />
 
 ---
 
