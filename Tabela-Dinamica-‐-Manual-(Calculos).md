@@ -45,6 +45,8 @@ No campo **Cerca**, existem três opções:
 
 Ao utilizar uma cerca, o cálculo considera sua área desenhada, dispensando o preenchimento de endereço e coordenadas.
 
+Para realizar a criação da Cerca segue link de orientações: [Criar Cerca](https://github.com/devbasetecnologia/devmobility/wiki/Tabela-Dinamica-‐-Automatica-(Cadastrar)#cadastrando-uma-cerca).
+
 **Importante:**
 - Para criar uma cerca, é necessário possuir permissão para alterar a Tabela Dinâmica.
 - A cerca criada ficará disponível na seção **Cercas** da tabela para futuras consultas e edições.
@@ -65,7 +67,7 @@ Quando utilizada uma cerca, será considerada a área desenhada para identificar
 
 **Atenção:** ao alterar o endereço de um cálculo existente, remova as coordenadas anteriores para que o sistema realize uma nova localização.
 
-### ⏱️ Duração do cálculo
+## ⏱️ Duração do cálculo
 
 O campo **Tempo de duração** define por quanto tempo o fator permanecerá ativo após a data e horário informados.
 
@@ -73,7 +75,7 @@ O campo **Tempo de duração** define por quanto tempo o fator permanecerá ativ
 - **Igual a 0:** permanece ativo até ser excluído.
 - **Em branco:** utiliza o tempo de verificação configurado na Tabela Dinâmica.
 
-### 🔔 Notificação aos prestadores
+## 🔔 Notificação aos prestadores
 
 Na inclusão de um cálculo manual, é possível habilitar a opção **Notificar prestadores da região**.
 
@@ -81,26 +83,7 @@ Quando ativada, os prestadores aprovados poderão receber notificações pelos c
 
 O envio depende da configuração de **Aviso de Dinâmica** e respeita o intervalo definido para as notificações.
 
-Essa opção não é exibida quando a dinâmica é aplicada ao endereço de destino.
-
-### 💾 Gravando o cálculo
-
-Após preencher as informações, clique em **Gravar** para cadastrar a dinâmica.
-
-## 📋 Consultando os cálculos cadastrados
-
-A seção **Cálculos** apresenta as dinâmicas cadastradas, tanto automáticas quanto manuais.
-
-| Campo/Ação | Descrição |
-|---|---|
-| **ID** | Identificador gerado automaticamente pelo sistema. |
-| **Tabela Dinâmica** | Tabela utilizada no cálculo. |
-| **Região** | Região vinculada à tabela. |
-| **Descrição** | Identificação informada no cadastro. |
-| **Editar** | Permite consultar ou alterar um cálculo. |
-| **Excluir** | Remove o cálculo selecionado. |
-
-Utilize os filtros disponíveis para localizar os registros por região, tipo de aplicação, data de inclusão ou ID. Os cálculos mais recentes são apresentados primeiro.
+Segue informações para configuração da Notificação de dinâmica para os motoristas: [Notificação Dinamcia](https://github.com/devbasetecnologia/devmobility/wiki/Notificacao-Dinamica-para-Prestadores).
 
 ## 🧹 Limpeza automática
 
