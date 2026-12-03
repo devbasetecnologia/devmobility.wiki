@@ -44,10 +44,6 @@ Ativar no Serviço por Região acesse:
 
 A configuração das regras automáticas é realizada na tela **Tabela Dinâmica**.
 
-Acesse:
-
-[**Configurações > Tabela Dinâmica > Tabela Dinâmica**](https://paineladmin4.azurewebsites.net/cluber/tabeladynamicas)
-
 Cada região pode possuir somente uma tabela dinâmica.
 
 A tabela define as condições utilizadas pelo sistema para identificar a procura e determinar quando um fator multiplicador deverá ser aplicado.
