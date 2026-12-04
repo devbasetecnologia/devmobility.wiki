@@ -1,103 +1,101 @@
 
-# Espera na origem (antes do embarque)
+# ⏱️ Espera na origem (antes do embarque)
 
-## 1. O que é essa funcionalidade?
+A configuração de Espera na origem permite definir se haverá cobrança pelo tempo que o prestador aguarda o cliente no local de embarque antes do início da viagem.
 
-A funcionalidade **Espera na origem** permite configurar a cobrança pelo tempo que o prestador aguarda o passageiro no local de embarque antes de iniciar a viagem.
+É possível ativar ou desativar a cobrança, configurar um período de tolerância gratuito e definir o valor cobrado por minuto excedente.
 
-É possível ativar ou desativar a cobrança, definir um período de tolerância gratuito e estabelecer o valor cobrado por minuto excedente.
+## ⚙️ Configuração
 
-## 2. Como configurar?
+Acesse a configuração de Espera na origem e defina os parâmetros de cobrança.
 
-A configuração possui três campos:
+| Campo | Descrição |
+| --- | --- |
+| Cobrar a espera na origem | Define se a cobrança será realizada automaticamente ou desativada. |
+| Tolerância na origem (min) | Tempo de espera permitido sem cobrança. O valor mínimo é de 1 minuto. |
+| Preço por minuto na origem | Valor cobrado por minuto excedente de espera. Campo obrigatório para realizar a cobrança. |
 
-### 2.1. Cobrar a espera na origem
+## 🔄 Cobrar a espera na origem
 
-Define se a cobrança pelo tempo de espera estará ativada ou desativada.
-
-Existem duas opções:
+No campo Cobrar a espera na origem, existem duas opções:
 
 - **Automático:** ativa a cobrança da espera. A contagem acontece a partir do aviso de chegada do prestador na origem até o início da viagem.
 - **Não cobrar:** desativa a cobrança pelo tempo de espera.
 
 Para viagens agendadas, a contagem considera o horário marcado.
 
+Quando a opção Automático estiver selecionada, o sistema realizará o cálculo conforme a tolerância e o preço por minuto configurados.
+
 **Importante:**
-- Quando ativada, a cobrança aparece separadamente no recibo da viagem.
-- O valor não é cobrado automaticamente via PIX pelo aplicativo.
-- O valor também não é cobrado pelo cartão através do gateway de pagamento.
-- O valor é adicionado ao saldo devedor do cliente, que poderá realizar o pagamento em uma próxima corrida.
 
-### 2.2. Tolerância na origem (min)
+- A cobrança aparece separadamente no recibo da viagem.
+- O valor não é cobrado via PIX pelo aplicativo nem pelo cartão através do gateway de pagamento.
+- O valor é adicionado ao saldo devedor do cliente para pagamento em uma próxima corrida.
 
-Define quantos minutos de espera serão permitidos sem cobrança.
+## ⏳ Tolerância na origem
 
-O valor mínimo permitido é de 1 minuto.
+O campo Tolerância na origem define quantos minutos o prestador poderá aguardar sem gerar cobrança para o cliente.
 
-Após ultrapassar o período de tolerância, o sistema cobra somente o tempo excedente, considerando também os minutos fracionados.
+Após ultrapassar o período configurado, o sistema considera somente o tempo excedente para realizar o cálculo.
+
+O cálculo considera também os minutos fracionados.
 
 **Exemplo:**
 
-Considerando uma configuração de 2 minutos de tolerância:
+Considerando uma tolerância de 2 minutos:
 
 - Tempo total de espera: 5 minutos.
 - Tolerância gratuita: 2 minutos.
-- Tempo excedente cobrado: 3 minutos.
+- Tempo excedente: 3 minutos.
 
 Nesse cenário, somente os 3 minutos excedentes serão cobrados.
 
-### 2.3. Preço por minuto na origem
+## 💰 Preço por minuto na origem
 
 Define o valor cobrado por minuto excedente de espera.
 
 Esse campo é obrigatório para que a cobrança seja realizada.
 
-**Exemplo de configuração:**
+**Exemplo de cálculo:**
+
+Considerando os seguintes parâmetros:
 
 - Preço por minuto: R$ 1,00.
 - Tempo total de espera: 5 minutos.
 - Tolerância: 2 minutos.
-- Tempo cobrado: 3 minutos.
+- Tempo excedente: 3 minutos.
 
-**Cálculo:**
+Cálculo:
 
-3 minutos × R$ 1,00 = **R$ 3,00**
+`(5 - 2) × R$ 1,00 = R$ 3,00`
 
-**Importante:** A tabela dinâmica não multiplica esse valor. Portanto, o preço informado nesse campo é utilizado diretamente no cálculo da espera.
+O valor de R$ 3,00 será adicionado ao saldo devedor do cliente.
 
-## 3. Como funciona o pagamento?
+**Importante:** A tabela dinâmica não multiplica o preço por minuto da espera. O valor configurado nesse campo é utilizado diretamente no cálculo.
+
+## 🧾 Cobrança e saldo do cliente
 
 O valor referente à espera na origem não é processado automaticamente pelo gateway de pagamento.
 
-Isso significa que:
+Quando houver cobrança:
 
-- Não ocorre cobrança automática via PIX pelo aplicativo.
-- Não ocorre cobrança automática no cartão pelo gateway.
-- O valor fica registrado no saldo devedor do cliente.
-- O cliente poderá quitar esse valor em uma próxima corrida.
+- O valor será apresentado separadamente no recibo da viagem.
+- Não haverá cobrança automática via PIX pelo aplicativo.
+- Não haverá cobrança automática no cartão pelo gateway.
+- O valor será adicionado ao saldo devedor do cliente.
+- O cliente poderá realizar o pagamento em uma próxima corrida.
 
-## 4. Onde visualizar a cobrança?
+## 💡 Exemplo de utilização
 
-Quando houver cobrança de espera na origem, o valor será apresentado separadamente no recibo da viagem.
+Imagine que o prestador chegou ao local de embarque e precisou aguardar 5 minutos até o início da viagem.
 
-Dessa forma, é possível identificar o valor correspondente ao serviço de transporte e o valor referente ao tempo de espera.
+Considerando uma configuração de R$ 1,00 por minuto e tolerância de 2 minutos:
 
-## 5. Resumo da funcionalidade
+1. O prestador registra sua chegada na origem.
+2. O sistema inicia a contagem do tempo de espera.
+3. Os primeiros 2 minutos são considerados como tolerância gratuita.
+4. Os 3 minutos excedentes são considerados para cobrança.
+5. O sistema calcula o valor de R$ 3,00.
+6. O valor é apresentado separadamente no recibo e adicionado ao saldo devedor do cliente.
 
-| Configuração | Finalidade |
-|---|---|
-| Cobrar a espera na origem | Ativa ou desativa a cobrança |
-| Automático | Realiza a contagem automática da espera |
-| Não cobrar | Desativa a cobrança |
-| Tolerância na origem | Define os minutos permitidos sem cobrança |
-| Preço por minuto na origem | Define o valor cobrado por minuto excedente |
-
-## 6. Observações importantes
-
-- A cobrança é referente ao período de espera antes do embarque.
-- O período de tolerância não é cobrado.
-- Somente o tempo excedente à tolerância é considerado no cálculo.
-- O cálculo considera minutos fracionados.
-- O valor é apresentado separadamente no recibo.
-- O valor é adicionado ao saldo devedor do cliente para pagamento em uma próxima corrida.
-- A tabela dinâmica não altera o preço por minuto configurado.
+Dessa forma, o cliente poderá quitar o valor referente à espera em uma próxima corrida.
