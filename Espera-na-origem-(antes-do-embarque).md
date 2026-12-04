@@ -7,13 +7,18 @@ A configuração de Espera na origem permite definir se haverá cobrança pelo t
 
 ## ⚙️ Configuração
 
-Acesse a configuração de Espera na origem e defina os parâmetros de cobrança.
+Para realizar a configuração de Espera na origem acesse o menu **"Configurações > Serviços e Tarifas > Serviços por região"**
 
-| Campo | Descrição |
-| --- | --- |
-| Cobrar a espera na origem | Define se a cobrança será realizada automaticamente ou desativada. |
-| Tolerância na origem (min) | Tempo de espera permitido sem cobrança. O valor mínimo é de 1 minuto. |
-| Preço por minuto na origem | Valor cobrado por minuto excedente de espera. Campo obrigatório para realizar a cobrança. |
+<img alt="image" src="https://github.com/user-attachments/assets/81552cc1-0b28-43b4-a675-8a8ea70d4437" />
+
+Localize o serviço que deseja aplicar a espera na origem e acesse o serviço clicando em **"Ações > Alterar"** 
+
+<img alt="image" src="https://github.com/user-attachments/assets/8f3093b5-59a1-495e-8432-b4e78dc2eff4" />
+
+Dentro da aba **"Geral"** você terá acesso aos campos de configuração:
+
+<img alt="image" src="https://github.com/user-attachments/assets/f6fe7655-a8cf-48a9-bafd-3423ef0ef38f" />
+
 
 ## 🔄 Cobrar a espera na origem
 
