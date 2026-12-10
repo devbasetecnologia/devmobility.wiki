@@ -23,6 +23,7 @@
 - [**Datas da Solicitação de Entrega**](#Datas-da-Solicitação-de-Entrega)
 - [**Status da Solicitação de Entrega**](#Status-da-Solicitação-de-Entrega)
 - [**Histórico Status da Solicitação de Entrega**](#Histórico-Status-da-Solicitação-de-Entrega)
+- [**Compartilhar Link**](#Compartilhar-link)
 - [**Referência**](#referência)
 - [**Códigos de Erros da API**](#códigos-de-erros-da-api)
 
@@ -1778,7 +1779,49 @@ Ex. de retorno com erro:
 }
 ```
 
+# **Compartilhar Link**
 
+URL: [https://webapiexterna.azurewebsites.net/{NOMEAPP}/api/external/LinkCompartilhamento?solicitacaoID={solicitacaoID}](https://webapiexterna.azurewebsites.net/{NOMEAPP}/api/external/LinkCompartilhamento)
+Método: GET
+## Parâmetros
+
+Propriedade	|	Tipo	|	Tamanho	|	Obrigatório	|	Descrição	
+|-----------|:-----------|:-----------|:-----------|:-----------|									
+solicitacaoID   |	Integer |		|	Sim 	|		
+
+Ex. de consumo:
+
+Header: 
+```
+GET /api/External/LinkCompartilhamento?solicitacaoID=4102 HTTP/1.1
+Host: webapiexterna-cluber2.azurewebsites.net
+Authorization: Basic NCQhVnpMJnA0Wmo1OjVualBlJretc1QyYQ==
+```
+
+Ex. de retorno bem sucedido:
+## Status: <font color="green">200</font> Ok
+```
+{
+    "Resultado": {
+        
+    }
+}
+```
+
+Ex. de retorno com erro:
+## Status: <font color="red">400</font> Bad Request
+```
+{
+    "Resultado": {
+        "ok": false,
+        "descricao": "",
+        "resultado": {
+            "codigo": ,
+            "mensagemErro": ""
+        }
+    }
+}
+```
 
 
 # Referência
