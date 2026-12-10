@@ -13,6 +13,8 @@ Atualmente, o recurso é utilizado para:
 • Consumo: R$ 0,19 por mensagem enviada no mês  
 • Número próprio (opcional): US$ 11,00/mês (caso não contrate este adicional, os envios serão realizados por um número padrão da Devbase).  
 Observação: Todos os valores acima serão cobrados diretamente no boleto da sua mensalidade Devbase.  
+- **ATENÇÃO 1**: O número próprio é necessário forneça um número que NÃO TENHA vínculo com o WhatsApp. Caso possua vínculo com o whatsapp precisará excluir esse vínculo. Também precisará possuir o acesso a este número pois precisará realizar algumas validações de SMS.
+- **ATENÇÃO 2**: Com o número próprio a ativação é mais demorada, sendo necessário a aprovação do número, e aprovação dos templates de mensagem pela META, podendo levar mais do que 72hrs.
 
 ### Para a solicitação de Mensagem via Whatsapp precisamos que formalize o pedido por e-mail (suporte@devbase.com.br) conforme mensagem abaixo:
  
