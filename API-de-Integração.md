@@ -987,7 +987,7 @@ Authorization: Basic NCQhVnpMJnA0Wmo1OjVualBlJretc1QyYQ==
 ```
 
 Ex. de retorno bem sucedido:
-## Status: <font color="green">201</font> Created
+## Status: <font color="green">200</font> OK
 ```
 {
     "Resultado": {
@@ -1003,11 +1003,14 @@ Ex. de retorno bem sucedido:
             "Plataforma": "Android",
             "Genero": "Masculino",
             "Versao": "b193-v5.1.2",
-            "Saldo": 0.00
+            "Saldo": 0.00,
+            "QuantidadeCorridas": 15
         }
     }
 }
 ```
+
+**QuantidadeCorridas**: quantidade total de solicitações do cliente, em qualquer status (finalizadas, canceladas, em andamento etc.) e de qualquer empresa.
 
 Ex. de retorno com erro:
 ## Status: <font color="red">400</font> Bad Request
