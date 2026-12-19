@@ -1,18 +1,88 @@
+- [**-Versão 8.4.***](#-versão-84)
+- [**-Versão 8.3.***](#-versão-83)
+- [**-Versão 8.0.***](#-versão-80)
+- [**-Versão 7.8.***](#-versão-78)
 - [**-Versão 7.7.***](#-versão-77)
-- [**-Versão 7.6.***](#-versão-76)
-- [**-Versão 7.5.***](#-versão-75)
-- [**-Versão 7.4.***](#-versão-74)
-- [**-Versão 7.3.***](#-versão-73)
-- [**-Versão 7.2.***](#-versão-72)
-- [**-Versão 7.1.***](#-versão-71)
-- [**-Versão 7.0.***](#-versão-70)
+
+# **-Versão 8.4.*** 
+
+**Aviso importante**: a maioria das funcionalidades precisam de uma atualização do aplicativo na versão 8.4.0 para funcionar corretamente. Já estamos finalizando e será enviado para loja o mais breve possível. Aguarde atualizarem antes de utilizar.    
+
+**Além das novidades abaixo, a atualização contempla diversos ajustes, correções e melhorias internas, visando proporcionar mais estabilidade, segurança e desempenho ao sistema** 
+
+- Automação envio Push para motoristas em horário de ALTA DEMANDA; ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Automacao-Push-Motorista-Demanda))     
+- Automação de envio PUSH para Clientes; ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/AUTOMATIZAÇÃO-DO-ENVIO-DE-PUSHS-PARA-CLIENTES-(Push-Agendado)))  
+- Premiação de cliente; ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Premiação-de-Clientes))  
+- Notificação de prestadores sobre criação de dinâmica; ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Notificacao-Dinamica-para-Prestadores)).  
+- Integração com WhatsApp pela Marktel (Documentação sendo finalizada, aguarde);
+- Despacho mais rápido; ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Novo-Despacho))  
+
+Delivery:
+
+- Novo visual para o painel estabelecimento já disponível no link "https://painelestabelecimento.azurewebsites.net/[NOME CLIENTE]"
+- App Estabelecimento.
+
+# **-Versão 8.3.*** 
+**Além das novidades abaixo, a atualização contempla diversos ajustes, correções e melhorias internas, visando proporcionar mais estabilidade, segurança e desempenho ao sistema**    
+
+- Retenção automatizada de clientes; ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/CRM-Retenção-automatizada-de-clientes))  
+**Aviso importante**: A funcionalidade de retenção "Simulação sem solicitação" precisa de uma atualização do aplicativo para funcionar corretamente. A nova versão estará disponível na próxima semana (após 19/10). Por gentileza, aguarde a atualização antes de utilizar essa opção.        
+- Novo Algoritmo de Despacho Inteligente; ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Algoritmo-Despacho))  
+- Delivery: Serviço de automatização de pedidos para estabelecimentos; ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Delivery-Automa%C3%A7%C3%A3o-Estabelecimento))  
+- Saldo Promocional – Cupons Subsidiados no Delivery; ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Delivery-%E2%80%90-Promo%C3%A7%C3%B5es))  
+- Ícone de localização do passageiro; ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/App-Prestador#ícone-para-localização-do-cliente)).  
+
+
+# **-Versão 8.0.***  
+Atualização referente ao Módulo de Delivery da DevBase que está oficialmente disponível para utilização.
+Estruturamos uma solução completa para que você possa operar delivery diretamente no seu aplicativo, ampliando suas fontes de receita e aumentando o engajamento dos seus usuários.
+
+- Módulo Delivery ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/DELIVERY))  
+
+
+
+# **-Versão 7.8.***  
+**Atenção:**  
+**Algumas funções abaixo apenas funcionarão após os apps estarem atualizados com a última versão na loja.**    
+Os apps precisam estar com a **versão 7.8.0 em diante**. Tanto passageiro, como também prestador.  
+Sugerimos sempre verificar se o app está atualizado no aparelho. 
+
+- Correções gerais e Melhorias de performance;  
+- Cadastro de vários administradores para cada empresa; ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Administradores))  
+- Criação de administradores de empresas vinculados aos centros de custo;([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Administradores))  
+- Função para permitir prestador iniciar a corrida quando ele for vinculado à corrida, independente do modo Assumir Agendamento; ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Configurações-Sistema#configurações-agendamento))  
+- Análise de rota para o perfil Admin Master do tipo EMPRESA;  
+- Tela de acompanhar viagens;  
+- Telas de viagens (acompanhar e agendadas), inserido caixa de seleção para selecionar e excluir e cancelar viagens em lote; ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Cancelamento-de-Viagens-em-Lote))  
+- Tela de solicitações, criado a opção duplicar espelho;  
+- Liberado o quadro "Histórico Do Status Da Solicitação" na tela de detalhe da solicitação para Admin Master do tipo EMPRESA;  
+- Campo para de inserir/selecionar o motivo do cancelamento da viagem por parte dos gestores da empresa;([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Motivos-de-Cancelamento))    
+- Tela de viagens agendadas, exibir o telefone do passageiro junto ao nome (configurável) quando o motorista assumir; ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Configurações-Sistema#checks-diversos))    
+- Manter o prestador Agendamento ao duplicar solicitação;  
+- Cadastro inicial do motorista no APP, adicionado campo “POSSUI EAR” e “POSSUI CNPJ/MEI” para preenchimento do motorista e incluido esses campos na lista de prestadores no painel; ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Prestadores-‐-Listar))  
+- Campo para Exibir idade (em anos) do veículo na lista de prestadores no painel; ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Prestadores-‐-Listar))  
+- Não permitir iniciar/finalizar corrida com APP em status OFF-LINE; ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Configurações-Sistema#checks-diversos))  
+- Visualizador de documentos anexados dos motoristas sem precisar fazer download do arquivo; ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Prestadores-‐-Listar))  
+- Visualizador de imagens na tela de serviços; ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/SERVIÇOS))    
+- Corrigido a configuração de Tolerância para iniciar viagem após agendamento;  
+- Relatório > Geração Excel > Rel 7 - Incluido Filtro por região;  
+- Sinalização no menu “Relacionamentos” a quantidade de novas ocorrências e SACs para facilitar admin;  
+- Incluido um campo para informar o número de corridas que tem que ser feitas para que o prêmio da indicação seja "PAGO"; ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Indicação))    
+- Tela de lista de gorjeta, com tela de detalhe onde é possível estornar (como na tela de acerto); ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Financeiro-Pagamentos-Gorjetas))  
+- Quadro de gorjeta dentro da tela de detalhe da solicitação; ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Financeiro-Pagamentos-Gorjetas))  
+- Tela para listar todas as transações de gateway, com origem do pagamento, tipo de pagamento (pix, cartão) e link para cliente, prestador, solicitação, recarga; ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Financeiro-Transações-Gateway))  
+- Nova função "Negocia"; ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Funcao-Negocia))  
+- Criado um tipo de solicitação específica para Entregas Expressa; ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Entrega-Expressa))   
+- Ajustes na funcionalidade de entrega atual;  
+- Função para permitir vincular Centro de Custos no Cadastro do Cliente; ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Clientes-Vincular-Centro-de-Custo))  
+- Listagem de solicitações pendentes; ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Solicita%C3%A7%C3%B5es-Pendentes))  
+- Criado botão para solicitação de saque imediato; ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/Filiais-e-Regi%C3%B5es#op%C3%A7%C3%B5es-relacionadas-ao-saque))  
+- Integração IZA - Seguro para motos ([Veja mais orientações aqui](https://github.com/devbasetecnologia/devmobility/wiki/IZA-Seguros))  
 
 
 # **-Versão 7.7.***  
-**Atenção:**  
-**Algumas funções abaixo apenas funcionarão após os apps estarem atualizados com a última versão na loja.**    
-Os apps precisam estar com a **versão 7.7.0 em diante**. Tanto passageiro, como também prestador.   
-Sugerimos sempre verificar se o app está atualizado no aparelho. 
+
+**Algumas funções abaixo apenas funcionarão com os apps atualizados com a última versão na loja.**    
 
 - Correções gerais e Melhorias de performance;  
 - Criado uma "trava" para criação de solicitações que foram simuladas antes da entrada de Tarifa 2 (noturna) e criadas após horário das tarifas.   
@@ -46,8 +116,6 @@ Sugerimos verificar se já estão disponíveis na loja antes de utilizar essa no
 
 **Atenção:**  
 **Algumas funções abaixo apenas funcionarão após os apps estarem atualizados com a última versão na loja.**    
-Os apps precisam estar com a **versão 7.4.13 em diante**. Tanto passageiro, como também prestador.   
-Sugerimos verificar se já estão disponíveis na loja antes de configurar/utilizar essas novas funções.     
 
 ### **Novidades nesta versão - App prestador, App cliente e Painel Web:**  
 

@@ -1,9 +1,9 @@
-... passo a passo ... 
+### Segue um passo a passo para ajudar na criação da conta de API de mapas da Mapbox   
 
-URL: https://account.mapbox.com/auth/signup/
+Primeiramente acesse a URL: https://account.mapbox.com/auth/signup/
 
 Preencha os campos com os seus dados:
-(Obs: lembre se de armazenar os dados de username, e-mail e password utilizados para a criação da conta)
+(Obs: lembre-se de armazenar os dados de username, e-mail e password utilizados para a criação da conta)
 
 ![image](https://user-images.githubusercontent.com/73498763/152211568-fe339fa0-a10f-447c-8f6c-09ec2cc2f104.png)
 
@@ -41,6 +41,10 @@ Clique em “+ Add payment method” e insira os dados do seu cartão na tela ab
 -Recomendamos que a conta seja feita com os mesmo dados do cartão de crédito que será utilizado, pois se for diferente pode ser que o Mapbox não aceite o cartão de crédito 
 
 
-![image](https://user-images.githubusercontent.com/73498763/153062350-5d8f7370-9f3d-4ce5-bec8-b64eef44683c.png)
+![image](https://user-images.githubusercontent.com/73498763/153062350-5d8f7370-9f3d-4ce5-bec8-b64eef44683c.png)  
+
+## Link referente aos Custos de utilização do "MAPBOX"
+
+https://www.mapbox.com/pricing
 
 

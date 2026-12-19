@@ -47,10 +47,10 @@ Sempre que precisar instalar em algum celular/tablet, o cliente precisa nos info
 
 **O que precisa para utilizar:**
 - Tablet "Android".
-- Acima da versão "7.0".
+- Acima da versão "9.0".
 - Usar o tablet "em pé" (vertical).  
-- Recomendamos um tablet com pelo menos "2 Gb" de memória ram.  
-- Conexão com a internet (3g/4g/wi-fi).
+- Recomendamos um tablet com pelo menos "4 Gb" de memória ram.  
+- Conexão com a internet (3g/4g/5g/wi-fi).
 
 
 
@@ -117,7 +117,7 @@ Após selecionar o serviço e tipo de pagamento (somente "em posse do prestador"
 ![image](https://user-images.githubusercontent.com/73498763/142439688-a988887d-bad6-4d5f-b63b-56ede45ddab5.png)    
 
 
-
+**Observação:** Não é possível o passageiro acompanhar a localização do motorista, após criada a solicitação e o motorista for localizado, o Totem ficará disponível para criar outra solicitação, todas as atualizações de status da corrida são enviadas por sms.
 
 
 

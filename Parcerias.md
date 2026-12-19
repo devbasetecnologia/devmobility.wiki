@@ -42,16 +42,16 @@ A seguir, basta preencher as informações constantes na tela e escolher as imag
 ### **Tipos de imagens**
 
 - **Essa é a Foto de Perfil (imagem menor)**
-Esse imagem (logo), trata-se da bolinha do meio da tela.  
+Essa imagem (logo), trata-se da bolinha do meio da tela.  
 É importante que seja uma imagem quadrada, com medidas iguais de todos os lados.  
-Ex: 300px por 300px
+Ex: 300px por 300px - Formato PNG
 
 
 <img src="./.attachments/image-1e8c45f7-f42f-4c63-b19a-165ce8af91ab.png" width="350">
 
 - **Essa é a Foto Capa (imagem maior, ou Banner)**
 Essa imagem da capa, precisa ser retangular, do tipo paisagem.  
-Ex.: 500px de largura por 250px de altura. Ou na proporção 2 por 1.
+Ex.: 500px de largura por 250px de altura - Ou na proporção 2 por 1 - Formato PNG
 
 <img src="./.attachments/image-c18b4f73-a0db-49aa-b35e-e66dfdd0a74c.png" width="350">
 

@@ -23,7 +23,7 @@ Trata-se da funcionalidade para possibilitar a indicação de novos usuários pa
 
 **Para ativar a função em sua plataforma**, primeiramente é necessário acessar o menu **"Configurações > Sistema"**, e marcar a opção **"Utiliza Indicação"** e depois clicar em "Gravar", conforme imagem abaixo:  
 
-<img width="1594" height="545" alt="image" src="https://github.com/user-attachments/assets/b13e17b0-b6b2-4e61-88f1-33c8380166c7" />
+<img src="https://github.com/user-attachments/assets/b13e17b0-b6b2-4e61-88f1-33c8380166c7" />
 
 ## **Menu Indicação**
 
@@ -36,7 +36,7 @@ Para acessar essa tela, utilize o menu: **"Marketing > Indicação > Campanha"**
 
 Após acessar esse menu, será apresentado a seguinte tela, para criação de uma campanha de indicação:
 
-<img width="1658" height="484" alt="image" src="https://github.com/user-attachments/assets/a92fca34-c836-4501-8c2b-f013c7653336" /> 
+<img  src="https://github.com/user-attachments/assets/a92fca34-c836-4501-8c2b-f013c7653336" /> 
 
 1- ***ID:** Identificação. Campo preenchido de forma automática pelo sistema após finalizar (gravar) a campanha.
 
@@ -90,6 +90,8 @@ Veja alguns exemplos abaixo:
 - **Ao indicar outro usuário o cliente poderá ter um desconto de R$ 5,00 validos por 10 dias e para tipo de pagamento dinheiro, limitado a 1 utilização por usuário e este valor não irá ignorar a tarifa mínima configurada.**
 
 ![image](https://user-images.githubusercontent.com/73498763/98598363-1fa2f700-22b9-11eb-8b22-9ddc08172e41.png)
+
+**OBS:** No caso do beneficio com o tipo desconto, é obrigatório informar a quantidade Dias Validade. 
 
 ### Indicação DE Prestador - Benefício "Isenção" no repasse:
 
@@ -168,6 +170,10 @@ Veja exemplo abaixo, de como será apresentado o link e a tela após clicar:
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/05db2312-3485-4f51-b31e-19b4b5c041ab)
 
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/976401fc-76ce-40ff-b726-7a4378888fbb)
+
+Em seguida o usuário precisará incluir o código de indicação no momento do cadastro para assim a indicação e as bonificações serem validas.
+
+<img src="https://github.com/user-attachments/assets/e5bd3c1e-6522-4476-ae21-23a2e1dc6a0b" />
 
 
 # Histórico de Indicações  

@@ -66,7 +66,7 @@ Para criar uma região é necessário seguir os seguintes passos:
  - 7 - Escolha uma cidade para incluir na região;
  - 8 - Clique no botão "Adicionar" para acrescentar a lista de cidades na região;
  - 9 - E finalmente clicar em "Gravar";
- - 10 - Nesse Poup defina quais serviço que deseja replicar na região.
+ - 10 - Após clicar em Gravar, aparecerá a mensagem "pop up" e nela é possível definir quais serviço que deseja replicar na região.
 
 <!--Gravar Região-->
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/5c9a8076-1237-458c-8735-be8c0050aea6)
@@ -130,7 +130,7 @@ Se o passageiro marcar "Informar destino depois", não haverá destino informado
 
 ## **Opções relacionadas ao Saque**
 
-<img width="1319" height="168" alt="image" src="https://github.com/user-attachments/assets/e07e526a-1339-47fe-bf59-3f8b9adae67e" />
+<img src="https://github.com/user-attachments/assets/e07e526a-1339-47fe-bf59-3f8b9adae67e" />
 
 
 1- **Exibe Retirar Saldo (Prestador)**: No aplicativo do prestador, no menu financeiro será exibida a opção SOLICITAR RETIRADA DO SALDO onde o prestador pode enviar um alerta para a plataforma informando que gostaria de sacar o seu saldo. O administrador consegue verificar esses pedidos através do painel no menu Financeiro > Pedidos de Saque. É possível também adicionar uma descrição informando as condições do saque.
@@ -139,7 +139,7 @@ Se o passageiro marcar "Informar destino depois", não haverá destino informado
 
 Abaixo uma imagem de como o saque e o saque imediato são exibidos no aplicativo do prestador:
 
-<img width="353" height="660" alt="image" src="https://github.com/user-attachments/assets/101e612a-b306-4b4d-b0ca-753087a98d48" />
+<img src="https://github.com/user-attachments/assets/101e612a-b306-4b4d-b0ca-753087a98d48" />
 
 **Atenção: O processo de transferência para o prestador deve ser feito manualmente pelo Administrador, a solicitação de saque gera somente um alerta para a plataforma.**
 

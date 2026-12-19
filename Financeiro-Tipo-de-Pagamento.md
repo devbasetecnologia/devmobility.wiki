@@ -19,6 +19,8 @@ Dessa forma a plataforma "deixará" de receber esse valor (no caso receberá "a 
 
 ![image](https://user-images.githubusercontent.com/73498763/207431961-6655a957-b2e7-4991-8606-767b658d93e9.png) 
 
+- **OBS:** Em virtude de uma atualização do dia **25/02/2026** o valor da taxa fixa e/ou percentual será cobrado do prestador mesmo ele estando com o tipo de acerto **PRÉ PAGO PERÍODO!**
+
 4- **Taxa Percentual**: funciona da mesma forma que a **Taxa Fixa**, porém o valor não será fixo e sim um valor percentual da corrida. Pode ser utilizado em tipos de solicitações de "Entrega".
 
 5- **Posse Pagamento:** define quem terá a posse do pagamento (e precisará fazer o  repasse, caso ele exista) quando o cliente realizar o pagamento.
@@ -60,6 +62,8 @@ Na tela de "Configurações > Sistema", existe os mesmo campos que podem ser def
 
 - **ATENÇÃO**: Só é permitido ativar essa função em "Tipos de Pagamento" com posse para a PLATAFORMA, pois o saldo irá direto para a carteira do prestador. Tipos de Pagamento com posse para o PRESTADOR não são possíveis ativar.
 
+17- **Permite Prestador Sugerir Valor**: Habilita a função de Negociação no app do prestador. Para mais informações, verifique a wiki sobre a ["Função Negocia", clique aqui.](https://github.com/devbasetecnologia/devmobility/wiki/Funcao-Negocia)  
+
 17- **Gravar:** Para incluir um novo registro, basta popular cada um dos campos, e **Gravar**.
 
 ## **Relação de Tipos de pagamento**
@@ -72,3 +76,9 @@ No final da tela, existe uma Grid que lista os Serviços por Região já cadastr
 
 2- **Excluir:** Clique nesse ícone, para excluir um tipo de pagamento. 
 - **Lembrando:** Conforme informado acima, os registros que não tem o icone de excluir, não devem ser editados também, pois são obrigatórios para o funcionamento do sistema. Apenas podem ser "inativados" se necessário.
+
+# Tipo de Pagamento Delivery.
+
+<img width="1540" height="448" alt="image" src="https://github.com/user-attachments/assets/3bd69a1c-8552-4485-9af6-2e32e7d7873d" />
+
+**OBS:** Para ativar os tipos de pagamentos no módulo delivery é necessário marcar a opção Delivery no tipo de pagamento desejado, caso o tipo de pagamento seja em posse do estabelecimento (Dinheiro, Máquina de cartão, etc) é necessário marcar também a opção **Depende do Estabelecimento** e caso queira permitir que o estabelecimento desabilite/inative a forma de pagamento pelo painel de estabelecimento pode desmarcar a opção **Permite Establecimento Desabilitar**.

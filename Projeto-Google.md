@@ -1,5 +1,17 @@
 ### Orientações para criação de um Projeto Google, para utilização das APIs de mapas e demais funcionalidades necessárias para o funcionamento do sistema e plataforma.  
 
+Atenção:  
+Para a publicação dos aplicativos Android, é necessário que o proprietário do aplicativo crie o Projeto no Google Cloud.
+Esse projeto deve ser criado com o nome do seu aplicativo e, em seguida, você deverá adicionar nosso usuário para que possamos realizar as configurações e personalizações necessárias para a publicação.  
+
+📌Por gentileza, siga o passo a passo abaixo para criar o Projeto Google Cloud.📌  
+
+No mesmo material, também estão as instruções para criação da Conta de Faturamento, utilizada para o consumo do Google Maps — esta etapa pode ser concluída posteriormente.  
+
+**IMPORTANTE:** Caso esteja criando um projeto "extra" para uma determinada Filial sua, o processo é o mesmo, porém o envio do convite para nosso email deve ser outro. Pergunte ao pessoal do suporte se necessário.   
+
+# Criação do Projeto Google  
+
 **Atenção: para seguir o passo a passo abaixo será necessário utilizar seu email "@gmail" (pode ser email pessoal ou criado para o aplicativo).**  
 
 Acesse o site abaixo com seu email Gmail para criar o Projeto da sua plataforma:  
@@ -38,6 +50,9 @@ Figure 4 - Clicar em Permitir Acesso
 • 2- Papel: Proprietário  
 • 3- Clicar em “Salvar”  
 
+**Atenção: Caso você já possua a plataforma ativa e está criando um projeto para uma nova filial, o e-mail adicionado para permissão deve ser o suporte@devbase.com.br**
+
+
 <img width="991" height="471" alt="image" src="https://github.com/user-attachments/assets/1412d35d-9fa2-47f3-a38f-9623f85c5e49" />  
 
 Figure 5 - Adicionar email e papel, e clicar em salvar    
@@ -48,7 +63,7 @@ Também é necessário CRIAR A CONTA DE FATURAMENTO dentro do seu projeto que fo
 
  
 
-## COMO VINCULAR A CONTA DE FATURAMENTO NO PROJETO GOOGLE CLOUD  
+# COMO VINCULAR A CONTA DE FATURAMENTO NO PROJETO GOOGLE CLOUD  
 
 **Atenção: somente o proprietário da conta poderá realizar esse procedimento. Tenha em mãos também o cartão de crédito que será vinculado a conta.**  
 
@@ -91,4 +106,7 @@ Figure 9 – Etapa 2 Inserir os dados do cartão
 
 Pronto, após finalizar o cadastro do cartão de crédito basta avisar nossa equipe para dar andamento na customização da sua plataforma!  
 
-. 
+.   
+## Link referente aos Custos por utilização do "GOOGLE MAPS"
+
+https://mapsplatform.google.com/intl/pt-BR_br/pricing/#pay-as-you-go

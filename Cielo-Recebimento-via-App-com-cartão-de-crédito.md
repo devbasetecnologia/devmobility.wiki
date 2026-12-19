@@ -42,6 +42,8 @@ Caso eles solicitem uma URL, será necessário informar a eles o link correto co
 
 ## **Após criar a conta o que devo fazer?**
 R: A Cielo pode levar alguns dias para aprovar sua conta. Quando aprovada você receberá um e-mail de boas vindas, que deverá conter o seu número de estabelecimento, Merchant ID e Merchant Key, parecido com a imagem abaixo: 
+**Caso não receba o email da Cielo, é possível coletar essas chaves diretamente pelo painel da sua conta, ou com alguém da equipe deles (Cielo).**  
+
 
 - **ATENÇÃO:** Você deverá encaminhar este e-mail para **suporte@devbase.com.br.**
 

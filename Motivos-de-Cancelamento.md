@@ -39,11 +39,11 @@ Ao realizar o acesso no painel utilizando um ADMINISTRADOR DE EMPRESA é possív
 
 Após localizar a corrida desejada no menu 'Viagens > Acompanhar' e clicar no campo "Ações > Cancelar" será apresentado uma janela para selecionar o motivo do cancelamento:
 
-<img width="1044" height="250" alt="image" src="https://github.com/user-attachments/assets/42f8e671-077d-42f5-8af7-b8f7aa2d490e" />    
+<img src="https://github.com/user-attachments/assets/42f8e671-077d-42f5-8af7-b8f7aa2d490e" />    
 
 Depois de cancelar a corrida e incluir o motivo será possível visualizar tanto nos detalhes da solicitação, quanto no menu 'Relatórios > Geração Excel' ID 43 apresentando as corridas canceladas pelos clientes e os motivos.
 
-<img width="561" height="257" alt="image" src="https://github.com/user-attachments/assets/84800f47-a3a3-4541-bf36-7ac88ac00e0c" />
+<img src="https://github.com/user-attachments/assets/84800f47-a3a3-4541-bf36-7ac88ac00e0c" />
 
 
 

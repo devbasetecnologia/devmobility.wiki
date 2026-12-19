@@ -1,3 +1,5 @@
+### **Atenção: O horário de atendimento do suporte é, de Segunda a Sexta-feira (exceto feriados), das 09:00 hrs às 18:00 hrs. (Horário de Brasília)**  
+
 - [Suporte Via Painel](#suporte-via-painel)
 - [Envio de Áudio pelo chat](#envio-de-áudio-pelo-chat)
 - [Suporte acesso Externo DvbChat](#suporte-via-dvbchat)
@@ -5,13 +7,11 @@
 
 ### Suporte via Painel
 
-Aprimoramos nosso sistema de atendimento de suporte para oferecer um serviço mais eficiente e personalizado.   
-Para isso, estamos migrando nosso atendimento para uma ferramenta interna de suporte dentro da própria plataforma.  
+Aprimoramos nosso sistema de atendimento de suporte para oferecer um serviço mais eficiente e personalizado, diretamente através do seu Painel administrativo (plataforma).   
 
 - Sugerimos que você evite enviar suas dúvidas fora do horário comercial, pois o suporte estará indisponível para responder em tempo real.   
 No entanto, se você enviar uma mensagem após o horário de expediente, sua solicitação será respondida no próximo dia útil.   
 - **Atenção: Somente o administrador com uma conta "MASTER" (Sem "filial" e sem "região" definidas no cadastro do adm), poderá chamar através do ícone de suporte na parte inferior direita da tela.**  
-
 
 **Por favor, observe que o horário de atendimento do suporte é de segunda a sexta-feira, exceto feriados, das 9:00 às 18:00 horas no horário de Brasília.**  
 
@@ -84,6 +84,8 @@ No entanto, se estiver enfrentando dificuldades para expressar seu caso apenas p
 Nesse caso, será disponibilizado um botão adicional próximo à caixa de texto, permitindo que você relate sua dúvida através do envio de um áudio. Isso facilitará a comunicação e permitirá que o administrador da plataforma compreenda melhor a sua situação.  
 
 Após solicitar a liberação, você receberá um aviso na tela (conforme imagem abaixo), informando que "O envio de áudio está liberado", e que basta clicar no ícone do microfone para começar a gravar a mensagem.  
+
+- **Para que nossa equipe consiga registrar suas solicitações com mais precisão e te dar um retorno mais rápido, por gentileza, pedimos que faça o possível para <u>sempre enviar áudios curtos e pontuais</u>, pois recebemos muitos atendimentos ao mesmo tempo, e isso nos ajuda muito na organização e agilidade.**
  
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/00f368c1-d2ac-42ca-a8d3-6e69a278f5c8)
     

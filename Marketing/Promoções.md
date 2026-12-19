@@ -52,12 +52,12 @@ Para acessar a tela de cadastro de promoção, menu "Marketing > Promoções.
 
 14- **Quantidade de Uso**: Campo para definir quantidade de vezes que o cupom gerado poderá ser utilizado. Caso este campo seja informado o mesmo cupom poderá ser utilizado a quantidade de vezes informado neste campo.  
 
-15- **Hora Inicio Vigência**: Horário de inicio da vigência do uso do cupom. Este horário define a partir de que hora do "dia" que aquele cupom poderá ser aplicado.  
+15- **Hora Inicio Vigência**: Horário de inicio da vigência do uso do cupom. Este horário define a partir de que hora do "dia" que aquele cupom poderá ser aplicado. Ou seja, se definir "8" por exemplo, **o sistema considerará o horário de inicio a partir das "08:00:00"** (diferente da "Hora FIM vigência", veja abaixo).  
 
-16- **Hora Fim Vigência**: Horário do fim da vigência do uso do cupom. Este horário define até que hora do "dia" que aquele cupom poderá ser aplicado.
-**Obs: OS campos de vigência definem o intervalo de tempo de inicio e fim durante AQUELE dia ao qual poderá ser aplicado o cupom.**     
-- Exemplo: No cupom cadastrado na imagem abaixo, se fosse utilizar o cupom hoje ele só seria válido se usado após as 8 horas da manha e até as 18 horas, fora este horário o cupom não seria mais válido. (Esta vigência somente é válida dentro das datas e horários de validade do cupom).  
-Ou seja, considerando a data de início e a data de validade (fim), o cupom estará disponível para utilização todos os dias, mas somente das 8 hrs até as 18 hrs.  
+16- **Hora Fim Vigência**: Horário do fim da vigência do uso do cupom. Este horário define até que hora do "dia" que aquele cupom poderá ser aplicado. O valor informado nesse campo considera a hora "cheia", ou seja, se definir "18" por exemplo, **o sistema considerará a vigência até as "18:59:59"**.    
+- **Obs: Os campos de vigência definem o intervalo de tempo de inicio e fim durante AQUELE dia ao qual poderá ser aplicado o cupom.**     
+- Exemplo: No cupom cadastrado na imagem abaixo, se fosse utilizar o cupom hoje ele só seria válido se usado após as "08:00:00" horas da manha e até as "18:59:59" horas (lembre-se "hora cheia"), fora este horário o cupom não seria mais válido. (Esta vigência somente é válida dentro das datas e horários de validade do cupom).  
+Ou seja, considerando a data de início e a data de validade (fim), o cupom estará disponível para utilização todos os dias, mas somente das 8 hrs até as 18:59:59 hrs.  
 
 ![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/841c68c9-41dd-456b-bc2f-064e33f32230)
   
@@ -80,7 +80,7 @@ Através do campo cliente também é possível pesquisar o cliente desejado pelo
 
 ### Campos Extras  
 
-![image](https://github.com/devbasetecnologia/devmobility/assets/73498763/a463a023-5c78-4e06-97df-b2f2e5e47a60)  
+<img alt="image" src="https://github.com/user-attachments/assets/21676f00-a098-42f9-ad76-b61de1267664" />
 
 
 24- **Permitir que o cupom seja reutilizado pelo mesmo cliente**: Se marcado este campo e ter uma quantidade de uso preenchido o cupom poderá ser utilizado novamente pelo mesmo cliente respeitando a quantidade de uso.  
@@ -111,11 +111,18 @@ Veja exemplo:
 
 29- **Notifica por email novos cadastros**: Marque esse campo, caso deseje que o sistema verifique novos cadastrados que ocorrerem durante a vigência desse cupom, e avise esses clientes por email (e alerta via app) referente a utilização do cupom em questão. Atenção: O aviso só ocorre após a finalização do cadastro do cliente, e somente se esse cadastro tenha sido realizado durante o período definido de início e fim do cupom.    
 
-30- **Gravar**: Botão para gravar o cupom depois de incluído/alterado todas as informações necessárias nos campos acima.  
+30 - **Modelo**: Ao marcar este campo o cupom NÃO irá apresentar no app do cliente, ele servirá para o funcionamento da "Retenção automatizada de clientes" do menu 'Gestão de Clientes (CRM) > Automação Retenção'. Cupons configurados como "MODELO" poderão ser utilizados de base para a criação dos CUPONS Automáticos da Retenção.
 
-31- **Geração Campanha em Lote**: Botão para Gerar um Lote de cupons (cuidado ao utilizar) ***Veja orientações sobre isso mais abaixo!***
+- OBS: Ao marcar a flag de "MODELO" também será apresentado a opção de **"Utiliza mesmo nome do modelo"**, que ao marcar irá criar o cupom da Retenção com o MESMO NOME do MODELO.
 
-32- **Cancelar**: Botão para Cancelar (desfazer) as alterações realizadas no cupom.   
+<img alt="image" src="https://github.com/user-attachments/assets/5bd018b1-8718-4497-b322-5f56abc366f5" />
+
+
+31- **Gravar**: Botão para gravar o cupom depois de incluído/alterado todas as informações necessárias nos campos acima.  
+
+32- **Geração Campanha em Lote**: Botão para Gerar um Lote de cupons (cuidado ao utilizar) ***Veja orientações sobre isso mais abaixo!***
+
+33- **Cancelar**: Botão para Cancelar (desfazer) as alterações realizadas no cupom.   
 
 
 ## **<center>Geração cupom em lote</center>**

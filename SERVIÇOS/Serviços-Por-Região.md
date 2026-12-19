@@ -67,15 +67,25 @@ Para incluir um novo registro, caso ele tenha sido excluído conforme explicado 
 - Caso tenha um prestador vinculado na solicitação, ela tocará somente para ele (Ex. quando um prestador assume uma corrida agendada, ou quando um admin cria uma corrida agendada pela plataforma e já define um prestador para atendê-la).  
 - Caso não tenha prestador vinculado a solicitação em questão, o sistema enviará a corrida para o prestador mais próximo do ponto de origem.
 
-8- **Raio Atendimento**: Permite definir a distância do raio de atendimento em KMs. Esse raio é baseado na origem da solicitação (passageiro). Sempre que é feita uma solicitação, o sistema procura os motoristas on-line disponíveis no raio de atendimento definido nesse campo. Caso não encontre, o status da solicitação ficará como "Fora do raio de atendimento". Esse raio é medido em linha reta em relação a origem.
+8- **Raio Atendimento**: Permite definir a distância do raio de atendimento em KMs. Esse raio é baseado na origem da solicitação (passageiro). Sempre que é feita uma solicitação, o sistema procura os motoristas on-line disponíveis no raio de atendimento definido nesse campo. Caso não encontre, o status da solicitação ficará como "Fora do raio de atendimento". Esse raio é medido em linha reta em relação a origem. O campo do "raio de atendimento" é limitado em 10 kms.  
 
 9- **Distância para Finalizar Solicitações**: É a distância (em metros) que o prestador deve estar do endereço de destino para poder finalizar a solicitação, caso não esteja na distancia configurada, o prestador NÃO conseguirá finalizar a solicitação. (Caso esteja com "0,00" neste campo, ele será ignorado).
 
-10 - **Exibe Código Verificador**: Responsável por solicitar o código de confirmação para o cliente informar o prestador e ser iniciada a solicitação. Para mais detalhes acesse [Codigo para confirmar viagens, ou clique aqui.](https://github.com/devbasetecnologia/devmobility/wiki/Codigo-para-confirmar-viagens) 
+10 - **Exige Código Verificador**: Responsável por solicitar o código de confirmação para o cliente informar o prestador e ser iniciada a solicitação. Para mais detalhes acesse [Codigo para confirmar viagens, ou clique aqui.](https://github.com/devbasetecnologia/devmobility/wiki/Codigo-para-confirmar-viagens) 
 
 ![image](https://github.com/user-attachments/assets/ea06c6b8-84bb-4e0b-af88-4579c7a932ed)
 
-11- **Exibe Cliente**: Mostra o nome do cliente para o prestador, na tela de aceitação de corrida.
+11- **Exibe Cliente**: Mostra o nome e a foto do cliente para o prestador, na tela de aceitação de corrida.
+
+Abaixo um exemplo com a opção Exibe Cliente marcada:
+
+![image](https://github.com/user-attachments/assets/d0adbd17-bee6-4d58-9b01-8d4098df4014)
+
+Abaixo um exemplo com a opção Exibe Cliente desmarcada:
+
+![image](https://github.com/user-attachments/assets/fa2ccae1-e1b5-4d17-bf97-671e2706f5c6)
+
+
 
 12- **Exibe Mensagem PopUp**: Muda a forma como o serviço será exibido para o passageiro no aplicativo, na lista de serviços disponíveis:
 Irá aparecer uma mensagem em cima dos ícones dos serviços disponíveis. Quando o usuário clicar em cima do nome do serviço (X, nesse exemplo), será aberta uma janela PopUp com a mensagem que tiver cadastrada no parâmetro Mensagem.
@@ -157,9 +167,11 @@ Quando o parâmetro estiver marcado, o aplicativo do prestador apresentará um b
 
 23- **Utiliza Tabela Dinâmica**: Marque essa opção, caso tenha configurado uma Tarifa dinâmica para essa região, e queira ativá-la nesse serviço por região. Trata-se das regras de precificação que podem ser cadastradas. Para mais informações, consulte as orientações sobre [Tabela Dinâmica, ou clique aqui.](https://github.com/devbasetecnologia/devmobility/wiki/Tabela-Din%C3%A2mica-(-Cadastrar-Tarifa-))  
 
-24- **Calcular Faixa Segmento**: Marque essa opção, caso desejar definir se nas solicitações que possuam mais de um destino, calcule o valor da Faixa de Preço (se tiver configurada) para cada um desses destinos.
+24- **Calcular Faixa Segmento**: Marque essa opção, caso desejar definir se nas solicitações que possuam mais de um destino, calcule o valor da Faixa de Preço por KM (se tiver configurada) para cada um desses destinos.
 
 25- **Permitir Cliente Sugerir Valor**: Com esta flag ativa permite que o Passageiro sugira um preço maior na corrida. Para mais detalhes verifique na wiki [Passageiro sugerir valor, ou clique aqui.](https://github.com/devbasetecnologia/devmobility/wiki/Passageiro-sugerir-valor) 
+
+25- **Permite Prestador Sugerir Valor**: Habilita a função de Negociação no app do prestador. Para mais informações, verifique a wiki sobre a ["Função Negocia", clique aqui.](https://github.com/devbasetecnologia/devmobility/wiki/Funcao-Negocia)  
 
 26- **Corrida Prestador Exclusivo Região**: Caso está flag esteja ativa, apenas prestadores localizados na Região deste Serviço (Região X por exemplo) poderão realizar "Corrida Prestador" (Abrir Corrida Maçaneta) neste serviço que possuir a flag ativa. Desta forma, prestadores localizados em outra Região (Região Y por exemplo) caso venham para a Região X NÃO poderão realizar solicitações em "Corrida Prestador" deste serviço. Caso esteja com a flag desativada, todos os prestadores mesmo que localizados em outra região poderão realizar corridas maçanetas.
 
@@ -214,7 +226,11 @@ A seguir, será apresentada uma descrição detalhada de cada um dos parâmetros
 
 6- **Taxa Fixa**: Valor definido aqui também será adicionado ao valor total no cálculo do valor da viagem. Útil para adicionar valores como impostos, que será adicionado ao valor final do corrida, e consequentemente somado ao repasse da plataforma (se houver repasse configurado). O valor informado nesse campo será repassado totalmente para a plataforma, ou seja, não entrará no cálculo do valor do prestador.
 
+***OBS***: Em virtude de uma atualização do dia **25/02/2026** o valor da taxa será descontado do saldo do prestador mesmo ele estando com o tipo de acerto ***PRÉ PAGO PERÍODO!***
+
 7- **Taxa Percentual**: Semelhante à Taxa Fixa, porém é um percentual a ser aplicado em cima do valor total da viagem (gerando um novo valor total) que será adicionado ao valor final do corrida, e consequentemente somado ao repasse da plataforma (se houver repasse configurado). O valor informado nesse campo será repassado totalmente para a plataforma, ou seja, não entrará no cálculo do valor do prestador.
+
+***OBS***: Em virtude de uma atualização do dia **25/02/2026** o valor da taxa será descontado do saldo do prestador mesmo ele estando com o tipo de acerto ***PRÉ PAGO PERÍODO!***
 
 8- **Taxa Adicional Prestadores Favoritos**: O valor que for incluído neste campo irá ser adicionado ao calculo da solicitação para o caso do cliente realizar a criação da corrida utilizando apenas os motoristas da lista de "favoritos" dele.
 - ***OBS***: O valor NÃO é somado junto a TARIFA MINIMA. 
@@ -375,7 +391,7 @@ Taxa Fixa = R$3,00.
 
 - ***ATENÇÃO***: No sistema possui por padrão uma tolerância de 300 metros para a DISTÂNCIA e 2 minutos para o TEMPO. Dessa forma caso não possua nenhuma tolerância configurada, ainda levará em consideração estes valores. Ou, caso possua o percentual de tolerância configurada e na solicitação ultrapassar este percentual, porém não ultrapassar a tolerância do sistema, não irá recalcular o campo em questão (distancia ou tempo).
 
-3 - **Valor Pré Calculado**: Se esse indicador for marcado, será cobrado do cliente sempre o valor que for exibido inicialmente no aplicativo. O valor jamais será recalculado, independentemente de qualquer outra configuração de tolerância ou afins, **porém existem algumas exceções, como alteração de rota, ou adicionar paradas durante a corrida**. *(veja exceções mais abaixo)*
+3 - **Valor Pré Calculado**: Se esse indicador for marcado, será cobrado do cliente sempre o valor que for exibido inicialmente no aplicativo. O valor jamais será recalculado, independentemente de qualquer outra configuração de tolerância ou afins, **porém existem algumas exceções, como alteração de rota por parte do cliente (no app do passageiro), ou passageiro adicionar paradas durante a corrida**. *(veja exceções mais abaixo)*
 
 - **Atenção:** O "Valor pré calculado", **não pode ser usado quando a opção "informar o destino depois" esteja marcada**. Pois o serviço com "valor pré calculado", utilizará o valor que foi estimado, conforme o destino informado na hora que é feita a solicitação. Se o passageiro marcar "Informar destino depois", não haverá destino informado, e com isso o valor da distância ficará "0" (zero).
   **Resumindo**, para o funcionamento correto do sistema, o admin precisa escolher:

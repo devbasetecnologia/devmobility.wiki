@@ -21,7 +21,7 @@ Mais explicações no tópico [Configuração de Pagamento - Cielo](https://gith
 
 - **Maps API:** Trata-se da tela onde é configurada as chaves para integração das API´s dos mapas "Google", "Here" e "Mapbox". Essas chaves são fornecidas normalmente durante o envio dos itens para iniciar a customização dos apps, e depois que a equipe DevBase configurada, dificilmente será necessário realizar uma alteração. Recomendamos que os admins das plataformas, não alterem essas essas informações sem antes confirmar com a Equipe DevBase.
 
-- **SMS API:** Trata-se da tela onde é configurada as chaves para integração das API´s de SMS (Marktel ou OtimaTel). Essas chaves são fornecidas após a contratação com uma das empresas terceiras. Os admins devem repassar as informações para a equipe DevBase, e depois de configurada, dificilmente será necessário realizar uma alteração. Recomendamos que os admins das plataformas, não alterem essas essas informações sem antes confirmar com a Equipe DevBase.
-
+- **SMS API:** Trata-se da tela onde é configurada as chaves para integração das API´s de SMS (Marktel ou OtimaTel). Essas chaves são fornecidas após a contratação com uma das empresas terceiras. Os admins devem repassar as informações para a equipe DevBase, e depois de configurada, a responsabilidade passa a ser de cada proprietário, sempre verificar se possui saldo suficiente, e sempre fazer a recarga (ou pagamento) diretamente com a empresa responsável. Recomendamos que os admins das plataformas, não alterem os campos referente a chaves de validação (login, senha), somente os campos de valor e saldo SE NECESSÁRIO.  
+Mais explicações no tópico [Validação de SMS](https://github.com/devbasetecnologia/devmobility/wiki/Validação-de-SMS)
 
 

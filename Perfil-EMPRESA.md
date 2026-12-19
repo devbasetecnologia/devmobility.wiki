@@ -16,6 +16,7 @@ Abaixo segue a lista de telas possíveis que um adm. Empresa pode ter acesso:
 - Empresas Centro de Custo
 - Empresas Vincular Clientes/Empresas
 - Importação de Solicitações
+- Meus Dados
 - Novo Pedido
 - Pedido Entrega
 - Pedido Rápido

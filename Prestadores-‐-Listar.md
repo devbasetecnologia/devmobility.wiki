@@ -2,13 +2,13 @@
 
 **Menu - "Prestadores> Listar"**
 
-<img width="222" height="392" alt="image" src="https://github.com/user-attachments/assets/0a6605e0-e978-45b9-974c-e6c574a843e9" />
+<img src="https://github.com/user-attachments/assets/0a6605e0-e978-45b9-974c-e6c574a843e9" />
 
 
 
 Nesta tela serão apresentados todos os prestadores cadastrados na Plataforma independente dos seus status além algumas informações básicas sobre o seu cadastro:
 
-<img width="841" height="209" alt="image" src="https://github.com/user-attachments/assets/5cc2a894-2f3e-49d1-84b9-939e7747d3f8" />
+<img src="https://github.com/user-attachments/assets/5cc2a894-2f3e-49d1-84b9-939e7747d3f8" />
 
 
 1- **ID:** Número de identificação do prestador gerado automaticamente pelo sistema no momento do cadastro. 
@@ -29,7 +29,7 @@ Nesta tela serão apresentados todos os prestadores cadastrados na Plataforma in
 
 9- **Regiões:** Região definida no cadastro do prestador.
 
-<img width="903" height="208" alt="image" src="https://github.com/user-attachments/assets/c85be200-a3f7-4eb4-a788-646affbfe3c7" />
+<img src="https://github.com/user-attachments/assets/c85be200-a3f7-4eb4-a788-646affbfe3c7" />
 
 
 10- **Status:** Status do cadastro do prestador(Em aprovação, aprovado, suspenso ou excluído).
@@ -53,7 +53,7 @@ Nesta tela serão apresentados todos os prestadores cadastrados na Plataforma in
 
 Além dessas informações exibidas, ao lado direito do cadastro você possui o botão de **AÇÕES** com as seguintes opções:
 
-<img width="196" height="257" alt="image" src="https://github.com/user-attachments/assets/8a582f65-b775-4faa-b4d4-7ca5e728d0b7" />
+<img  src="https://github.com/user-attachments/assets/8a582f65-b775-4faa-b4d4-7ca5e728d0b7" />
 
 1- **Aprovar/Detalhe:** Abre uma nova tela contendo todas as informações de cadastro do Prestador.
 

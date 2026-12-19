@@ -8,7 +8,8 @@ O sistema está preparado para trabalhar com a modalidade "apenas para mulheres"
 Para utilizar essa função, é necessário que ela esteja habilitada no menu "Configurações > Sistema".
 - **Atenção:** Deixar essa opção **desmarcada**, NÃO afeta os serviços femininos (Ex.: Pink, Mulheres, etc). Somente não será apresentado na tela das prestadoras, a opção de atender "Apenas mulheres", conforme explicado abaixo.
 
-<img src="./.attachments/image-8a2e0490-f6f6-4482-8d9c-5a5262ddc3b7.png">
+<img width="853" height="286" alt="image" src="https://github.com/user-attachments/assets/12ab8c7b-a3b2-411b-b813-a0c079d880b9" />  
+
 
 
 # **Aplicativo do Prestador**
