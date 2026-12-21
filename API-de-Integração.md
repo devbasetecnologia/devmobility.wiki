@@ -563,9 +563,27 @@ Ex. de retorno bem sucedido:
             "crd_tempo": 0.04,
             "crd_distancia": 1.08,
             "crd_valor": 10.50,
-            "crd_status": 4
+            "crd_status": 4,
+            "ServicoID": 51,
+            "ServicoNome": "Executivo",
+            "ServicoItemID": 349
         }
     ]
+}
+```
+
+**ServicoID** e **ServicoNome**: serviço da solicitação (ex.: Carro, Executivo, Moto).  
+**ServicoItemID**: item do serviço usado na solicitação (o serviço na região). É o mesmo `ServicoItemID` informado na criação da solicitação e devolvido no cálculo de valores.
+
+Solicitação ainda sem motorista ou cancelada antes do aceite também é retornada: nesse caso, `crd_nome_motorista`, `crd_placa_veiculo`, `crd_inicio`, `crd_final`, `crd_tempo` e `crd_distancia` vêm nulos. `crd_placa_veiculo` é a placa do veículo usado na solicitação.
+
+A consulta só retorna solicitações do cadastro de integração: o cadastro de uma empresa vê as solicitações da empresa; o de um cliente, as do cliente.
+
+Ex. de retorno com erro (solicitação inexistente ou de outra empresa ou cliente):
+## Status: <font color="red">404</font> Not Found
+```
+{
+    "message": "Solicitação não encontrada"
 }
 ```
 
@@ -1021,12 +1039,20 @@ Ex. de retorno com erro:
         "ok": false,
         "descricao": "Verifique a mensagem de erro.",
         "resultado": {
-            "codigo": 121,
-            "mensagemErro": "ClienteID informado não foi encontrado no cadastro."
+            "codigo": 127,
+            "mensagemErro": "Não foi encontrado cliente cadastrado com os dados informados."
         }
     }
 }
 ```
+
+Erros possíveis:
+
+Código	|	Mensagem	|	Quando
+|-----------|:-----------|:-----------|
+127	|	Não foi encontrado cliente cadastrado com os dados informados.	|	Nenhum cliente com o documento ou o telefone informado.
+122	|	ClienteID informado não está vinculado à empresa.	|	O cadastro de integração é de uma empresa e o cliente não está vinculado a ela.
+—	|	O número do celular deve ser composto por 11 dígitos, sendo: (ddd: 2 dígitos)+(número: 9 dígitos).	|	Telefone com menos de 10 ou mais de 11 dígitos. Nesse caso o `resultado` vem nulo e a mensagem fica em `descricao`.
 
 # **Consultar Prestador**
 
